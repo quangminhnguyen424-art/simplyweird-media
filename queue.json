@@ -410,7 +410,9 @@
     "https://www.scandit.com/blog/how-qr-code-personalization-works-an-in-depth-look-at-qr-code-error-correction/",
     "https://en.wikipedia.org/wiki/Masahiro_Hara"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-02T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8927565465522583097"
   }
  ]
 }
