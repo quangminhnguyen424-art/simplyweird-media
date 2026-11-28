@@ -1,0 +1,52 @@
+[
+ {
+  "id": "hook",
+  "say": "Two friends owe the same three thousand dollars on a credit card. One is free in three years. The other? Still paying fifteen years later.",
+  "dur": 8.564
+ },
+ {
+  "id": "minimum",
+  "say": "Sam's bill shows a tiny number. Minimum payment: eighty five dollars. Easy! He pays it and feels great.",
+  "dur": 6.675
+ },
+ {
+  "id": "split",
+  "say": "But look inside. At twenty two percent a year, close to the US average, fifty five dollars of that is pure interest.",
+  "dur": 7.56
+ },
+ {
+  "id": "shrink",
+  "say": "Only thirty dollars touches the debt. And the minimum is often one percent of the balance plus interest, so as the debt shrinks, the minimum shrinks too.",
+  "dur": 9.384
+ },
+ {
+  "id": "slow",
+  "say": "Smaller payments, slower progress. Sam pays for fifteen years, and about forty four hundred dollars in interest. More than he borrowed!",
+  "dur": 8.551
+ },
+ {
+  "id": "ava",
+  "say": "Ava does one boring thing. She pays one hundred fifteen dollars every month, no matter what.",
+  "dur": 5.733
+ },
+ {
+  "id": "avadone",
+  "say": "Three years later, she's done. About eleven hundred in interest. Same debt, over three thousand dollars kept.",
+  "dur": 6.813
+ },
+ {
+  "id": "box",
+  "say": "The weird part? Your statement already shows this in a little box: how long minimums take, and what to pay to finish in three years.",
+  "dur": 8.195
+ },
+ {
+  "id": "catch",
+  "say": "Real cards vary, so this is a simplified story, not financial advice. But the shape is real: the minimum is the slow lane.",
+  "dur": 8.596
+ },
+ {
+  "id": "cta",
+  "say": "Follow Simply Weird for more weird stuff, explained simply.",
+  "dur": 3.797
+ }
+]

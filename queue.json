@@ -377,6 +377,22 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-01T12:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=5180910878025270647"
+  },
+  {
+   "file": "videos/2026-12-01-credit-card-minimum-trap.mp4",
+   "kind": "short",
+   "episode": "2026-12-01-credit-card-minimum-trap",
+   "chapter": 0,
+   "title": "why paying the credit card minimum takes 15 years",
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "sources": [
+    "https://www.federalreserve.gov/releases/g19/20261106/g19.pdf",
+    "https://www.consumerfinance.gov/ask-cfpb/what-is-the-minimum-payment-on-my-credit-card-en-36/",
+    "https://www.consumerfinance.gov/ask-cfpb/what-is-the-three-year-payment-information-on-a-credit-card-statement-en-36/",
+    "https://www.nerdwallet.com/credit-cards/learn/credit-card-issuer-minimum-payment",
+    "https://www.experian.com/blogs/ask-experian/how-is-your-credit-card-minimum-payment-calculated"
+   ],
+   "status": "ready"
   }
  ]
 }
