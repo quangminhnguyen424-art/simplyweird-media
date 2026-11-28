@@ -395,6 +395,22 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-01T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-115052967062321758"
+  },
+  {
+   "file": "videos/2026-12-02-how-qr-codes-work.mp4",
+   "kind": "short",
+   "episode": "2026-12-02-how-qr-codes-work",
+   "chapter": 0,
+   "title": "how a torn qr code still works (explained simply)",
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "sources": [
+    "https://spectrum.ieee.org/how-a-board-game-and-skyscrapers-inspired-the-development-of-the-qr-code",
+    "https://www.jpo.go.jp/e/news/koho/innovation/01_qrcode_e.html",
+    "https://www.keyence.com/ss/products/auto_id/codereader/basic_2d/qr.jsp",
+    "https://www.scandit.com/blog/how-qr-code-personalization-works-an-in-depth-look-at-qr-code-error-correction/",
+    "https://en.wikipedia.org/wiki/Masahiro_Hara"
+   ],
+   "status": "ready"
   }
  ]
 }

@@ -1,0 +1,42 @@
+[
+ {
+  "id": "hook",
+  "say": "You can rip a chunk off a QR code, and your phone still reads it. How does a sticker survive that?"
+ },
+ {
+  "id": "origin",
+  "say": "It started in nineteen ninety four at Denso, a Japanese car parts maker. Workers scanned so many barcodes per box, it slowed everything down."
+ },
+ {
+  "id": "go",
+  "say": "Engineer Masahiro Hara got an idea from the board game Go. Black and white stones on a grid can hold a lot of information."
+ },
+ {
+  "id": "modules",
+  "say": "So a QR code is a grid of tiny squares called modules. Dark is one, light is zero. Your phone reads them like a secret message."
+ },
+ {
+  "id": "corners",
+  "say": "Those three big corner squares tell your camera where the code is, and which way is up. So it reads from any side."
+ },
+ {
+  "id": "ratio",
+  "say": "His team scanned newspapers for months to find a stripe pattern that almost never shows up in print. One, one, three, one, one."
+ },
+ {
+  "id": "capacity",
+  "say": "A regular barcode holds about twenty characters. A big QR code can pack over seven thousand digits."
+ },
+ {
+  "id": "rebuild",
+  "say": "Now the weird part. Every QR code carries spare data, and on the highest setting, up to thirty percent can be torn off and math rebuilds it."
+ },
+ {
+  "id": "free",
+  "say": "And Denso made the patent free for everyone. That's why QR codes ended up on menus and tickets everywhere."
+ },
+ {
+  "id": "cta",
+  "say": "Follow Simply Weird for more weird stuff, explained simply."
+ }
+]

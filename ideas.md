@@ -16,7 +16,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [ ] why onions make you cry
 - [ ] how a tiny seed knows which way is up
 - [ ] why hot water can freeze faster than cold (the Mpemba puzzle)
-- [ ] how a QR code still works when part of it is torn
+- [x] how a QR code still works when part of it is torn (2026-12-02-how-qr-codes-work)
 
 ## Countdown lists (use the `Counter` "n/N" bar, one item per scene)
 - [x] 5 animals that are basically immortal (or close) (2026-11-26-basically-immortal-animals)
