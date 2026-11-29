@@ -455,6 +455,22 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-02T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8287112048379146478"
+  },
+  {
+   "file": "videos/2026-12-03-how-planes-stay-up.mp4",
+   "kind": "short",
+   "episode": "2026-12-03-how-planes-stay-up",
+   "chapter": 0,
+   "title": "how does a 400-ton plane stay in the air? (explained simply)",
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "sources": [
+    "https://www.grc.nasa.gov/WWW/k-12/VirtualAero/BottleRocket/airplane/wrong1.html",
+    "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-3",
+    "https://www.scientificamerican.com/article/no-one-can-explain-why-planes-stay-in-the-air/",
+    "https://en.wikipedia.org/wiki/List_of_airliners_by_maximum_takeoff_weight",
+    "https://en.wikipedia.org/wiki/Boeing_747-8"
+   ],
+   "status": "ready"
   }
  ]
 }

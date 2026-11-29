@@ -1,0 +1,52 @@
+[
+ {
+  "id": "hook",
+  "say": "A fully loaded jumbo jet weighs more than four hundred tons. So why doesn't it just drop out of the sky?",
+  "dur": 6.699
+ },
+ {
+  "id": "myth",
+  "say": "You probably learned this in school: air over the curved top travels farther, so it has to rush to meet the air underneath.",
+  "dur": 7.397
+ },
+ {
+  "id": "wrong",
+  "say": "Bad news. NASA literally calls that idea incorrect. Nothing forces the air to meet up, and the air on top actually gets there first.",
+  "dur": 8.987
+ },
+ {
+  "id": "tilt",
+  "say": "Here's the real trick. The wing is curved and tilted slightly up, so as it slices forward, it bends the passing air downward.",
+  "dur": 8.077
+ },
+ {
+  "id": "newton",
+  "say": "Then Newton's third law kicks in. Shove a huge amount of air down, and the air shoves the wing up. Like your hand out a car window.",
+  "dur": 7.806
+ },
+ {
+  "id": "pressure",
+  "say": "At the same time, a cloud of low pressure forms above the wing and higher pressure builds below. The wing gets squeezed upward.",
+  "dur": 8.011
+ },
+ {
+  "id": "speed",
+  "say": "Speed makes it way stronger. Lift grows with the square of speed, so going twice as fast gives you about four times the lift.",
+  "dur": 8.194
+ },
+ {
+  "id": "upside",
+  "say": "And it gets weirder. Planes can fly upside down, which the school version can't explain at all. The tilt is what really matters.",
+  "dur": 8.094
+ },
+ {
+  "id": "argue",
+  "say": "Even weirder? Top experts still argue about the simplest way to explain lift. There's no easy one liner.",
+  "dur": 7.027
+ },
+ {
+  "id": "cta",
+  "say": "Next flight, thank the air under your seat. Follow Simply Weird for more weird stuff like this.",
+  "dur": 5.57
+ }
+]

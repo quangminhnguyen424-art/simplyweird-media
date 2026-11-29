@@ -10,7 +10,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] why the sky is blue but sunsets are orange (2026-11-29-sky-blue-sunset-orange)
 - [x] how noise-cancelling headphones "delete" sound (2026-11-27-noise-cancelling-headphones)
 - [x] why ice floats when almost every other solid sinks (2026-12-01-why-ice-floats)
-- [ ] how a 400-ton plane stays in the air
+- [x] how a 400-ton plane stays in the air (2026-12-03-how-planes-stay-up)
 - [ ] why you can't tickle yourself
 - [x] how GPS knows where you are (and why it needs Einstein) (2026-12-01-how-gps-works)
 - [ ] why onions make you cry
