@@ -1,0 +1,52 @@
+[
+ {
+  "id": "hook",
+  "say": "In two thousand, Grandpa hid a hundred dollars in a shoebox. It's still there today. But half of it quietly vanished.",
+  "dur": 7.235
+ },
+ {
+  "id": "basket",
+  "say": "Every month, the government checks about a hundred thousand prices. Rent, eggs, haircuts, gas. One giant shopping basket.",
+  "dur": 7.82
+ },
+ {
+  "id": "price",
+  "say": "That basket cost a hundred dollars in two thousand. Today the same basket costs almost two hundred. Prices nearly doubled!",
+  "dur": 8.208
+ },
+ {
+  "id": "power",
+  "say": "So Grandpa's hundred now buys only about half a basket. The bill didn't shrink. Everything around it got more expensive.",
+  "dur": 7.636
+ },
+ {
+  "id": "why",
+  "say": "Why? Prices climb when people want more stuff than gets made, or when making stuff costs more, like pricier fuel or wages.",
+  "dur": 8.644
+ },
+ {
+  "id": "weird",
+  "say": "Here's the weird part. The Fed actually aims for prices to rise about two percent a year. On purpose!",
+  "dur": 6.676
+ },
+ {
+  "id": "whynot",
+  "say": "Why not zero? Falling prices can hurt more than rising ones, and a little inflation gives the Fed room to cut rates.",
+  "dur": 7.626
+ },
+ {
+  "id": "double",
+  "say": "But even two percent adds up. At that pace, prices double in about thirty five years. At four percent? Just eighteen.",
+  "dur": 7.594
+ },
+ {
+  "id": "catch",
+  "say": "This is a simplified story, not financial advice. But the lesson is real: money sitting still slowly loses its power.",
+  "dur": 8.223
+ },
+ {
+  "id": "cta",
+  "say": "Follow Simply Weird for more weird stuff, explained simply.",
+  "dur": 3.797
+ }
+]

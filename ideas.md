@@ -41,4 +41,4 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [ ] the latte that costs a house? small daily spending over 30 years (keep numbers as plain math)
 - [x] why a credit card minimum payment takes years (simple interest math) (2026-12-01-credit-card-minimum-trap)
 - [ ] the farmer who planted trees vs sold seeds: saving vs spending
-- [ ] two brothers and inflation: why $100 buys less every year
+- [x] inflation: why $100 buys less every year (told as grandpa's shoebox $100) (2026-12-02-inflation-shoebox)

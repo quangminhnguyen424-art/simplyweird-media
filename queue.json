@@ -434,6 +434,25 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-02T12:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2767187132065596059"
+  },
+  {
+   "file": "videos/2026-12-02-inflation-shoebox.mp4",
+   "kind": "short",
+   "episode": "2026-12-02-inflation-shoebox",
+   "chapter": 0,
+   "title": "where did grandpa's $100 go? (inflation, explained simply)",
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "sources": [
+    "https://www.federalreserve.gov/faqs/economy_14419.htm",
+    "https://www.bls.gov/opub/hom/cpi/data.htm",
+    "https://www.bls.gov/opub/hom/cpi/design.htm",
+    "https://www.in2013dollars.com/us/inflation/2000?amount=100",
+    "https://www.clevelandfed.org/center-for-inflation-research/inflation-explained-your-guide-to-inflation-basics/what-causes-inflation",
+    "https://www.rba.gov.au/education/resources/explainers/causes-of-inflation.html",
+    "https://www.federalreserve.gov/monetarypolicy/2026-07-mpr-statement.htm",
+    "https://www.stlouisfed.org/open-vault/2019/january/fed-inflation-target-2-percent"
+   ],
+   "status": "ready"
   }
  ]
 }
