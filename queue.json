@@ -413,6 +413,25 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-02T08:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8927565465522583097"
+  },
+  {
+   "file": "videos/2026-12-02-invented-by-accident.mp4",
+   "kind": "short",
+   "episode": "2026-12-02-invented-by-accident",
+   "chapter": 0,
+   "title": "7 everyday things invented by total accident",
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "sources": [
+    "https://lemelson.mit.edu/resources/art-fry-spencer-silver",
+    "https://www.npr.org/2014/07/26/335402996/an-idea-that-stuck-how-a-hymnal-bookmark-helped-inspire-the-post-it-note",
+    "https://www.wipo.int/web/ip-advantage/w/stories/hooked-on-innovation",
+    "https://www.npr.org/sections/thesalt/2015/07/22/425294957/how-an-11-year-old-boy-invented-the-popsicle",
+    "https://www.popsci.com/technology/super-glue-invention-mistake/",
+    "https://www.smithsonianmag.com/innovation/accidental-invention-slinky-180973016/",
+    "https://www.smithsonianmag.com/innovation/accidental-invention-play-doh-180973527/",
+    "https://lemelson.mit.edu/resources/will-kellogg"
+   ],
+   "status": "ready"
   }
  ]
 }

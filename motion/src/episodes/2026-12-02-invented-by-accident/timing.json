@@ -1,0 +1,52 @@
+[
+ {
+  "id": "hook",
+  "say": "Some stuff in your house only exists because somebody messed up. Here are seven things invented by total accident.",
+  "dur": 7.044
+ },
+ {
+  "id": "postit",
+  "say": "One: sticky notes. A chemist made glue so weak it barely stuck. Then a coworker used it to keep bookmarks in his hymn book.",
+  "dur": 7.887
+ },
+ {
+  "id": "velcro",
+  "say": "Two: Velcro. A Swiss engineer pulled burrs off his dog, looked under a microscope, and saw hundreds of tiny hooks.",
+  "dur": 7.656
+ },
+ {
+  "id": "popsicle",
+  "say": "Three: the popsicle. The story goes, an eleven year old left his soda outside overnight with the stick still in. Frozen. On a stick.",
+  "dur": 8.699
+ },
+ {
+  "id": "glue",
+  "say": "Four: super glue. A chemist was trying to make clear plastic gun sights, and got a goo that stuck to everything.",
+  "dur": 6.877
+ },
+ {
+  "id": "slinky",
+  "say": "Five: the Slinky. A Navy engineer dropped a spring, and it kept on moving. The first four hundred sold out in under two hours.",
+  "dur": 8.277
+ },
+ {
+  "id": "playdoh",
+  "say": "Six: Play-Doh. It was putty for wiping soot off wallpaper, until a nursery school teacher let kids play with it.",
+  "dur": 7.174
+ },
+ {
+  "id": "flakes",
+  "say": "Seven: cereal flakes. Will Kellogg left boiled wheat sitting for hours by mistake, rolled it anyway, and it broke into flakes.",
+  "dur": 8.145
+ },
+ {
+  "id": "twist",
+  "say": "The weird part? Most of these were called failures first. So next time you mess up, check. It might be an invention.",
+  "dur": 7.047
+ },
+ {
+  "id": "cta",
+  "say": "Follow Simply Weird for more weird stuff like this.",
+  "dur": 2.848
+ }
+]
