@@ -452,7 +452,9 @@
     "https://www.federalreserve.gov/monetarypolicy/2026-07-mpr-statement.htm",
     "https://www.stlouisfed.org/open-vault/2019/january/fed-inflation-target-2-percent"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-02T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8287112048379146478"
   }
  ]
 }
