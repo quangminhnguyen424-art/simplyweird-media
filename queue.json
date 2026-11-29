@@ -431,7 +431,9 @@
     "https://www.smithsonianmag.com/innovation/accidental-invention-play-doh-180973527/",
     "https://lemelson.mit.edu/resources/will-kellogg"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-02T12:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2767187132065596059"
   }
  ]
 }
