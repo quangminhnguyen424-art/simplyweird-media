@@ -470,7 +470,9 @@
     "https://en.wikipedia.org/wiki/List_of_airliners_by_maximum_takeoff_weight",
     "https://en.wikipedia.org/wiki/Boeing_747-8"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-03T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=6715679326602084419"
   }
  ]
 }
