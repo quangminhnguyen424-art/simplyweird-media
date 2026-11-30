@@ -525,7 +525,9 @@
     "https://www.news.cornell.edu/stories/2025/10/mist-opportunity-reveals-how-onions-make-cooks-cry",
     "https://www.smithsonianmag.com/smart-news/whats-the-best-way-to-cut-onions-without-crying-new-research-suggests-that-thin-sharp-blades-are-key-to-minimizing-tears-180986650/"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-04T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5701657355956434262"
   }
  ]
 }
