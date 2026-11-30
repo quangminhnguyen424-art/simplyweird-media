@@ -13,7 +13,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] how a 400-ton plane stays in the air (2026-12-03-how-planes-stay-up)
 - [ ] why you can't tickle yourself
 - [x] how GPS knows where you are (and why it needs Einstein) (2026-12-01-how-gps-works)
-- [ ] why onions make you cry
+- [x] why onions make you cry (2026-12-04-why-onions-make-you-cry)
 - [ ] how a tiny seed knows which way is up
 - [ ] why hot water can freeze faster than cold (the Mpemba puzzle)
 - [x] how a QR code still works when part of it is torn (2026-12-02-how-qr-codes-work)

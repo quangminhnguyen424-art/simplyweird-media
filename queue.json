@@ -511,6 +511,21 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-03T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-1617011021418443830"
+  },
+  {
+   "file": "videos/2026-12-04-why-onions-make-you-cry.mp4",
+   "kind": "short",
+   "episode": "2026-12-04-why-onions-make-you-cry",
+   "chapter": 0,
+   "title": "why do onions make you cry? (explained simply)",
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "sources": [
+    "https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article",
+    "https://www.loc.gov/everyday-mysteries/food-and-nutrition/item/why-does-chopping-an-onion-make-you-cry/",
+    "https://www.news.cornell.edu/stories/2025/10/mist-opportunity-reveals-how-onions-make-cooks-cry",
+    "https://www.smithsonianmag.com/smart-news/whats-the-best-way-to-cut-onions-without-crying-new-research-suggests-that-thin-sharp-blades-are-key-to-minimizing-tears-180986650/"
+   ],
+   "status": "ready"
   }
  ]
 }
