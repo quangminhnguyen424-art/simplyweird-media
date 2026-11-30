@@ -473,6 +473,24 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-03T08:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=6715679326602084419"
+  },
+  {
+   "file": "videos/2026-12-03-facts-you-learned-wrong.mp4",
+   "kind": "short",
+   "episode": "2026-12-03-facts-you-learned-wrong",
+   "chapter": 0,
+   "title": "7 facts you learned in school that are totally wrong",
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "sources": [
+    "https://www.livescience.com/33700-bulls-charge-red.html",
+    "https://www.discoverwildlife.com/animal-facts/fish/goldfish-memory",
+    "https://www.scientificamerican.com/article/is-chinas-great-wall-visible-from-space/",
+    "https://www.smithsonianmag.com/science-nature/neat-and-tidy-map-tastes-tongue-you-learned-school-all-wrong-180963407/",
+    "https://www.usgs.gov/faqs/are-bats-blind",
+    "https://www.allaboutbirds.org/news/if-i-handle-a-baby-bird-will-the-parents-abandon-it/",
+    "https://www.britannica.com/story/was-napoleon-short"
+   ],
+   "status": "ready"
   }
  ]
 }
