@@ -508,7 +508,9 @@
     "https://www.fidelity.com/learning-center/trading-investing/sp-500-average-return",
     "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-03T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-1617011021418443830"
   }
  ]
 }
