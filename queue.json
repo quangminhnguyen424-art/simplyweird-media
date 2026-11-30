@@ -490,7 +490,9 @@
     "https://www.allaboutbirds.org/news/if-i-handle-a-baby-bird-will-the-parents-abandon-it/",
     "https://www.britannica.com/story/was-napoleon-short"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-03T12:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8053231052834621979"
   }
  ]
 }
