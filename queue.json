@@ -493,6 +493,22 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-03T12:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8053231052834621979"
+  },
+  {
+   "file": "videos/2026-12-03-latte-costs-a-house.mp4",
+   "kind": "short",
+   "episode": "2026-12-03-latte-costs-a-house",
+   "chapter": 0,
+   "title": "is your $5 latte really costing you a house?",
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "sources": [
+    "https://thehustle.co/originals/just-stop-buying-lattes-the-origins-of-a-millennial-housing-myth",
+    "https://www.bls.gov/news.release/cesan.htm",
+    "https://www.bls.gov/opub/ted/2026/housing-and-transportation-accounted-for-50-percent-of-household-spending-in-2024.htm",
+    "https://www.fidelity.com/learning-center/trading-investing/sp-500-average-return",
+    "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator"
+   ],
+   "status": "ready"
   }
  ]
 }

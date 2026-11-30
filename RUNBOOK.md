@@ -55,6 +55,7 @@ Account: Creator tier, ~131,000 credits a month (~1 credit per character on `ele
   - Brainrot / funny formats: **Jessica** `cgSgspJ2msm6clMCkdW9` (playful).
   Keep one voice per format so the channel sounds consistent.
 - Getting the audio: after the batch, call `creative_get_flow_run_status` once with all session_ids to get each `content_url`. Download with `curl` into `out/motion/<slug>/<id>.mp3` and convert: `ffmpeg -i <id>.mp3 -af "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,apad=pad_dur=0.05" -ar 24000 -ac 1 -c:a pcm_s16le <id>.wav`. Do not put the signature through encodeURIComponent.
+- Before generating, test the domain for free: `curl -sS -o /dev/null -w "%{http_code}" https://elevenlabsusercontent.com/` (a proxy 403 / `CONNECT tunnel failed` means blocked: skip ElevenLabs and use Kokoro, so no credits are wasted).
 - If `elevenlabsusercontent.com` is blocked (403 from the proxy), the run cannot fetch the audio: fall back to Kokoro for that video and tell the owner the domain must be allowed in Settings. Never save voice files to the owner's computer; they are working files only.
 
 ## 2H. Higgsfield premium clips (owner rule, Nov 27, 2026)

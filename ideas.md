@@ -38,7 +38,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 
 ## Money parables (approved Nov 26, 2026; story with 2 simple characters, numbers that count up, always a "simplified story, not financial advice" card; math only, no product names)
 - [x] two friends, same $100: jar vs growing money, compound interest + rule of 72 (2026-11-27-two-friends-100-dollars)
-- [ ] the latte that costs a house? small daily spending over 30 years (keep numbers as plain math)
+- [x] the latte that costs a house? small daily spending over 30 years (keep numbers as plain math) (2026-12-03-latte-costs-a-house)
 - [x] why a credit card minimum payment takes years (simple interest math) (2026-12-01-credit-card-minimum-trap)
 - [ ] the farmer who planted trees vs sold seeds: saving vs spending
 - [x] inflation: why $100 buys less every year (told as grandpa's shoebox $100) (2026-12-02-inflation-shoebox)

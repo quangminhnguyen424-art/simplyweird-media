@@ -1,0 +1,12 @@
+[
+ {"id": "hook", "say": "Everyone says your five dollar latte is costing you a house. So let's actually do the math. The answer is weird."},
+ {"id": "daily", "say": "Meet Mia. One five dollar latte a day. That's about a hundred fifty dollars a month, or eighteen hundred a year."},
+ {"id": "jar", "say": "Drop that in a jar for thirty years instead, and Mia ends up with about fifty five thousand dollars. Nice!"},
+ {"id": "grow", "say": "Now say she invests it, and it grows seven percent a year. After thirty years, that pile is around one hundred eighty thousand dollars!"},
+ {"id": "origin", "say": "This is called the latte factor, made famous by author David Bach in nineteen ninety nine. He even claimed over two million dollars."},
+ {"id": "weird", "say": "But here's the weird part. The average US household spends about twenty eight thousand a year on housing, and thirteen thousand getting around."},
+ {"id": "half", "say": "Those two eat about half of all spending. Every restaurant and cafe meal combined? Only about four thousand."},
+ {"id": "compare", "say": "So spending ten percent less on housing saves more each year than quitting coffee forever. One big choice beats three hundred sixty five tiny ones."},
+ {"id": "catch", "say": "Simplified story, not financial advice. Small habits do add up, but the big bills are where the real money hides."},
+ {"id": "cta", "say": "Follow Simply Weird for more weird stuff, explained simply."}
+]
