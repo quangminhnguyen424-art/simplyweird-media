@@ -1,0 +1,16 @@
+# Research: 5 sounds you won't believe are real (2026-12-01)
+
+## Demand check
+- Search "site:youtube.com sounds you won't believe are real" (Dec 1, 2026): evergreen topic. Results are long compilations and listicles ("10 shocking animal noises", "top 10 creepiest real life animal sounds", "5 most mysterious sounds ever recorded", "9 of the most haunting sounds ever recorded"). View counts not shown.
+- Angle people click: "this sounds fake but it's real". Most are 10+ minute compilations of clips; few fast drawn one-minute countdowns that also explain WHY each sound happens. We never copy titles, scripts or visuals.
+
+## Facts used (checked today)
+- Frozen lake "pew pew": a stone hitting thin lake ice launches a bending (flexural) wave; the ice acts like a vibrating plate; short waves travel faster than long waves, so high pitches arrive first -> a falling "laser" chirp. Same dispersion effect behind the Star Wars blaster sound. Live Science (Mark Hamilton, UT Austin) https://livescience.com/48309-acoustics-of-ice-skipping-rocks.html ; NPR https://www.npr.org/2016/12/21/506305383/why-does-a-frozen-lake-sound-like-a-star-wars-blaster
+- Booming sand dunes: during a sand avalanche down the slip face, some dunes boom at one dominant frequency of 70 to 105 Hz plus harmonics; the frequency is set by the depth of a loose dry surface layer acting as a waveguide (Caltech, Vriend et al. 2007; studied at Eureka Dune, Death Valley). Caltech https://authors.library.caltech.edu/28368 ; AIP https://publishing.aip.org/publications/latest-content/physics-of-booming-and-burping-sand-dunes-revealed/
+- The Bloop: recorded 1997 by NOAA hydrophones listening for undersea volcanoes in the South Pacific; heard on sensors more than 2,000 miles (3,219 km) apart; in 2005 identified as an icequake, an iceberg cracking and breaking from an Antarctic glacier. NOAA Ocean Service https://oceanservice.noaa.gov/facts/bloop.html ; NOAA PMEL https://pmel.noaa.gov/acoustics/sounds/bloop.html
+- Pistol (snapping) shrimp: claw snaps shut, shoots a water jet up to 60 mph, leaving a cavitation bubble; the bubble collapse makes the snap, up to 220 decibels, lasting about a ten-thousandth of a second; produces a flash of light and the bubble briefly gets as hot as the surface of the sun. WHOI Oceanus https://www.whoi.edu/oceanus/feature/snap-chat-eavesdropping-on-snapping-shrimp-communication/ ; Nature 2001 (Lohse et al., "Snapping shrimp make flashing bubbles") https://www.nature.com/articles/35095152
+- Lyrebird: wild lyrebirds mostly mimic other birds (kookaburra, whipbird...); "no known recording of a lyrebird in the wild mimicking man-made mechanical sounds"; the famous chainsaw/drill birds from Attenborough's Life of Birds were captives (Healesville Sanctuary, Adelaide Zoo); Chook at Adelaide Zoo learned mechanical sounds during construction of the panda enclosure. The Conversation https://theconversation.com/lyrebirds-mimicking-chainsaws-fact-or-lie-22529 ; Audubon https://www.audubon.org/magazine/lyrebird
+
+## Angle
+- Hook: five sounds so weird people swear they are fake, and each one has a real physical reason. Twist: the most famous one (lyrebird chainsaw) is half a myth — wild birds don't do it, captive ones did.
+- Better than existing videos: one minute, every sound explained with a drawing, plus a myth-buster ending.

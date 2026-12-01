@@ -23,7 +23,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] 7 everyday things that were invented by accident (2026-12-02-invented-by-accident)
 - [x] 5 places on Earth that break the rules of geography (2026-12-04-places-break-geography)
 - [ ] 6 numbers that secretly run your body
-- [ ] 5 sounds you can't believe are real
+- [x] 5 sounds you can't believe are real (2026-12-05-sounds-you-wont-believe)
 
 ## Myth vs fact (use `SwapCards`: the myth gets crossed out, the real answer pops in)
 - [x] 7 "facts" everyone learned that are wrong (bulls & red, goldfish memory, ...) (2026-12-03-facts-you-learned-wrong)

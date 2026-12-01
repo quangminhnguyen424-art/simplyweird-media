@@ -1,0 +1,57 @@
+[
+ {
+  "id": "hook",
+  "say": "These sounds are so weird, people swear they're fake. Five real ones, and the last one fooled everyone.",
+  "dur": 6.622
+ },
+ {
+  "id": "ice",
+  "say": "Five: frozen lakes that go pew pew. Skip a stone on thin ice, and it fires back a laser blaster sound.",
+  "dur": 7.591
+ },
+ {
+  "id": "icewhy",
+  "say": "The ice wobbles like a drum skin. High notes race through it faster than low ones, so they hit you first.",
+  "dur": 6.643
+ },
+ {
+  "id": "dunes",
+  "say": "Four: singing sand dunes. Slide down certain dunes and the whole hill hums one deep, booming note.",
+  "dur": 6.248
+ },
+ {
+  "id": "bloop",
+  "say": "Three: the Bloop. In nineteen ninety seven, ocean microphones over two thousand miles apart heard one giant mystery sound.",
+  "dur": 8.165
+ },
+ {
+  "id": "bloopwhy",
+  "say": "Sea monster? Nope. An icequake: a huge iceberg cracking off a glacier near Antarctica.",
+  "dur": 6.19
+ },
+ {
+  "id": "shrimp",
+  "say": "Two: the pistol shrimp. Its claw snaps so fast it makes a bubble that pops at up to two hundred twenty decibels.",
+  "dur": 7.201
+ },
+ {
+  "id": "hot",
+  "say": "For a split second, that bubble gets as hot as the sun's surface, and flashes light.",
+  "dur": 4.929
+ },
+ {
+  "id": "lyre",
+  "say": "One: the lyrebird. Online, it copies chainsaws and camera shutters perfectly. But here's the twist.",
+  "dur": 6.447
+ },
+ {
+  "id": "twist",
+  "say": "The chainsaw birds lived in a zoo and a wildlife park. Wild ones mostly copy other birds, like kookaburras.",
+  "dur": 7.536
+ },
+ {
+  "id": "cta",
+  "say": "Follow Simply Weird for more weird stuff like this.",
+  "dur": 2.848
+ }
+]

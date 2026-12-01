@@ -603,6 +603,24 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-05T12:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3450538414084898053"
+  },
+  {
+   "file": "videos/2026-12-05-sounds-you-wont-believe.mp4",
+   "kind": "short",
+   "episode": "2026-12-05-sounds-you-wont-believe",
+   "chapter": 0,
+   "title": "5 sounds you won't believe are real",
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "sources": [
+    "https://livescience.com/48309-acoustics-of-ice-skipping-rocks.html",
+    "https://authors.library.caltech.edu/28368",
+    "https://oceanservice.noaa.gov/facts/bloop.html",
+    "https://pmel.noaa.gov/acoustics/sounds/bloop.html",
+    "https://www.whoi.edu/oceanus/feature/snap-chat-eavesdropping-on-snapping-shrimp-communication/",
+    "https://theconversation.com/lyrebirds-mimicking-chainsaws-fact-or-lie-22529",
+    "https://www.audubon.org/magazine/lyrebird"
+   ],
+   "status": "ready"
   }
  ]
 }
