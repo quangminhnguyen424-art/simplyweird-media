@@ -565,6 +565,24 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-04T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7735988590994305573"
+  },
+  {
+   "file": "videos/2026-12-05-napoleon-life.mp4",
+   "kind": "short",
+   "episode": "2026-12-05-napoleon-life",
+   "chapter": 0,
+   "title": "napoleon's whole life, explained simply",
+   "voice": "elevenlabs:Storyteller",
+   "sources": [
+    "https://www.history.com/news/napoleon-complex-short",
+    "https://www.britannica.com/biography/Napoleon-I",
+    "https://library.brown.edu/cds/napoleon/time1.html",
+    "https://www.worldhistory.org/Napoleon_Bonaparte/",
+    "https://www.britannica.com/topic/Napoleon-The-Man-Behind-the-Legend",
+    "https://www.britannica.com/event/Napoleonic-Wars/The-retreat-from-Moscow",
+    "https://www.worldhistory.org/Hundred_Days/"
+   ],
+   "status": "ready"
   }
  ]
 }
