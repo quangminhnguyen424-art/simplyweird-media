@@ -582,7 +582,9 @@
     "https://www.britannica.com/event/Napoleonic-Wars/The-retreat-from-Moscow",
     "https://www.worldhistory.org/Hundred_Days/"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-05T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8305271153257460145"
   }
  ]
 }
