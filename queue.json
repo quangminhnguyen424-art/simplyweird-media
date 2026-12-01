@@ -547,6 +547,22 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-04T12:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3820366841943864441"
+  },
+  {
+   "file": "videos/2026-12-03-same-approval-letter.mp4",
+   "kind": "short",
+   "episode": "2026-12-03-same-approval-letter",
+   "chapter": 0,
+   "title": "two friends, same approval letter, very different houses",
+   "voice": "elevenlabs:George",
+   "sources": [
+    "https://www.nerdwallet.com/mortgages/learn/fha-loan",
+    "https://resources.tellusapp.com/passive-income/financing-investment-properties/fha-owner-occupied-multi-family",
+    "https://finance.yahoo.com/economy/policy/articles/fha-loan-investment-property-rules-212321873.html",
+    "https://www.homes.com/learn/fha-loans/",
+    "https://www.bankrate.com/real-estate/what-is-house-poor/"
+   ],
+   "status": "ready"
   }
  ]
 }
