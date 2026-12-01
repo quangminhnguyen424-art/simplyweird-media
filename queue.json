@@ -544,7 +544,9 @@
     "https://www.dutchnews.nl/features/2021/08/dutch-destinations-untangle-the-history-of-baarle-nassau-baarle-hertog/",
     "https://assets.atlasobscura.com/places/voordeurwissel"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-04T12:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3820366841943864441"
   }
  ]
 }
