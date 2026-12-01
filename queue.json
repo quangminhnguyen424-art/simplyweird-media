@@ -600,7 +600,9 @@
     "https://www.livescience.com/health/why-cant-you-tickle-yourself",
     "https://theconversation.com/why-we-cant-tickle-ourselves-59698"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-05T12:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3450538414084898053"
   }
  ]
 }
