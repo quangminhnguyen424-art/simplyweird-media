@@ -620,7 +620,9 @@
     "https://theconversation.com/lyrebirds-mimicking-chainsaws-fact-or-lie-22529",
     "https://www.audubon.org/magazine/lyrebird"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-05T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6902168912810784442"
   }
  ]
 }
