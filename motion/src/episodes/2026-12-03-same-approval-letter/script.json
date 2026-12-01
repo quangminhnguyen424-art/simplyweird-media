@@ -1,0 +1,13 @@
+[
+ {"id": "hook", "say": "Two friends get the exact same letter from the bank. Approved for four hundred fifty thousand dollars. A few years later, one is drowning... and the other owns a house that basically pays for itself."},
+ {"id": "max", "say": "Max does what most people do. He buys the biggest house the letter allows. Four bedrooms, a big yard, and a garage he'll fill with stuff."},
+ {"id": "payment", "say": "At today's rates, around six and a half percent, his payment with taxes, insurance and mortgage insurance lands near thirty five hundred a month. For a lot of buyers, that blows way past the twenty eight percent rule."},
+ {"id": "broke", "say": "Then the water heater dies. Then the car. It all goes on a credit card. He owns a big house, but the house owns his paycheck."},
+ {"id": "sam", "say": "Sam takes the same letter and buys a duplex. One building, two homes, two front doors. With an FHA loan, if you live in one side, you can put down just three and a half percent with a five eighty credit score."},
+ {"id": "secret", "say": "And here's the part most people miss. The lender can count about seventy five percent of the rent from the other side as income, to help him qualify."},
+ {"id": "renter", "say": "Sam rents the other half for eighteen hundred a month. Same thirty five hundred payment, but he only covers about seventeen hundred. Every month, his tenant is paying down his loan."},
+ {"id": "year", "say": "FHA wants him living there for at least a year. After that, he can move out and rent both sides. Thirty six hundred comes in, thirty five hundred goes out."},
+ {"id": "catch", "say": "The honest catch? Now he's a landlord. Repairs, empty months, and with three and a half percent down, FHA mortgage insurance usually stays for the life of the loan."},
+ {"id": "close", "say": "Same bank. Same letter. One bought a house. The other bought a paycheck. These are example numbers, so talk to a lender before you buy."},
+ {"id": "cta", "say": "Follow Simply Weird for more money stuff, explained simply."}
+]
