@@ -528,6 +528,23 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-04T08:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5701657355956434262"
+  },
+  {
+   "file": "videos/2026-12-04-places-break-geography.mp4",
+   "kind": "short",
+   "episode": "2026-12-04-places-break-geography",
+   "chapter": 0,
+   "title": "5 places on earth that break the rules of geography",
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "sources": [
+    "https://oceanservice.noaa.gov/facts/highestpoint.html",
+    "https://en.wikipedia.org/wiki/Pheasant_Island",
+    "https://en.wikipedia.org/wiki/Bir_Tawil",
+    "https://en.wikipedia.org/wiki/Diomede_Islands",
+    "https://www.dutchnews.nl/features/2021/08/dutch-destinations-untangle-the-history-of-baarle-nassau-baarle-hertog/",
+    "https://assets.atlasobscura.com/places/voordeurwissel"
+   ],
+   "status": "ready"
   }
  ]
 }

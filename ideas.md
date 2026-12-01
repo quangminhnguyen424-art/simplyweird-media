@@ -21,7 +21,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 ## Countdown lists (use the `Counter` "n/N" bar, one item per scene)
 - [x] 5 animals that are basically immortal (or close) (2026-11-26-basically-immortal-animals)
 - [x] 7 everyday things that were invented by accident (2026-12-02-invented-by-accident)
-- [ ] 5 places on Earth that break the rules of geography
+- [x] 5 places on Earth that break the rules of geography (2026-12-04-places-break-geography)
 - [ ] 6 numbers that secretly run your body
 - [ ] 5 sounds you can't believe are real
 
