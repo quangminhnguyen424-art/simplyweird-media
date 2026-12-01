@@ -562,7 +562,9 @@
     "https://www.homes.com/learn/fha-loans/",
     "https://www.bankrate.com/real-estate/what-is-house-poor/"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-04T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7735988590994305573"
   }
  ]
 }
