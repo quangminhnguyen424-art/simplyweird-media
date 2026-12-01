@@ -585,6 +585,22 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-05T08:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8305271153257460145"
+  },
+  {
+   "file": "videos/2026-12-05-why-cant-you-tickle-yourself.mp4",
+   "kind": "short",
+   "episode": "2026-12-05-why-cant-you-tickle-yourself",
+   "chapter": 0,
+   "title": "why can't you tickle yourself? (explained simply)",
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "sources": [
+    "https://wolpertlab.neuroscience.columbia.edu/sites/default/files/content/papers/BlaWolFri99.pdf",
+    "https://www.britannica.com/story/why-cant-you-tickle-yourself",
+    "https://www.ucl.ac.uk/news/headlines/2016/sep/why-cant-i-tickle-myself",
+    "https://www.livescience.com/health/why-cant-you-tickle-yourself",
+    "https://theconversation.com/why-we-cant-tickle-ourselves-59698"
+   ],
+   "status": "ready"
   }
  ]
 }

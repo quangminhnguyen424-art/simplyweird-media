@@ -11,7 +11,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] how noise-cancelling headphones "delete" sound (2026-11-27-noise-cancelling-headphones)
 - [x] why ice floats when almost every other solid sinks (2026-12-01-why-ice-floats)
 - [x] how a 400-ton plane stays in the air (2026-12-03-how-planes-stay-up)
-- [ ] why you can't tickle yourself
+- [x] why you can't tickle yourself (2026-12-05-why-cant-you-tickle-yourself)
 - [x] how GPS knows where you are (and why it needs Einstein) (2026-12-01-how-gps-works)
 - [x] why onions make you cry (2026-12-04-why-onions-make-you-cry)
 - [ ] how a tiny seed knows which way is up

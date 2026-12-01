@@ -1,0 +1,12 @@
+[
+ {"id": "hook", "say": "Try tickling yourself right now. Nothing, right? Your own fingers are somehow the least ticklish fingers on the whole planet."},
+ {"id": "guess", "say": "That's because your brain is a fortune teller. Every time you move, it guesses exactly what that move is going to feel like."},
+ {"id": "copy", "say": "When you decide to move your hand, your brain sends the order to your muscles, and secretly mails a copy to the rest of your brain."},
+ {"id": "cerebellum", "say": "That copy lands in your cerebellum, the wrinkly little ball at the back of your head. It predicts the touch before it even happens."},
+ {"id": "volume", "say": "Then it turns the volume down. Brain scans show your touch areas react way less when the tickle comes from your own hand."},
+ {"id": "surprise", "say": "Somebody else's fingers? No prediction, no warning. That touch hits at full volume, and full volume is what makes you squirm."},
+ {"id": "why", "say": "Why build a brain like this? So you tune out your own footsteps, but instantly notice a twig snapping behind you. Could be a bear."},
+ {"id": "robot", "say": "And it gets weirder. Scientists in London built a tickle robot that copied your own hand movements onto your other palm."},
+ {"id": "delay", "say": "Add a delay of just two tenths of a second, and your brain's guess arrives too late. Suddenly your own tickle feels tickly again."},
+ {"id": "cta", "say": "So to tickle yourself, you just need a robot. Follow Simply Weird for more weird stuff like this."}
+]
