@@ -682,7 +682,9 @@
     "https://money.cnn.com/2013/02/27/news/companies/jc-penney/",
     "https://www.library.hbs.edu/working-knowledge/what-went-wrong-at-j-c-penney"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-06T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8051797772999373606"
   }
  ]
 }
