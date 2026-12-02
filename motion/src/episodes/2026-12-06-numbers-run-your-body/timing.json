@@ -1,0 +1,57 @@
+[
+ {
+  "id": "hook",
+  "say": "Six numbers are running your body right now, and nobody asked you. The last one sounds completely made up.",
+  "dur": 6.714
+ },
+ {
+  "id": "breath",
+  "say": "Six: twenty thousand. That's roughly how many breaths you take every day. And now you're breathing manually. Sorry.",
+  "dur": 7.063
+ },
+ {
+  "id": "nerve",
+  "say": "Five: one hundred eighty. Your fastest nerve signals zip along at over one hundred eighty miles per hour.",
+  "dur": 6.567
+ },
+ {
+  "id": "myelin",
+  "say": "The secret is a fatty coating called myelin. Nerves without it crawl along at about one mile per hour.",
+  "dur": 6.649
+ },
+ {
+  "id": "blood",
+  "say": "Four: two million. Your bone marrow builds about two million brand new red blood cells every single second.",
+  "dur": 6.897
+ },
+ {
+  "id": "temp",
+  "say": "Three: ninety eight point six. A German doctor made it the normal body temperature back in eighteen sixty eight.",
+  "dur": 6.849
+ },
+ {
+  "id": "cooling",
+  "say": "But Stanford found we're cooling down. Men born in the nineteen nineties run about one degree cooler than men two centuries earlier.",
+  "dur": 8.18
+ },
+ {
+  "id": "cells",
+  "say": "Two: thirty trillion. That's roughly how many of your own human cells are holding you together right now.",
+  "dur": 6.178
+ },
+ {
+  "id": "bugs",
+  "say": "One: nearly forty trillion. That's about how many bacteria live in and on you. Yes, slightly more than you.",
+  "dur": 6.475
+ },
+ {
+  "id": "twist",
+  "say": "Scientists used to say ten bacteria for every cell. It's actually close to a tie, and one bathroom trip can flip it.",
+  "dur": 7.559
+ },
+ {
+  "id": "cta",
+  "say": "Follow Simply Weird for more weird stuff like this.",
+  "dur": 2.848
+ }
+]

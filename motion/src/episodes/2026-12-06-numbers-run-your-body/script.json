@@ -1,0 +1,13 @@
+[
+ {"id": "hook", "say": "Six numbers are running your body right now, and nobody asked you. The last one sounds completely made up."},
+ {"id": "breath", "say": "Six: twenty thousand. That's roughly how many breaths you take every day. And now you're breathing manually. Sorry."},
+ {"id": "nerve", "say": "Five: one hundred eighty. Your fastest nerve signals zip along at over one hundred eighty miles per hour."},
+ {"id": "myelin", "say": "The secret is a fatty coating called myelin. Nerves without it crawl along at about one mile per hour."},
+ {"id": "blood", "say": "Four: two million. Your bone marrow builds about two million brand new red blood cells every single second."},
+ {"id": "temp", "say": "Three: ninety eight point six. A German doctor made it the normal body temperature back in eighteen sixty eight."},
+ {"id": "cooling", "say": "But Stanford found we're cooling down. Men born in the nineteen nineties run about one degree cooler than men two centuries earlier."},
+ {"id": "cells", "say": "Two: thirty trillion. That's roughly how many of your own human cells are holding you together right now."},
+ {"id": "bugs", "say": "One: nearly forty trillion. That's about how many bacteria live in and on you. Yes, slightly more than you."},
+ {"id": "twist", "say": "Scientists used to say ten bacteria for every cell. It's actually close to a tie, and one bathroom trip can flip it."},
+ {"id": "cta", "say": "Follow Simply Weird for more weird stuff like this."}
+]

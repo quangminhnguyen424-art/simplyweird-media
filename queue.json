@@ -641,6 +641,26 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-06T08:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7364863112382860799"
+  },
+  {
+   "file": "videos/2026-12-06-numbers-run-your-body.mp4",
+   "kind": "short",
+   "episode": "2026-12-06-numbers-run-your-body",
+   "chapter": 0,
+   "title": "6 numbers that secretly run your body",
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "sources": [
+    "https://www.lung.ca/lung-health/lung-info/breathing",
+    "https://www.lung.org/blog/how-your-lungs-work",
+    "https://www.guinnessworldrecords.com/world-records/379703-fastest-nerve-impulse",
+    "https://discovermagazine.com/health/numbers-the-nervous-system-from-268-mph-signals-to-trillions-of-synapses",
+    "https://medlineplus.gov/ency/anatomyvideos/000104.htm",
+    "https://med.stanford.edu/news/all-news/2020/01/human-body-temperature-has-decreased-in-united-states.html",
+    "https://www.scientificamerican.com/article/scientists-bust-myth-that-our-bodies-have-more-bacteria-than-human-cells/",
+    "https://www.nationalgeographic.com/science/article/160111-microbiome-estimate-count-ratio-human-health-science",
+    "https://pubmed.ncbi.nlm.nih.gov/27541692/"
+   ],
+   "status": "ready"
   }
  ]
 }
