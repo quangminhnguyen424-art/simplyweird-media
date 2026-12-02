@@ -623,6 +623,22 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-05T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6902168912810784442"
+  },
+  {
+   "file": "videos/2026-12-06-how-seeds-know-up.mp4",
+   "kind": "short",
+   "episode": "2026-12-06-how-seeds-know-up",
+   "chapter": 0,
+   "title": "how does a seed know which way is up? (explained simply)",
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7601833/",
+    "https://en.wikipedia.org/wiki/Gravitropism",
+    "https://www.npr.org/sections/krulwich/2012/06/21/155508849/how-do-plants-know-which-way-is-up-and-which-way-is-down",
+    "https://www.sciencefocus.com/nature/how-do-seeds-know-which-way-to-grow",
+    "https://www-archiv.fdm.uni-hamburg.de/b-online/e32/32c.htm"
+   ],
+   "status": "ready"
   }
  ]
 }

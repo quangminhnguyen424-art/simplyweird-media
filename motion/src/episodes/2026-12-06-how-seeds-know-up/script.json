@@ -1,0 +1,42 @@
+[
+ {
+  "id": "hook",
+  "say": "Plant a seed upside down, in total darkness, and it still sends its root down and its shoot up. Every single time. How?"
+ },
+ {
+  "id": "tip",
+  "say": "It's all gravity. The sensor lives in the very tip of the root, in a tiny helmet called the root cap."
+ },
+ {
+  "id": "marbles",
+  "say": "Inside its cells are tiny grains packed with starch. They're heavier than the goo around them, so they sink, like marbles in honey."
+ },
+ {
+  "id": "tilt",
+  "say": "Tip the root sideways, and the grains roll to the new bottom of each cell. Now the plant knows exactly which way is down."
+ },
+ {
+  "id": "auxin",
+  "say": "That triggers a growth hormone called auxin to pile up on the lower side. And here's the weird part."
+ },
+ {
+  "id": "root",
+  "say": "In the root, extra auxin slows growth on the bottom. The top keeps growing faster, so the whole root curls downward."
+ },
+ {
+  "id": "shoot",
+  "say": "In the shoot, the same hormone does the opposite. The bottom grows faster, so the stem bends up. One signal, two directions."
+ },
+ {
+  "id": "wheel",
+  "say": "Two hundred years ago, a scientist spun seedlings on a wheel. Roots pointed out, shoots pointed in, obeying the fake gravity."
+ },
+ {
+  "id": "space",
+  "say": "And on the space station? With no real up or down, the roots just wandered every which way. Totally lost."
+ },
+ {
+  "id": "cta",
+  "say": "So every carrot is basically steered by tiny falling marbles. Follow Simply Weird for more weird stuff like this."
+ }
+]
