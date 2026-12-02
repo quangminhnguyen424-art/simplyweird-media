@@ -663,6 +663,26 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-06T12:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7623145412690949134"
+  },
+  {
+   "file": "videos/2026-12-06-why-prices-end-in-99.mp4",
+   "kind": "short",
+   "episode": "2026-12-06-why-prices-end-in-99",
+   "chapter": 0,
+   "title": "why do prices end in 99? (explained simply)",
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "sources": [
+    "https://phys.org/news/2005-06-consumers-react-prices.html",
+    "https://ideas.repec.org/a/oup/jconrs/v32y2005i1p54-64.html",
+    "https://www.chicagobooth.edu/review/yours-only-1999",
+    "https://www.kellogg.northwestern.edu/academics-research/research/detail/2003/effects-of-9-price-endings-on-retail-sales-evidence/",
+    "https://www.livescience.com/33045-why-do-most-prices-end-in-99-cents-.html",
+    "https://www.mentalfloss.com/culture/business/reason-so-many-prices-end-99",
+    "https://www.core77.com/posts/79408/Did-You-Know-The-Bell-on-Early-Cash-Registers-Not-Marketing-is-Why-Prices-Like-199-Rather-Than-200-Exist",
+    "https://money.cnn.com/2013/02/27/news/companies/jc-penney/",
+    "https://www.library.hbs.edu/working-knowledge/what-went-wrong-at-j-c-penney"
+   ],
+   "status": "ready"
   }
  ]
 }

@@ -1,0 +1,12 @@
+[
+ {"id": "hook", "say": "Why does almost every price end in ninety nine? One cent sounds like nothing. Your brain totally disagrees."},
+ {"id": "left", "say": "We read prices left to right, and the first digit hits hardest. So two ninety nine feels like two dollars, not three."},
+ {"id": "study", "say": "New York University researchers showed it in twenty oh five. It works best when one cent changes that first digit."},
+ {"id": "dress", "say": "Then it gets weirder. A clothing catalog sold the exact same item at forty four, forty nine and fifty four dollars."},
+ {"id": "result", "say": "The forty nine dollar version sold the most! And the cheaper forty four dollar one? It sold about the same as fifty four."},
+ {"id": "sale", "say": "Why? A nine whispers, sale! Some stores save nines for discounts, and use round prices for everything else."},
+ {"id": "fancy", "say": "That's why fancy shops love round numbers. A clean two hundred dollars says quality. One ninety nine says bargain."},
+ {"id": "myth", "say": "Heard nines were invented to stop cashiers stealing, since they had to open the register for change? Nice story. Nobody can prove it."},
+ {"id": "store", "say": "When one big American store swapped sales for plain everyday prices in twenty twelve, sales fell about a quarter. Shoppers wanted deals."},
+ {"id": "cta", "say": "Next time you see ninety nine, you know who it's talking to. Follow Simply Weird for more weird stuff!"}
+]
