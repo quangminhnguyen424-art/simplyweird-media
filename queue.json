@@ -660,7 +660,9 @@
     "https://www.nationalgeographic.com/science/article/160111-microbiome-estimate-count-ratio-human-health-science",
     "https://pubmed.ncbi.nlm.nih.gov/27541692/"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-06T12:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7623145412690949134"
   }
  ]
 }
