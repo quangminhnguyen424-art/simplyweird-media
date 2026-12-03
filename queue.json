@@ -741,7 +741,9 @@
     "https://www.billbuxton.com/inputTimeline.html",
     "https://www.npr.org/2011/12/23/144185699/timeline-a-history-of-touch-screen-technology"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-07T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5695874452006155991"
   }
  ]
 }
