@@ -1,0 +1,42 @@
+[
+ {
+  "id": "hook",
+  "say": "Tap your phone with a plastic pen, and nothing happens. Tap it with your finger, and it works. The secret? Your finger conducts electricity."
+ },
+ {
+  "id": "grid",
+  "say": "Under the glass hides a grid of invisible wires, rows and columns, made of a see-through conductor called indium tin oxide."
+ },
+ {
+  "id": "buckets",
+  "say": "Every spot where a row crosses a column is a tiny capacitor, like a little bucket of electric charge, just waiting."
+ },
+ {
+  "id": "touch",
+  "say": "When your finger lands, it pulls away some charge at the crossings right under it. Your body steals a bit of electricity!"
+ },
+ {
+  "id": "chip",
+  "say": "A tiny chip checks every crossing, finds the ones that dropped, and boom, it knows your exact spot. Row seven, column four."
+ },
+ {
+  "id": "multi",
+  "say": "And since every crossing is checked on its own, the screen can feel two fingers at once. That's how pinch to zoom works."
+ },
+ {
+  "id": "nose",
+  "say": "Now the weird part. Gloves and plastic don't conduct, so the screen can't feel them. But your nose? Works just fine."
+ },
+ {
+  "id": "water",
+  "say": "A raindrop conducts too, so your phone can mistake a drop of water for a finger. That's why wet screens act so weird."
+ },
+ {
+  "id": "history",
+  "say": "And the first screen like this was described in England in nineteen sixty five, for air traffic control. It stayed in use for about thirty years."
+ },
+ {
+  "id": "cta",
+  "say": "Follow Simply Weird for more weird stuff, explained simply."
+ }
+]

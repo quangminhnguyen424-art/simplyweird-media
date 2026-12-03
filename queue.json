@@ -725,6 +725,23 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-07T12:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7160740608754104821"
+  },
+  {
+   "file": "videos/2026-12-07-how-touchscreens-work.mp4",
+   "kind": "short",
+   "episode": "2026-12-07-how-touchscreens-work",
+   "chapter": 0,
+   "title": "how does your phone feel your finger? (explained simply)",
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "sources": [
+    "https://www.sciencealert.com/how-does-a-touchscreen-actually-work",
+    "https://engineering.mit.edu/ask-an-engineer/how-do-touch-sensitive-screens-work",
+    "https://www.explainthatstuff.com/touchscreens.html",
+    "https://www.aip.org/inside-science/why-does-water-confuse-my-touch-screen",
+    "https://www.billbuxton.com/inputTimeline.html",
+    "https://www.npr.org/2011/12/23/144185699/timeline-a-history-of-touch-screen-technology"
+   ],
+   "status": "ready"
   }
  ]
 }

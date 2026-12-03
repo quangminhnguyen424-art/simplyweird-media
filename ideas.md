@@ -17,6 +17,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] how a tiny seed knows which way is up (2026-12-06-how-seeds-know-up)
 - [x] why hot water can freeze faster than cold (the Mpemba puzzle) (2026-12-07-hot-water-freezes-faster)
 - [x] how a QR code still works when part of it is torn (2026-12-02-how-qr-codes-work)
+- [x] how your phone's touchscreen feels your finger (and why your nose works) (2026-12-07-how-touchscreens-work)
 
 ## Countdown lists (use the `Counter` "n/N" bar, one item per scene)
 - [x] 5 animals that are basically immortal (or close) (2026-11-26-basically-immortal-animals)
