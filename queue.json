@@ -722,7 +722,9 @@
     "https://www.britannica.com/question/Where-did-writing-first-develop",
     "https://www.bep.gov/currency/how-money-is-made"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-07T12:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7160740608754104821"
   }
  ]
 }
