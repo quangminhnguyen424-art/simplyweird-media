@@ -705,6 +705,24 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-07T08:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7355045356704153035"
+  },
+  {
+   "file": "videos/2026-12-07-how-big-is-a-billion.mp4",
+   "kind": "short",
+   "episode": "2026-12-07-how-big-is-a-billion",
+   "chapter": 0,
+   "title": "how big is a billion dollars? (it reaches space)",
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "sources": [
+    "https://www.bep.gov/currency/faqs",
+    "https://www.uscurrency.gov/about-us/currency-facts",
+    "https://britannica.com/one-good-fact/whats-the-difference-between-a-million-and-a-billion-seconds",
+    "https://www.britannica.com/topic/Burj-Khalifa",
+    "https://www.britannica.com/science/Karman-line",
+    "https://www.britannica.com/question/Where-did-writing-first-develop",
+    "https://www.bep.gov/currency/how-money-is-made"
+   ],
+   "status": "ready"
   }
  ]
 }

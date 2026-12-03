@@ -1,0 +1,52 @@
+[
+ {
+  "id": "hook",
+  "say": "A million dollars and a billion dollars sound pretty similar. Just one letter apart, right? Oh, they are so not.",
+  "dur": 7.184
+ },
+ {
+  "id": "million",
+  "say": "Let's start with a million, in hundred dollar bills. That's ten thousand bills, and every single bill weighs about one gram.",
+  "dur": 7.855
+ },
+ {
+  "id": "counter",
+  "say": "So a million weighs about twenty two pounds. Stack it flat, and it's just a little taller than a kitchen counter.",
+  "dur": 6.977
+ },
+ {
+  "id": "billion",
+  "say": "Now a billion, same hundred dollar bills. The stack shoots up over three thousand five hundred feet.",
+  "dur": 6.317
+ },
+ {
+  "id": "tower",
+  "say": "That's taller than the Burj Khalifa, the tallest building on Earth! And the whole pile weighs about ten tons.",
+  "dur": 6.766
+ },
+ {
+  "id": "count",
+  "say": "Want to really feel it? Count one dollar every second, no breaks. You'd hit a million in about eleven and a half days.",
+  "dur": 7.327
+ },
+ {
+  "id": "years",
+  "say": "A billion takes thirty one years and eight months. No sleep, no snacks, no bathroom breaks. Just counting.",
+  "dur": 6.848
+ },
+ {
+  "id": "space",
+  "say": "It gets weirder. Stack a billion one dollar bills, and the pile is nearly seventy miles high. That's past the edge of space!",
+  "dur": 7.87
+ },
+ {
+  "id": "trillion",
+  "say": "And a trillion? Counting that would take over thirty one thousand years. Humans have only been writing for about five thousand.",
+  "dur": 8.001
+ },
+ {
+  "id": "cta",
+  "say": "So a billion isn't just a big million. It's a whole different planet. Follow Simply Weird for more weird stuff!",
+  "dur": 6.827
+ }
+]

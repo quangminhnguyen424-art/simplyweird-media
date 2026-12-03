@@ -35,6 +35,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] how heavy is a cloud? (2026-11-25-how-heavy-is-a-cloud)
 - [x] how many times does your heart beat in a lifetime? (2026-11-28-heartbeats-in-a-lifetime)
 - [x] how much of Earth's water is actually drinkable? (2026-11-27-drinkable-water)
+- [x] how big is a billion dollars? (stack of $100 bills vs tallest building, $1 bills to space, time to count) (2026-12-07-how-big-is-a-billion)
 
 ## Money parables (approved Nov 26, 2026; story with 2 simple characters, numbers that count up, always a "simplified story, not financial advice" card; math only, no product names)
 - [x] two friends, same $100: jar vs growing money, compound interest + rule of 72 (2026-11-27-two-friends-100-dollars)
