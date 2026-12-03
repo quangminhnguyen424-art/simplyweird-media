@@ -702,7 +702,9 @@
     "https://www.sciencenews.org/article/you-really-can-freeze-hot-water-faster-cold",
     "https://edu.rsc.org/feature/the-mpemba-effect/3007451.article"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-07T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7355045356704153035"
   }
  ]
 }
