@@ -1,0 +1,12 @@
+[
+ {"id": "hook", "say": "Can hot water freeze faster than cold? Sounds backwards. But one teenager's ice cream started a sixty year science fight."},
+ {"id": "icecream", "say": "Tanzania, nineteen sixty three. Student Erasto Mpemba was in a hurry, so he put his ice cream mix in the freezer while still hot."},
+ {"id": "froze", "say": "His hot mix froze first! His teacher basically said, you're confused, that can't happen."},
+ {"id": "osborne", "say": "He kept testing. Then he asked a visiting physicist, Denis Osborne, and in nineteen sixty nine they published it together."},
+ {"id": "aristotle", "say": "Plot twist: it wasn't even new. Aristotle wrote about it over two thousand years ago. Bacon and Descartes noticed it too."},
+ {"id": "why", "say": "How could it work? Hot water evaporates, so less is left to freeze. It loses dissolved gas. Or cold water gets supercooled."},
+ {"id": "doubt", "say": "Then it gets weirder. In twenty sixteen, careful tests found no real effect. A thermometer one centimeter off could fake it."},
+ {"id": "lab", "say": "But in twenty twenty, Canadian physicists used tiny beads in water and found setups where the hot start cooled way faster."},
+ {"id": "verdict", "say": "So, does hot water freeze faster? Sometimes, in just the right conditions. And scientists still argue about why."},
+ {"id": "cta", "say": "Test it with two identical cups. Then follow Simply Weird for more weird stuff like this!"}
+]

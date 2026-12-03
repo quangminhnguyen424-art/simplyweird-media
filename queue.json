@@ -685,6 +685,24 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-06T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8051797772999373606"
+  },
+  {
+   "file": "videos/2026-12-07-hot-water-freezes-faster.mp4",
+   "kind": "short",
+   "episode": "2026-12-07-hot-water-freezes-faster",
+   "chapter": 0,
+   "title": "does hot water freeze faster than cold? (explained simply)",
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "sources": [
+    "https://www.pbs.org/wgbh/nova/article/why-hot-water-freezes-faster",
+    "https://en.wikipedia.org/wiki/Mpemba_effect",
+    "https://water.lsbu.ac.uk/water/Mpemba_effect.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5121640",
+    "https://pubmed.ncbi.nlm.nih.gov/32760048/",
+    "https://www.sciencenews.org/article/you-really-can-freeze-hot-water-faster-cold",
+    "https://edu.rsc.org/feature/the-mpemba-effect/3007451.article"
+   ],
+   "status": "ready"
   }
  ]
 }
