@@ -779,7 +779,9 @@
     "https://www.whoi.edu/ocean-learning-hub/ocean-facts/what-makes-the-ocean-salty/",
     "https://svs.gsfc.nasa.gov/vis/a010000/a010700/a010709/script_8982_03.html"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-08T12:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8819245259918655458"
   }
  ]
 }
