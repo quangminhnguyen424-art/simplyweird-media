@@ -744,6 +744,24 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-07T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5695874452006155991"
+  },
+  {
+   "file": "videos/2026-12-08-phone-battery-myths.mp4",
+   "kind": "short",
+   "episode": "2026-12-08-phone-battery-myths",
+   "chapter": 0,
+   "title": "3 phone battery myths you still believe (explained simply)",
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "sources": [
+    "https://www.apple.com/batteries/why-lithium-ion/",
+    "https://www.apple.com/batteries/maximizing-performance/",
+    "https://support.apple.com/en-us/105105",
+    "https://www.batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries/",
+    "https://www.batteryuniversity.com/article/bu-415-how-to-charge-and-when-to-charge/",
+    "https://www.gsmarena.com/apple_software_svp_says_closing_recent_apps_does_not_improve_battery_life-blog-17184.php",
+    "https://www.techradar.com/phones/iphone/does-closing-apps-on-your-iphone-save-battery-life-the-surprising-answer-is-no-heres-why"
+   ],
+   "status": "ready"
   }
  ]
 }

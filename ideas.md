@@ -31,6 +31,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] do we really use only 10% of our brain? (2026-11-28-ten-percent-brain-myth)
 - [x] does lightning never strike the same place twice? (2026-11-26-lightning-strikes-twice)
 - [x] is a penny dropped from a skyscraper deadly? (2026-11-30-penny-from-skyscraper)
+- [x] phone battery myths: drain to 0%, overnight charging, closing apps (the real killer is heat) (2026-12-08-phone-battery-myths)
 
 ## Numbers that sound fake (big `Count` animations, size comparisons)
 - [x] how heavy is a cloud? (2026-11-25-how-heavy-is-a-cloud)

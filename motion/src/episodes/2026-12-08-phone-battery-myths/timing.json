@@ -1,0 +1,52 @@
+[
+ {
+  "id": "hook",
+  "say": "Almost everything you've heard about phone batteries is wrong. Let's bust the biggest myths, one by one.",
+  "dur": 6.312
+ },
+ {
+  "id": "drain",
+  "say": "Myth one: drain it to zero before charging. Nope! That was for old nickel batteries. Lithium batteries have no memory.",
+  "dur": 7.769
+ },
+ {
+  "id": "deep",
+  "say": "In fact, deep drains wear a lithium battery down faster. Small top ups during the day are totally fine.",
+  "dur": 6.431
+ },
+ {
+  "id": "cycle",
+  "say": "And one charge cycle isn't one plug in. Seventy five percent today plus twenty five tomorrow is just one cycle.",
+  "dur": 7.698
+ },
+ {
+  "id": "night",
+  "say": "Myth two: charging overnight fries your battery. Your phone stops charging by itself when it's full.",
+  "dur": 6.323
+ },
+ {
+  "id": "full",
+  "say": "The weird part? Sitting at a hundred percent for hours does stress it a bit. So newer phones wait, and finish right before you wake up.",
+  "dur": 8.057
+ },
+ {
+  "id": "apps",
+  "say": "Myth three: swiping away apps saves battery. Apple's software boss said simply, no. Restarting apps from scratch can even cost more power.",
+  "dur": 9.395
+ },
+ {
+  "id": "heat",
+  "say": "So what really kills batteries? Heat. Apple says temperatures above ninety five degrees Fahrenheit can permanently damage capacity.",
+  "dur": 8.467
+ },
+ {
+  "id": "car",
+  "say": "In lab tests, a full battery stored at forty degrees Celsius for a year lost about a third of its capacity. Your hot dashboard is the real villain.",
+  "dur": 9.684
+ },
+ {
+  "id": "cta",
+  "say": "Keep it cool, keep it in the middle, and follow Simply Weird for more weird stuff.",
+  "dur": 4.661
+ }
+]
