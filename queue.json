@@ -761,7 +761,9 @@
     "https://www.gsmarena.com/apple_software_svp_says_closing_recent_apps_does_not_improve_battery_life-blog-17184.php",
     "https://www.techradar.com/phones/iphone/does-closing-apps-on-your-iphone-save-battery-life-the-surprising-answer-is-no-heres-why"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-08T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-4210098156238124511"
   }
  ]
 }
