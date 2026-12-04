@@ -764,6 +764,22 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-08T08:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-4210098156238124511"
+  },
+  {
+   "file": "videos/2026-12-08-why-is-the-ocean-salty.mp4",
+   "kind": "short",
+   "episode": "2026-12-08-why-is-the-ocean-salty",
+   "chapter": 0,
+   "title": "why is the ocean salty? (but rivers aren't)",
+   "sources": [
+    "https://oceanservice.noaa.gov/facts/whysalty.html",
+    "https://oceanservice.noaa.gov/facts/riversnotsalty.html",
+    "https://www.usgs.gov/faqs/why-ocean-salty",
+    "https://www.usgs.gov/special-topic/water-science-school/science/why-ocean-salty",
+    "https://www.whoi.edu/ocean-learning-hub/ocean-facts/what-makes-the-ocean-salty/",
+    "https://svs.gsfc.nasa.gov/vis/a010000/a010700/a010709/script_8982_03.html"
+   ],
+   "status": "ready"
   }
  ]
 }

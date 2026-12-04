@@ -1,0 +1,52 @@
+[
+ {
+  "id": "hook",
+  "say": "Every river on Earth pours fresh water into the ocean. So why is the ocean so salty you can't even drink it?",
+  "dur": 6.823
+ },
+ {
+  "id": "rain",
+  "say": "It starts with rain. Rain grabs a little carbon dioxide from the air, turns very slightly acidic, and slowly eats away at rocks.",
+  "dur": 8.864
+ },
+ {
+  "id": "rivers",
+  "say": "Tiny bits of salt break free, and rivers carry them to the sea. About four billion tons of it, every single year.",
+  "dur": 7.277
+ },
+ {
+  "id": "fresh",
+  "say": "So why don't rivers taste salty? Rain keeps refilling them with fresh water, and they never stop flowing out.",
+  "dur": 6.503
+ },
+ {
+  "id": "trap",
+  "say": "But the ocean is the end of the line. When seawater evaporates, the water floats up and the salt gets left behind.",
+  "dur": 7.215
+ },
+ {
+  "id": "vents",
+  "say": "And it gets weirder. Hot vents and underwater volcanoes on the seafloor add even more salt from below.",
+  "dur": 6.606
+ },
+ {
+  "id": "table",
+  "say": "Most of it is sodium and chloride, basically table salt. On average, seawater is about three and a half percent salt.",
+  "dur": 7.778
+ },
+ {
+  "id": "layer",
+  "say": "By some estimates, if you scooped out all that salt and spread it over the land, it would be over five hundred feet thick.",
+  "dur": 6.878
+ },
+ {
+  "id": "balance",
+  "say": "Good news, it's not getting much saltier. Today the ocean probably loses about as much salt as the rivers bring in.",
+  "dur": 7.069
+ },
+ {
+  "id": "cta",
+  "say": "So every wave is basically rock soup. Follow Simply Weird for more weird stuff like this.",
+  "dur": 5.748
+ }
+]

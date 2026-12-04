@@ -18,8 +18,14 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] why hot water can freeze faster than cold (the Mpemba puzzle) (2026-12-07-hot-water-freezes-faster)
 - [x] how a QR code still works when part of it is torn (2026-12-02-how-qr-codes-work)
 - [x] how your phone's touchscreen feels your finger (and why your nose works) (2026-12-07-how-touchscreens-work)
+- [x] why the ocean is salty but rivers aren't (2026-12-08-why-is-the-ocean-salty)
+- [ ] how a contactless card pays with no battery (NFC, the reader's field powers the chip, one-time code)
+- [ ] why do we get goosebumps?
+- [ ] how does a fridge make cold (it actually moves heat out)
+- [ ] why do leap years exist (and the year that lost 11 days)
 
 ## Countdown lists (use the `Counter` "n/N" bar, one item per scene)
+- [ ] 5 animals with superpowers that sound fake
 - [x] 5 animals that are basically immortal (or close) (2026-11-26-basically-immortal-animals)
 - [x] 7 everyday things that were invented by accident (2026-12-02-invented-by-accident)
 - [x] 5 places on Earth that break the rules of geography (2026-12-04-places-break-geography)
