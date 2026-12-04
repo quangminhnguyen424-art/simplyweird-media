@@ -782,6 +782,24 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-08T12:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8819245259918655458"
+  },
+  {
+   "file": "videos/2026-12-08-animal-superpowers-sound-fake.mp4",
+   "kind": "short",
+   "episode": "2026-12-08-animal-superpowers-sound-fake",
+   "chapter": 0,
+   "title": "5 animal superpowers that sound fake (but are real)",
+   "sources": [
+    "https://news.mit.edu/2015/how-bombardier-beetles-produce-defensive-spray-0430",
+    "https://www.nhm.ac.uk/discover/bombardier-beetles-and-their-caustic-chemical-cannon.html",
+    "https://www.nationalgeographic.com/science/article/how-this-beetle-creates-500-explosions-per-second-in-its-bum",
+    "https://daily.jstor.org/the-amazing-eyes-of-the-archerfish",
+    "https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm",
+    "https://www.smithsonianmag.com/smithsonian-institution/smithsonian-researchers-triple-number-electric-eel-fish-species-including-one-record-setting-shock-ability-180973079/",
+    "https://www.sciencenews.org/article/platypus-glow-blue-green-ultraviolet-light-fluorescent-fur"
+   ],
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "status": "ready"
   }
  ]
 }

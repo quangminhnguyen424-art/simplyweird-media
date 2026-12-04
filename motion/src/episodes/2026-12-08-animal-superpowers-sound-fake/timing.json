@@ -1,0 +1,57 @@
+[
+ {
+  "id": "hook",
+  "say": "These animal superpowers sound totally made up. All five are real, and number one breaks every rule.",
+  "dur": 6.535
+ },
+ {
+  "id": "beetle",
+  "say": "Five: the bombardier beetle. Two chemicals meet in a chamber in its rear, and it blasts out a near boiling spray in rapid pulses.",
+  "dur": 8.63
+ },
+ {
+  "id": "toad",
+  "say": "Even getting eaten isn't the end. Swallowed beetles fire inside toads, and almost half get thrown back up, alive.",
+  "dur": 7.661
+ },
+ {
+  "id": "archer",
+  "say": "Four: the archerfish. It spits a jet of water to knock bugs off leaves, from up to about ten feet away.",
+  "dur": 6.627
+ },
+ {
+  "id": "aim",
+  "say": "And it aims from underwater, where light bends at the surface, so it corrects its aim like a sniper.",
+  "dur": 5.975
+ },
+ {
+  "id": "frog",
+  "say": "Three: the wood frog. In Alaska it freezes solid for up to eight months. No heartbeat. No breathing.",
+  "dur": 6.497
+ },
+ {
+  "id": "thaw",
+  "say": "Sugar in its cells works like antifreeze. In spring it thaws, heart first, and just hops away.",
+  "dur": 5.993
+ },
+ {
+  "id": "eel",
+  "say": "Two: the electric eel, which isn't even an eel, it's a knifefish. One species zaps up to eight hundred sixty volts.",
+  "dur": 7.341
+ },
+ {
+  "id": "platypus",
+  "say": "One: the platypus. Its bill senses the tiny electric signals of prey, males have venom spurs, and it lays eggs.",
+  "dur": 7.651
+ },
+ {
+  "id": "glow",
+  "say": "And in twenty twenty, scientists shined UV light on one. Its fur glows blue green. Seriously.",
+  "dur": 6.503
+ },
+ {
+  "id": "cta",
+  "say": "Which superpower would you steal? Follow Simply Weird for more weird stuff like this.",
+  "dur": 5.033
+ }
+]

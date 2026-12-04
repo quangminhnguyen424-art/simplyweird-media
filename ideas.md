@@ -25,7 +25,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [ ] why do leap years exist (and the year that lost 11 days)
 
 ## Countdown lists (use the `Counter` "n/N" bar, one item per scene)
-- [ ] 5 animals with superpowers that sound fake
+- [x] 5 animals with superpowers that sound fake (2026-12-08-animal-superpowers-sound-fake)
 - [x] 5 animals that are basically immortal (or close) (2026-11-26-basically-immortal-animals)
 - [x] 7 everyday things that were invented by accident (2026-12-02-invented-by-accident)
 - [x] 5 places on Earth that break the rules of geography (2026-12-04-places-break-geography)
