@@ -799,7 +799,9 @@
     "https://www.sciencenews.org/article/platypus-glow-blue-green-ultraviolet-light-fluorescent-fur"
    ],
    "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-08T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6788104610934337958"
   }
  ]
 }
