@@ -31,6 +31,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] 5 places on Earth that break the rules of geography (2026-12-04-places-break-geography)
 - [x] 6 numbers that secretly run your body (2026-12-06-numbers-run-your-body)
 - [x] 5 sounds you can't believe are real (2026-12-05-sounds-you-wont-believe)
+- [x] 5 things way older than you think (Cleopatra/Moon, mammoths/pyramids, Oxford/Aztecs, fax/phone, sharks/trees + T. rex) (2026-12-09-older-than-you-think)
 
 ## Myth vs fact (use `SwapCards`: the myth gets crossed out, the real answer pops in)
 - [x] 7 "facts" everyone learned that are wrong (bulls & red, goldfish memory, ...) (2026-12-03-facts-you-learned-wrong)

@@ -856,6 +856,23 @@
    "compilation": true,
    "scheduled_for": "2026-12-06T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=3373102735390296816"
+  },
+  {
+   "file": "videos/2026-12-09-older-than-you-think.mp4",
+   "kind": "short",
+   "episode": "2026-12-09-older-than-you-think",
+   "chapter": 0,
+   "title": "5 things that are way older than you think",
+   "sources": [
+    "https://www.britannica.com/one-good-fact/how-was-ancient-egypt-ancient-even-to-cleopatra",
+    "https://www.nationalgeographic.com/science/article/woolly-mammoth-last-extinction-genetics",
+    "https://www.britannica.com/one-good-fact/what-university-is-older-than-the-aztec-empire",
+    "https://electronics.howstuffworks.com/gadgets/fax/history-of-fax.htm",
+    "https://www.livescience.com/animals/sharks/are-sharks-really-older-than-trees",
+    "https://gizmodo.com/less-time-separates-us-from-t-rex-than-t-rex-from-stego-1614025559"
+   ],
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "status": "ready"
   }
  ]
 }
