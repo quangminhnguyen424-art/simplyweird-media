@@ -22,7 +22,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] how a contactless card pays with no battery (NFC, the reader's field powers the chip, one-time code) (2026-12-09-contactless-card-no-battery)
 - [ ] why do we get goosebumps?
 - [ ] how does a fridge make cold (it actually moves heat out)
-- [ ] why do leap years exist (and the year that lost 11 days)
+- [x] why do leap years exist (and the year that lost 11 days) (2026-12-09-leap-years-lost-days)
 
 ## Countdown lists (use the `Counter` "n/N" bar, one item per scene)
 - [x] 5 animals with superpowers that sound fake (2026-12-08-animal-superpowers-sound-fake)

@@ -1,0 +1,12 @@
+[
+ {"id": "hook", "say": "Every four years, the calendar sneaks in a bonus day. And one country once deleted eleven days overnight. Why?"},
+ {"id": "orbit", "say": "Earth takes about three hundred sixty-five and a quarter days to lap the Sun. Our calendar counts just three hundred sixty-five."},
+ {"id": "drift", "say": "That leftover piles up: about twenty-four days a century. Skip leap years long enough, and July lands in winter."},
+ {"id": "caesar", "say": "So Julius Caesar, in forty-six B.C., added one extra day every fourth year. Problem solved. Almost."},
+ {"id": "overshoot", "say": "The real leftover is a bit less than a quarter day. So Caesar's year ran eleven minutes too long."},
+ {"id": "gregory", "say": "Those minutes piled into whole days. So in fifteen eighty-two, Pope Gregory's calendar jumped from October fourth to October fifteenth."},
+ {"id": "rule", "say": "Plus a new rule: century years skip leap day, unless they divide by four hundred. Nineteen hundred? No. Two thousand? Yes!"},
+ {"id": "britain", "say": "Britain waited until seventeen fifty-two, then jumped from September second to September fourteenth. The famous riots? Probably a myth."},
+ {"id": "future", "say": "Next skipped leap year: twenty-one hundred. And now we drift just one day in about three thousand three hundred years."},
+ {"id": "cta", "say": "Follow Simply Weird for more weird stuff like this."}
+]

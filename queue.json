@@ -820,6 +820,22 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-09T08:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6085080011034967042"
+  },
+  {
+   "file": "videos/2026-12-09-leap-years-lost-days.mp4",
+   "kind": "short",
+   "episode": "2026-12-09-leap-years-lost-days",
+   "chapter": 0,
+   "title": "why do leap years exist? (and the 11 lost days)",
+   "sources": [
+    "https://aa.usno.navy.mil/faq/leap_years",
+    "https://www.timeanddate.com/date/leapyear.html",
+    "https://www.scientificamerican.com/article/why-do-we-have-a-leap-year-anyway/",
+    "https://blog.nationalarchives.gov.uk/260-years-of-double-dating/",
+    "https://www.britannica.com/story/did-a-calendar-change-cause-riots-in-england"
+   ],
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "status": "ready"
   }
  ]
 }
