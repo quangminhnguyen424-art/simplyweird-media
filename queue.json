@@ -852,8 +852,10 @@
    "episode": "2026-12-06-weird-things-explained-vol2",
    "chapter": 0,
    "title": "Every Weird Thing You Never Understood, Explained (Vol. 2)",
-   "status": "ready",
-   "compilation": true
+   "status": "scheduled",
+   "compilation": true,
+   "scheduled_for": "2026-12-06T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=3373102735390296816"
   }
  ]
 }
