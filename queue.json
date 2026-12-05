@@ -872,7 +872,9 @@
     "https://gizmodo.com/less-time-separates-us-from-t-rex-than-t-rex-from-stego-1614025559"
    ],
    "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-09T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-336140599502028145"
   }
  ]
 }
