@@ -802,6 +802,22 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-08T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6788104610934337958"
+  },
+  {
+   "file": "videos/2026-12-09-contactless-card-no-battery.mp4",
+   "kind": "short",
+   "episode": "2026-12-09-contactless-card-no-battery",
+   "chapter": 0,
+   "title": "how does a card pay with no battery? (explained simply)",
+   "sources": [
+    "https://www.androidcentral.com/phones/tech-talk-nfc-is-getting-an-upgrade-but-how-does-nfc-work",
+    "https://www.antenna-theory.com/definitions/nfc-antenna.php",
+    "https://www.lumafield.com/first-article/posts/inside-a-contactless-credit-card",
+    "https://www.mastercard.com/contactless/doc/MasterCardContactless_SecurityFactSheet_2015.pdf",
+    "https://www.chase.com/personal/credit-cards/education/basics/what-is-a-contactless-credit-card"
+   ],
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "status": "ready"
   }
  ]
 }

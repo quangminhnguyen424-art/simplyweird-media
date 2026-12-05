@@ -1,0 +1,42 @@
+[
+ {
+  "id": "hook",
+  "say": "Your bank card has no battery and no plug. Yet you tap it, and it pays in a blink. So where does the power come from?"
+ },
+ {
+  "id": "coil",
+  "say": "Hidden inside the plastic is a loop of copper wire, an antenna coiled around the card, plus one tiny chip. That's the whole machine."
+ },
+ {
+  "id": "field",
+  "say": "The reader is the one with power. It fills the air above it with a magnetic field that flips back and forth over thirteen million times a second."
+ },
+ {
+  "id": "power",
+  "say": "Bring your card close, and that flipping field pushes electricity through the copper loop. Your card gets powered up from thin air!"
+ },
+ {
+  "id": "close",
+  "say": "But the trick only works up close. Card payments happen within about four centimeters, roughly an inch and a half. That's why you tap."
+ },
+ {
+  "id": "code",
+  "say": "Now the chip wakes up and sends back your card number, plus a secret code made just for this one payment."
+ },
+ {
+  "id": "again",
+  "say": "Tap again, and the code is totally different. So a copied code is useless. The bank won't accept the same one twice."
+ },
+ {
+  "id": "weird",
+  "say": "And here's the weird part. Your name isn't sent at all, and the three digit code on the back isn't even stored in the chip."
+ },
+ {
+  "id": "badges",
+  "say": "The same trick opens hotel rooms and office doors. And for bigger buys, the shop can still ask for your PIN."
+ },
+ {
+  "id": "cta",
+  "say": "Follow Simply Weird for more weird stuff, explained simply."
+ }
+]

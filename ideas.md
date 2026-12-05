@@ -19,7 +19,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] how a QR code still works when part of it is torn (2026-12-02-how-qr-codes-work)
 - [x] how your phone's touchscreen feels your finger (and why your nose works) (2026-12-07-how-touchscreens-work)
 - [x] why the ocean is salty but rivers aren't (2026-12-08-why-is-the-ocean-salty)
-- [ ] how a contactless card pays with no battery (NFC, the reader's field powers the chip, one-time code)
+- [x] how a contactless card pays with no battery (NFC, the reader's field powers the chip, one-time code) (2026-12-09-contactless-card-no-battery)
 - [ ] why do we get goosebumps?
 - [ ] how does a fridge make cold (it actually moves heat out)
 - [ ] why do leap years exist (and the year that lost 11 days)
