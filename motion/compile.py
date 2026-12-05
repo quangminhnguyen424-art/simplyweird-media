@@ -8,7 +8,7 @@ Usage (repo root):
   python3 motion/compile.py <out-slug> "<intro line to speak>" <short-slug> [<short-slug> ...]
 Writes out/<out-slug>.mp4 and out/<out-slug>-chapters.txt (YouTube chapter list).
 """
-import json, os, subprocess, sys
+import json, os, re, subprocess, sys
 import numpy as np, soundfile as sf
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
@@ -79,10 +79,13 @@ def intro_panel(heading, titles, path):
     for ln in wrap(d, heading, f, 1250):
         text_ol(d, (110, y), ln, f, "white"); y += 118
     y += 30
+    step = min(96, (H * 0.92 - y) / max(1, len(titles)))  # shrink rows so long lists fit the frame
+    k = step / 96
     for i, t in enumerate(titles):
-        d.rounded_rectangle([110, y, 180, y + 70], 16, fill=PINK)
-        d.text((145, y + 35), str(i + 1), font=font(F8, 48), fill="white", anchor="mm")
-        d.text((210, y + 4), t, font=font(F6, 54), fill=CREAM); y += 96
+        y0 = round(y); bh = round(70 * k)
+        d.rounded_rectangle([110, y0, 110 + bh, y0 + bh], round(16 * k), fill=PINK)
+        d.text((110 + bh / 2, y0 + bh / 2), str(i + 1), font=font(F8, round(48 * k)), fill="white", anchor="mm")
+        d.text((110 + bh + 30, y0 + round(4 * k)), t, font=font(F6, round(54 * k)), fill=CREAM); y += step
     mascot(im, "curious", 1400, 330, 640)
     im.save(path)
 
@@ -100,7 +103,8 @@ def main(out, intro_line, slugs):
         t = json.load(open(os.path.join(HERE, "src/episodes", s, "timing.json")))
         lens = [round((x["dur"] + 0.35) * FPS) for x in t]
         cta = (8 + sum(lens[:-1])) / FPS if t[-1]["id"] == "cta" else None
-        title = [l for l in open(os.path.join(HERE, "src/episodes", s, "Scenes.tsx")) if l.startswith("export const title")][0].split("'")[1]
+        tl = [l for l in open(os.path.join(HERE, "src/episodes", s, "Scenes.tsx")) if l.startswith("export const title")][0]
+        title = re.search(r"""=\s*(['"`])(.*)\1\s*;?\s*$""", tl.strip()).group(2)
         eps.append((s, title, cta))
     # intro narration + music bed
     from kokoro_onnx import Kokoro
@@ -112,7 +116,7 @@ def main(out, intro_line, slugs):
     intro_panel("every weird thing you never understood, explained", [e[1] for e in eps], os.path.join(work, "intro.png"))
     segs = [os.path.join(work, "00.mp4")]
     sh("ffmpeg", "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", os.path.join(work, "intro.png"), "-i", wav,
-       "-vf", f"format=yuv420p,loop=-1:1,trim=duration={total:.2f},zoompan=z='1+0.0004*on':d=1:s={W}x{H}:fps={FPS},fade=t=out:st={total-0.3:.2f}:d=0.3",
+       "-vf", f"format=yuv420p,loop=-1:1,trim=duration={total:.2f},zoompan=z='min(1+0.0004*on,1.06)':d=1:s={W}x{H}:fps={FPS},fade=t=out:st={total-0.3:.2f}:d=0.3",
        "-t", f"{total:.2f}", *ENC, segs[0] + ".tmp.mp4")
     os.replace(segs[0] + ".tmp.mp4", segs[0])
     moods = ["explaining", "shocked", "thinking", "laughing", "curious"]

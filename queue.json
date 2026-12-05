@@ -128,7 +128,8 @@
    ],
    "status": "scheduled",
    "scheduled_for": "2026-11-25T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7392027924195490123"
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7392027924195490123",
+   "compiled_in": "2026-12-06-weird-things-explained-vol2"
   },
   {
    "file": "videos/2026-11-26-lightning-strikes-twice.mp4",
@@ -144,7 +145,8 @@
    ],
    "status": "scheduled",
    "scheduled_for": "2026-11-26T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3184346396191342212"
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3184346396191342212",
+   "compiled_in": "2026-12-06-weird-things-explained-vol2"
   },
   {
    "file": "videos/2026-11-26-basically-immortal-animals.mp4",
@@ -162,7 +164,8 @@
    ],
    "status": "scheduled",
    "scheduled_for": "2026-11-26T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7899824505191416053"
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7899824505191416053",
+   "compiled_in": "2026-12-06-weird-things-explained-vol2"
   },
   {
    "file": "videos/2026-11-27-noise-cancelling-headphones.mp4",
@@ -179,7 +182,8 @@
    ],
    "status": "scheduled",
    "scheduled_for": "2026-11-27T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-9047622332227369103"
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-9047622332227369103",
+   "compiled_in": "2026-12-06-weird-things-explained-vol2"
   },
   {
    "file": "videos/2026-11-27-drinkable-water.mp4",
@@ -194,7 +198,8 @@
    ],
    "status": "scheduled",
    "scheduled_for": "2026-11-27T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8777447826514986439"
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8777447826514986439",
+   "compiled_in": "2026-12-06-weird-things-explained-vol2"
   },
   {
    "file": "videos/2026-11-27-car-engine-cinematic.mp4",
@@ -205,7 +210,8 @@
    "status": "scheduled",
    "scheduled_for": "2026-11-27T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-1033582561173682172",
-   "note": "replaced by Higgsfield cinematic cut"
+   "note": "replaced by Higgsfield cinematic cut",
+   "compiled_in": "2026-12-06-weird-things-explained-vol2"
   },
   {
    "file": "videos/2026-11-28-ten-percent-brain-myth.mp4",
@@ -222,7 +228,8 @@
    ],
    "status": "scheduled",
    "scheduled_for": "2026-11-28T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8859614433252493523"
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8859614433252493523",
+   "compiled_in": "2026-12-06-weird-things-explained-vol2"
   },
   {
    "file": "videos/2026-11-28-heartbeats-in-a-lifetime.mp4",
@@ -838,6 +845,15 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-09T12:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=5890613444320578337"
+  },
+  {
+   "file": "videos/2026-12-06-weird-things-explained-vol2.mp4",
+   "kind": "long",
+   "episode": "2026-12-06-weird-things-explained-vol2",
+   "chapter": 0,
+   "title": "Every Weird Thing You Never Understood, Explained (Vol. 2)",
+   "status": "ready",
+   "compilation": true
   }
  ]
 }
