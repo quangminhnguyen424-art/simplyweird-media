@@ -1,0 +1,42 @@
+[
+ {
+  "id": "hook",
+  "say": "Your fridge has never made a single drop of cold. Not once. It's secretly a heat thief, and it hides the loot behind itself."
+ },
+ {
+  "id": "nocold",
+  "say": "Here's the trick. Cold isn't something you can add. Cold is just less heat. So a fridge's real job is carrying heat out."
+ },
+ {
+  "id": "loop",
+  "say": "The delivery driver is a fluid called refrigerant. It runs around a sealed loop of pipes, inside and outside the fridge, over and over."
+ },
+ {
+  "id": "boil",
+  "say": "Inside, cold refrigerant boils into a gas, and boiling soaks up heat from your food. Same trick as sweat cooling your skin."
+ },
+ {
+  "id": "squeeze",
+  "say": "Then the compressor, that humming box at the bottom, squeezes the gas. Squeezed gas gets hot, way hotter than your kitchen."
+ },
+ {
+  "id": "coils",
+  "say": "That hot gas flows through the coils on the back or underneath. It dumps the stolen heat into your room and turns back into a liquid."
+ },
+ {
+  "id": "nozzle",
+  "say": "Finally it squirts through a narrow little tube. The pressure drops, it gets icy cold again, and the whole loop starts over."
+ },
+ {
+  "id": "door",
+  "say": "So leaving the fridge door open won't cool your kitchen. You're just moving heat across the room, and the motor adds a little extra."
+ },
+ {
+  "id": "twist",
+  "say": "Your air conditioner works the same basic way, with the hot side outdoors. And the first patent for this trick? Almost two hundred years ago."
+ },
+ {
+  "id": "cta",
+  "say": "Follow Simply Weird for more weird stuff like this."
+ }
+]

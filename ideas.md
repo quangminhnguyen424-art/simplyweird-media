@@ -21,7 +21,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] why the ocean is salty but rivers aren't (2026-12-08-why-is-the-ocean-salty)
 - [x] how a contactless card pays with no battery (NFC, the reader's field powers the chip, one-time code) (2026-12-09-contactless-card-no-battery)
 - [ ] why do we get goosebumps?
-- [ ] how does a fridge make cold (it actually moves heat out)
+- [x] how does a fridge make cold (it actually moves heat out) (2026-12-10-how-fridges-make-cold)
 - [x] why do leap years exist (and the year that lost 11 days) (2026-12-09-leap-years-lost-days)
 
 ## Countdown lists (use the `Counter` "n/N" bar, one item per scene)

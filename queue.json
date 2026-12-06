@@ -875,6 +875,22 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-09T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-336140599502028145"
+  },
+  {
+   "file": "videos/2026-12-10-how-fridges-make-cold.mp4",
+   "kind": "short",
+   "episode": "2026-12-10-how-fridges-make-cold",
+   "chapter": 0,
+   "title": "how does a fridge make cold? (it doesn't)",
+   "sources": [
+    "https://explainthatstuff.com/refrigerator.html",
+    "https://courses.ems.psu.edu/egee102/node/2402",
+    "https://www.ifixit.com/Wiki/How_a_Refrigerator_Works",
+    "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/refrigeration",
+    "https://www.asme.org/about-asme/engineering-history/landmarks/274-perkins-vapor-compression-cycle-for-refrigeration"
+   ],
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "status": "ready"
   }
  ]
 }
