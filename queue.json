@@ -893,6 +893,21 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-10T08:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=4557092457632910451"
+  },
+  {
+   "file": "videos/2026-12-10-penny-costs-four-cents.mp4",
+   "kind": "short",
+   "episode": "2026-12-10-penny-costs-four-cents",
+   "chapter": 0,
+   "title": "a penny costs almost 4 cents to make (so the US quit)",
+   "sources": [
+    "https://www.stlouisfed.org/publications/page-one-economics/2026/may/penny-costs-more-than-penny-economics-behind-ending-the-cent",
+    "https://home.treasury.gov/system/files/266/19.-USMINT-FY-2026-CJ.pdf",
+    "https://federalreserve.gov/faqs/currency_12771.htm",
+    "https://www.axios.com/2025/05/22/penny-coins-end-production-2026"
+   ],
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "status": "ready"
   }
  ]
 }
