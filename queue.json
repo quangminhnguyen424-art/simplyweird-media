@@ -910,6 +910,25 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-10T12:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2039220950965505253"
+  },
+  {
+   "file": "videos/2026-12-10-space-myths.mp4",
+   "kind": "short",
+   "episode": "2026-12-10-space-myths",
+   "chapter": 0,
+   "title": "4 space myths you still believe (explained simply)",
+   "sources": [
+    "https://www.nasa.gov/wp-content/uploads/static/history/PDFs/great_wall_less_great_from_space.pdf",
+    "https://www.scientificamerican.com/article/is-chinas-great-wall-visible-from-space/",
+    "https://www.aljazeera.com/news/2003/10/17/chinas-spaceman-shatters-a-myth",
+    "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+    "https://science.gsfc.nasa.gov/attic/eclipse2017.gsfc.nasa.gov/what-color-sun.html",
+    "https://www.mcgill.ca/oss/article/did-you-know/dark-side-moon",
+    "https://science.nasa.gov/moon/tidal-locking/",
+    "https://science.nasa.gov/resource/first-close-up-of-the-far-side-of-moon/"
+   ],
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "status": "ready"
   }
  ]
 }

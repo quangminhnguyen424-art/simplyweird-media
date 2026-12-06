@@ -1,0 +1,12 @@
+[
+ {"id": "hook", "say": "Four things you learned about space as a kid are wrong. And one of them is the actual color of the Sun."},
+ {"id": "wall", "say": "Myth one: the Great Wall of China is the only human-made thing you can see from space."},
+ {"id": "blend", "say": "Nope. It's long but skinny, and it's the same color as the ground around it. From orbit, it just blends in."},
+ {"id": "yang", "say": "In two thousand three, China's very first astronaut, Yang Liwei, looked for it himself. His report? I didn't see the Great Wall."},
+ {"id": "gravity", "say": "Myth two: astronauts float because there's no gravity in space. But up at the space station, gravity is still about ninety percent as strong."},
+ {"id": "falling", "say": "They float because they're falling! The station falls around Earth at seventeen thousand five hundred miles an hour, so it keeps missing the ground."},
+ {"id": "sun", "say": "Myth three: the Sun is yellow. From space, it's actually white. Our air scatters away some of the blue light, so down here it looks warmer."},
+ {"id": "dark", "say": "Myth four: the dark side of the Moon. It gets sunshine too! We just never see it, because the Moon spins exactly once per trip around Earth."},
+ {"id": "luna", "say": "In fact, nobody had seen that side until nineteen fifty nine, when a Soviet probe called Luna three looked back and snapped the first photo."},
+ {"id": "cta", "say": "Now you know the truth. Follow Simply Weird for more weird stuff like this."}
+]
