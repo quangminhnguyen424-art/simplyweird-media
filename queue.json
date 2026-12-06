@@ -907,7 +907,9 @@
     "https://www.axios.com/2025/05/22/penny-coins-end-production-2026"
    ],
    "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-10T12:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2039220950965505253"
   }
  ]
 }
