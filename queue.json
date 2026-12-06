@@ -928,7 +928,9 @@
     "https://science.nasa.gov/resource/first-close-up-of-the-far-side-of-moon/"
    ],
    "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-10T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7823230337540535881"
   }
  ]
 }
