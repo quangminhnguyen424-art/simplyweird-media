@@ -948,7 +948,9 @@
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC4107937/"
    ],
    "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-11T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6165148559320399626"
   }
  ]
 }
