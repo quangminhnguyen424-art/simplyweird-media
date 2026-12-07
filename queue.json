@@ -968,7 +968,9 @@
     "https://jamesclear.com/book-summaries/the-richest-man-in-babylon"
    ],
    "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-11T12:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3168513592890273974"
   }
  ]
 }
