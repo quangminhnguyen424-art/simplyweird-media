@@ -987,7 +987,9 @@
     "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/",
     "https://www.intel.com/content/www/us/en/history/museum-story-of-intel-4004.html"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-11T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1166043160766071079"
   }
  ]
 }
