@@ -971,6 +971,23 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-11T12:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3168513592890273974"
+  },
+  {
+   "file": "videos/2026-12-11-phone-billion-switches.mp4",
+   "kind": "short",
+   "episode": "2026-12-11-phone-billion-switches",
+   "chapter": 0,
+   "title": "your phone has 19 billion switches (and it's not the record)",
+   "sources": [
+    "https://www.tomshardware.com/news/apple-a17-pro-3nm-iphone-15-pro",
+    "https://en.wikipedia.org/wiki/Transistor_count",
+    "https://newsroom.intel.com/tech101/the-transistor-explained",
+    "https://news.un.org/en/story/2024/07/1151971",
+    "https://www.engineering.upenn.edu/about/history-heritage/eniac/",
+    "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/",
+    "https://www.intel.com/content/www/us/en/history/museum-story-of-intel-4004.html"
+   ],
+   "status": "ready"
   }
  ]
 }

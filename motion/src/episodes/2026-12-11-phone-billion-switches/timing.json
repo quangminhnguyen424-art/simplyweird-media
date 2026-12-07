@@ -1,0 +1,52 @@
+[
+ {
+  "id": "hook",
+  "say": "The chip in your phone has about nineteen billion tiny switches. That's more than twice the number of people on Earth.",
+  "dur": 7.164
+ },
+ {
+  "id": "switch",
+  "say": "Each one is a transistor. It's either on or off, a one or a zero. That's literally the only thing your phone knows how to say.",
+  "dur": 8.358
+ },
+ {
+  "id": "speed",
+  "say": "And they flip on and off about a billion times a second. Every photo and video is just switches flicking really fast.",
+  "dur": 7.181
+ },
+ {
+  "id": "counting",
+  "say": "If you counted one transistor every second, no sleep, no snacks, you'd need over six hundred years to finish one chip.",
+  "dur": 7.925
+ },
+ {
+  "id": "tubes",
+  "say": "Before transistors, computers used glass vacuum tubes. ENIAC had eighteen thousand of them and weighed thirty tons.",
+  "dur": 7.45
+ },
+ {
+  "id": "first",
+  "say": "Then in nineteen forty seven, Bell Labs built the very first transistor: a slab of germanium with two gold contacts.",
+  "dur": 8.001
+ },
+ {
+  "id": "chip",
+  "say": "By nineteen seventy one, Intel's first microprocessor fit two thousand three hundred transistors on a chip the size of a fingernail.",
+  "dur": 8.684
+ },
+ {
+  "id": "math",
+  "say": "Two thousand three hundred to nineteen billion. That's over eight million times more switches in about fifty years.",
+  "dur": 7.028
+ },
+ {
+  "id": "twist",
+  "say": "And the weirdest part? Your phone isn't even close to the record. One giant chip, made from a whole silicon wafer, packs over two trillion.",
+  "dur": 8.755
+ },
+ {
+  "id": "cta",
+  "say": "Follow Simply Weird for more weird stuff like this.",
+  "dur": 2.848
+ }
+]

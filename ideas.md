@@ -47,6 +47,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] how much of Earth's water is actually drinkable? (2026-11-27-drinkable-water)
 - [x] how big is a billion dollars? (stack of $100 bills vs tallest building, $1 bills to space, time to count) (2026-12-07-how-big-is-a-billion)
 - [x] a penny costs almost 4 cents to make (nickel 13.8c vs $100 bill 11.3c, last penny Nov 12 2025, cash rounding) (2026-12-10-penny-costs-four-cents)
+- [x] your phone has 19 billion switches (count = 600 years, ENIAC tubes, 1947, 4004, x8 million, 2.6 trillion record) (2026-12-11-phone-billion-switches)
 
 ## Money parables (approved Nov 26, 2026; story with 2 simple characters, numbers that count up, always a "simplified story, not financial advice" card; math only, no product names)
 - [x] two friends, same $100: jar vs growing money, compound interest + rule of 72 (2026-11-27-two-friends-100-dollars)
