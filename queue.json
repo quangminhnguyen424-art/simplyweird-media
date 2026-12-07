@@ -931,6 +931,24 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-10T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7823230337540535881"
+  },
+  {
+   "file": "videos/2026-12-11-why-goosebumps.mp4",
+   "kind": "short",
+   "episode": "2026-12-11-why-goosebumps",
+   "chapter": 0,
+   "title": "why do we get goosebumps? (explained simply)",
+   "sources": [
+    "https://www.nih.gov/news-events/nih-research-matters/what-goosebumps-are",
+    "https://hscrb.harvard.edu/news/the-real-reason-behind-goosebumps/",
+    "https://pubmed.ncbi.nlm.nih.gov/32679029/",
+    "https://www.health.harvard.edu/blog/wondering-about-goosebumps-of-course-you-are-2020080320688",
+    "https://www.livescience.com/32349-what-causes-goose-bumps.html",
+    "https://www.scientificamerican.com/article/goose-bumps-extra-nipples-and-leftover-tails-remind-us-of-what-we-once-were/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4107937/"
+   ],
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "status": "ready"
   }
  ]
 }

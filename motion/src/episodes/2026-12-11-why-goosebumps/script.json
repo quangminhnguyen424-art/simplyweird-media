@@ -1,0 +1,42 @@
+[
+ {
+  "id": "hook",
+  "say": "Your skin has thousands of tiny muscles that sit there doing nothing. Until you get cold, get scared, or hear a really good song."
+ },
+ {
+  "id": "muscle",
+  "say": "Every hair on your body comes with its own tiny muscle. When it squeezes, the hair stands straight up and the skin around it bunches into a bump."
+ },
+ {
+  "id": "signal",
+  "say": "And you don't get a vote. Cold air or a scare fires your fight or flight nerves, and thousands of muscles squeeze at once."
+ },
+ {
+  "id": "fur",
+  "say": "For a furry animal, that's genius. Standing hairs trap warm air next to the skin, like a puffy jacket."
+ },
+ {
+  "id": "scary",
+  "say": "It also makes animals look bigger. A scared porcupine puffs out its quills, and an angry dog raises the fur along its back."
+ },
+ {
+  "id": "human",
+  "say": "Humans, though? We lost most of our fur. So we're fluffing up a coat we don't even have. A leftover from our hairy ancestors."
+ },
+ {
+  "id": "twist",
+  "say": "But it gets weirder. In twenty twenty, Harvard scientists found that in mice, the goosebump nerve is also wired to hair stem cells."
+ },
+ {
+  "id": "grow",
+  "say": "When the cold lasts, those stem cells wake up, and the mice grew new hair in under two weeks. A tiny winter coat factory."
+ },
+ {
+  "id": "music",
+  "say": "And those chills from an amazing song? Same muscles, but triggered by emotion instead of cold. Scientists call it frisson."
+ },
+ {
+  "id": "cta",
+  "say": "Follow Simply Weird for more weird stuff like this."
+ }
+]

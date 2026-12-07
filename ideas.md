@@ -20,7 +20,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] how your phone's touchscreen feels your finger (and why your nose works) (2026-12-07-how-touchscreens-work)
 - [x] why the ocean is salty but rivers aren't (2026-12-08-why-is-the-ocean-salty)
 - [x] how a contactless card pays with no battery (NFC, the reader's field powers the chip, one-time code) (2026-12-09-contactless-card-no-battery)
-- [ ] why do we get goosebumps?
+- [x] why do we get goosebumps? (2026-12-11-why-goosebumps)
 - [x] how does a fridge make cold (it actually moves heat out) (2026-12-10-how-fridges-make-cold)
 - [x] why do leap years exist (and the year that lost 11 days) (2026-12-09-leap-years-lost-days)
 
