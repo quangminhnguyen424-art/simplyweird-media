@@ -52,6 +52,6 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] two friends, same $100: jar vs growing money, compound interest + rule of 72 (2026-11-27-two-friends-100-dollars)
 - [x] the latte that costs a house? small daily spending over 30 years (keep numbers as plain math) (2026-12-03-latte-costs-a-house)
 - [x] why a credit card minimum payment takes years (simple interest math) (2026-12-01-credit-card-minimum-trap)
-- [ ] the farmer who planted trees vs sold seeds: saving vs spending
+- [x] the farmer who planted trees vs sold seeds: saving vs spending (told as seed corn: 1 kernel ~500, Svalbard vault, keep 1/10) (2026-12-11-dont-eat-your-seed-corn)
 - [x] why do prices end in 99? (left-digit effect, the $49 dress test, cashier-theft myth) (2026-12-06-why-prices-end-in-99)
 - [x] inflation: why $100 buys less every year (told as grandpa's shoebox $100) (2026-12-02-inflation-shoebox)

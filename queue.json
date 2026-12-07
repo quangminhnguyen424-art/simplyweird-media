@@ -951,6 +951,24 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-11T08:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6165148559320399626"
+  },
+  {
+   "file": "videos/2026-12-11-dont-eat-your-seed-corn.mp4",
+   "kind": "short",
+   "episode": "2026-12-11-dont-eat-your-seed-corn",
+   "chapter": 0,
+   "title": "why smart farmers never eat their seed corn (a money story)",
+   "sources": [
+    "https://www.agry.purdue.edu/ext/corn/news/articles.03/earsize-0609.html",
+    "https://crops.extension.iastate.edu/encyclopedia/corn-yield-estimates",
+    "https://www.dictionary.com/browse/seed-corn",
+    "https://wikiwand.com/en/dictionary/eat_one's_seed_corn",
+    "https://www.regjeringen.no/en/topics/food-fisheries-and-agriculture/svalbard-global-seed-vault/id462220/",
+    "https://www.croptrust.org/news-events/news/celebration-meets-urgency-at-latest-seed-vault-opening-in-svalbard/",
+    "https://jamesclear.com/book-summaries/the-richest-man-in-babylon"
+   ],
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "status": "ready"
   }
  ]
 }

@@ -1,0 +1,12 @@
+[
+ {"id": "hook", "say": "Two farmers, same harvest. Years later, one is rich and one is starting from zero. The difference is one tiny habit."},
+ {"id": "harvest", "say": "Meet Sam and Pat. Each one harvests a hundred bags of corn. Sam eats and sells every single bag. Party time!"},
+ {"id": "keep", "say": "Pat does the same, except for one thing. Before spending anything, she sets ten bags aside, and she never touches them."},
+ {"id": "kernel", "say": "In spring, Pat plants them. And here's the magic: one corn kernel can grow an ear with around five hundred new kernels on it."},
+ {"id": "multiply", "say": "So ten kernels become about five thousand. Plant those next year: around two and a half million. Same seed, just not eaten."},
+ {"id": "sam", "say": "Sam has nothing to plant, so every spring he buys seed and starts from zero. Farmers have a saying for this: don't eat your seed corn."},
+ {"id": "vault", "say": "And it gets weirder. The planet has a seed savings account: a vault in the frozen Arctic, holding over one point three million seed samples."},
+ {"id": "money", "say": "Money works like seeds too, just slower, with no guarantees. A nearly hundred year old money book says: keep a tenth of what you earn."},
+ {"id": "catch", "say": "Simplified story, not financial advice. Enjoy your harvest. Just don't eat all your seeds."},
+ {"id": "cta", "say": "Follow Simply Weird for more weird stuff, explained simply."}
+]
