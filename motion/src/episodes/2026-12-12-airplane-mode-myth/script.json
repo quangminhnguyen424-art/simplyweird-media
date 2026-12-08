@@ -1,0 +1,12 @@
+[
+ {"id": "hook", "say": "Can one phone in normal mode really crash a plane? Short answer: no. The real reason for airplane mode is way weirder."},
+ {"id": "mythone", "say": "Myth one: a single phone can bring down a jet. Fact: there's no proven crash ever caused by a passenger's phone."},
+ {"id": "rule", "say": "So who made the rule? Not the airlines. It's a US radio rule: once the plane leaves the ground, phones must be off."},
+ {"id": "towers", "say": "Why radio? You're flying hundreds of miles an hour, and your phone keeps trying to grab every cell tower it passes over."},
+ {"id": "buzz", "say": "Pilots do notice one thing. When phones near the ground reach for towers, a little buzz can sneak into their headsets, like a mosquito."},
+ {"id": "mythtwo", "say": "Myth two: airplane mode is just there to make you behave. Fact: takeoff and landing are when pilots most need to hear."},
+ {"id": "europe", "say": "It gets weirder. In twenty twenty two, Europe approved five G on planes, using a tiny cell tower on board that talks to the ground by satellite."},
+ {"id": "seatmate", "say": "So why still no calls in the US? When regulators asked the public, the top complaint wasn't safety. It was chatty seatmates."},
+ {"id": "verdict", "say": "So flip on airplane mode anyway. Your phone won't crash the plane, but the pilot and your seatmate will thank you."},
+ {"id": "cta", "say": "Follow Simply Weird for more weird stuff like this."}
+]

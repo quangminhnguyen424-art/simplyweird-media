@@ -41,6 +41,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] is a penny dropped from a skyscraper deadly? (2026-11-30-penny-from-skyscraper)
 - [x] phone battery myths: drain to 0%, overnight charging, closing apps (the real killer is heat) (2026-12-08-phone-battery-myths)
 - [x] 4 space myths: Great Wall from space, zero gravity on the ISS, the yellow Sun, the dark side of the Moon (2026-12-10-space-myths)
+- [x] can your phone crash a plane? airplane mode myths (FCC radio rule, tower-hopping, headset buzz, EU 5G pico-cell 2022, chatty seatmates) (2026-12-12-airplane-mode-myth)
 
 ## Numbers that sound fake (big `Count` animations, size comparisons)
 - [x] how heavy is a cloud? (2026-11-25-how-heavy-is-a-cloud)
