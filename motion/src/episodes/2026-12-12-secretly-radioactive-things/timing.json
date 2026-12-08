@@ -1,0 +1,52 @@
+[
+ {
+  "id": "hook",
+  "say": "Your kitchen, your ceiling, and your own body are all a tiny bit radioactive. Let's count them down.",
+  "dur": 6.425
+ },
+ {
+  "id": "banana",
+  "say": "Number one. Bananas. A tiny slice of their potassium is radioactive. One banana gives you about a tenth of a microsievert.",
+  "dur": 8.635
+ },
+ {
+  "id": "pile",
+  "say": "Scary? You'd need about a hundred bananas to match one normal day of background radiation. And your body flushes the extra.",
+  "dur": 7.62
+ },
+ {
+  "id": "nut",
+  "say": "Number two. Brazil nuts hold about a thousand times more radium than other foods, because the tree's giant roots soak it up.",
+  "dur": 8.224
+ },
+ {
+  "id": "smoke",
+  "say": "Number three. Your smoke alarm. Most hide a speck of americium, firing tiny particles across a tiny gap of air.",
+  "dur": 7.843
+ },
+ {
+  "id": "ions",
+  "say": "That keeps a small current flowing. Smoke drifts in, blocks it, and beep! The radiation is what saves you.",
+  "dur": 6.843
+ },
+ {
+  "id": "exit",
+  "say": "Number four. Some glowing exit signs hide tubes of tritium, a radioactive hydrogen that glows with no electricity.",
+  "dur": 8.274
+ },
+ {
+  "id": "you",
+  "say": "Number five. You. Thousands of radioactive atoms pop inside you every second. About a tenth of your yearly dose comes from you.",
+  "dur": 8.536
+ },
+ {
+  "id": "bed",
+  "say": "And it gets weirder. Sleeping next to someone gives you a tiny extra dose. Harmless, but your partner is technically radioactive.",
+  "dur": 8.183
+ },
+ {
+  "id": "cta",
+  "say": "Follow Simply Weird for more weird stuff like this. Which one surprised you most?",
+  "dur": 4.902
+ }
+]

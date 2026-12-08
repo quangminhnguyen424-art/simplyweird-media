@@ -33,6 +33,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] 6 numbers that secretly run your body (2026-12-06-numbers-run-your-body)
 - [x] 5 sounds you can't believe are real (2026-12-05-sounds-you-wont-believe)
 - [x] 5 things way older than you think (Cleopatra/Moon, mammoths/pyramids, Oxford/Aztecs, fax/phone, sharks/trees + T. rex) (2026-12-09-older-than-you-think)
+- [x] 5 things that are secretly radioactive (banana K-40, Brazil nuts radium x1000, smoke alarm americium, tritium exit signs, your body + partner in bed) (2026-12-12-secretly-radioactive-things)
 
 ## Myth vs fact (use `SwapCards`: the myth gets crossed out, the real answer pops in)
 - [x] 7 "facts" everyone learned that are wrong (bulls & red, goldfish memory, ...) (2026-12-03-facts-you-learned-wrong)

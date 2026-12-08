@@ -1024,6 +1024,23 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-12T12:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=5488281214332980930"
+  },
+  {
+   "file": "videos/2026-12-12-secretly-radioactive-things.mp4",
+   "kind": "short",
+   "episode": "2026-12-12-secretly-radioactive-things",
+   "chapter": 0,
+   "title": "5 things that are secretly radioactive (even you)",
+   "sources": [
+    "https://www.epa.gov/radtown/natural-radioactivity-food",
+    "https://www.energy.gov/ne/articles/5-radioactive-products-we-use-every-day",
+    "https://www.mcgill.ca/oss/article/you-asked/it-true-banana-radioactive",
+    "https://www.orau.org/health-physics-museum/collection/consumer/food/brazil-nuts.html",
+    "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/smoke-detectors.html",
+    "https://hps.org/ate_faq/faqradbods/",
+    "https://hps.org/ate_faq/consumerproducts/"
+   ],
+   "status": "ready"
   }
  ]
 }
