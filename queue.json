@@ -990,6 +990,21 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-11T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1166043160766071079"
+  },
+  {
+   "file": "videos/2026-12-12-how-a-key-opens-a-lock.mp4",
+   "kind": "short",
+   "episode": "2026-12-12-how-a-key-opens-a-lock",
+   "chapter": 0,
+   "title": "how does a key open a lock? (explained simply)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Pin_tumbler_lock",
+    "https://theengineeringmindset.com/how-padlocks-work/",
+    "https://www.britannica.com/technology/lock-security/Introduction",
+    "https://lemelson.mit.edu/resources/linus-yale",
+    "https://www.asme.org/topics-resources/content/linus-yale-jr"
+   ],
+   "status": "ready"
   }
  ]
 }

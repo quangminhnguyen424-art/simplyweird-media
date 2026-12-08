@@ -1,0 +1,57 @@
+[
+ {
+  "id": "hook",
+  "say": "Your house key isn't really a key. It's a tiny ruler, and every bump on it is a secret number your lock is checking.",
+  "dur": 7.232
+ },
+ {
+  "id": "inside",
+  "say": "Inside the lock is a little cylinder called the plug. Turn the plug and the door opens. But right now, it's jammed.",
+  "dur": 7.184
+ },
+ {
+  "id": "pins",
+  "say": "Drilled through it are usually five or six holes, and each hole holds a stack of two tiny metal pins, pushed down by a spring.",
+  "dur": 7.896
+ },
+ {
+  "id": "blocked",
+  "say": "With no key, the top pins sit halfway in the plug and halfway in the housing. They're like bolts. The plug can't budge.",
+  "dur": 7.213
+ },
+ {
+  "id": "shear",
+  "say": "The magic spot is the gap where the plug meets the housing. Locksmiths call it the shear line.",
+  "dur": 5.469
+ },
+ {
+  "id": "rightkey",
+  "say": "Slide in the right key, and every bump lifts every pin stack to exactly the right height. All the gaps land right on the shear line.",
+  "dur": 8.18
+ },
+ {
+  "id": "turn",
+  "say": "Now nothing crosses the line, so the plug spins free, drags the bolt back, and you're home. Click.",
+  "dur": 5.965
+ },
+ {
+  "id": "wrongkey",
+  "say": "The wrong key? Just one pin sits too high or too low, it still blocks the line, and the plug stays stuck.",
+  "dur": 6.571
+ },
+ {
+  "id": "history",
+  "say": "Linus Yale Senior built this pin lock in eighteen forty eight. His son patented the flat key with the jagged edge in eighteen sixty one.",
+  "dur": 8.519
+ },
+ {
+  "id": "twist",
+  "say": "The weird part? Egyptians did the same trick about four thousand years ago, with wooden pins and a wooden key up to two feet long.",
+  "dur": 8.292
+ },
+ {
+  "id": "cta",
+  "say": "Follow Simply Weird for more weird stuff like this.",
+  "dur": 2.848
+ }
+]

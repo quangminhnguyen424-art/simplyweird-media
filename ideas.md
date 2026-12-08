@@ -23,6 +23,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] why do we get goosebumps? (2026-12-11-why-goosebumps)
 - [x] how does a fridge make cold (it actually moves heat out) (2026-12-10-how-fridges-make-cold)
 - [x] why do leap years exist (and the year that lost 11 days) (2026-12-09-leap-years-lost-days)
+- [x] how does a key open a lock (pin tumbler: plug, pins, springs, shear line; Yale 1848/1861; Egyptian wooden lock ~4,000 years) (2026-12-12-how-a-key-opens-a-lock)
 
 ## Countdown lists (use the `Counter` "n/N" bar, one item per scene)
 - [x] 5 animals with superpowers that sound fake (2026-12-08-animal-superpowers-sound-fake)
