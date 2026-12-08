@@ -1004,7 +1004,9 @@
     "https://lemelson.mit.edu/resources/linus-yale",
     "https://www.asme.org/topics-resources/content/linus-yale-jr"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-12T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-9080995129230800973"
   }
  ]
 }
