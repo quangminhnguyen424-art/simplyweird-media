@@ -1040,7 +1040,9 @@
     "https://hps.org/ate_faq/faqradbods/",
     "https://hps.org/ate_faq/consumerproducts/"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-12T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8145937712723346913"
   }
  ]
 }
