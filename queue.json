@@ -1093,7 +1093,9 @@
     "https://www.npr.org/sections/krulwich/2012/09/15/160879929/that-old-rice-grains-on-the-chessboard-con-with-a-new-twist",
     "https://www.ipm.org/show/amomentofscience/2019-11-11/the-ancient-riddle-of-geometric-increase"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-13T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-2899751455480396747"
   }
  ]
 }
