@@ -1058,7 +1058,9 @@
     "https://copper.org/publications/newsletters/discover/2000/Ct89/newcoin.php",
     "https://www.usmint.gov/learn/coins-and-medals/circulating-coins/sacagawea-golden-dollar"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-13T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5970118009128990634"
   }
  ]
 }
