@@ -1043,6 +1043,22 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-12T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8145937712723346913"
+  },
+  {
+   "file": "videos/2026-12-13-vending-machine-fake-coins.mp4",
+   "kind": "short",
+   "episode": "2026-12-13-vending-machine-fake-coins",
+   "chapter": 0,
+   "title": "how does a vending machine spot a fake coin? (explained simply)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Currency_detector",
+    "https://hackaday.com/2022/04/10/coin-acceptors-are-higher-tech-than-you-think",
+    "https://www.sciencenews.org/article/buck-starts-here",
+    "https://patents.google.com/patent/US3193075A/en",
+    "https://copper.org/publications/newsletters/discover/2000/Ct89/newcoin.php",
+    "https://www.usmint.gov/learn/coins-and-medals/circulating-coins/sacagawea-golden-dollar"
+   ],
+   "status": "ready"
   }
  ]
 }

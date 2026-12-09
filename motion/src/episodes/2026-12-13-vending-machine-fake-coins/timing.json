@@ -1,0 +1,57 @@
+[
+ {
+  "id": "hook",
+  "say": "Every time you drop a coin into a vending machine, it quietly runs a lie detector test on your money.",
+  "dur": 6.419
+ },
+ {
+  "id": "size",
+  "say": "Test one is size. Tiny light sensors watch the coin roll by and measure exactly how wide it is.",
+  "dur": 6.599
+ },
+ {
+  "id": "sneaky",
+  "say": "But a good fake can match the size and the weight. So the machine asks, what are you made of?",
+  "dur": 5.305
+ },
+ {
+  "id": "coil",
+  "say": "A coil pushes an invisible magnetic field through the coin, and listens to how the metal pushes back.",
+  "dur": 6.264
+ },
+ {
+  "id": "signature",
+  "say": "That's the coin's electromagnetic signature. A fingerprint for metal. And cheap fakes get it wrong.",
+  "dur": 6.106
+ },
+ {
+  "id": "magnet",
+  "say": "Old machines did it with no computer. A magnet made swirly eddy currents in the coin, which put the brakes on.",
+  "dur": 6.912
+ },
+ {
+  "id": "path",
+  "say": "A real quarter slowed just right and landed in the keep chute. Brass and lead slugs went somewhere else.",
+  "dur": 6.186
+ },
+ {
+  "id": "reject",
+  "say": "Fail any test, and your coin drops straight back into the coin return. Rude, but fair.",
+  "dur": 5.224
+ },
+ {
+  "id": "twist",
+  "say": "The weird part? When America made its gold dollar in two thousand, it had to copy the old dollar's magnetic fingerprint.",
+  "dur": 7.681
+ },
+ {
+  "id": "recipe",
+  "say": "Gold colored metals were three times too conductive. It took thirty months to cook up the right recipe.",
+  "dur": 6.331
+ },
+ {
+  "id": "cta",
+  "say": "Follow Simply Weird for more weird stuff like this.",
+  "dur": 2.848
+ }
+]
