@@ -1,0 +1,52 @@
+[
+ {
+  "id": "hook",
+  "say": "A king almost lost his whole kingdom to a chessboard and one grain of wheat. Here's the sneaky math.",
+  "dur": 6.206
+ },
+ {
+  "id": "deal",
+  "say": "Legend says the inventor of chess asked for a weird reward. One grain on the first square, two on the next, then double it every square.",
+  "dur": 8.617
+ },
+ {
+  "id": "laugh",
+  "say": "The king laughed. That's it? A snack? By the end of the first row, the eighth square holds just one hundred twenty eight grains.",
+  "dur": 7.668
+ },
+ {
+  "id": "sneaky",
+  "say": "But doubling is sneaky. Square twenty one: over a million grains. Square forty one: over a trillion. The royal servants stop smiling.",
+  "dur": 8.753
+ },
+ {
+  "id": "half",
+  "say": "Here's the weird part. The whole first half of the board is only about two hundred eighty tonnes of wheat. A rich king could pay that.",
+  "dur": 7.719
+ },
+ {
+  "id": "last",
+  "say": "The second half is where it explodes. The last square alone holds more grains than all sixty three squares before it, combined.",
+  "dur": 8.084
+ },
+ {
+  "id": "total",
+  "say": "Total: over eighteen quintillion grains. That's more than fourteen hundred times the wheat the whole world grows in a year.",
+  "dur": 7.484
+ },
+ {
+  "id": "count",
+  "say": "And if you counted one grain every second, you'd need about half a trillion years. The universe isn't even that old.",
+  "dur": 6.983
+ },
+ {
+  "id": "money",
+  "say": "Growing money, and debt too, can work like this, just way slower and never guaranteed. Simplified story, not financial advice.",
+  "dur": 8.548
+ },
+ {
+  "id": "cta",
+  "say": "Follow Simply Weird for more weird stuff, explained simply.",
+  "dur": 3.797
+ }
+]

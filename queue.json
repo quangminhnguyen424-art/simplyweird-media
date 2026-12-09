@@ -1079,6 +1079,21 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-13T12:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3767278001305927661"
+  },
+  {
+   "file": "videos/2026-12-13-chessboard-wheat-doubling.mp4",
+   "kind": "short",
+   "episode": "2026-12-13-chessboard-wheat-doubling",
+   "chapter": 0,
+   "title": "one grain of wheat almost broke a king (the chessboard math)",
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Wheat_and_chessboard_problem",
+    "https://www.mathscareers.org.uk/the-rice-and-chessboard-legend/",
+    "https://www.npr.org/sections/krulwich/2012/09/15/160879929/that-old-rice-grains-on-the-chessboard-con-with-a-new-twist",
+    "https://www.ipm.org/show/amomentofscience/2019-11-11/the-ancient-riddle-of-geometric-increase"
+   ],
+   "status": "ready"
   }
  ]
 }

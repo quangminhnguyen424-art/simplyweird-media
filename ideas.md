@@ -61,3 +61,4 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] the farmer who planted trees vs sold seeds: saving vs spending (told as seed corn: 1 kernel ~500, Svalbard vault, keep 1/10) (2026-12-11-dont-eat-your-seed-corn)
 - [x] why do prices end in 99? (left-digit effect, the $49 dress test, cashier-theft myth) (2026-12-06-why-prices-end-in-99)
 - [x] inflation: why $100 buys less every year (told as grandpa's shoebox $100) (2026-12-02-inflation-shoebox)
+- [x] one grain of wheat vs a king: chessboard doubling (128 on square 8, million on 21, trillion on 41, first half ~280 t, square 64 beats the other 63 by 1 grain, 18 quintillion = 1,400+ years of world wheat, half a trillion years to count, money/debt curve) (2026-12-13-chessboard-wheat-doubling)
