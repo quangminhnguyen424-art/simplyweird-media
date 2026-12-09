@@ -1061,6 +1061,22 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-13T08:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5970118009128990634"
+  },
+  {
+   "file": "videos/2026-12-13-how-many-ants-on-earth.mp4",
+   "kind": "short",
+   "episode": "2026-12-13-how-many-ants-on-earth",
+   "chapter": 0,
+   "title": "there are 20 quadrillion ants on earth (here's how they counted)",
+   "sources": [
+    "https://www.pnas.org/doi/10.1073/pnas.2201550119",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9586285",
+    "https://www.npr.org/2022/09/21/1124216118/ants-number-study-quadrillion",
+    "https://phys.org/news/2022-09-ants-earth-quadrillion.html",
+    "https://news.mongabay.com/2022/12/how-many-ants-live-on-earth-at-least-20-quadrillion-scientists-say/",
+    "https://www.nhm.ac.uk/discover/when-did-dinosaurs-live.html"
+   ],
+   "status": "ready"
   }
  ]
 }
