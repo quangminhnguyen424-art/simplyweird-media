@@ -1076,7 +1076,9 @@
     "https://news.mongabay.com/2022/12/how-many-ants-live-on-earth-at-least-20-quadrillion-scientists-say/",
     "https://www.nhm.ac.uk/discover/when-did-dinosaurs-live.html"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-13T12:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3767278001305927661"
   }
  ]
 }
