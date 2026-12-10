@@ -1096,6 +1096,22 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-13T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-2899751455480396747"
+  },
+  {
+   "file": "videos/2026-12-14-incognito-mode-myths.mp4",
+   "kind": "short",
+   "episode": "2026-12-14-incognito-mode-myths",
+   "chapter": 0,
+   "title": "is incognito mode really private? (4 myths, explained)",
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "sources": [
+    "https://support.google.com/chrome/answer/95464",
+    "https://en.wikipedia.org/wiki/Private_browsing",
+    "https://www.bgr.com/2147132/common-myths-about-incognito-mode/",
+    "https://abc7.com/google-lawsuit-incognito-searching-browsing-history-third-party-cookies/14606586/",
+    "https://www.nbcnews.com/tech/tech-news/google-destroy-browsing-data-settle-consumer-privacy-lawsuit-rcna145881"
+   ],
+   "status": "ready"
   }
  ]
 }

@@ -1,0 +1,52 @@
+[
+ {
+  "id": "hook",
+  "say": "You open incognito and feel like a secret agent. Bad news: that spy hat is mostly a costume.",
+  "dur": 6.963
+ },
+ {
+  "id": "job",
+  "say": "Incognito does one job really well. When you close the window, your browser forgets the sites you visited and the cookies they left.",
+  "dur": 8.47
+ },
+ {
+  "id": "mythone",
+  "say": "Myth one: websites can't see you. Fact: every site still sees you walk in, and your internet address tags along with you.",
+  "dur": 7.567
+ },
+ {
+  "id": "mythtwo",
+  "say": "Myth two: your boss and internet provider are blind. Fact: whoever runs the network, at school, work, or home, may still see it.",
+  "dur": 8.335
+ },
+ {
+  "id": "myththree",
+  "say": "Myth three: it leaves zero trace. Fact: files you download and bookmarks you save are still sitting right there after you close it.",
+  "dur": 8.1
+ },
+ {
+  "id": "mythfour",
+  "say": "Myth four: it protects you from hackers. Fact: it doesn't block viruses or sketchy links. It just has a really short memory.",
+  "dur": 8.058
+ },
+ {
+  "id": "history",
+  "say": "The idea is older than you think. Safari added private browsing in two thousand five, and the incognito spy showed up in two thousand eight.",
+  "dur": 9.354
+ },
+ {
+  "id": "lawsuit",
+  "say": "It gets weirder. In twenty twenty four, a giant lawsuit over private browsing ended with billions of browsing records being deleted.",
+  "dur": 8.677
+ },
+ {
+  "id": "verdict",
+  "say": "So what is it actually good for? Hiding your gift shopping from people who share your computer. Not hiding you from the internet.",
+  "dur": 7.487
+ },
+ {
+  "id": "cta",
+  "say": "Follow Simply Weird for more weird stuff like this.",
+  "dur": 2.848
+ }
+]
