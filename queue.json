@@ -1129,7 +1129,9 @@
     "https://daily.jstor.org/how-wwi-made-the-zipper-a-success/",
     "https://www.britannica.com/art/zipper"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-14T12:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-208202924772799370"
   }
  ]
 }
