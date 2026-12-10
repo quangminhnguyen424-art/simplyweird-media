@@ -1132,6 +1132,25 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-14T12:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-208202924772799370"
+  },
+  {
+   "file": "videos/2026-12-14-secret-features-everyday-objects.mp4",
+   "kind": "short",
+   "episode": "2026-12-14-secret-features-everyday-objects",
+   "chapter": 0,
+   "title": "5 everyday things with a secret feature (you never noticed)",
+   "sources": [
+    "https://www.motor1.com/features/804101/what-fuel-gauge-arrow-means/",
+    "https://foxnews.com/auto/motoring-mystery-solved-inventor-of-that-triangle-that-tells-you-what-side-to-fill-a-car-up-on-revealed.amp",
+    "https://www.britannica.com/story/why-do-jeans-have-that-tiny-pocket",
+    "https://levistrauss.com/2017/01/12/pockets-full-history/",
+    "https://www.computerhope.com/issues/ch000922.htm",
+    "https://www.afar.com/magazine/why-airplane-windows-have-tiny-holes",
+    "https://www.mentalfloss.com/transportation/planes-airports/why-airplane-windows-have-tiny-holes",
+    "https://www.snopes.com/fact-check/holes-pen-caps-prevent-choking/"
+   ],
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "status": "ready"
   }
  ]
 }

@@ -36,6 +36,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] 5 sounds you can't believe are real (2026-12-05-sounds-you-wont-believe)
 - [x] 5 things way older than you think (Cleopatra/Moon, mammoths/pyramids, Oxford/Aztecs, fax/phone, sharks/trees + T. rex) (2026-12-09-older-than-you-think)
 - [x] 5 things that are secretly radioactive (banana K-40, Brazil nuts radium x1000, smoke alarm americium, tritium exit signs, your body + partner in bed) (2026-12-12-secretly-radioactive-things)
+- [x] 5 everyday things with a secret feature (fuel gauge arrow: Ford 1986 memo -> 1989; jeans watch pocket; F/J homing bumps; plane window bleed hole in middle pane; pen cap hole ISO 11540, UK 9 deaths 1970-84 then none) (2026-12-14-secret-features-everyday-objects)
 
 ## Myth vs fact (use `SwapCards`: the myth gets crossed out, the real answer pops in)
 - [x] 7 "facts" everyone learned that are wrong (bulls & red, goldfish memory, ...) (2026-12-03-facts-you-learned-wrong)
