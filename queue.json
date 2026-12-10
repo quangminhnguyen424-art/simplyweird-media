@@ -1111,7 +1111,9 @@
     "https://abc7.com/google-lawsuit-incognito-searching-browsing-history-third-party-cookies/14606586/",
     "https://www.nbcnews.com/tech/tech-news/google-destroy-browsing-data-settle-consumer-privacy-lawsuit-rcna145881"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-14T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2709118886115033614"
   }
  ]
 }
