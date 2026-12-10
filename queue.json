@@ -1114,6 +1114,22 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-14T08:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2709118886115033614"
+  },
+  {
+   "file": "videos/2026-12-14-how-a-zipper-works.mp4",
+   "kind": "short",
+   "episode": "2026-12-14-how-a-zipper-works",
+   "chapter": 0,
+   "title": "how does a zipper work? (explained simply)",
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Zipper",
+    "https://science.howstuffworks.com/innovation/everyday-innovations/zipper2.htm",
+    "https://lemelson.mit.edu/resources/whitcomb-judson",
+    "https://daily.jstor.org/how-wwi-made-the-zipper-a-success/",
+    "https://www.britannica.com/art/zipper"
+   ],
+   "status": "ready"
   }
  ]
 }

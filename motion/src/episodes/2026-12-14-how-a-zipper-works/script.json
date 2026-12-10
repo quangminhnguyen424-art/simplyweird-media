@@ -1,0 +1,46 @@
+[
+ {
+  "id": "hook",
+  "say": "No glue, no magnets, no motor. Yet one little tug locks about a hundred tiny teeth together. So how does a zipper work?"
+ },
+ {
+  "id": "teeth",
+  "say": "Look closely at one tooth. It has a little hook sticking out on top and a matching hollow underneath."
+ },
+ {
+  "id": "offset",
+  "say": "And the two rows are offset. Each tooth lines up with a gap on the other side, like your fingers when you clasp your hands."
+ },
+ {
+  "id": "slider",
+  "say": "The real genius is the slider. Inside, there's a channel shaped like the letter Y. Two lanes come in, one lane goes out."
+ },
+ {
+  "id": "close",
+  "say": "Zip up, and the slanted walls squeeze both rows together, so every hook drops into a hollow, one after another."
+ },
+ {
+  "id": "open",
+  "say": "Zip down, and a little wedge in the middle works like a plow. It pops each tooth off its neighbor and pushes the rows apart."
+ },
+ {
+  "id": "judson",
+  "say": "The first version, the clasp locker, showed up at the Chicago World's Fair in eighteen ninety three. It jammed a lot, and people ignored it."
+ },
+ {
+  "id": "sundback",
+  "say": "Then engineer Gideon Sundback packed in more teeth, from four per inch to ten or eleven, and by nineteen thirteen it finally worked."
+ },
+ {
+  "id": "belts",
+  "say": "Its first big hit wasn't jeans or jackets. It was money belts for World War One sailors, because their uniforms had no pockets."
+ },
+ {
+  "id": "name",
+  "say": "The weird part? It had no catchy name until nineteen twenty three, when a rubber boot company named it after its sound. Zip!"
+ },
+ {
+  "id": "cta",
+  "say": "Follow Simply Weird for more weird stuff like this."
+ }
+]

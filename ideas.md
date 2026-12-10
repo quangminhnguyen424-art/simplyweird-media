@@ -25,6 +25,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] why do leap years exist (and the year that lost 11 days) (2026-12-09-leap-years-lost-days)
 - [x] how does a key open a lock (pin tumbler: plug, pins, springs, shear line; Yale 1848/1861; Egyptian wooden lock ~4,000 years) (2026-12-12-how-a-key-opens-a-lock)
 - [x] how a vending machine spots a fake coin (light sensors for size, coil = electromagnetic signature, 1965 magnet + eddy-current brake, gold dollar had to copy the old dollar's signature, 3x too conductive, 30 months) (2026-12-13-vending-machine-fake-coins)
+- [x] how a zipper works (hook + hollow teeth, offset rows, Y-shaped slider channel squeezes, wedge plows apart; Judson clasp locker 1893 World's Fair jammed; Sundback 4 -> 10-11 teeth per inch, 1913; WWI sailors' money belts; B.F. Goodrich boots named it 1923) (2026-12-14-how-a-zipper-works)
 
 ## Countdown lists (use the `Counter` "n/N" bar, one item per scene)
 - [x] 5 animals with superpowers that sound fake (2026-12-08-animal-superpowers-sound-fake)
