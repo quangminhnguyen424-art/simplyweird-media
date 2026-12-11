@@ -66,5 +66,5 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] why do prices end in 99? (left-digit effect, the $49 dress test, cashier-theft myth) (2026-12-06-why-prices-end-in-99)
 - [x] inflation: why $100 buys less every year (told as grandpa's shoebox $100) (2026-12-02-inflation-shoebox)
 - [x] one grain of wheat vs a king: chessboard doubling (128 on square 8, million on 21, trillion on 41, first half ~280 t, square 64 beats the other 63 by 1 grain, 18 quintillion = 1,400+ years of world wheat, half a trillion years to count, money/debt curve) (2026-12-13-chessboard-wheat-doubling)
-- [ ] two friends: brand-new car vs the same car 3 years old (depreciation; check first-year loss on the day; honest catch: repairs, loan rates)
+- [x] two friends: brand-new car vs the same car 3 years old (KBB 16/12/11% -> $50k worth $30,500 at yr 3, Leo keeps $19,500; Nov 2026 avg new $51,091; loans 6.35% new vs 11.19% used Q2 2026; warranty 3 yr/36k) (2026-12-15-new-car-vs-three-year-old)
 - [ ] two friends: renting vs buying the same home for 5 years (closing costs, equity; honest catch both ways)

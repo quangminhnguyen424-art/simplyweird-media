@@ -1171,6 +1171,23 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-15T08:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8518478380046110655"
+  },
+  {
+   "file": "videos/2026-12-15-new-car-vs-three-year-old.mp4",
+   "kind": "short",
+   "episode": "2026-12-15-new-car-vs-three-year-old",
+   "chapter": 0,
+   "title": "new car or 3 years old? one friend keeps $19,500",
+   "sources": [
+    "https://www.kbb.com/car-depreciation",
+    "https://www.experian.com/blogs/ask-experian/how-much-do-cars-depreciate-per-year/",
+    "https://www.coxautoinc.com/insights/nov-2026-atp-report/",
+    "https://www.experian.com/blogs/ask-experian/auto-loan-rates-financing/",
+    "https://www.aarp.org/auto/car-buying/new-vs-used-car-depreciation"
+   ],
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "length": "79.2 s",
+   "status": "ready"
   }
  ]
 }

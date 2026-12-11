@@ -1,0 +1,42 @@
+[
+ {
+  "id": "hook",
+  "say": "A brand-new car loses eight thousand dollars in its first year."
+ },
+ {
+  "id": "meet",
+  "say": "Meet Max and Leo. They both want the exact same fifty thousand dollar SUV, about the average new car today."
+ },
+ {
+  "id": "max",
+  "say": "Max buys it brand new. Shiny paint, that new-car smell, and a fifty thousand dollar price tag."
+ },
+ {
+  "id": "yearone",
+  "say": "One year later, his car is worth about forty two thousand. Sixteen percent, gone, just for being driven."
+ },
+ {
+  "id": "yearthree",
+  "say": "By year three, it has lost thirty nine percent. Max's fifty thousand dollar car is now worth about thirty thousand five hundred."
+ },
+ {
+  "id": "leo",
+  "say": "That's when Leo shows up. He buys the exact same model, three years old, for about thirty thousand five hundred."
+ },
+ {
+  "id": "saved",
+  "say": "Same seats, same engine, same cup holders. Leo just kept nineteen thousand five hundred dollars, because Max paid for the steepest part of the drop."
+ },
+ {
+  "id": "slower",
+  "say": "And here's the weird part. Cars lose money fastest at the start. After year three, Leo's car loses value way more slowly."
+ },
+ {
+  "id": "catch",
+  "say": "The honest catch? Used-car loans averaged about eleven percent interest this year, new ones about six. And Leo's basic warranty is about to run out."
+ },
+ {
+  "id": "cta",
+  "say": "So, is that new-car smell worth nineteen grand? Tell me below, and follow. Because remember..."
+ }
+]
