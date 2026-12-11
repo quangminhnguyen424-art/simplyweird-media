@@ -1190,6 +1190,23 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-15T12:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1729847675604323774"
+  },
+  {
+   "file": "videos/2026-12-15-why-elevators-dont-fall.mp4",
+   "kind": "short",
+   "episode": "2026-12-15-why-elevators-dont-fall",
+   "chapter": 0,
+   "title": "why don't elevators fall? (even if every cable snaps)",
+   "sources": [
+    "https://www.asme.org/topics-resources/content/elisha-graves-otis",
+    "https://time.com/4700084/elevator-patent-history-otis-safety",
+    "https://www.otis.com/tools-resources/high-rise-safety-systems",
+    "https://science.howstuffworks.com/science-vs-myth/everyday-myths/question730.htm",
+    "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm"
+   ],
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "length": "79.4 s",
+   "status": "ready"
   }
  ]
 }

@@ -1,0 +1,57 @@
+[
+ {
+  "id": "hook",
+  "say": "Cut every cable on an elevator, and it still won't fall.",
+  "dur": 3.307
+ },
+ {
+  "id": "fear",
+  "say": "Back in the eighteen hundreds, lifts hung on one single rope. If it snapped, down you went.",
+  "dur": 5.695
+ },
+ {
+  "id": "otis",
+  "say": "In eighteen fifty four, at the New York World's Fair, Elisha Otis rode a platform up high and had the rope cut with an axe.",
+  "dur": 8.099
+ },
+ {
+  "id": "spring",
+  "say": "The platform dropped just a few inches, then stopped. His secret was an old wagon spring, kept squeezed by the rope's pull.",
+  "dur": 7.791
+ },
+ {
+  "id": "ratchet",
+  "say": "The moment the rope went slack, the spring snapped open, and its ends jammed into saw-tooth rails on both sides of the shaft.",
+  "dur": 7.694
+ },
+ {
+  "id": "cables",
+  "say": "Today's elevators hang on four to eight steel cables. And usually, just one of them could hold the whole car by itself.",
+  "dur": 7.813
+ },
+ {
+  "id": "governor",
+  "say": "If the car ever moves too fast, a spinning wheel up top flings its weights outward, and clamps grab the rails.",
+  "dur": 7.03
+ },
+ {
+  "id": "buffer",
+  "say": "And at the very bottom of the shaft waits a giant oil-filled shock absorber, just in case.",
+  "dur": 5.932
+ },
+ {
+  "id": "counter",
+  "say": "Now the weird part. The counterweight matches a car that's forty percent full. So an empty elevator actually wants to go up.",
+  "dur": 7.958
+ },
+ {
+  "id": "chicago",
+  "say": "In twenty eighteen, a cable really snapped in a Chicago skyscraper. The car slid eighty four floors, then stopped. Nobody needed a hospital.",
+  "dur": 9.348
+ },
+ {
+  "id": "cta",
+  "say": "Next up: does the close door button even work? Follow to find out.",
+  "dur": 4.008
+ }
+]
