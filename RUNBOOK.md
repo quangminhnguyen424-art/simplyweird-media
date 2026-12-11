@@ -58,6 +58,17 @@ Account: Creator tier, ~131,000 credits a month (~1 credit per character on `ele
 - Before generating, test the domain for free: `curl -sS -o /dev/null -w "%{http_code}" https://elevenlabsusercontent.com/` (a proxy 403 / `CONNECT tunnel failed` means blocked: skip ElevenLabs and use Kokoro, so no credits are wasted).
 - If `elevenlabsusercontent.com` is blocked (403 from the proxy), the run cannot fetch the audio: fall back to Kokoro for that video and tell the owner the domain must be allowed in Settings. Never save voice files to the owner's computer; they are working files only.
 
+## 2R. Rules from the Dec 10, 2026 self-review (apply to every new Short)
+
+Full review: `reviews/2026-12-10-self-review.md`.
+- **Hook:** the first spoken line is at most 12 words and under 4 seconds, and it states the surprise itself (not a setup question). The first frame already shows the subject moving. Extra setup goes in scene 2.
+- **Titles:** prefer the question a viewer could test or argue about ("does hot water freeze faster than cold?"). Use "(explained simply)" on at most one title in three.
+- **Ending:** never end two videos in a row on the same line. Rotate: (a) a question that invites a comment, (b) a last line that loops back into the first line, (c) a tease of a related video. The follow ask is at most 4 words inside one of these, not a separate 4-second scene.
+- **Money videos:** include one honest catch and one debatable line; always show "example numbers".
+- **No repeats:** before picking a topic, scan the last 14 days of queue.json titles; skip a topic or headline fact that already appeared.
+- **Length test:** make every third Short 45-60 s (6-7 scenes) and note "short cut" in the Sheet note, so the two lengths can be compared.
+- **Verify publishing:** at the start of every run, call getScheduledPosts for the last 48 hours. For any provider with status ERROR, set the Sheet status to "Lỗi đăng", write the error text in the note, and put the failure first in the run report. Do not re-schedule failed posts while the error is an account limit.
+
 ## 2H. Higgsfield premium clips (owner rule, Nov 27, 2026)
 
 **Hard budget: 800 Higgsfield credits per calendar month for this project.** Track every spend in `higgsfield-credits.md` (date, video, model, credits). Never exceed it; stop generating at 750 used and say so in the report. Also stop if the Higgsfield balance is under 150.
