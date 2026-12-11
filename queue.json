@@ -1153,6 +1153,22 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-14T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1905372435908609784"
+  },
+  {
+   "file": "videos/2026-12-15-why-mints-make-soda-erupt.mp4",
+   "kind": "short",
+   "episode": "2026-12-15-why-mints-make-soda-erupt",
+   "chapter": 0,
+   "title": "why do mints make diet soda erupt? (zero chemistry)",
+   "sources": [
+    "https://www.sciencedaily.com/releases/2008/06/080612173622.htm",
+    "https://www.newswise.com/articles/students-explore-the-physics-of-fizz",
+    "https://en.wikipedia.org/wiki/Soda_geyser",
+    "https://hilo.hawaii.edu/depts/geology/mentos.php"
+   ],
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "length": "short cut 49.8 s",
+   "status": "ready"
   }
  ]
 }

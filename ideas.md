@@ -26,6 +26,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] how does a key open a lock (pin tumbler: plug, pins, springs, shear line; Yale 1848/1861; Egyptian wooden lock ~4,000 years) (2026-12-12-how-a-key-opens-a-lock)
 - [x] how a vending machine spots a fake coin (light sensors for size, coil = electromagnetic signature, 1965 magnet + eddy-current brake, gold dollar had to copy the old dollar's signature, 3x too conductive, 30 months) (2026-12-13-vending-machine-fake-coins)
 - [x] how a zipper works (hook + hollow teeth, offset rows, Y-shaped slider channel squeezes, wedge plows apart; Judson clasp locker 1893 World's Fair jammed; Sundback 4 -> 10-11 teeth per inch, 1913; WWI sailors' money belts; B.F. Goodrich boots named it 1923) (2026-12-14-how-a-zipper-works)
+- [x] why mints make diet soda erupt (physical not chemical; rough pits = nucleation sites; Appalachian State 2008, Am. J. Phys.; sweetener + preservative; up to 30 ft; salt/sand weaker) (2026-12-15-why-mints-make-soda-erupt)
 
 ## Countdown lists (use the `Counter` "n/N" bar, one item per scene)
 - [x] 5 animals with superpowers that sound fake (2026-12-08-animal-superpowers-sound-fake)
@@ -65,3 +66,5 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] why do prices end in 99? (left-digit effect, the $49 dress test, cashier-theft myth) (2026-12-06-why-prices-end-in-99)
 - [x] inflation: why $100 buys less every year (told as grandpa's shoebox $100) (2026-12-02-inflation-shoebox)
 - [x] one grain of wheat vs a king: chessboard doubling (128 on square 8, million on 21, trillion on 41, first half ~280 t, square 64 beats the other 63 by 1 grain, 18 quintillion = 1,400+ years of world wheat, half a trillion years to count, money/debt curve) (2026-12-13-chessboard-wheat-doubling)
+- [ ] two friends: brand-new car vs the same car 3 years old (depreciation; check first-year loss on the day; honest catch: repairs, loan rates)
+- [ ] two friends: renting vs buying the same home for 5 years (closing costs, equity; honest catch both ways)
