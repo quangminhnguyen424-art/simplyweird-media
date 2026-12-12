@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:40:00-08:00",
+ "updated": "2026-12-12T12:10:00-08:00",
  "day": 2,
  "started": "2026-12-11",
  "medians": {
@@ -58,14 +58,15 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 1,
+   "videos": 2,
    "status": "mới",
    "lessons": [
     "Chỉ chọn video mẫu khi ghi được số view hoặc like hiển thị; video thang máy chọn mẫu không có số nên không chứng minh được là nhiều like hơn."
    ],
    "brief_vi": "Mỗi lần tìm một video mẫu nhiều like hơn và ghi công thức: kiểu hook, độ dài, nhịp, cách kết. Không mang về thứ gì để chép nguyên.",
    "credits": [
-    "2026-12-16-elevator-close-button"
+    "2026-12-16-elevator-close-button",
+    "2026-12-16-rent-vs-buy-five-years"
    ]
   },
   {
@@ -121,14 +122,15 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 1,
+   "videos": 2,
    "status": "mới",
    "lessons": [
     "Đo câu mở bằng giọng đọc thật trước khi chốt: bỏ hai chữ 'at all' đưa câu từ 4,3 giây xuống 3,3 giây."
    ],
    "brief_vi": "Viết 3 câu mở, mỗi câu tối đa 12 chữ và dưới 4 giây, nói thẳng điều bất ngờ. Chọn một câu và nêu lý do.",
    "credits": [
-    "2026-12-16-elevator-close-button"
+    "2026-12-16-elevator-close-button",
+    "2026-12-16-rent-vs-buy-five-years"
    ]
   },
   {
@@ -142,12 +144,15 @@
    "score": 86,
    "real": null,
    "test": 86,
-   "videos": 0,
+   "videos": 1,
    "status": "mới",
    "lessons": [
     "Mỗi cảnh phải đổi người đang dẫn trước (bảng tỉ số chạy suốt video) và đổi phần trăm thành số tiền cụ thể, ví dụ 6% của $400.000 là $24.000 (số ví dụ)."
    ],
-   "brief_vi": "Viết từ con số ra: chốt các con số trên màn hình và khoảng chênh cuối trước, rồi viết mỗi cảnh như một nước đi trong cuộc đua giữa hai nhân vật, để cảnh nào cũng đổi người dẫn trước."
+   "brief_vi": "Viết từ con số ra: chốt các con số trên màn hình và khoảng chênh cuối trước, rồi viết mỗi cảnh như một nước đi trong cuộc đua giữa hai nhân vật, để cảnh nào cũng đổi người dẫn trước.",
+   "credits": [
+    "2026-12-16-rent-vs-buy-five-years"
+   ]
   },
   {
    "id": "scripted",
@@ -220,14 +225,15 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 1,
+   "videos": 2,
    "status": "mới",
    "lessons": [
     "Xem ảnh tĩnh từng cảnh trước lần render đầu: video thang máy mất một lần render lại vì 3 dòng chữ đè tiêu đề và bàn tay lướt qua phụ đề."
    ],
    "brief_vi": "Dựng Scenes.tsx bằng bộ kit. Chuyển động có từ khung hình đầu, không đè nhau, chữ nằm trong vùng an toàn.",
    "credits": [
-    "2026-12-16-elevator-close-button"
+    "2026-12-16-elevator-close-button",
+    "2026-12-16-rent-vs-buy-five-years"
    ]
   },
   {
@@ -367,10 +373,13 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 0,
+   "videos": 1,
    "status": "mới",
    "lessons": [],
-   "brief_vi": "Xem các khung hình theo thứ tự và hỏi người xem sẽ lướt đi ở đâu. Siết 7 giây đầu trước tiên."
+   "brief_vi": "Xem các khung hình theo thứ tự và hỏi người xem sẽ lướt đi ở đâu. Siết 7 giây đầu trước tiên.",
+   "credits": [
+    "2026-12-16-rent-vs-buy-five-years"
+   ]
   },
   {
    "id": "cover",
@@ -399,14 +408,15 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 1,
+   "videos": 2,
    "status": "mới",
    "lessons": [
     "Âm lượng đo -15,2 LUFS vẫn được cho đậu dù mốc là -14: từ nay ghi độ lệch vào kết quả chấm và báo khâu hoà âm khi lệch quá 1 LU."
    ],
    "brief_vi": "Chấm đậu/rớt cho bản render. Video rớt thì sửa hoặc thay bằng video dự phòng, không bao giờ đăng.",
    "credits": [
-    "2026-12-16-elevator-close-button"
+    "2026-12-16-elevator-close-button",
+    "2026-12-16-rent-vs-buy-five-years"
    ]
   },
   {
@@ -420,10 +430,13 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 0,
+   "videos": 1,
    "status": "mới",
    "lessons": [],
-   "brief_vi": "Kiểm tra không chép của người khác, đã bật cờ AI, video tiền bạc có ghi chú số ví dụ."
+   "brief_vi": "Kiểm tra không chép của người khác, đã bật cờ AI, video tiền bạc có ghi chú số ví dụ.",
+   "credits": [
+    "2026-12-16-rent-vs-buy-five-years"
+   ]
   },
   {
    "id": "publish",
@@ -468,10 +481,13 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 0,
+   "videos": 1,
    "status": "mới",
    "lessons": [],
-   "brief_vi": "Viết câu hỏi kết và ý bình luận ghim để người xem có lý do trả lời."
+   "brief_vi": "Viết câu hỏi kết và ý bình luận ghim để người xem có lý do trả lời.",
+   "credits": [
+    "2026-12-16-rent-vs-buy-five-years"
+   ]
   }
  ],
  "chat": [
@@ -672,6 +688,54 @@
    "thread": "Họp tối 11/12",
    "frm": "showrunner",
    "text": "Ưu tiên duy nhất cho ngày mai: video mới là chuyện tiền hai nhân vật 'thuê hay mua cùng một căn nhà trong 5 năm', câu mở tối đa 12 chữ đo dưới 4 giây, mỗi bên có một điểm trừ thật và có dòng 'example numbers'. Không kết bằng câu hỏi, vì video thang máy đã kết kiểu đó."
+  },
+  {
+   "t": "2026-12-12T11:05:00-08:00",
+   "thread": "Video 2026-12-16-rent-vs-buy-five-years",
+   "frm": "trend",
+   "text": "Mẫu: Graham Stephan \"Renting vs Buying A Home: Which Is ACTUALLY Cheaper?\" 329K view (có số hiển thị, đúng bài học hôm qua). Lấy công thức: mở bằng một khẳng định, một ví dụ nhà $400.000 trả trước 10%, kết bằng \"thời gian quyết định\". Không lấy câu chữ hay hình."
+  },
+  {
+   "t": "2026-12-12T11:20:00-08:00",
+   "thread": "Video 2026-12-16-rent-vs-buy-five-years",
+   "frm": "script",
+   "text": "Chốt số trước: khoản trả đầu $2.451 thì $2.169 là lãi, 5 năm trả $126.751 lãi mà gốc chỉ giảm $20.306; bán lại mất ~6%: giá đứng yên còn $36.306, tăng 4%/năm còn $117.768. Phần tiền đầu tư của Ana để dành cho phần 2, vì thêm giả định thì video quá 80 giây."
+  },
+  {
+   "t": "2026-12-12T11:25:00-08:00",
+   "thread": "Video 2026-12-16-rent-vs-buy-five-years",
+   "frm": "hook",
+   "text": "Câu mở: \"Ben's first house payment was almost ninety percent interest.\" 9 chữ, đo giọng thật 3,8 giây. Bỏ bản \"Ben bought a house. Here's the catch\" vì là câu dạo đầu, chưa nói điều bất ngờ."
+  },
+  {
+   "t": "2026-12-12T11:30:00-08:00",
+   "thread": "Video 2026-12-16-rent-vs-buy-five-years",
+   "frm": "comply",
+   "text": "Có thẻ \"example numbers · not financial advice\" ngay cảnh 2, nguồn ghi trên hình (NAR, Freddie Mac, Experian), một điểm trừ thật mỗi bên (Ben mất $12.000 phí đóng hồ sơ + ~6% khi bán; tiền thuê của Ana có thể tăng mỗi năm). Đăng phải bật cờ AI YouTube và TikTok."
+  },
+  {
+   "t": "2026-12-12T11:50:00-08:00",
+   "thread": "Video 2026-12-16-rent-vs-buy-five-years",
+   "frm": "motion",
+   "text": "Ảnh tĩnh lượt đầu có 3 lỗi: Huh đè thẻ \"renters throw money away\", chữ \"3x\" đè con số $117.768, Ben trồi lên từ dưới xuyên qua phụ đề. Đã dời Huh, đặt \"3x\" sang trái, đổi cách nhân vật xuất hiện thành phóng nhẹ 90px thay vì 400px."
+  },
+  {
+   "t": "2026-12-12T11:55:00-08:00",
+   "thread": "Video 2026-12-16-rent-vs-buy-five-years",
+   "frm": "editor",
+   "text": "Không đồng ý với bản đầu của Ines: thanh lãi/gốc ở cảnh mở bắt đầu ở khung 18, tức 0,6 giây màn hình gần như trống. Đã kéo về khung 4 và cho số $2.451 hiện ở 60% cỡ ngay khung đầu, để 3 giây đầu luôn có chuyển động."
+  },
+  {
+   "t": "2026-12-12T11:58:00-08:00",
+   "thread": "Video 2026-12-16-rent-vs-buy-five-years",
+   "frm": "community",
+   "text": "Không kết bằng câu hỏi vì video nút thang máy vừa kết kiểu đó; kết bằng hẹn phần 2 (\"what Ana's fifty-two thousand became\"). Bình luận ghim gợi ý: \"Bạn ở bao nhiêu năm thì mới nên mua? Viết số năm của bạn 👇\" (tiếng Anh khi đăng). Đã thêm ý tưởng phần 2 vào ideas.md."
+  },
+  {
+   "t": "2026-12-12T12:10:00-08:00",
+   "thread": "Video 2026-12-16-rent-vs-buy-five-years",
+   "frm": "qa",
+   "text": "Bản render đo -15,2 LUFS, lệch 1,2 LU so với mốc -14, quá ngưỡng 1 LU nên không cho qua ngay: chuẩn hoá lại còn -14,5 LUFS (lệch 0,5), bản mono cũng -14,5. Dài 80,0 giây, câu mở 3,8 giây, research.md có đủ 2 phần bắt buộc. Đạt."
   }
  ],
  "tryouts": [

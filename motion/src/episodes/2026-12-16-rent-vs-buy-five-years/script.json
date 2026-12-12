@@ -1,0 +1,12 @@
+[
+ {"id": "hook", "say": "Ben's first house payment was almost ninety percent interest."},
+ {"id": "meet", "say": "Ben and Ana want the same four hundred thousand dollar house, right about the U.S. median. Ben buys. Ana rents."},
+ {"id": "keys", "say": "To get the keys, Ben puts down forty thousand, plus twelve thousand in closing costs he never gets back."},
+ {"id": "ana", "say": "Ana keeps that fifty-two thousand and invests it. Her catch? Her landlord can raise the rent every single year."},
+ {"id": "payment", "say": "Ben borrows three hundred sixty thousand at about seven point two percent. First payment: twenty-four fifty-one. Only two hundred eighty-two dollars pays off the house."},
+ {"id": "fiveyears", "say": "Five years later, Ben has paid about one hundred twenty-seven thousand in interest. His loan shrank by just twenty thousand."},
+ {"id": "debate", "say": "People say renters throw money away. But early on, mortgage interest is basically rent you pay the bank."},
+ {"id": "sell", "say": "Now Ben sells. Agents and fees eat about six percent. If prices stayed flat, he walks out with thirty-six thousand."},
+ {"id": "twist", "say": "But if prices grew four percent a year, he walks out with about one hundred eighteen thousand. Same house, three times the money."},
+ {"id": "cta", "say": "This year, prices were basically flat, so time picks the winner. Next: what Ana's fifty-two thousand became. Follow for part two."}
+]

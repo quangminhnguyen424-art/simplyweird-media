@@ -1227,6 +1227,23 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-16T08:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5529400388994119865"
+  },
+  {
+   "file": "videos/2026-12-16-rent-vs-buy-five-years.mp4",
+   "kind": "short",
+   "episode": "2026-12-16-rent-vs-buy-five-years",
+   "chapter": 0,
+   "title": "should you rent or buy? same house, 5 years later",
+   "sources": [
+    "https://www.freddiemac.com/pmms",
+    "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november",
+    "https://myhome.freddiemac.com/blog/homebuying/what-are-closing-costs-and-how-much-will-i-pay",
+    "https://www.redfin.com/blog/what-are-closing-costs/",
+    "https://www.experian.com/blogs/ask-experian/cost-of-selling-house/"
+   ],
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "length": "80.0 s",
+   "status": "ready"
   }
  ]
 }
