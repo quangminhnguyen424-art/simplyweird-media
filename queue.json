@@ -1260,8 +1260,10 @@
    "episode": "2026-12-13-weird-things-explained-vol3",
    "chapter": 0,
    "title": "Every Weird Thing You Never Understood, Explained (Vol. 3)",
-   "status": "ready",
-   "compilation": true
+   "status": "scheduled",
+   "compilation": true,
+   "scheduled_for": "2026-12-13T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-2440287651234495665"
   }
  ]
 }
