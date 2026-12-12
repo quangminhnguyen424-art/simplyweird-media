@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:10:00-08:00",
+ "updated": "2026-12-12T15:30:00-08:00",
  "day": 2,
  "started": "2026-12-11",
  "medians": {
@@ -58,7 +58,7 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 2,
+   "videos": 3,
    "status": "mới",
    "lessons": [
     "Chỉ chọn video mẫu khi ghi được số view hoặc like hiển thị; video thang máy chọn mẫu không có số nên không chứng minh được là nhiều like hơn."
@@ -66,7 +66,8 @@
    "brief_vi": "Mỗi lần tìm một video mẫu nhiều like hơn và ghi công thức: kiểu hook, độ dài, nhịp, cách kết. Không mang về thứ gì để chép nguyên.",
    "credits": [
     "2026-12-16-elevator-close-button",
-    "2026-12-16-rent-vs-buy-five-years"
+    "2026-12-16-rent-vs-buy-five-years",
+    "2026-12-16-why-fingers-wrinkle"
    ]
   },
   {
@@ -122,7 +123,7 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 2,
+   "videos": 3,
    "status": "mới",
    "lessons": [
     "Đo câu mở bằng giọng đọc thật trước khi chốt: bỏ hai chữ 'at all' đưa câu từ 4,3 giây xuống 3,3 giây."
@@ -130,7 +131,8 @@
    "brief_vi": "Viết 3 câu mở, mỗi câu tối đa 12 chữ và dưới 4 giây, nói thẳng điều bất ngờ. Chọn một câu và nêu lý do.",
    "credits": [
     "2026-12-16-elevator-close-button",
-    "2026-12-16-rent-vs-buy-five-years"
+    "2026-12-16-rent-vs-buy-five-years",
+    "2026-12-16-why-fingers-wrinkle"
    ]
   },
   {
@@ -165,12 +167,15 @@
    "score": 89,
    "real": null,
    "test": 89,
-   "videos": 0,
+   "videos": 1,
    "status": "giữ ghế",
    "lessons": [
     "Tách câu dài thành các câu nói được trong một hơi (tối đa 14 chữ), mỗi câu một con số, và ghi số chữ của câu mở và của cả đoạn cho khâu sau."
    ],
-   "brief_vi": "Cắt mọi chữ không cần, đọc to để nghe nhịp. Đánh dấu câu nào nghe như máy."
+   "brief_vi": "Cắt mọi chữ không cần, đọc to để nghe nhịp. Đánh dấu câu nào nghe như máy.",
+   "credits": [
+    "2026-12-16-why-fingers-wrinkle"
+   ]
   },
   {
    "id": "title",
@@ -225,7 +230,7 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 2,
+   "videos": 3,
    "status": "mới",
    "lessons": [
     "Xem ảnh tĩnh từng cảnh trước lần render đầu: video thang máy mất một lần render lại vì 3 dòng chữ đè tiêu đề và bàn tay lướt qua phụ đề."
@@ -233,7 +238,8 @@
    "brief_vi": "Dựng Scenes.tsx bằng bộ kit. Chuyển động có từ khung hình đầu, không đè nhau, chữ nằm trong vùng an toàn.",
    "credits": [
     "2026-12-16-elevator-close-button",
-    "2026-12-16-rent-vs-buy-five-years"
+    "2026-12-16-rent-vs-buy-five-years",
+    "2026-12-16-why-fingers-wrinkle"
    ]
   },
   {
@@ -247,12 +253,15 @@
    "score": 85,
    "real": null,
    "test": 85,
-   "videos": 0,
+   "videos": 1,
    "status": "giữ ghế",
    "lessons": [
     "Đạo cụ phải mang nghĩa của câu chuyện (ví dụ chậu cây của người thuê nhà thêm một lá mỗi cảnh) và Huh chỉ cần 3 biểu cảm dùng lại."
    ],
-   "brief_vi": "Vẽ các vật thể và giữ biểu cảm của Huh khớp với câu đang nói. Chỉ dùng hình tự vẽ."
+   "brief_vi": "Vẽ các vật thể và giữ biểu cảm của Huh khớp với câu đang nói. Chỉ dùng hình tự vẽ.",
+   "credits": [
+    "2026-12-16-why-fingers-wrinkle"
+   ]
   },
   {
    "id": "type",
@@ -265,12 +274,15 @@
    "score": 88,
    "real": null,
    "test": 88,
-   "videos": 0,
+   "videos": 1,
    "status": "mới",
    "lessons": [
     "Ghi vị trí và cỡ chữ bằng con số theo lưới và kiểm một ảnh tĩnh mỗi cảnh trước khi render; tỉ lệ lưới phải đối chiếu với mẫu phụ đề thật trước khi dùng."
    ],
-   "brief_vi": "Mỗi màn hình chỉ một con số hoặc tối đa 3 chữ, không bao giờ là cả câu. Con số là thứ lớn nhất trong khung và đếm lên. Ghi vị trí chính xác cho từng chữ để dòng tiêu đề và vùng phụ đề luôn trống."
+   "brief_vi": "Mỗi màn hình chỉ một con số hoặc tối đa 3 chữ, không bao giờ là cả câu. Con số là thứ lớn nhất trong khung và đếm lên. Ghi vị trí chính xác cho từng chữ để dòng tiêu đề và vùng phụ đề luôn trống.",
+   "credits": [
+    "2026-12-16-why-fingers-wrinkle"
+   ]
   },
   {
    "id": "vfx",
@@ -301,12 +313,15 @@
    "score": 84,
    "real": null,
    "test": 84,
-   "videos": 0,
+   "videos": 1,
    "status": "giữ ghế",
    "lessons": [
     "Ghi độ dài từng chỗ nghỉ bằng giây (0,3 đến 0,5 giây tại một chữ cụ thể) thay vì 'nghỉ ngắn' hay 'nghỉ dài'."
    ],
-   "brief_vi": "Chọn giọng theo thể loại, kiểm tra nhịp và nhấn của từng đoạn. Ưu tiên ElevenLabs, ghi rõ khi phải dùng giọng dự phòng."
+   "brief_vi": "Chọn giọng theo thể loại, kiểm tra nhịp và nhấn của từng đoạn. Ưu tiên ElevenLabs, ghi rõ khi phải dùng giọng dự phòng.",
+   "credits": [
+    "2026-12-16-why-fingers-wrinkle"
+   ]
   },
   {
    "id": "sfx",
@@ -408,7 +423,7 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 2,
+   "videos": 3,
    "status": "mới",
    "lessons": [
     "Âm lượng đo -15,2 LUFS vẫn được cho đậu dù mốc là -14: từ nay ghi độ lệch vào kết quả chấm và báo khâu hoà âm khi lệch quá 1 LU."
@@ -416,7 +431,8 @@
    "brief_vi": "Chấm đậu/rớt cho bản render. Video rớt thì sửa hoặc thay bằng video dự phòng, không bao giờ đăng.",
    "credits": [
     "2026-12-16-elevator-close-button",
-    "2026-12-16-rent-vs-buy-five-years"
+    "2026-12-16-rent-vs-buy-five-years",
+    "2026-12-16-why-fingers-wrinkle"
    ]
   },
   {
@@ -736,6 +752,54 @@
    "thread": "Video 2026-12-16-rent-vs-buy-five-years",
    "frm": "qa",
    "text": "Bản render đo -15,2 LUFS, lệch 1,2 LU so với mốc -14, quá ngưỡng 1 LU nên không cho qua ngay: chuẩn hoá lại còn -14,5 LUFS (lệch 0,5), bản mono cũng -14,5. Dài 80,0 giây, câu mở 3,8 giây, research.md có đủ 2 phần bắt buộc. Đạt."
+  },
+  {
+   "t": "2026-12-12T14:40:00-08:00",
+   "thread": "Video 2026-12-16-why-fingers-wrinkle",
+   "frm": "trend",
+   "text": "Không đọc được số view/like của video mẫu nào hôm nay (TikTok chặn đọc tự động, trang YouTube trả trống), nên theo luật của mình ghi rõ: chọn TikTok DW Science về ngón tay nhăn vì hợp chủ đề, không phải vì đã chứng minh nhiều like. Chép công thức: đảo ngược 'không phải do ngấm nước' rồi thí nghiệm bi ướt."
+  },
+  {
+   "t": "2026-12-12T14:50:00-08:00",
+   "thread": "Video 2026-12-16-why-fingers-wrinkle",
+   "frm": "hook",
+   "text": "Không đồng ý bản đầu 'Wrinkly bath fingers aren't waterlogged...' vì đo giọng thật 4,47 giây, quá mốc 4 giây. Đổi thành 'Pruney fingers aren't soggy. Your nerves wrinkle them on purpose.' đo 3,7 giây."
+  },
+  {
+   "t": "2026-12-12T14:55:00-08:00",
+   "thread": "Video 2026-12-16-why-fingers-wrinkle",
+   "frm": "scripted",
+   "text": "Cắt cảnh 'bài kiểm tra thần kinh' riêng, gộp vào cảnh 1930s ('They even use it as a nerve test') để tổng từ 82 xuống 76 giây; không câu nào quá 27 chữ."
+  },
+  {
+   "t": "2026-12-12T15:00:00-08:00",
+   "thread": "Video 2026-12-16-why-fingers-wrinkle",
+   "frm": "voice",
+   "text": "ElevenLabs vẫn bị chặn tải (elevenlabsusercontent.com trả 403) nên dùng Kokoro am_michael tốc độ 1,05, không tốn credit ElevenLabs; credit còn 117.571."
+  },
+  {
+   "t": "2026-12-12T15:05:00-08:00",
+   "thread": "Video 2026-12-16-why-fingers-wrinkle",
+   "frm": "illus",
+   "text": "Vẽ ngón tay có nếp nhăn tự vẽ dần theo cảnh và dùng lại ở 6 cảnh (ngâm nước, dây thần kinh hỏng, lốp xe, ngày 1/ngày 2, bánh xà phòng); Huh chỉ dùng 3 biểu cảm: shocked, thinking, laughing."
+  },
+  {
+   "t": "2026-12-12T15:10:00-08:00",
+   "thread": "Video 2026-12-16-why-fingers-wrinkle",
+   "frm": "type",
+   "text": "Sửa bản của Ines: số đếm 1900→1936 sẽ hiện '1,936' có dấu phẩy và nguồn chỉ nói 'giữa thập niên 1930', nên đổi thành chữ tĩnh '1930s'. Ba dòng chữ to MOSTLY WRONG / STILL ARGUING / SAME PATTERN tràn mép phải ở cỡ 130-140, hạ xuống 108-118."
+  },
+  {
+   "t": "2026-12-12T15:20:00-08:00",
+   "thread": "Video 2026-12-16-why-fingers-wrinkle",
+   "frm": "motion",
+   "text": "Nhận sửa của Mai, render lại; thêm 3 viên bi nằm sẵn trong bát vì ảnh tĩnh cảnh bi trông trống, và sửa nhãn 'pruney' bị nút follow đè do phóng to lệch tâm."
+  },
+  {
+   "t": "2026-12-12T15:30:00-08:00",
+   "thread": "Video 2026-12-16-why-fingers-wrinkle",
+   "frm": "qa",
+   "text": "Bản render 76,4 giây, câu mở 3,7 giây, đo -15,2 LUFS (lệch 1,2 LU) nên chuẩn hoá lại còn -14,9 LUFS (lệch 0,9); tiếng là mono nên không lệch kênh. research.md có đủ 2 phần bắt buộc, cờ AI bật. Đạt."
   }
  ],
  "tryouts": [

@@ -1264,6 +1264,23 @@
    "compilation": true,
    "scheduled_for": "2026-12-13T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-2440287651234495665"
+  },
+  {
+   "file": "videos/2026-12-16-why-fingers-wrinkle.mp4",
+   "kind": "short",
+   "episode": "2026-12-16-why-fingers-wrinkle",
+   "chapter": 0,
+   "title": "why do fingers wrinkle in water? (it's not the water)",
+   "sources": [
+    "https://www.pbs.org/newshour/science/wrinkled-when-wet-accidental-or-adaptive",
+    "https://www.ncl.ac.uk/press/articles/archive/2013/01/getagrip-whywegetwrinklyfingersandtoes.html",
+    "https://www.nature.com/articles/nature.2013.12175",
+    "https://www.scientificamerican.com/article/water-logged-prune-fingers-grip-better/",
+    "https://www.popsci.com/science/why-do-fingers-wrinkle-in-water/",
+    "https://pubmed.ncbi.nlm.nih.gov/24416318/",
+    "https://www.yahoo.com/news/fingers-wrinkle-same-way-every-173340713.html"
+   ],
+   "status": "ready"
   }
  ]
 }
