@@ -24,6 +24,7 @@ bash engine/setup.sh
 Posting slots (America/Los_Angeles): **08:07, 12:07 and 17:07** every day. A slot is taken if any queue item (except `"compilation": true`) is scheduled at that date and time.
 
 - Make one new **motion Short** (step 2M) and schedule it in the earliest free slot that is at least 90 minutes from now (step 4).
+- **First do step 2F (feedback from our last videos + one better-liked model video).** It is required for every video.
 - Before picking a topic, read the titles of the last 10 queue items: never repeat a topic, and vary the kind (how-it-works, countdown list, myth vs fact, numbers that sound fake) so the 3 videos of one day feel different.
 - Older `ready` items in the queue (engine Shorts) are a **backup only**: post one of them on a day when the new video failed a check and could not be fixed, so the channel never misses a day.
 - On Saturdays, the first run of the day also builds the weekly compilation (step 2W). The long engine episode (step 2) is optional and never replaces the daily Short.
@@ -58,6 +59,16 @@ Account: Creator tier, ~131,000 credits a month (~1 credit per character on `ele
 - Before generating, test the domain for free: `curl -sS -o /dev/null -w "%{http_code}" https://elevenlabsusercontent.com/` (a proxy 403 / `CONNECT tunnel failed` means blocked: skip ElevenLabs and use Kokoro, so no credits are wasted).
 - If `elevenlabsusercontent.com` is blocked (403 from the proxy), the run cannot fetch the audio: fall back to Kokoro for that video and tell the owner the domain must be allowed in Settings. Never save voice files to the owner's computer; they are working files only.
 
+## 2F. Feedback loop and reference video (owner rule, Dec 11, 2026: every video learns from the ones before it and from a better-liked model)
+
+Do this BEFORE picking the topic, every run. It is short: 3 tool calls, notes of a few lines.
+
+1. **Our own feedback.** Read the last 10 rows of the Sheet tab `Feedback từng video` and the per-platform findings in 2R. If Metricool analytics are available, pull views and likes of the 3 newest published videos (TikTok TKPO07/08/10, Facebook reels FBRE10/08/13) and append one row per video to `Feedback từng video` (same 11 columns; compare with the medians written in 2R). Write down 3 lines: what worked, what failed, the one thing this video changes because of it.
+2. **A model video with more likes.** Run 1-2 web searches for recent Shorts / TikToks / Reels in the same niche as today's kind of video (curiosity explainers, try-at-home science, two-character money stories) that have far more likes or views than ours. Pick ONE. Note: link, channel, views or likes as shown, the hook's first line type, length, structure beats, ending type, look. If search returns nothing usable, reuse the strongest model already noted in an earlier `research.md` and say so.
+3. **Copy the recipe, not the video.** Match the model's hook type, pacing, length, structure and ending. Always new topic angle, new facts with our own sources, new words, our own visuals, our own voice and Huh. Never reuse its script, title, footage, music, characters, voice or thumbnail (see Rules).
+4. **Write it down.** `research.md` of the episode MUST start with two headed parts: `## Lessons from our last videos` (the 3 lines) and `## Model video` (the notes from step 2 plus "what we copy / what we change"). A video without both parts fails the self-review and is not scheduled.
+5. In the Sheet note (column V) add `Mẫu: <channel or link>` and in the run report name the model and the lesson applied.
+
 ## 2R. Rules from the Dec 10, 2026 self-review (apply to every new Short)
 
 Full review: `reviews/2026-12-10-self-review.md`.
@@ -69,6 +80,7 @@ Full review: `reviews/2026-12-10-self-review.md`.
 - **Length test:** make every third Short 45-60 s (6-7 scenes) and note "short cut" in the Sheet note, so the two lengths can be compared.
 - **Per-platform findings (Dec 10, real Metricool data, 38 Shorts):** Facebook median 245 views, people leave after about 7 seconds on average; the two breakouts (seed 4,951, hot water 4,790) were Facebook only. TikTok median 137 views; its top four are all money stories (two friends $100, approval letter, credit card minimum, plus ice). Three Higgsfield car videos were the weakest on TikTok. YouTube numbers are NOT in Metricool or the Sheet (the "View" column is Facebook + TikTok only): read YouTube views from the channel when a tool can. So: keep 1 try-at-home science question and 1 two-character money story in every 3 videos; open list videos on the single most shocking item; use Higgsfield clips only when real footage is the point. Per-video notes live in the Sheet tab "Feedback từng video".
 - **Verify publishing:** at the start of every run, call getScheduledPosts for the last 48 hours. For any provider with status ERROR, set the Sheet status to "Lỗi đăng", write the error text in the note, and put the failure first in the run report. Do not re-schedule failed posts while the error is an account limit.
+- **Metricool plan (Dec 11, 2026):** the owner upgraded to Starter (no monthly post limit). The 14 posts that failed Dec 7-11 were moved to extra catch-up slots 10:07 and 20:07 from Dec 11 to Dec 18; leave those alone and keep using 08:07, 12:07 and 17:07 for new videos. If a post fails again for another reason, re-date it once to the next free catch-up slot with updateScheduledPost and report it.
 
 ## 2H. Higgsfield premium clips (owner rule, Nov 27, 2026)
 
