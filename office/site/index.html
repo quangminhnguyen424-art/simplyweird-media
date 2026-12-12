@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Văn phòng Simply Weird</title>
+<meta name="claude:search" content="Văn phòng ảo của kênh video Simply Weird: 25 ghế là các vai AI trong một đội dựng video, chia theo phòng ban. Xem bàn làm việc từng người, đọc các cuộc trao đổi, bảng xếp hạng điểm và kết quả vòng tuyển chọn mỗi ngày. Trang dạng bảng điều khiển nhóm, có 4 thẻ.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Bricolage+Grotesque:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{ /* layout: one column on phone, summary strip, 4 hash tabs, desk grid by department */
+--bg:#eef1f4;--surface:#fff;--ink:#18212c;--muted:#5d6978;--line:#d7dde4;--accent:#d42a6f;--accent-soft:#fbe3ee;
+--ok:#0c8a78;--warn:#b26a00;--bad:#c23a2e;--display:"Bricolage Grotesque","Be Vietnam Pro",system-ui,sans-serif;--body:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#12171e;--surface:#1b222c;--ink:#e9eef4;--muted:#9aa6b4;--line:#2d3743;--accent:#ff6ea6;--accent-soft:#3a1c2a;--ok:#3cc7b2;--warn:#e7a23a;--bad:#f07a6e}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#12171e;--surface:#1b222c;--ink:#e9eef4;--muted:#9aa6b4;--line:#2d3743;--accent:#ff6ea6;--accent-soft:#3a1c2a;--ok:#3cc7b2;--warn:#e7a23a;--bad:#f07a6e}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.5 var(--body)}
+main{max-width:880px;margin:0 auto;padding:20px 16px 56px;display:flex;flex-direction:column;gap:18px}
+h1,h2,h3{font-family:var(--display);margin:0;text-wrap:balance}
+.muted{color:var(--muted)}.num{font-variant-numeric:tabular-nums}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<style>
+.top h1{font-size:28px;line-height:1.1}.top p{margin:6px 0 0}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.tile b{display:block;font:700 22px/1.2 var(--display)}.tile span{font-size:12.5px;color:var(--muted)}
+</style>
+<header class="top">
+<h1>Văn phòng Simply Weird</h1>
+<p class="muted" id="sub">Đội dựng video gồm 25 vai AI do Claude đảm nhận. Đang tải dữ liệu…</p>
+</header>
+<section class="strip" id="strip" aria-label="Tóm tắt"></section>
+
+<style>
+nav{display:flex;gap:6px;flex-wrap:wrap;position:sticky;top:0;background:var(--bg);padding:8px 0;z-index:2}
+nav a{flex:1 1 auto;text-align:center;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 12px;font-weight:500;font-size:14px}
+nav a[aria-current="page"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.view{display:none;flex-direction:column;gap:16px}.view.on{display:flex}
+</style>
+<nav aria-label="Các phần">
+<a href="#van-phong">Văn phòng</a><a href="#tro-chuyen">Trò chuyện</a><a href="#xep-hang">Xếp hạng</a><a href="#tuyen-chon">Tuyển chọn</a>
+</nav>
+
+<style>
+.dept h2{font-size:17px;margin-bottom:8px;display:flex;align-items:baseline;gap:8px}
+.dept h2 small{font:400 12.5px var(--body);color:var(--muted)}
+.desks{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+details.desk{background:var(--surface);border:1px solid var(--line);border-radius:10px}
+details.desk summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:40px 1fr auto;gap:10px;align-items:center;padding:10px 12px}
+details.desk summary::-webkit-details-marker{display:none}
+.av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font:700 16px var(--display);color:#fff;background:var(--c,#667)}
+.who b{display:block;line-height:1.25}.who span{font-size:12.5px;color:var(--muted)}
+.pill{font-size:11.5px;font-weight:600;border-radius:999px;padding:2px 8px;border:1px solid currentColor;white-space:nowrap}
+.pill.new{color:var(--accent)}.pill.ok{color:var(--ok)}.pill.risk{color:var(--warn)}
+.more{padding:0 12px 12px;font-size:13.5px;border-top:1px dashed var(--line);margin-top:2px}
+.more p{margin:10px 0 0}.more ul{margin:6px 0 0;padding-left:18px}
+</style>
+<section class="view" id="van-phong"></section>
+
+<style>
+.thread{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px}
+.thread h2{font-size:16px;margin-bottom:10px}
+.msg{display:grid;grid-template-columns:32px 1fr;gap:10px;padding:8px 0;border-top:1px solid var(--line)}
+.msg:first-of-type{border-top:0}.msg .av{width:32px;height:32px;font-size:13px}
+.msg .hd{font-size:12.5px;color:var(--muted)}.msg .hd b{color:var(--ink);font-size:14px;margin-right:6px}
+.msg p{margin:2px 0 0;overflow-wrap:anywhere}
+</style>
+<section class="view" id="tro-chuyen"></section>
+
+<style>
+.rank{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.row{display:grid;grid-template-columns:28px 1fr 64px;gap:10px;align-items:center;padding:9px 12px;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}.row .pos{color:var(--muted);text-align:right}
+.row .bar{height:6px;border-radius:3px;background:var(--line);margin-top:5px}.row .bar i{display:block;height:100%;border-radius:3px;background:var(--ok)}
+.row.risk{background:var(--accent-soft)}.row.risk .bar i{background:var(--warn)}
+.row .sc{text-align:right;font:700 17px var(--display)}
+.note{font-size:13.5px;color:var(--muted);margin:0}
+</style>
+<section class="view" id="xep-hang"></section>
+
+<style>
+.round{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px}
+.round h2{font-size:16px;margin-bottom:8px}
+.duel{display:grid;grid-template-columns:1fr auto;gap:4px 10px;padding:8px 0;border-top:1px solid var(--line);font-size:14px}
+.duel .res{font-weight:600}.duel .res.in{color:var(--accent)}.duel .res.stay{color:var(--ok)}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:10px;padding:16px}
+</style>
+<section class="view" id="tuyen-chon"></section>
+</main>
+<script>
+const DC={"Điều hành":"#3b4a63","Nghiên cứu":"#0c8a78","Kịch bản":"#d42a6f","Hình ảnh":"#6a4fd1","Âm thanh":"#b26a00","Hậu kỳ":"#2f7dc4","Kiểm duyệt":"#c23a2e","Đăng và tăng trưởng":"#4b7a1d"};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt=t=>{try{return new Date(t).toLocaleString("vi-VN",{timeZone:"America/Los_Angeles",day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit"})}catch(e){return t}};
+function av(s){return `<span class="av" style="--c:${DC[s?.dept]||"#667"}" aria-hidden="true">${esc((s?.name||"?")[0])}</span>`}
+function pill(s,risk){if(s.score==null)return `<span class="pill new">Mới</span>`;return risk?`<span class="pill risk">Vùng thi lại</span>`:`<span class="pill ok">Giữ ghế</span>`}
+function render(d){
+ const by=Object.fromEntries(d.seats.map(s=>[s.id,s]));
+ const scored=d.seats.filter(s=>s.score!=null).sort((a,b)=>b.score-a.score);
+ const riskIds=new Set(scored.slice(-10).map(s=>s.id)); if(scored.length<=10)riskIds.clear();
+ const last=d.tryouts[d.tryouts.length-1];
+ $("sub").textContent=`Đội dựng video gồm ${d.seats.length} vai AI do Claude đảm nhận. Ngày thứ ${d.day}. Cập nhật ${fmt(d.updated)} (giờ Seattle).`;
+ const swaps=last?last.results.filter(r=>r.outcome==="thay").length:null;
+ $("strip").innerHTML=[[d.seats.length,"ghế trong đội"],[d.chat.length,"tin nhắn gần đây"],[d.alumni.length,"người đã rời đội"],[last?`${swaps}/${last.results.length}`:"Chưa có",last?`ghế đổi người, vòng ${esc(last.date)}`:"vòng tuyển chọn"]].map(([a,b])=>`<div class="tile"><b class="num">${a}</b><span>${b}</span></div>`).join("");
+ const depts=[...new Set(d.seats.map(s=>s.dept))];
+ $("van-phong").innerHTML=depts.map(dp=>{const ss=d.seats.filter(s=>s.dept===dp);return `<div class="dept"><h2>${esc(dp)} <small>${ss.length} người</small></h2><div class="desks">${ss.map(s=>`<details class="desk"><summary>${av(s)}<span class="who"><b>${esc(s.name)}</b><span>${esc(s.role)}</span></span>${pill(s,riskIds.has(s.id))}</summary><div class="more"><p>${esc(s.brief_vi||s.brief)}</p><p class="muted">Vào đội ${esc(s.since)}. Đã làm ${s.videos} video. Điểm: ${s.score==null?"chưa có":s.score+" (video thật "+(s.real??"chưa có")+", bài thử "+(s.test??"chưa có")+")"}.</p>${s.lessons.length?`<p><b>Bài học tự rút ra</b></p><ul>${s.lessons.map(l=>`<li>${esc(l)}</li>`).join("")}</ul>`:""}</div></details>`).join("")}</div></div>`}).join("");
+ const th=[];d.chat.forEach(m=>{let t=th.find(x=>x.n===m.thread);if(!t){t={n:m.thread,m:[]};th.push(t)}t.m.push(m)});
+ $("tro-chuyen").innerHTML=th.reverse().map(t=>`<article class="thread"><h2>${esc(t.n)}</h2>${t.m.map(m=>{const s=by[m.frm]||d.alumni.find(a=>a.id===m.frm)||{name:m.name||m.frm,role:m.role||""};return `<div class="msg">${av(s)}<div><div class="hd"><b>${esc(s.name)}</b>${esc(s.role)} · ${fmt(m.t)}</div><p>${esc(m.text)}</p></div></div>`}).join("")}</article>`).join("")||`<div class="empty">Chưa có cuộc trao đổi nào.</div>`;
+ const un=d.seats.filter(s=>s.score==null);
+ $("xep-hang").innerHTML=`<p class="note">Điểm từ 0 đến 100: một nửa là kết quả thật của các video người đó tham gia (so với mức trung vị của kênh), một nửa là bài thử do giám khảo chấm kín. 10 ghế điểm thấp nhất phải thi lại với ứng viên mới mỗi tối.</p>`+(scored.length?`<div class="rank">${scored.map((s,i)=>`<div class="row${riskIds.has(s.id)?" risk":""}"><span class="pos num">${i+1}</span><div><b>${esc(s.name)}</b> <span class="muted">${esc(s.role)}</span><div class="bar"><i style="width:${Math.max(2,Math.min(100,s.score))}%"></i></div></div><span class="sc num">${s.score}</span></div>`).join("")}</div>`:"")+(un.length?`<div class="empty"><b>${un.length} người chưa có điểm.</b> Điểm đầu tiên có sau vòng tuyển chọn đầu và khi video họ tham gia có số liệu.</div>`:"");
+ $("tuyen-chon").innerHTML=d.tryouts.length?[...d.tryouts].reverse().map(r=>`<article class="round"><h2>Vòng ${esc(r.date)}</h2>${r.note?`<p class="note">${esc(r.note)}</p>`:""}${r.results.map(x=>`<div class="duel"><span><b>${esc(x.role)}</b>: ${esc(x.incumbent)} <span class="num">(${x.inc_score})</span> gặp ứng viên ${esc(x.candidate)} <span class="num">(${x.cand_score})</span></span><span class="res ${x.outcome==="thay"?"in":"stay"}">${x.outcome==="thay"?esc(x.candidate)+" vào đội":esc(x.incumbent)+" giữ ghế"}</span>${x.why?`<span class="muted" style="grid-column:1/-1">${esc(x.why)}</span>`:""}</div>`).join("")}</article>`).join(""):`<div class="empty"><b>Chưa có vòng tuyển chọn nào.</b> Mỗi tối lúc 22:17 (giờ Seattle), 10 ứng viên mới thi vào 10 ghế điểm thấp nhất. Kết quả hiện ở đây.</div>`;
+}
+function route(){const h=(location.hash||"#van-phong").slice(1);const ids=["van-phong","tro-chuyen","xep-hang","tuyen-chon"];const cur=ids.includes(h)?h:"van-phong";ids.forEach(i=>$(i).classList.toggle("on",i===cur));document.querySelectorAll("nav a").forEach(a=>a.getAttribute("href")==="#"+cur?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"))}
+addEventListener("hashchange",route);route();
+fetch("state.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(render).catch(e=>{$("sub").textContent="Không tải được dữ liệu văn phòng (state.json). Hãy tải lại trang; nếu vẫn lỗi, nhắn Claude cập nhật lại trang."});
+</script>
+</body>
+</html>
