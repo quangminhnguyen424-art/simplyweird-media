@@ -1224,7 +1224,9 @@
    ],
    "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
    "length": "49.1 s (short cut)",
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-16T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5529400388994119865"
   }
  ]
 }
