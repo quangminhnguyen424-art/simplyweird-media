@@ -1,0 +1,37 @@
+[
+ {
+  "id": "hook",
+  "say": "The close-door button you keep smashing often does nothing.",
+  "dur": 3.306
+ },
+ {
+  "id": "law",
+  "say": "Blame a good law. Since nineteen ninety, US rules say elevator doors must stay open long enough for crutches and wheelchairs.",
+  "dur": 8.011
+ },
+ {
+  "id": "timer",
+  "say": "The minimum is three full seconds, and longer if the hall button is far away. Until that timer ends, your button is ignored.",
+  "dur": 8.039
+ },
+ {
+  "id": "twist",
+  "say": "In some elevators, it's switched off for good. In others, it wakes up after the timer. The industry swears it's not fake.",
+  "dur": 7.542
+ },
+ {
+  "id": "cross",
+  "say": "And it gets weirder. In New York, only about one hundred of a thousand crosswalk buttons actually do anything.",
+  "dur": 6.542
+ },
+ {
+  "id": "why",
+  "say": "So why keep them? Feeling in control lowers stress. Some offices even install dummy thermostats to stop complaints.",
+  "dur": 7.782
+ },
+ {
+  "id": "cta",
+  "say": "Test yours tomorrow: does it close any faster? Tell us below, then follow.",
+  "dur": 4.402
+ }
+]

@@ -1209,6 +1209,22 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-15T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3093190088139782934"
+  },
+  {
+   "file": "videos/2026-12-16-elevator-close-button.mp4",
+   "kind": "short",
+   "episode": "2026-12-16-elevator-close-button",
+   "chapter": 0,
+   "title": "does the elevator close button even work?",
+   "sources": [
+    "https://www.popsci.com/health/buttons-that-dont-do-anything/",
+    "https://www.cbsnews.com/boston/news/door-close-elevator-button-dont-work-placebo/",
+    "https://abc7news.com/post/does-the-elevator-close-door-button-really-work/3187917/",
+    "https://www.aol.com/article/lifestyle/2016/11/02/door-close-buttons-on-most-elevators-don-t-work-for-a-reason/21597268/"
+   ],
+   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "length": "49.1 s (short cut)",
+   "status": "ready"
   }
  ]
 }

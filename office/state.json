@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:30:00-08:00",
+ "updated": "2026-12-11T19:44:00-08:00",
  "day": 1,
  "started": "2026-12-11",
  "medians": {
@@ -35,10 +35,13 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 0,
+   "videos": 1,
    "status": "mới",
    "lessons": [],
-   "brief_vi": "Chọn nhóm làm cho từng video, giữ đúng giờ, bảo đảm mỗi khâu để lại ghi chú trong nhật ký văn phòng."
+   "brief_vi": "Chọn nhóm làm cho từng video, giữ đúng giờ, bảo đảm mỗi khâu để lại ghi chú trong nhật ký văn phòng.",
+   "credits": [
+    "2026-12-16-elevator-close-button"
+   ]
   },
   {
    "id": "trend",
@@ -51,10 +54,13 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 0,
+   "videos": 1,
    "status": "mới",
    "lessons": [],
-   "brief_vi": "Mỗi lần tìm một video mẫu nhiều like hơn và ghi công thức: kiểu hook, độ dài, nhịp, cách kết. Không mang về thứ gì để chép nguyên."
+   "brief_vi": "Mỗi lần tìm một video mẫu nhiều like hơn và ghi công thức: kiểu hook, độ dài, nhịp, cách kết. Không mang về thứ gì để chép nguyên.",
+   "credits": [
+    "2026-12-16-elevator-close-button"
+   ]
   },
   {
    "id": "research",
@@ -67,10 +73,13 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 0,
+   "videos": 1,
    "status": "mới",
    "lessons": [],
-   "brief_vi": "Tìm ít nhất 3 nguồn tin cậy, ghi từng dữ kiện kèm link. Bỏ mọi thứ không xác nhận được."
+   "brief_vi": "Tìm ít nhất 3 nguồn tin cậy, ghi từng dữ kiện kèm link. Bỏ mọi thứ không xác nhận được.",
+   "credits": [
+    "2026-12-16-elevator-close-button"
+   ]
   },
   {
    "id": "factcheck",
@@ -83,10 +92,13 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 0,
+   "videos": 1,
    "status": "mới",
    "lessons": [],
-   "brief_vi": "Đối chiếu kịch bản xong với research.md từng dòng. Con số nào không có nguồn thì cắt hoặc nói nhẹ lại."
+   "brief_vi": "Đối chiếu kịch bản xong với research.md từng dòng. Con số nào không có nguồn thì cắt hoặc nói nhẹ lại.",
+   "credits": [
+    "2026-12-16-elevator-close-button"
+   ]
   },
   {
    "id": "hook",
@@ -99,10 +111,13 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 0,
+   "videos": 1,
    "status": "mới",
    "lessons": [],
-   "brief_vi": "Viết 3 câu mở, mỗi câu tối đa 12 chữ và dưới 4 giây, nói thẳng điều bất ngờ. Chọn một câu và nêu lý do."
+   "brief_vi": "Viết 3 câu mở, mỗi câu tối đa 12 chữ và dưới 4 giây, nói thẳng điều bất ngờ. Chọn một câu và nêu lý do.",
+   "credits": [
+    "2026-12-16-elevator-close-button"
+   ]
   },
   {
    "id": "script",
@@ -147,10 +162,13 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 0,
+   "videos": 1,
    "status": "mới",
    "lessons": [],
-   "brief_vi": "Viết tiêu đề dạng câu hỏi mà người xem có thể thử hoặc tranh luận, kèm caption, hashtag và dòng công bố AI."
+   "brief_vi": "Viết tiêu đề dạng câu hỏi mà người xem có thể thử hoặc tranh luận, kèm caption, hashtag và dòng công bố AI.",
+   "credits": [
+    "2026-12-16-elevator-close-button"
+   ]
   },
   {
    "id": "story",
@@ -163,10 +181,13 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 0,
+   "videos": 1,
    "status": "mới",
    "lessons": [],
-   "brief_vi": "Biến mỗi câu thoại thành một ý hình rõ ràng. Mỗi ý mới thì màn hình đổi một thứ."
+   "brief_vi": "Biến mỗi câu thoại thành một ý hình rõ ràng. Mỗi ý mới thì màn hình đổi một thứ.",
+   "credits": [
+    "2026-12-16-elevator-close-button"
+   ]
   },
   {
    "id": "motion",
@@ -179,10 +200,13 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 0,
+   "videos": 1,
    "status": "mới",
    "lessons": [],
-   "brief_vi": "Dựng Scenes.tsx bằng bộ kit. Chuyển động có từ khung hình đầu, không đè nhau, chữ nằm trong vùng an toàn."
+   "brief_vi": "Dựng Scenes.tsx bằng bộ kit. Chuyển động có từ khung hình đầu, không đè nhau, chữ nằm trong vùng an toàn.",
+   "credits": [
+    "2026-12-16-elevator-close-button"
+   ]
   },
   {
    "id": "illus",
@@ -339,10 +363,13 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 0,
+   "videos": 1,
    "status": "mới",
    "lessons": [],
-   "brief_vi": "Chấm đậu/rớt cho bản render. Video rớt thì sửa hoặc thay bằng video dự phòng, không bao giờ đăng."
+   "brief_vi": "Chấm đậu/rớt cho bản render. Video rớt thì sửa hoặc thay bằng video dự phòng, không bao giờ đăng.",
+   "credits": [
+    "2026-12-16-elevator-close-button"
+   ]
   },
   {
    "id": "comply",
@@ -499,6 +526,60 @@
    "thread": "Họp khởi động 11/12",
    "frm": "showrunner",
    "text": "Luật tuyển chọn: mỗi tối 10 ứng viên mới thi vào 10 ghế điểm thấp nhất. Điểm gồm một nửa số liệu video thật, một nửa bài thử do giám khảo chấm kín. Ai thua thì nhường ghế. Hẹn mọi người tối mai."
+  },
+  {
+   "t": "2026-12-11T19:26:00-08:00",
+   "thread": "Video 2026-12-16-elevator-close-button",
+   "frm": "producer",
+   "text": "Nhóm cho video này: Lan, Otto, Vy, Kenji, Bao, Ravi, Ines, Hiếu. Otto, Vy, Bao, Ravi chưa làm video nào nên vào lượt này. Khung đăng: 08:07 ngày 16/12."
+  },
+  {
+   "t": "2026-12-11T19:28:00-08:00",
+   "thread": "Video 2026-12-16-elevator-close-button",
+   "frm": "trend",
+   "text": "Video mẫu: 'A Law Made Your Elevator Close Button Useless' trên YouTube. Không tìm được số view, nên chọn vì đúng chủ đề. Công thức: mở bằng cảnh bạn đang vội bấm nút, rồi lộ ra luật người khuyết tật, rồi công dụng thật của nút."
+  },
+  {
+   "t": "2026-12-11T19:31:00-08:00",
+   "thread": "Video 2026-12-16-elevator-close-button",
+   "frm": "research",
+   "text": "4 nguồn: Popular Science (5/2026), CBS (2016), ABC7 (2018), AOL. Luật ADA 1990: cửa mở tối thiểu 3 giây, nút gọi xa thì lâu hơn. New York chỉ khoảng 100 trên 1.000 nút qua đường có tác dụng."
+  },
+  {
+   "t": "2026-12-11T19:33:00-08:00",
+   "thread": "Video 2026-12-16-elevator-close-button",
+   "frm": "factcheck",
+   "text": "Cắt cảnh lính cứu hỏa. Lan ghi là cửa chỉ đóng khi giữ nút đóng, nhưng bài Firehouse 2/2024 nói phải giữ nút MỞ. Cũng bỏ con số 90% máy lạnh giả vì Popular Science nói gần như chắc chắn sai."
+  },
+  {
+   "t": "2026-12-11T19:34:00-08:00",
+   "thread": "Video 2026-12-16-elevator-close-button",
+   "frm": "hook",
+   "text": "3 phương án: 'The close-door button you keep smashing often does nothing.' / 'Your elevator's close button might be fake.' / 'Pressing close door? The elevator is often ignoring you.' Chọn câu 1: nói thẳng điều bất ngờ, 3,3 giây. Bản đầu có 'at all' dài 4,3 giây nên đã cắt."
+  },
+  {
+   "t": "2026-12-11T19:35:00-08:00",
+   "thread": "Video 2026-12-16-elevator-close-button",
+   "frm": "story",
+   "text": "Mỗi câu một hình: tay bấm nút x8 mà cửa vẫn mở, năm 1990 đếm lên, đồng hồ 3,0 giây, hai thẻ 'tắt hẳn / chờ hết giờ', lưới 100 ô có 10 ô xanh, máy chỉnh nhiệt độ có dây cắm không vào đâu."
+  },
+  {
+   "t": "2026-12-11T19:37:00-08:00",
+   "thread": "Video 2026-12-16-elevator-close-button",
+   "frm": "title",
+   "text": "Tiêu đề: 'does the elevator close button even work?' là câu người xem tự thử được. Không dùng '(explained simply)'. Caption hỏi thẳng: nút nhà bạn đóng nhanh hơn không?"
+  },
+  {
+   "t": "2026-12-11T19:40:00-08:00",
+   "thread": "Video 2026-12-16-elevator-close-button",
+   "frm": "motion",
+   "text": "Lần xem ảnh đầu: chữ 'since', 'it gets weirder', 'so why keep them?' đè lên dòng tiêu đề trên cùng; tay ở cảnh cuối lướt qua phụ đề. Đã dời xuống và render lại, 49,1 giây."
+  },
+  {
+   "t": "2026-12-11T19:43:00-08:00",
+   "thread": "Video 2026-12-16-elevator-close-button",
+   "frm": "qa",
+   "text": "Đậu: hook 3,3 giây, video 49,1 giây (bản ngắn), âm lượng -15,2 LUFS, research.md có đủ 2 phần bài học và video mẫu, cờ AI bật. Ghi chú: giọng vẫn là Kokoro vì tên miền ElevenLabs bị chặn."
   }
  ],
  "tryouts": [],
