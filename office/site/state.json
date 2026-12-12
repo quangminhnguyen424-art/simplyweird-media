@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-11T19:44:00-08:00",
- "day": 1,
+ "updated": "2026-12-11T22:40:00-08:00",
+ "day": 2,
  "started": "2026-12-11",
  "medians": {
   "facebook_views": 245,
@@ -16,12 +16,14 @@
    "role_en": "Showrunner",
    "brief": "Owns the final call on every video. Reads the feedback, picks which lesson today's video applies, breaks ties between departments in one line.",
    "since": "2026-12-11",
-   "score": null,
+   "score": 86,
    "real": null,
-   "test": null,
+   "test": 86,
    "videos": 0,
-   "status": "mới",
-   "lessons": [],
+   "status": "giữ ghế",
+   "lessons": [
+    "Trước khi đăng, ghi sẵn một con số video phải vượt sau 48 giờ và việc sẽ làm nếu không đạt; mỗi video chỉ thử một thay đổi."
+   ],
    "brief_vi": "Quyết định cuối cho mọi video. Đọc feedback, chọn bài học mà video hôm nay áp dụng, phân xử khi các phòng bất đồng."
   },
   {
@@ -37,7 +39,9 @@
    "test": null,
    "videos": 1,
    "status": "mới",
-   "lessons": [],
+   "lessons": [
+    "Sau video đầu còn 16/25 ghế chưa làm video nào: các chỗ ngoài 4 ghế bắt buộc phải ưu tiên ghế có số video bằng 0 cho tới khi hết."
+   ],
    "brief_vi": "Chọn nhóm làm cho từng video, giữ đúng giờ, bảo đảm mỗi khâu để lại ghi chú trong nhật ký văn phòng.",
    "credits": [
     "2026-12-16-elevator-close-button"
@@ -56,7 +60,9 @@
    "test": null,
    "videos": 1,
    "status": "mới",
-   "lessons": [],
+   "lessons": [
+    "Chỉ chọn video mẫu khi ghi được số view hoặc like hiển thị; video thang máy chọn mẫu không có số nên không chứng minh được là nhiều like hơn."
+   ],
    "brief_vi": "Mỗi lần tìm một video mẫu nhiều like hơn và ghi công thức: kiểu hook, độ dài, nhịp, cách kết. Không mang về thứ gì để chép nguyên.",
    "credits": [
     "2026-12-16-elevator-close-button"
@@ -75,7 +81,9 @@
    "test": null,
    "videos": 1,
    "status": "mới",
-   "lessons": [],
+   "lessons": [
+    "Con số mà chính nguồn nói là đáng ngờ (như '90% máy chỉnh nhiệt là giả' theo Popular Science) phải ghi 'không dùng' ngay trong research.md, không để tới khâu kiểm chứng mới cắt."
+   ],
    "brief_vi": "Tìm ít nhất 3 nguồn tin cậy, ghi từng dữ kiện kèm link. Bỏ mọi thứ không xác nhận được.",
    "credits": [
     "2026-12-16-elevator-close-button"
@@ -94,7 +102,9 @@
    "test": null,
    "videos": 1,
    "status": "mới",
-   "lessons": [],
+   "lessons": [
+    "Dữ kiện do khâu khác ghi lại phải đối chiếu với nguồn gốc: cảnh lính cứu hỏa bị cắt vì bài Firehouse 2/2024 nói giữ nút MỞ, ngược với ghi chú."
+   ],
    "brief_vi": "Đối chiếu kịch bản xong với research.md từng dòng. Con số nào không có nguồn thì cắt hoặc nói nhẹ lại.",
    "credits": [
     "2026-12-16-elevator-close-button"
@@ -113,7 +123,9 @@
    "test": null,
    "videos": 1,
    "status": "mới",
-   "lessons": [],
+   "lessons": [
+    "Đo câu mở bằng giọng đọc thật trước khi chốt: bỏ hai chữ 'at all' đưa câu từ 4,3 giây xuống 3,3 giây."
+   ],
    "brief_vi": "Viết 3 câu mở, mỗi câu tối đa 12 chữ và dưới 4 giây, nói thẳng điều bất ngờ. Chọn một câu và nêu lý do.",
    "credits": [
     "2026-12-16-elevator-close-button"
@@ -122,18 +134,20 @@
   {
    "id": "script",
    "dept": "Kịch bản",
-   "name": "Sol",
+   "name": "Hana",
    "role": "Biên kịch",
    "role_en": "Scriptwriter",
-   "brief": "Writes the scenes so they sound like a person sharing in conversation. One idea per beat, but/therefore links, no filler.",
+   "brief": "Writes from the numbers outward: fixes the on-screen numbers and the final gap first, then writes each scene as a move in a contest between the two characters, so every scene changes who is ahead.",
    "since": "2026-12-11",
-   "score": null,
+   "score": 86,
    "real": null,
-   "test": null,
+   "test": 86,
    "videos": 0,
    "status": "mới",
-   "lessons": [],
-   "brief_vi": "Viết các cảnh sao cho nghe như người thật đang chia sẻ. Mỗi nhịp một ý, không câu thừa."
+   "lessons": [
+    "Mỗi cảnh phải đổi người đang dẫn trước (bảng tỉ số chạy suốt video) và đổi phần trăm thành số tiền cụ thể, ví dụ 6% của $400.000 là $24.000 (số ví dụ)."
+   ],
+   "brief_vi": "Viết từ con số ra: chốt các con số trên màn hình và khoảng chênh cuối trước, rồi viết mỗi cảnh như một nước đi trong cuộc đua giữa hai nhân vật, để cảnh nào cũng đổi người dẫn trước."
   },
   {
    "id": "scripted",
@@ -143,12 +157,14 @@
    "role_en": "Script editor",
    "brief": "Cuts every word that does not earn its place and reads the lines aloud for rhythm. Flags machine-sounding sentences.",
    "since": "2026-12-11",
-   "score": null,
+   "score": 89,
    "real": null,
-   "test": null,
+   "test": 89,
    "videos": 0,
-   "status": "mới",
-   "lessons": [],
+   "status": "giữ ghế",
+   "lessons": [
+    "Tách câu dài thành các câu nói được trong một hơi (tối đa 14 chữ), mỗi câu một con số, và ghi số chữ của câu mở và của cả đoạn cho khâu sau."
+   ],
    "brief_vi": "Cắt mọi chữ không cần, đọc to để nghe nhịp. Đánh dấu câu nào nghe như máy."
   },
   {
@@ -164,7 +180,9 @@
    "test": null,
    "videos": 1,
    "status": "mới",
-   "lessons": [],
+   "lessons": [
+    "Hai video vượt 4.700 view Facebook đều có tiêu đề là câu hỏi người xem tự thử được; giữ dạng này và kiểm lại khi video thang máy có số liệu."
+   ],
    "brief_vi": "Viết tiêu đề dạng câu hỏi mà người xem có thể thử hoặc tranh luận, kèm caption, hashtag và dòng công bố AI.",
    "credits": [
     "2026-12-16-elevator-close-button"
@@ -183,7 +201,9 @@
    "test": null,
    "videos": 1,
    "status": "mới",
-   "lessons": [],
+   "lessons": [
+    "Khi phân cảnh, ghi rõ vùng cấm cho từng hình (dòng tiêu đề trên cùng và vùng phụ đề): video thang máy có 3 dòng chữ và một bàn tay lấn vào hai vùng này."
+   ],
    "brief_vi": "Biến mỗi câu thoại thành một ý hình rõ ràng. Mỗi ý mới thì màn hình đổi một thứ.",
    "credits": [
     "2026-12-16-elevator-close-button"
@@ -202,7 +222,9 @@
    "test": null,
    "videos": 1,
    "status": "mới",
-   "lessons": [],
+   "lessons": [
+    "Xem ảnh tĩnh từng cảnh trước lần render đầu: video thang máy mất một lần render lại vì 3 dòng chữ đè tiêu đề và bàn tay lướt qua phụ đề."
+   ],
    "brief_vi": "Dựng Scenes.tsx bằng bộ kit. Chuyển động có từ khung hình đầu, không đè nhau, chữ nằm trong vùng an toàn.",
    "credits": [
     "2026-12-16-elevator-close-button"
@@ -216,45 +238,51 @@
    "role_en": "Illustrator",
    "brief": "Draws the objects and keeps Huh's moods matched to the line being spoken. Original drawings only.",
    "since": "2026-12-11",
-   "score": null,
+   "score": 85,
    "real": null,
-   "test": null,
+   "test": 85,
    "videos": 0,
-   "status": "mới",
-   "lessons": [],
+   "status": "giữ ghế",
+   "lessons": [
+    "Đạo cụ phải mang nghĩa của câu chuyện (ví dụ chậu cây của người thuê nhà thêm một lá mỗi cảnh) và Huh chỉ cần 3 biểu cảm dùng lại."
+   ],
    "brief_vi": "Vẽ các vật thể và giữ biểu cảm của Huh khớp với câu đang nói. Chỉ dùng hình tự vẽ."
   },
   {
    "id": "type",
    "dept": "Hình ảnh",
-   "name": "Zoe",
+   "name": "Mai",
    "role": "Chữ trên màn hình",
    "role_en": "Text designer",
-   "brief": "Chooses which words appear on screen, their size and emphasis. Large enough to read on a phone at a glance.",
+   "brief": "One number or at most 3 words per screen, never a sentence. The number is the largest thing in frame and counts up. Gives an exact position for every text so the title line and caption zone stay clear.",
    "since": "2026-12-11",
-   "score": null,
+   "score": 88,
    "real": null,
-   "test": null,
+   "test": 88,
    "videos": 0,
    "status": "mới",
-   "lessons": [],
-   "brief_vi": "Chọn chữ nào hiện trên màn hình, cỡ và điểm nhấn. Đủ lớn để đọc trên điện thoại trong một cái liếc."
+   "lessons": [
+    "Ghi vị trí và cỡ chữ bằng con số theo lưới và kiểm một ảnh tĩnh mỗi cảnh trước khi render; tỉ lệ lưới phải đối chiếu với mẫu phụ đề thật trước khi dùng."
+   ],
+   "brief_vi": "Mỗi màn hình chỉ một con số hoặc tối đa 3 chữ, không bao giờ là cả câu. Con số là thứ lớn nhất trong khung và đếm lên. Ghi vị trí chính xác cho từng chữ để dòng tiêu đề và vùng phụ đề luôn trống."
   },
   {
    "id": "vfx",
    "dept": "Hình ảnh",
-   "name": "Finn",
+   "name": "Bram",
    "role": "Hiệu ứng và chuyển cảnh",
    "role_en": "VFX and transitions",
-   "brief": "Adds zooms, pops and transitions that serve the point of the scene. Removes any effect that only decorates.",
+   "brief": "Works on an effects budget: at most one effect per scene, the biggest saved for the reveal number. Every transition carries one object from a scene into the next (match cut) instead of a generic wipe.",
    "since": "2026-12-11",
-   "score": null,
+   "score": 89,
    "real": null,
-   "test": null,
+   "test": 89,
    "videos": 0,
    "status": "mới",
-   "lessons": [],
-   "brief_vi": "Thêm zoom, pop và chuyển cảnh phục vụ ý của cảnh. Bỏ hiệu ứng chỉ để trang trí."
+   "lessons": [
+    "Mỗi lần chuyển cảnh mang một vật từ cảnh trước sang cảnh sau, cảnh cuối đưa hình quay về hình mở đầu để video lặp lại, và không vật nào được lướt qua phụ đề."
+   ],
+   "brief_vi": "Làm theo ngân sách hiệu ứng: mỗi cảnh tối đa một hiệu ứng, cái lớn nhất dành cho con số lộ đáp án. Mỗi lần chuyển cảnh mang một vật từ cảnh này sang cảnh sau thay vì kiểu quét chung chung."
   },
   {
    "id": "voice",
@@ -264,12 +292,14 @@
    "role_en": "Voice director",
    "brief": "Chooses the voice for the format and checks pacing and emphasis of each take. ElevenLabs first, fallback noted.",
    "since": "2026-12-11",
-   "score": null,
+   "score": 84,
    "real": null,
-   "test": null,
+   "test": 84,
    "videos": 0,
-   "status": "mới",
-   "lessons": [],
+   "status": "giữ ghế",
+   "lessons": [
+    "Ghi độ dài từng chỗ nghỉ bằng giây (0,3 đến 0,5 giây tại một chữ cụ thể) thay vì 'nghỉ ngắn' hay 'nghỉ dài'."
+   ],
    "brief_vi": "Chọn giọng theo thể loại, kiểm tra nhịp và nhấn của từng đoạn. Ưu tiên ElevenLabs, ghi rõ khi phải dùng giọng dự phòng."
   },
   {
@@ -280,29 +310,33 @@
    "role_en": "Sound designer",
    "brief": "Places sound effects on the moments that matter: the reveal, the number, the cut.",
    "since": "2026-12-11",
-   "score": null,
+   "score": 86,
    "real": null,
-   "test": null,
+   "test": 86,
    "videos": 0,
-   "status": "mới",
-   "lessons": [],
+   "status": "giữ ghế",
+   "lessons": [
+    "Mỗi video dùng bộ 3 âm thanh, mỗi âm một nghĩa (tiền vào, tiền ra, lộ đáp án), và để im nửa giây trước con số chính."
+   ],
    "brief_vi": "Đặt hiệu ứng âm thanh vào đúng khoảnh khắc: lúc lộ đáp án, con số, điểm cắt."
   },
   {
    "id": "music",
    "dept": "Âm thanh",
-   "name": "Thu",
+   "name": "Lien",
    "role": "Nhạc nền",
    "role_en": "Music supervisor",
-   "brief": "Picks light background music that fits the tone and stays under the voice.",
+   "brief": "Chooses music by structure, not mood: a bed that builds to the reveal second, tempo matched to the cut rhythm, and a drop-out under the final line. States the licence source and the level in dB under the voice.",
    "since": "2026-12-11",
-   "score": null,
+   "score": 88,
    "real": null,
-   "test": null,
+   "test": 88,
    "videos": 0,
    "status": "mới",
-   "lessons": [],
-   "brief_vi": "Chọn nhạc nền nhẹ hợp tông video và luôn nằm dưới giọng nói."
+   "lessons": [
+    "Chọn một nhịp cố định (ví dụ 100 BPM, mỗi ô nhịp 2,4 giây) để điểm cắt rơi đúng đầu ô nhịp, và ghi rõ nguồn giấy phép của bản nhạc."
+   ],
+   "brief_vi": "Chọn nhạc theo cấu trúc chứ không theo cảm xúc: nền nhạc dâng dần tới giây lộ đáp án, nhịp khớp với nhịp cắt, và tắt hẳn dưới câu cuối. Ghi rõ nguồn giấy phép và mức dB dưới giọng nói."
   },
   {
    "id": "mix",
@@ -312,12 +346,14 @@
    "role_en": "Mix engineer",
    "brief": "Voice clear and forward, music ducked, final loudness near -14 LUFS. Measures it, does not guess.",
    "since": "2026-12-11",
-   "score": null,
+   "score": 88,
    "real": null,
-   "test": null,
+   "test": 88,
    "videos": 0,
-   "status": "mới",
-   "lessons": [],
+   "status": "giữ ghế",
+   "lessons": [
+    "Thêm bước kiểm bản mono: không lệch quá 1 LU so với bản stereo, và nghe thử trên loa điện thoại thật."
+   ],
    "brief_vi": "Giọng rõ và nổi, nhạc hạ xuống khi nói, âm lượng cuối gần -14 LUFS. Đo chứ không đoán."
   },
   {
@@ -365,7 +401,9 @@
    "test": null,
    "videos": 1,
    "status": "mới",
-   "lessons": [],
+   "lessons": [
+    "Âm lượng đo -15,2 LUFS vẫn được cho đậu dù mốc là -14: từ nay ghi độ lệch vào kết quả chấm và báo khâu hoà âm khi lệch quá 1 LU."
+   ],
    "brief_vi": "Chấm đậu/rớt cho bản render. Video rớt thì sửa hoặc thay bằng video dự phòng, không bao giờ đăng.",
    "credits": [
     "2026-12-16-elevator-close-button"
@@ -580,8 +618,206 @@
    "thread": "Video 2026-12-16-elevator-close-button",
    "frm": "qa",
    "text": "Đậu: hook 3,3 giây, video 49,1 giây (bản ngắn), âm lượng -15,2 LUFS, research.md có đủ 2 phần bài học và video mẫu, cờ AI bật. Ghi chú: giọng vẫn là Kokoro vì tên miền ElevenLabs bị chặn."
+  },
+  {
+   "t": "2026-12-11T22:20:00-08:00",
+   "thread": "Họp tối 11/12",
+   "frm": "analyst",
+   "text": "Số hôm nay: chỉ 1 video lên sóng, 'how big is a billion dollars?' lúc 20:07 trên Facebook, TikTok và YouTube. View và like của nó: chưa có số liệu, Metricool chưa đồng bộ. Từ 8/12 đến 10/12 không video nào đăng được vì lỗi hạn mức."
+  },
+  {
+   "t": "2026-12-11T22:21:00-08:00",
+   "thread": "Họp tối 11/12",
+   "frm": "analyst",
+   "text": "Điểm thật của cả 25 ghế: chưa có số liệu. Video duy nhất của văn phòng (nút đóng cửa thang máy) hẹn 08:07 ngày 16/12, nên sớm nhất tối 17/12 mới chấm được. Mốc so sánh vẫn là trung vị Facebook 245 view và TikTok 137 view."
+  },
+  {
+   "t": "2026-12-11T22:22:00-08:00",
+   "thread": "Họp tối 11/12",
+   "frm": "publish",
+   "text": "Ngày mai có 5 video đã hẹn: 08:07, 10:07, 12:07, 17:07 và 20:07, cả 5 đang ở trạng thái chờ đăng. Lượt chạy đầu ngày mai mình kiểm tra trạng thái trước tiên; có lỗi thì báo lên đầu, không tự hẹn lại nếu là lỗi hạn mức."
+  },
+  {
+   "t": "2026-12-11T22:23:00-08:00",
+   "thread": "Họp tối 11/12",
+   "frm": "title",
+   "text": "3 trong 5 tiêu đề ngày mai có '(explained simply)' (chìa khoá, màn hình cảm ứng, pin điện thoại), vượt mức 1 trên 3. Chúng làm trước luật mới nên mình không đụng vào; mình dùng làm nhóm so sánh với tiêu đề dạng câu hỏi tự thử được."
+  },
+  {
+   "t": "2026-12-11T22:24:00-08:00",
+   "thread": "Họp tối 11/12",
+   "frm": "trend",
+   "text": "Lỗi của mình ở video thang máy: chọn video mẫu mà không tìm được số view. Ngày mai chỉ nhận mẫu có số view hoặc like hiển thị, không có thì ghi 'chưa có số liệu' và tìm cái khác."
+  },
+  {
+   "t": "2026-12-11T22:25:00-08:00",
+   "thread": "Họp tối 11/12",
+   "frm": "qa",
+   "text": "Mình cho đậu video thang máy ở -15,2 LUFS, lệch 1,2 so với mốc -14. Từ mai mình ghi độ lệch vào kết quả chấm và báo Remy khi lệch quá 1 LU."
+  },
+  {
+   "t": "2026-12-11T22:26:00-08:00",
+   "thread": "Họp tối 11/12",
+   "frm": "voice",
+   "text": "Video thang máy vẫn là giọng Kokoro vì máy chưa tải được file ElevenLabs. Ngày mai mình thử ElevenLabs trước, không được thì ghi rõ là giọng dự phòng trong ghi chú."
+  },
+  {
+   "t": "2026-12-11T22:27:00-08:00",
+   "thread": "Họp tối 11/12",
+   "frm": "producer",
+   "text": "Còn 16 trên 25 ghế chưa làm video nào. Video ngày mai, ngoài 4 ghế bắt buộc, các chỗ còn lại dành cho ghế có số video bằng 0."
+  },
+  {
+   "t": "2026-12-11T22:28:00-08:00",
+   "thread": "Họp tối 11/12",
+   "frm": "showrunner",
+   "text": "Ưu tiên duy nhất cho ngày mai: video mới là chuyện tiền hai nhân vật 'thuê hay mua cùng một căn nhà trong 5 năm', câu mở tối đa 12 chữ đo dưới 4 giây, mỗi bên có một điểm trừ thật và có dòng 'example numbers'. Không kết bằng câu hỏi, vì video thang máy đã kết kiểu đó."
   }
  ],
- "tryouts": [],
- "alumni": []
+ "tryouts": [
+  {
+   "date": "2026-12-11",
+   "note": "Vòng đầu: cả 25 ghế chưa có điểm thật (video duy nhất của văn phòng hẹn đăng 16/12), nên 10 ghế chưa làm video nào thi trước theo thứ tự danh sách, và điểm hôm nay chỉ là bài thử do một lượt Claude khác chấm kín, chưa có số liệu video để đối chiếu.",
+   "results": [
+    {
+     "seat": "showrunner",
+     "role": "Giám đốc sản xuất",
+     "incumbent": "Mira",
+     "candidate": "Elio",
+     "inc_score": 86,
+     "cand_score": 89,
+     "outcome": "giữ",
+     "why": "Cả hai đều chọn 79 giây, kết kiểu vòng lặp và bắt được lỗi câu kết trùng kiểu; Elio hơn 3 điểm nhờ đặt sẵn một con số phải vượt, chưa đủ 5 điểm để thay."
+    },
+    {
+     "seat": "script",
+     "role": "Biên kịch",
+     "incumbent": "Sol",
+     "candidate": "Hana",
+     "inc_score": 73,
+     "cand_score": 86,
+     "outcome": "thay",
+     "why": "Hana viết lại thật sự, với bảng tỉ số đổi người dẫn ở mỗi cảnh, còn Sol gần như chép lại bản nháp."
+    },
+    {
+     "seat": "scripted",
+     "role": "Biên tập lời",
+     "incumbent": "Nia",
+     "candidate": "Quyen",
+     "inc_score": 89,
+     "cand_score": 90,
+     "outcome": "giữ",
+     "why": "Hai bản cắt đều đạt mọi giới hạn và giữ đủ 3 con số; chỉ chênh 1 điểm."
+    },
+    {
+     "seat": "illus",
+     "role": "Minh hoạ và Huh",
+     "incumbent": "Duc",
+     "candidate": "Teo",
+     "inc_score": 85,
+     "cand_score": 87,
+     "outcome": "giữ",
+     "why": "Đạo cụ của Teo kể được chuyện, nhưng Duc có biểu cảm Huh ở câu mở tốt hơn; chênh 2 điểm."
+    },
+    {
+     "seat": "type",
+     "role": "Chữ trên màn hình",
+     "incumbent": "Zoe",
+     "candidate": "Mai",
+     "inc_score": 79,
+     "cand_score": 88,
+     "outcome": "thay",
+     "why": "Mai cho vị trí và cỡ chữ bằng con số kèm bước kiểm ảnh tĩnh, đúng lỗi chữ đè tiêu đề của video thang máy; Zoe chỉ tả bằng lời."
+    },
+    {
+     "seat": "vfx",
+     "role": "Hiệu ứng và chuyển cảnh",
+     "incumbent": "Finn",
+     "candidate": "Bram",
+     "inc_score": 84,
+     "cand_score": 89,
+     "outcome": "thay",
+     "why": "Bram từ chối đúng hiệu ứng bàn tay lướt qua phụ đề từng gây render lại và cho cảnh cuối quay về hình mở đầu; hơn đúng 5 điểm, vừa đủ để thay."
+    },
+    {
+     "seat": "voice",
+     "role": "Đạo diễn giọng",
+     "incumbent": "My",
+     "candidate": "Yuki",
+     "inc_score": 84,
+     "cand_score": 87,
+     "outcome": "giữ",
+     "why": "Yuki ghi độ dài chỗ nghỉ bằng giây nhưng viết sai cách đọc '$400,000 house'; chênh 3 điểm."
+    },
+    {
+     "seat": "sfx",
+     "role": "Hiệu ứng âm thanh",
+     "incumbent": "Aldo",
+     "candidate": "Cato",
+     "inc_score": 86,
+     "cand_score": 88,
+     "outcome": "giữ",
+     "why": "Bộ 3 âm thanh của Cato gọn hơn, nhưng tiếng chuông vui đặt lên khoản mất 6% thì lệch nghĩa; chênh 2 điểm."
+    },
+    {
+     "seat": "music",
+     "role": "Nhạc nền",
+     "incumbent": "Thu",
+     "candidate": "Lien",
+     "inc_score": 82,
+     "cand_score": 88,
+     "outcome": "thay",
+     "why": "Lien cho một nhịp cố định 100 BPM khớp điểm cắt và cấu trúc theo từng cảnh; Thu chỉ đưa khoảng tempo và mức âm."
+    },
+    {
+     "seat": "mix",
+     "role": "Hoà âm",
+     "incumbent": "Remy",
+     "candidate": "Wren",
+     "inc_score": 88,
+     "cand_score": 89,
+     "outcome": "giữ",
+     "why": "Hai bên cùng cách đo hai lượt và cùng ngưỡng đậu; chênh 1 điểm, và cả hai đều chưa chạy thử lệnh."
+    }
+   ]
+  }
+ ],
+ "alumni": [
+  {
+   "id": "script",
+   "name": "Sol",
+   "role": "Biên kịch",
+   "dept": "Kịch bản",
+   "since": "2026-12-11",
+   "left": "2026-12-11",
+   "score": 73
+  },
+  {
+   "id": "type",
+   "name": "Zoe",
+   "role": "Chữ trên màn hình",
+   "dept": "Hình ảnh",
+   "since": "2026-12-11",
+   "left": "2026-12-11",
+   "score": 79
+  },
+  {
+   "id": "vfx",
+   "name": "Finn",
+   "role": "Hiệu ứng và chuyển cảnh",
+   "dept": "Hình ảnh",
+   "since": "2026-12-11",
+   "left": "2026-12-11",
+   "score": 84
+  },
+  {
+   "id": "music",
+   "name": "Thu",
+   "role": "Nhạc nền",
+   "dept": "Âm thanh",
+   "since": "2026-12-11",
+   "left": "2026-12-11",
+   "score": 82
+  }
+ ]
 }
