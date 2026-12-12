@@ -1280,7 +1280,9 @@
     "https://pubmed.ncbi.nlm.nih.gov/24416318/",
     "https://www.yahoo.com/news/fingers-wrinkle-same-way-every-173340713.html"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-16T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8929190978654091415"
   }
  ]
 }
