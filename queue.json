@@ -1338,7 +1338,9 @@
     "https://hothardware.com/news/youtube-video-45m-views-hitting-play-fix-wet-smartphone",
     "https://www.tomsguide.com/phones/youtube-videos-really-can-get-water-out-of-your-phone-heres-how"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-17T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7441760241247535226"
   }
  ]
 }
