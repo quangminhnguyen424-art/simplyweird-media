@@ -1,0 +1,52 @@
+[
+ {
+  "id": "hook",
+  "say": "Rice doesn't save your wet phone. Plain air works better.",
+  "dur": 3.389
+ },
+ {
+  "id": "myth",
+  "say": "You know the trick: phone falls in the sink, you bury it in a bowl of rice overnight and pray.",
+  "dur": 5.69
+ },
+ {
+  "id": "apple",
+  "say": "But in twenty twenty-four, Apple's own help page said it straight: don't. Tiny bits of rice can get inside and damage it.",
+  "dur": 7.746
+ },
+ {
+  "id": "test",
+  "say": "Back in twenty fourteen, a phone resale company tested it. They soaked sponges and let different stuff dry them for a full day.",
+  "dur": 8.307
+ },
+ {
+  "id": "results",
+  "say": "Open air pulled out seven point six milliliters. Uncooked rice? Just four. It lost to cat litter.",
+  "dur": 6.662
+ },
+ {
+  "id": "rust",
+  "say": "And the water isn't even the real enemy. Corrosion starts the moment water hits the circuits, and it's worse while the phone is on.",
+  "dur": 8.018
+ },
+ {
+  "id": "steps",
+  "say": "So turn it off, tap it gently with the charging port facing down, and leave it somewhere dry with moving air.",
+  "dur": 6.881
+ },
+ {
+  "id": "wait",
+  "say": "Wait at least thirty minutes before charging, up to a whole day if it warns you. No hair dryer, no cotton swabs.",
+  "dur": 7.358
+ },
+ {
+  "id": "buzz",
+  "say": "Weirder fix: a buzzing video with forty-five million views can push some water out of the speaker. Only the speaker.",
+  "dur": 7.419
+ },
+ {
+  "id": "cta",
+  "say": "Next up: why your waterproof phone isn't really waterproof. Follow to catch it.",
+  "dur": 4.941
+ }
+]

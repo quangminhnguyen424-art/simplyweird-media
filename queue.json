@@ -1321,6 +1321,24 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-17T12:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2850031983730510508"
+  },
+  {
+   "file": "videos/2026-12-17-phone-in-rice-myth.mp4",
+   "kind": "short",
+   "episode": "2026-12-17-phone-in-rice-myth",
+   "chapter": 0,
+   "title": "does rice really save a wet phone? (it lost to cat litter)",
+   "sources": [
+    "https://www.macrumors.com/how-to/do-not-put-wet-iphone-in-rice/",
+    "https://www.popsci.com/technology/apple-iphone-rice-disproven/",
+    "https://support.apple.com/en-us/102643",
+    "https://smartphones.gadgethacks.com/how-to/myth-debunked-uncooked-rice-isnt-best-way-save-your-water-damaged-phone-0154799",
+    "https://www.ifixit.com/News/30047/rice-is-for-dinner-not-repair",
+    "https://www.pbs.org/newshour/science/is-your-phone-waterproof-a-researcher-debunks-myths-about-what-happens-when-your-devices-get-wet",
+    "https://hothardware.com/news/youtube-video-45m-views-hitting-play-fix-wet-smartphone",
+    "https://www.tomsguide.com/phones/youtube-videos-really-can-get-water-out-of-your-phone-heres-how"
+   ],
+   "status": "ready"
   }
  ]
 }
