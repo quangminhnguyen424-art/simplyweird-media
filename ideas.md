@@ -30,6 +30,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] why elevators don't fall (Otis 1854 NY World's Fair rope cut, wagon spring + saw-tooth rails, 4-8 cables / one is enough, flyweight governor, oil buffer, counterweight = car 40% full so empty car wants up, Chicago 2018 cable snap 84 floors no one hospitalized) (2026-12-15-why-elevators-dont-fall)
 - [x] does the elevator close-door button actually work? (ADA 1990, doors open 3 s minimum + far hall button adds time, some switched off / some wake after the timer, industry "not a placebo", NYC ~100 of 1,000 crosswalk buttons work, dummy thermostats; short cut 49 s) (2026-12-16-elevator-close-button)
 - [x] why fingers wrinkle in water (nerves not soaking: 1930s damaged-nerve fingers stay smooth = nerve test; vessels constrict, pad shrinks, skin buckles; Changizi 2011 rain treads; Newcastle 2013 wet marbles 12% faster, dry no difference; Berlin 2014 PLOS ONE no boost; Binghamton 2025 same pattern every time; ends on wet-soap test) (2026-12-16-why-fingers-wrinkle)
+- [x] how does a thermos know hot from cold? (it doesn't: 3 heat doors touch/swirl/glow, 2 walls + vacuum, silvered walls bounce infrared, works both ways; cap = weak spot; Dewar 1892 liquid oxygen -183 C, never patented; 1904 two German glassblowers + naming contest, Greek therme = heat; loop ending; short cut 55 s) (2026-12-17-how-a-thermos-knows)
 
 ## Countdown lists (use the `Counter` "n/N" bar, one item per scene)
 - [x] 5 animals with superpowers that sound fake (2026-12-08-animal-superpowers-sound-fake)

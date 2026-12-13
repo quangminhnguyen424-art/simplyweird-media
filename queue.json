@@ -1283,6 +1283,23 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-16T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8929190978654091415"
+  },
+  {
+   "file": "videos/2026-12-17-how-a-thermos-knows.mp4",
+   "kind": "short",
+   "episode": "2026-12-17-how-a-thermos-knows",
+   "chapter": 0,
+   "title": "how does a thermos know hot from cold?",
+   "sources": [
+    "https://home.howstuffworks.com/thermos2.htm",
+    "https://www.explainthatstuff.com/vacuumflasks.html",
+    "https://www.iflscience.com/how-does-a-thermos-know-to-keep-hot-things-hot-and-cold-things-cold-78117",
+    "https://www.rigb.org/explore-science/explore/collection/james-dewars-vacuum-flask",
+    "https://thermos.com/pages/history",
+    "https://torch.si.edu/2014/09/one-for-the-road",
+    "https://www.ipm.org/amomentofscience/learn-thermoses-work/"
+   ],
+   "status": "ready"
   }
  ]
 }
