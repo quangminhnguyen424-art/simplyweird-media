@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:35:00-08:00",
+ "updated": "2026-12-13T10:45:00-08:00",
  "day": 3,
  "started": "2026-12-11",
  "medians": {
@@ -55,7 +55,7 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 4,
+   "videos": 5,
    "status": "mới",
    "lessons": [
     "Ngày 12/12 chỉ 1 trong 3 video tìm được mẫu có số hiển thị (329K view); khi 2 lượt tìm không ra số thì dùng lại mẫu có số rõ nhất và ghi rõ 'dùng lại', như video bình giữ nhiệt.",
@@ -66,7 +66,8 @@
     "2026-12-16-elevator-close-button",
     "2026-12-16-rent-vs-buy-five-years",
     "2026-12-16-why-fingers-wrinkle",
-    "2026-12-17-how-a-thermos-knows"
+    "2026-12-17-how-a-thermos-knows",
+    "2026-12-17-renter-ana-part-two"
    ]
   },
   {
@@ -102,12 +103,15 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 0,
+   "videos": 1,
    "status": "mới",
    "lessons": [
     "Đếm số chữ của câu mở trước (tối đa 12) rồi tự tính lại từng con số ngay trong bảng (52.000 x 1,07^5 = 72.933; 2.400 x 1,04^4 = 2.808), để dòng đúng cũng có bằng chứng."
    ],
-   "brief_vi": "Tự tính lại mọi con số chứ không chỉ so với ghi chú, và đối chiếu lời nói với số trên màn hình để bắt lệch do làm tròn, cũng như mâu thuẫn với các câu trước. Trả về một bảng: dòng, nội dung, kết luận, cách sửa."
+   "brief_vi": "Tự tính lại mọi con số chứ không chỉ so với ghi chú, và đối chiếu lời nói với số trên màn hình để bắt lệch do làm tròn, cũng như mâu thuẫn với các câu trước. Trả về một bảng: dòng, nội dung, kết luận, cách sửa.",
+   "credits": [
+    "2026-12-17-renter-ana-part-two"
+   ]
   },
   {
    "id": "hook",
@@ -120,7 +124,7 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 4,
+   "videos": 5,
    "status": "mới",
    "lessons": [
     "Bản một câu dài đo 4,47 giây bị loại, bản tách hai vế ngắn đo 3,7 giây thì đạt: khi quá 4 giây, tách vế trước rồi mới cắt chữ, và câu mở phải giữ đủ cả hai vế của điều bất ngờ.",
@@ -131,7 +135,8 @@
     "2026-12-16-elevator-close-button",
     "2026-12-16-rent-vs-buy-five-years",
     "2026-12-16-why-fingers-wrinkle",
-    "2026-12-17-how-a-thermos-knows"
+    "2026-12-17-how-a-thermos-knows",
+    "2026-12-17-renter-ana-part-two"
    ]
   },
   {
@@ -233,7 +238,7 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 4,
+   "videos": 5,
    "status": "mới",
    "lessons": [
     "QA ghi 8 khung đầu (0,27 giây) của video bình giữ nhiệt vẫn là nền trống do kit: ảnh tĩnh khung 0 phải có vật chính, và lỗi này sửa trong kit để mọi video sau cùng hết.",
@@ -244,7 +249,8 @@
     "2026-12-16-elevator-close-button",
     "2026-12-16-rent-vs-buy-five-years",
     "2026-12-16-why-fingers-wrinkle",
-    "2026-12-17-how-a-thermos-knows"
+    "2026-12-17-how-a-thermos-knows",
+    "2026-12-17-renter-ana-part-two"
    ]
   },
   {
@@ -346,12 +352,15 @@
    "score": 86,
    "real": null,
    "test": 86,
-   "videos": 0,
+   "videos": 1,
    "status": "giữ ghế",
    "lessons": [
     "Mỗi video dùng bộ 3 âm thanh, mỗi âm một nghĩa (tiền vào, tiền ra, lộ đáp án), và để im nửa giây trước con số chính."
    ],
-   "brief_vi": "Đặt hiệu ứng âm thanh vào đúng khoảnh khắc: lúc lộ đáp án, con số, điểm cắt."
+   "brief_vi": "Đặt hiệu ứng âm thanh vào đúng khoảnh khắc: lúc lộ đáp án, con số, điểm cắt.",
+   "credits": [
+    "2026-12-17-renter-ana-part-two"
+   ]
   },
   {
    "id": "music",
@@ -364,12 +373,15 @@
    "score": 88,
    "real": null,
    "test": 88,
-   "videos": 0,
+   "videos": 1,
    "status": "mới",
    "lessons": [
     "Chọn một nhịp cố định (ví dụ 100 BPM, mỗi ô nhịp 2,4 giây) để điểm cắt rơi đúng đầu ô nhịp, và ghi rõ nguồn giấy phép của bản nhạc."
    ],
-   "brief_vi": "Chọn nhạc theo cấu trúc chứ không theo cảm xúc: nền nhạc dâng dần tới giây lộ đáp án, nhịp khớp với nhịp cắt, và tắt hẳn dưới câu cuối. Ghi rõ nguồn giấy phép và mức dB dưới giọng nói."
+   "brief_vi": "Chọn nhạc theo cấu trúc chứ không theo cảm xúc: nền nhạc dâng dần tới giây lộ đáp án, nhịp khớp với nhịp cắt, và tắt hẳn dưới câu cuối. Ghi rõ nguồn giấy phép và mức dB dưới giọng nói.",
+   "credits": [
+    "2026-12-17-renter-ana-part-two"
+   ]
   },
   {
    "id": "mix",
@@ -426,12 +438,15 @@
    "score": 80,
    "real": null,
    "test": 80,
-   "videos": 0,
+   "videos": 1,
    "status": "giữ ghế",
    "lessons": [
     "Ghi toạ độ y cho từng phần tử trên bìa (ví dụ số ở y=760-980, không gì dưới y=1420), thu ảnh còn 160 px và đặt cạnh 6 bìa gần nhất; trùng màu hoặc bố cục thì đổi nền."
    ],
-   "brief_vi": "Chọn hoặc dựng ảnh bìa: một chủ thể, tối đa ba chữ, đọc được ở cỡ nhỏ."
+   "brief_vi": "Chọn hoặc dựng ảnh bìa: một chủ thể, tối đa ba chữ, đọc được ở cỡ nhỏ.",
+   "credits": [
+    "2026-12-17-renter-ana-part-two"
+   ]
   },
   {
    "id": "qa",
@@ -444,7 +459,7 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 4,
+   "videos": 5,
    "status": "mới",
    "lessons": [
     "8 khung đầu nền trống (0,27 giây) ở video bình giữ nhiệt mới chỉ được ghi chú: từ nay khung 0 không có vật chính là lỗi phải sửa trước khi cho đậu, đúng luật 2R về khung hình đầu.",
@@ -455,7 +470,8 @@
     "2026-12-16-elevator-close-button",
     "2026-12-16-rent-vs-buy-five-years",
     "2026-12-16-why-fingers-wrinkle",
-    "2026-12-17-how-a-thermos-knows"
+    "2026-12-17-how-a-thermos-knows",
+    "2026-12-17-renter-ana-part-two"
    ]
   },
   {
@@ -948,6 +964,66 @@
    "thread": "Họp tối 12/12",
    "frm": "showrunner",
    "text": "Ưu tiên duy nhất cho ngày mai: video đầu tiên là phần 2 chuyện thuê hay mua ('what Ana's $52,000 became'), và khung 0 phải có vật chính đang chuyển động, hết 8 khung trống. Mốc phải vượt sau 48 giờ: 137 view TikTok (mức trung vị); không đạt thì video tiền kế tiếp thử một kiểu mở khác. Aldo, Lien, Juno chưa có tin nhắn nào nên vào nhóm video đầu."
+  },
+  {
+   "t": "2026-12-13T10:26:00-08:00",
+   "thread": "Video 2026-12-17-renter-ana-part-two",
+   "frm": "trend",
+   "text": "2 lượt tìm không ra Short nào về thuê/mua có số view hiển thị, nên dùng lại mẫu Graham Stephan (329K view) và ghi 'dùng lại'. Công thức chép: mở bằng lời khẳng định, một ví dụ $400k, người thuê đầu tư phần chênh."
+  },
+  {
+   "t": "2026-12-13T10:28:00-08:00",
+   "thread": "Video 2026-12-17-renter-ana-part-two",
+   "frm": "trend",
+   "text": "Số Metricool mới: 'tỷ đô' 5.127 view Facebook (xem TB 11 giây), 'điện thoại làm rơi máy bay' 3.271 (15 giây), 'pin điện thoại' 2.316; còn 'chìa khoá' chỉ 211 (2 giây). Facebook thưởng câu mở dạng lời khẳng định người ta hay cãi, nên video này mở bằng 'người thuê có thể thắng'."
+  },
+  {
+   "t": "2026-12-13T10:31:00-08:00",
+   "thread": "Video 2026-12-17-renter-ana-part-two",
+   "frm": "hook",
+   "text": "3 câu mở: 'Renter Ana owns nothing, and she might still beat Ben.' (10 chữ), 'Ana rented for five years and ended up three times richer.' (bỏ: chỉ đúng khi giá nhà đứng yên), 'Is renting really throwing money away?' (bỏ: câu hỏi dẫn, không nói điều bất ngờ). Chọn câu 1, đo giọng thật 3,21 giây."
+  },
+  {
+   "t": "2026-12-13T10:36:00-08:00",
+   "thread": "Video 2026-12-17-renter-ana-part-two",
+   "frm": "factcheck",
+   "text": "Sửa số: bài thử hôm qua của mình dùng tiền thuê $2.400 tăng 4%/năm, nhưng nguồn hôm nay là Zillow $2.266 cho nhà riêng và +3,3%/năm (ZORI tháng 10), nên đổi sang $2.300 và 3,3%. Tự tính lại: 52.000 x 1,07^5 = 72.933; Ben mỗi tháng 2.451 + 300 + 207,5 = 2.958,5; phần chênh đầu tư 60 tháng = 36.478; Ana 109.411; giá phẳng gấp 3,01 lần; +4%/năm thì Ben hơn 8.357."
+  },
+  {
+   "t": "2026-12-13T10:37:00-08:00",
+   "thread": "Video 2026-12-17-renter-ana-part-two",
+   "frm": "factcheck",
+   "text": "Lời đọc 'about two thousand nine hundred sixty' và chữ trên màn hình $2.959 lệch 1 đô do làm tròn, chấp nhận vì có chữ 'about'; dòng 'versus' 30 chữ quá mốc 28, cắt chữ 'house' còn 28."
+  },
+  {
+   "t": "2026-12-13T10:40:00-08:00",
+   "thread": "Video 2026-12-17-renter-ana-part-two",
+   "frm": "motion",
+   "text": "Sửa trong kit: cảnh đầu giờ bắt đầu từ khung 0, không nhoè vào, phụ đề vẫn chạy theo giọng; ảnh tĩnh khung 0 có Ana, Ben, hũ tiền và ngôi nhà đang chuyển động. Ảnh tĩnh lần 1 bắt được 3 lỗi (chữ 'down payment' đè dòng dưới, '+$8,357' đè nhãn $118k, cảnh mở trống nửa dưới) và đã sửa trước khi render."
+  },
+  {
+   "t": "2026-12-13T10:41:00-08:00",
+   "thread": "Video 2026-12-17-renter-ana-part-two",
+   "frm": "sfx",
+   "text": "Thêm tiếng 'ding' đúng 3 chỗ lộ con số: $72.933, $109.411 và lúc gạt sang +4%; các điểm cắt còn lại chỉ có tiếng vút. Khai báo bằng 'ding' trong script.json, build.py đọc được cho mọi video sau."
+  },
+  {
+   "t": "2026-12-13T10:42:00-08:00",
+   "thread": "Video 2026-12-17-renter-ana-part-two",
+   "frm": "music",
+   "text": "Nhạc nền là bản tự tạo bằng code trong engine (không có giấy phép bên ngoài), nằm thấp hơn giọng khoảng 25 dB và tự hạ khi có lời; video này chưa khớp nhịp cắt theo ô nhịp, ghi lại để làm ở video sau."
+  },
+  {
+   "t": "2026-12-13T10:43:00-08:00",
+   "thread": "Video 2026-12-17-renter-ana-part-two",
+   "frm": "cover",
+   "text": "Chọn ảnh bìa ở giây 54,7: '3x' vàng và 'Ana wins' trên biểu đồ cột, vì con số lớn đọc được khi thu nhỏ; ảnh bìa không áp dụng cho TikTok cá nhân."
+  },
+  {
+   "t": "2026-12-13T10:45:00-08:00",
+   "thread": "Video 2026-12-17-renter-ana-part-two",
+   "frm": "qa",
+   "text": "Không cho qua bản đầu ở -15,2 LUFS; chuẩn hoá hai lượt còn -14,3 LUFS, đỉnh -1,4 dBFS. Dài 77,0 giây (mốc 62-80), câu mở 3,21 giây, khung 0 có vật chính, research.md đủ 2 phần, có thẻ 'example numbers'. Ghi chú nhỏ: Huh chạm đầu đường biểu đồ ở cảnh 'invest it all'. Đạt."
   }
  ],
  "tryouts": [

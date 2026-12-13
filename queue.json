@@ -1302,6 +1302,23 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-17T08:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7152510250642553475"
+  },
+  {
+   "file": "videos/2026-12-17-renter-ana-part-two.mp4",
+   "kind": "short",
+   "episode": "2026-12-17-renter-ana-part-two",
+   "chapter": 0,
+   "title": "can a renter beat a homeowner? (rent vs buy, part 2)",
+   "sources": [
+    "https://investors.zillowgroup.com/news-and-events/news/news-details/2026/Rental-demand-is-up-20-as-high-lending-costs-stifle-the-for-sale-market/default.aspx",
+    "https://wolfstreet.com/2026/11/19/single-family-rents-multifamily-rents-in-25-large-us-metros/",
+    "https://newslink.mba.org/mba-newslinks/2026/april/mba-newslink-monday-april-13-2026/average-property-tax-bill-rose-3-in-2025-attom-finds/",
+    "https://www.nerdwallet.com/article/insurance/average-homeowners-insurance-cost",
+    "https://www.fool.com/research/average-stock-market-return/",
+    "https://www.fidelity.com/learning-center/trading-investing/sp-500-average-return",
+    "https://www.freddiemac.com/pmms"
+   ],
+   "status": "ready"
   }
  ]
 }

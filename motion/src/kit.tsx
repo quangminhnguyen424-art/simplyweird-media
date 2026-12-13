@@ -168,9 +168,9 @@ export const SwapCards: React.FC<{before: string; after: string; label?: string;
 };
 
 /** Zoom-blur in, slight push, quick blur out. */
-export const Transition: React.FC<{len: number; children: React.ReactNode}> = ({len, children}) => {
+export const Transition: React.FC<{len: number; children: React.ReactNode; noIn?: boolean}> = ({len, children, noIn}) => {
   const f = useCurrentFrame();
-  const inP = interpolate(f, [0, 9], [1, 0], clamp);
+  const inP = noIn ? 0 : interpolate(f, [0, 9], [1, 0], clamp);
   const outP = interpolate(f, [len - 7, len], [0, 1], clamp);
   const z = 1 + 0.35 * inP * inP + 0.03 * (f / len) + 0.25 * outP * outP;
   return <AbsoluteFill style={{transform: `scale(${z})`, filter: `blur(${12 * inP + 14 * outP}px)`, opacity: 1 - outP * 0.5}}>{children}</AbsoluteFill>;
@@ -209,11 +209,14 @@ export const Episode: React.FC<{segs: Seg[]; scenes: SceneMap; title: string}> =
       {segs.map((s, i) => {
         const sc = scenes[s.id];
         if (!sc) throw new Error('No scene component for id ' + s.id);
+        // First scene starts at frame 0 (no empty lead-in, no blur-in): the subject is on screen from the first frame.
+        // Its animation runs LEAD frames ahead of the voice; captions still follow the voice.
+        const first = i === 0;
         return (
-          <Sequence key={s.id} from={starts[i]} durationInFrames={lens[i]}>
+          <Sequence key={s.id} from={first ? 0 : starts[i]} durationInFrames={first ? lens[i] + starts[i] : lens[i]}>
             <Background hue={sc.hue} />
-            <Transition len={lens[i]}><sc.C /></Transition>
-            <Captions text={s.say} dur={s.dur} />
+            <Transition len={first ? lens[i] + starts[i] : lens[i]} noIn={first}><sc.C /></Transition>
+            <Sequence from={first ? starts[i] : 0}><Captions text={s.say} dur={s.dur} /></Sequence>
           </Sequence>
         );
       })}

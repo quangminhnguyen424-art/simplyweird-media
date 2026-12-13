@@ -85,9 +85,12 @@ def render(slug):
     w = work(slug); silent = os.path.join(w, "silent.mp4")
     remotion("render", "src/index.ts", comp_id(slug), silent, "--concurrency=2", "--log=error")
     tl = []
+    # optional per-scene SFX from script.json: "ding": true adds a ding on the reveal (engine mix_audio "num")
+    extra = {x["id"]: x for x in json.load(open(os.path.join(epdir(slug), "script.json")))}
     for s, st in zip(segs, starts):
         a, sr = sf.read(os.path.join(w, s["id"] + ".wav"), dtype="float32")
-        tl.append(({}, st / FPS, st / FPS + len(a) / sr, a, sr))
+        b = {"num": True} if extra.get(s["id"], {}).get("ding") else {}
+        tl.append((b, st / FPS, st / FPS + len(a) / sr, a, sr))
     wav = mix_audio(w, tl, total / FPS, "mix", seed=sum(map(ord, slug)))
     out = os.path.join(ROOT, "out", slug + ".mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", silent, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out], check=True)
