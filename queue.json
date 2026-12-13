@@ -1299,7 +1299,9 @@
     "https://torch.si.edu/2014/09/one-for-the-road",
     "https://www.ipm.org/amomentofscience/learn-thermoses-work/"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-17T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7152510250642553475"
   }
  ]
 }

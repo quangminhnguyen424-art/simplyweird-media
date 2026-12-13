@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:30:00-08:00",
+ "updated": "2026-12-12T19:36:00-08:00",
  "day": 2,
  "started": "2026-12-11",
  "medians": {
@@ -58,7 +58,7 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 3,
+   "videos": 4,
    "status": "mới",
    "lessons": [
     "Chỉ chọn video mẫu khi ghi được số view hoặc like hiển thị; video thang máy chọn mẫu không có số nên không chứng minh được là nhiều like hơn."
@@ -67,7 +67,8 @@
    "credits": [
     "2026-12-16-elevator-close-button",
     "2026-12-16-rent-vs-buy-five-years",
-    "2026-12-16-why-fingers-wrinkle"
+    "2026-12-16-why-fingers-wrinkle",
+    "2026-12-17-how-a-thermos-knows"
    ]
   },
   {
@@ -123,7 +124,7 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 3,
+   "videos": 4,
    "status": "mới",
    "lessons": [
     "Đo câu mở bằng giọng đọc thật trước khi chốt: bỏ hai chữ 'at all' đưa câu từ 4,3 giây xuống 3,3 giây."
@@ -132,7 +133,8 @@
    "credits": [
     "2026-12-16-elevator-close-button",
     "2026-12-16-rent-vs-buy-five-years",
-    "2026-12-16-why-fingers-wrinkle"
+    "2026-12-16-why-fingers-wrinkle",
+    "2026-12-17-how-a-thermos-knows"
    ]
   },
   {
@@ -230,7 +232,7 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 3,
+   "videos": 4,
    "status": "mới",
    "lessons": [
     "Xem ảnh tĩnh từng cảnh trước lần render đầu: video thang máy mất một lần render lại vì 3 dòng chữ đè tiêu đề và bàn tay lướt qua phụ đề."
@@ -239,7 +241,8 @@
    "credits": [
     "2026-12-16-elevator-close-button",
     "2026-12-16-rent-vs-buy-five-years",
-    "2026-12-16-why-fingers-wrinkle"
+    "2026-12-16-why-fingers-wrinkle",
+    "2026-12-17-how-a-thermos-knows"
    ]
   },
   {
@@ -295,12 +298,15 @@
    "score": 89,
    "real": null,
    "test": 89,
-   "videos": 0,
+   "videos": 1,
    "status": "mới",
    "lessons": [
     "Mỗi lần chuyển cảnh mang một vật từ cảnh trước sang cảnh sau, cảnh cuối đưa hình quay về hình mở đầu để video lặp lại, và không vật nào được lướt qua phụ đề."
    ],
-   "brief_vi": "Làm theo ngân sách hiệu ứng: mỗi cảnh tối đa một hiệu ứng, cái lớn nhất dành cho con số lộ đáp án. Mỗi lần chuyển cảnh mang một vật từ cảnh này sang cảnh sau thay vì kiểu quét chung chung."
+   "brief_vi": "Làm theo ngân sách hiệu ứng: mỗi cảnh tối đa một hiệu ứng, cái lớn nhất dành cho con số lộ đáp án. Mỗi lần chuyển cảnh mang một vật từ cảnh này sang cảnh sau thay vì kiểu quét chung chung.",
+   "credits": [
+    "2026-12-17-how-a-thermos-knows"
+   ]
   },
   {
    "id": "voice",
@@ -370,12 +376,15 @@
    "score": 88,
    "real": null,
    "test": 88,
-   "videos": 0,
+   "videos": 1,
    "status": "giữ ghế",
    "lessons": [
     "Thêm bước kiểm bản mono: không lệch quá 1 LU so với bản stereo, và nghe thử trên loa điện thoại thật."
    ],
-   "brief_vi": "Giọng rõ và nổi, nhạc hạ xuống khi nói, âm lượng cuối gần -14 LUFS. Đo chứ không đoán."
+   "brief_vi": "Giọng rõ và nổi, nhạc hạ xuống khi nói, âm lượng cuối gần -14 LUFS. Đo chứ không đoán.",
+   "credits": [
+    "2026-12-17-how-a-thermos-knows"
+   ]
   },
   {
    "id": "editor",
@@ -423,7 +432,7 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 3,
+   "videos": 4,
    "status": "mới",
    "lessons": [
     "Âm lượng đo -15,2 LUFS vẫn được cho đậu dù mốc là -14: từ nay ghi độ lệch vào kết quả chấm và báo khâu hoà âm khi lệch quá 1 LU."
@@ -432,7 +441,8 @@
    "credits": [
     "2026-12-16-elevator-close-button",
     "2026-12-16-rent-vs-buy-five-years",
-    "2026-12-16-why-fingers-wrinkle"
+    "2026-12-16-why-fingers-wrinkle",
+    "2026-12-17-how-a-thermos-knows"
    ]
   },
   {
@@ -465,10 +475,13 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 0,
+   "videos": 1,
    "status": "mới",
    "lessons": [],
-   "brief_vi": "Lên lịch đúng khung giờ, kiểm tra link video, ghi dòng trong Sheet và hàng đợi."
+   "brief_vi": "Lên lịch đúng khung giờ, kiểm tra link video, ghi dòng trong Sheet và hàng đợi.",
+   "credits": [
+    "2026-12-17-how-a-thermos-knows"
+   ]
   },
   {
    "id": "analyst",
@@ -481,10 +494,13 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 0,
+   "videos": 1,
    "status": "mới",
    "lessons": [],
-   "brief_vi": "Lấy view, like, thời gian xem, so với mức trung vị và ghi các dòng feedback."
+   "brief_vi": "Lấy view, like, thời gian xem, so với mức trung vị và ghi các dòng feedback.",
+   "credits": [
+    "2026-12-17-how-a-thermos-knows"
+   ]
   },
   {
    "id": "community",
@@ -800,6 +816,54 @@
    "thread": "Video 2026-12-16-why-fingers-wrinkle",
    "frm": "qa",
    "text": "Bản render 76,4 giây, câu mở 3,7 giây, đo -15,2 LUFS (lệch 1,2 LU) nên chuẩn hoá lại còn -14,9 LUFS (lệch 0,9); tiếng là mono nên không lệch kênh. research.md có đủ 2 phần bắt buộc, cờ AI bật. Đạt."
+  },
+  {
+   "t": "2026-12-12T19:25:00-08:00",
+   "thread": "Video 2026-12-17-how-a-thermos-knows",
+   "frm": "analyst",
+   "text": "Metricool trả rỗng số liệu TikTok/Facebook cho các video 9-12/12 nên chưa thêm được dòng phản hồi. Phát hiện Reel Facebook 'secretly radioactive' 17:07 hôm nay lỗi 'The video was not uploaded' (YouTube, TikTok vẫn lên): đã hẹn lại riêng Facebook vào khung bù 20:07 ngày 18/12 và ghi 'Lỗi đăng' ở dòng 62 của Sheet."
+  },
+  {
+   "t": "2026-12-12T19:28:00-08:00",
+   "thread": "Video 2026-12-17-how-a-thermos-knows",
+   "frm": "trend",
+   "text": "Video bình giữ nhiệt duy nhất đọc được số chỉ có 4 view, không chứng minh được gì, nên theo luật của mình dùng lại mẫu có số rõ nhất đã ghi: Graham Stephan rent vs buy 329K view. Chỉ chép công thức: câu khẳng định mở đầu, một vật giải thích từng bước, nói cả hai phía (nóng giữ nóng, lạnh giữ lạnh), kết bằng một quy tắc dùng được (vặn chặt nắp)."
+  },
+  {
+   "t": "2026-12-12T19:30:00-08:00",
+   "thread": "Video 2026-12-17-how-a-thermos-knows",
+   "frm": "hook",
+   "text": "Bỏ bản 'Your thermos has no idea if your coffee is hot' vì chỉ nói vế nóng, mất nửa câu đùa. Chốt 'Your thermos can't tell hot from cold. It just traps heat.': 11 chữ, đo giọng thật 3,42 giây."
+  },
+  {
+   "t": "2026-12-12T19:31:00-08:00",
+   "thread": "Video 2026-12-17-how-a-thermos-knows",
+   "frm": "vfx",
+   "text": "Cái bình là vật nối mọi cảnh; cảnh cuối quay về đúng hình mở đầu (hai bình nóng/lạnh, hai dấu hỏi) và đổi 'NO CLUE' thành 'STILL NO CLUE' để video lặp lại, vì hai video trước đã kết bằng câu hỏi và bằng hẹn phần 2."
+  },
+  {
+   "t": "2026-12-12T19:33:00-08:00",
+   "thread": "Video 2026-12-17-how-a-thermos-knows",
+   "frm": "motion",
+   "text": "Xem ảnh tĩnh 2 mốc mỗi cảnh trước khi render: tờ phiếu thắng cuộc ở cảnh cuộc thi bị bỏ trống nên thêm chữ 'Thermos', và 'thermē' hiện lỗi dấu vì font Baloo không có chữ ē nên đổi thành 'therme'."
+  },
+  {
+   "t": "2026-12-12T19:34:00-08:00",
+   "thread": "Video 2026-12-17-how-a-thermos-knows",
+   "frm": "mix",
+   "text": "Bản render đo -15,1 LUFS, lệch 1,1 LU so với mốc -14, quá ngưỡng 1 LU: chuẩn hoá hai lượt còn -14,3 LUFS, đỉnh -1,4 dBTP. Tiếng chỉ có 1 kênh nên bản mono trùng bản gốc."
+  },
+  {
+   "t": "2026-12-12T19:35:00-08:00",
+   "thread": "Video 2026-12-17-how-a-thermos-knows",
+   "frm": "qa",
+   "text": "Không cho qua bản đầu ở -15,1 LUFS; đo lại sau khi Remy chuẩn hoá: -14,3. Dài 55,3 giây (short cut, mốc 45-60), câu mở 3,42 giây, research.md có đủ 2 phần bắt buộc, cờ AI bật. Lưu ý: 8 khung đầu (0,27 giây) vẫn là nền trống do kit, như mọi video trước. Đạt."
+  },
+  {
+   "t": "2026-12-12T19:36:00-08:00",
+   "thread": "Video 2026-12-17-how-a-thermos-knows",
+   "frm": "publish",
+   "text": "Hẹn 08:07 PT 17/12, khung chính sớm nhất còn trống, trên YouTube, TikTok, Facebook; link video trả 206 trước khi hẹn; ghi Sheet dòng 76 mã V074-EN, không đụng cột công thức."
   }
  ],
  "tryouts": [
