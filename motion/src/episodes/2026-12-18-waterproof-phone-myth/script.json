@@ -1,0 +1,30 @@
+[
+ {
+  "id": "hook",
+  "say": "Your waterproof phone isn't. Its warranty won't cover water."
+ },
+ {
+  "id": "code",
+  "say": "IP sixty-eight is a code. Six is the top score for dust. Eight means it can stay underwater past one meter."
+ },
+ {
+  "id": "depth",
+  "say": "But the maker picks how deep. Newer iPhones are tested at six meters for thirty minutes. Galaxy phones, one and a half."
+ },
+ {
+  "id": "lab",
+  "say": "And the test is gentle: a brand-new phone, still fresh water, lowered in slowly. No pool, no ocean, no splashing."
+ },
+ {
+  "id": "glue",
+  "say": "The weird part? Mostly glue keeps the water out, and glue wears out. Repair experts say a year or two in, much of it is gone."
+ },
+ {
+  "id": "fine",
+  "say": "In twenty twenty-two, Samsung was fined fourteen million Australian dollars for ads showing its phones in pools and the sea."
+ },
+ {
+  "id": "cta",
+  "say": "So rinse it after the pool, and never charge it wet. Ever drowned a waterproof phone? Tell me, then follow."
+ }
+]

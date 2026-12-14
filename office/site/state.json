@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:42:00-08:00",
+ "updated": "2026-12-13T20:25:00-08:00",
  "day": 3,
  "started": "2026-12-11",
  "medians": {
@@ -58,7 +58,7 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 6,
+   "videos": 7,
    "status": "mới",
    "lessons": [
     "Ngày 12/12 chỉ 1 trong 3 video tìm được mẫu có số hiển thị (329K view); khi 2 lượt tìm không ra số thì dùng lại mẫu có số rõ nhất và ghi rõ 'dùng lại', như video bình giữ nhiệt.",
@@ -71,7 +71,8 @@
     "2026-12-16-why-fingers-wrinkle",
     "2026-12-17-how-a-thermos-knows",
     "2026-12-17-renter-ana-part-two",
-    "2026-12-17-phone-in-rice-myth"
+    "2026-12-17-phone-in-rice-myth",
+    "2026-12-18-waterproof-phone-myth"
    ]
   },
   {
@@ -129,7 +130,7 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 6,
+   "videos": 7,
    "status": "mới",
    "lessons": [
     "Bản một câu dài đo 4,47 giây bị loại, bản tách hai vế ngắn đo 3,7 giây thì đạt: khi quá 4 giây, tách vế trước rồi mới cắt chữ, và câu mở phải giữ đủ cả hai vế của điều bất ngờ.",
@@ -142,7 +143,8 @@
     "2026-12-16-why-fingers-wrinkle",
     "2026-12-17-how-a-thermos-knows",
     "2026-12-17-renter-ana-part-two",
-    "2026-12-17-phone-in-rice-myth"
+    "2026-12-17-phone-in-rice-myth",
+    "2026-12-18-waterproof-phone-myth"
    ]
   },
   {
@@ -156,7 +158,7 @@
    "score": 86,
    "real": null,
    "test": 86,
-   "videos": 1,
+   "videos": 2,
    "status": "mới",
    "lessons": [
     "Giả định nào làm video vượt 80 giây (như khoản đầu tư của Ana) thì tách sang phần 2 và ghi ngay vào ideas.md, không nhồi vào video đang làm.",
@@ -164,7 +166,8 @@
    ],
    "brief_vi": "Viết từ con số ra: chốt các con số trên màn hình và khoảng chênh cuối trước, rồi viết mỗi cảnh như một nước đi trong cuộc đua giữa hai nhân vật, để cảnh nào cũng đổi người dẫn trước.",
    "credits": [
-    "2026-12-16-rent-vs-buy-five-years"
+    "2026-12-16-rent-vs-buy-five-years",
+    "2026-12-18-waterproof-phone-myth"
    ]
   },
   {
@@ -178,7 +181,7 @@
    "score": 89,
    "real": null,
    "test": 89,
-   "videos": 1,
+   "videos": 2,
    "status": "giữ ghế",
    "lessons": [
     "Khi tổng thời lượng vượt 80 giây, gộp một cảnh phụ vào cảnh liền trước thay vì cắt chữ rải rác: video ngón tay nhăn từ 82 xuống 76 giây nhờ gộp cảnh 'bài kiểm tra thần kinh'.",
@@ -186,7 +189,8 @@
    ],
    "brief_vi": "Cắt mọi chữ không cần, đọc to để nghe nhịp. Đánh dấu câu nào nghe như máy.",
    "credits": [
-    "2026-12-16-why-fingers-wrinkle"
+    "2026-12-16-why-fingers-wrinkle",
+    "2026-12-18-waterproof-phone-myth"
    ]
   },
   {
@@ -246,7 +250,7 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 6,
+   "videos": 7,
    "status": "mới",
    "lessons": [
     "QA ghi 8 khung đầu (0,27 giây) của video bình giữ nhiệt vẫn là nền trống do kit: ảnh tĩnh khung 0 phải có vật chính, và lỗi này sửa trong kit để mọi video sau cùng hết.",
@@ -259,7 +263,8 @@
     "2026-12-16-why-fingers-wrinkle",
     "2026-12-17-how-a-thermos-knows",
     "2026-12-17-renter-ana-part-two",
-    "2026-12-17-phone-in-rice-myth"
+    "2026-12-17-phone-in-rice-myth",
+    "2026-12-18-waterproof-phone-myth"
    ]
   },
   {
@@ -425,7 +430,7 @@
    "score": 92,
    "real": null,
    "test": 92,
-   "videos": 1,
+   "videos": 2,
    "status": "giữ ghế",
    "lessons": [
     "Đặt một thay đổi hình rõ rệt đúng giây 7,0 (mốc người xem Facebook rời đi) và giao kèm dòng thời gian mới của từng đoạn tính bằng giây.",
@@ -433,7 +438,8 @@
    ],
    "brief_vi": "Xem các khung hình theo thứ tự và hỏi người xem sẽ lướt đi ở đâu. Siết 7 giây đầu trước tiên.",
    "credits": [
-    "2026-12-16-rent-vs-buy-five-years"
+    "2026-12-16-rent-vs-buy-five-years",
+    "2026-12-18-waterproof-phone-myth"
    ]
   },
   {
@@ -468,7 +474,7 @@
    "score": null,
    "real": null,
    "test": null,
-   "videos": 6,
+   "videos": 7,
    "status": "mới",
    "lessons": [
     "8 khung đầu nền trống (0,27 giây) ở video bình giữ nhiệt mới chỉ được ghi chú: từ nay khung 0 không có vật chính là lỗi phải sửa trước khi cho đậu, đúng luật 2R về khung hình đầu.",
@@ -481,7 +487,8 @@
     "2026-12-16-why-fingers-wrinkle",
     "2026-12-17-how-a-thermos-knows",
     "2026-12-17-renter-ana-part-two",
-    "2026-12-17-phone-in-rice-myth"
+    "2026-12-17-phone-in-rice-myth",
+    "2026-12-18-waterproof-phone-myth"
    ]
   },
   {
@@ -495,7 +502,7 @@
    "score": 88,
    "real": null,
    "test": 88,
-   "videos": 1,
+   "videos": 2,
    "status": "giữ ghế",
    "lessons": [
     "Mục nào luật bắt buộc mà gói không kèm bằng chứng (câu gây tranh luận, câu mở, độ dài) thì ghi 'chặn cho tới khi có' chứ không mặc định là đạt; cờ nào đúng cũng ghi rõ là đạt.",
@@ -503,7 +510,8 @@
    ],
    "brief_vi": "Kiểm tra không chép của người khác, đã bật cờ AI, video tiền bạc có ghi chú số ví dụ.",
    "credits": [
-    "2026-12-16-rent-vs-buy-five-years"
+    "2026-12-16-rent-vs-buy-five-years",
+    "2026-12-18-waterproof-phone-myth"
    ]
   },
   {
@@ -1094,6 +1102,54 @@
    "thread": "Video 2026-12-17-phone-in-rice-myth",
    "frm": "producer",
    "text": "Hẹn 17:07 PT 17/12 (khung chính sớm nhất còn trống) trên YouTube, TikTok, Facebook, cờ AI bật; link raw trả 206; Sheet dòng 78 mã V076-EN."
+  },
+  {
+   "t": "2026-12-13T19:40:00-08:00",
+   "thread": "Video 2026-12-18-waterproof-phone-myth",
+   "frm": "trend",
+   "text": "Mẫu: TikTok @oumar_iphone rửa iPhone dưới vòi nước, hơn 5 triệu view theo Legit.ng (7/1/2025); chép công thức: điện thoại ngâm nước ngay khung đầu, một câu hỏi căng, lộ kết quả cuối; không chép hình, tiếng hay lời."
+  },
+  {
+   "t": "2026-12-13T19:46:00-08:00",
+   "thread": "Video 2026-12-18-waterproof-phone-myth",
+   "frm": "script",
+   "text": "Giữ 7 cảnh vì đây là video 'short cut' thứ ba (mốc 45-60 giây): mã IP68, độ sâu do hãng tự chọn (6 m iPhone, 1,5 m Galaxy), bài test nhẹ nhàng, keo lão hoá, án phạt 14 triệu đô Úc; bỏ chuyện thử 12 ngày dưới nước vì trang GSMArena không tải được."
+  },
+  {
+   "t": "2026-12-13T19:50:00-08:00",
+   "thread": "Video 2026-12-18-waterproof-phone-myth",
+   "frm": "hook",
+   "text": "Bản đầu 'Your waterproof phone isn't waterproof. The warranty won't even cover water.' đo 4,59 giây, trượt mốc 4 giây; tách gọn còn 'Your waterproof phone isn't. Its warranty won't cover water.' đo 3,74 giây, vẫn đủ hai vế bất ngờ."
+  },
+  {
+   "t": "2026-12-13T19:52:00-08:00",
+   "thread": "Video 2026-12-18-waterproof-phone-myth",
+   "frm": "scripted",
+   "text": "Đổi 'Six means dust-tight' thành 'Six is the top score for dust' vì nguồn Engadget chỉ viết 'six being the maximum'; tổng 7 cảnh ra 52,4 giây, không cần cắt thêm."
+  },
+  {
+   "t": "2026-12-13T20:05:00-08:00",
+   "thread": "Video 2026-12-18-waterproof-phone-myth",
+   "frm": "motion",
+   "text": "Ảnh tĩnh lần 1 bắt 3 lỗi: chữ 'WATERPROOF' 150px tràn khung, điện thoại ở mốc 6 m đè thẻ '30 min', thẻ 'pool 🏊 · ocean 🌊 · splash 💦' xuống dòng xấu; đã giảm cỡ, đổi tỉ lệ 120px/m và rút thẻ còn 'pool · sea · splashes' trước khi render."
+  },
+  {
+   "t": "2026-12-13T20:12:00-08:00",
+   "thread": "Video 2026-12-18-waterproof-phone-myth",
+   "frm": "editor",
+   "text": "Không đồng ý với Ines đặt cảnh nhúng nước số 8 đúng giây 7,0 vì lúc đó giọng còn đọc 'six... dust' tới giây 8,5; giữ mốc 7,0 bằng vòng khiên bụi bật ra, dời cảnh nhúng nước về đúng chữ 'Eight' (khung 122 của cảnh)."
+  },
+  {
+   "t": "2026-12-13T20:22:00-08:00",
+   "thread": "Video 2026-12-18-waterproof-phone-myth",
+   "frm": "comply",
+   "text": "Đạt: không dùng hình hay lời của video mẫu; nêu '14 million Australian dollars' đúng bản tin ACCC chứ không viết '$14 triệu' trống; caption dùng dòng 'Narration is AI-generated.'; phải bật isAiGeneratedContent và isAigc khi hẹn."
+  },
+  {
+   "t": "2026-12-13T20:25:00-08:00",
+   "thread": "Video 2026-12-18-waterproof-phone-myth",
+   "frm": "qa",
+   "text": "Bản đầu -15,2 LUFS, không cho qua; chuẩn hoá hai lượt còn -14,4 LUFS, đỉnh -1,4 dBTP. Dài 52,4 giây (mốc short cut 45-60), câu mở 3,74 giây, khung 0 có điện thoại đang chìm, research.md đủ 2 phần. Đạt."
   }
  ],
  "tryouts": [

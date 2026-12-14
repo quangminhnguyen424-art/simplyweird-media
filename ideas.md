@@ -53,7 +53,8 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] can your phone crash a plane? airplane mode myths (FCC radio rule, tower-hopping, headset buzz, EU 5G pico-cell 2022, chatty seatmates) (2026-12-12-airplane-mode-myth)
 - [x] is incognito mode really private? 4 myths (sites see you + IP, network owner sees traffic, downloads/bookmarks stay, no malware shield; Safari 2005, Chrome 2008; 2024 settlement: billions of records deleted) (2026-12-14-incognito-mode-myths)
 - [x] does rice save a wet phone? (Apple 2024 help page: don't, rice bits can damage it; Gazelle 2014 sponge test 24 h: open air 7.6 mL, silica 6.1, cat litter 5.5, raw rice 4.0; corrosion instant, worse while on; off, tap port down, airflow, 30 min to 24 h, no heat/swabs; 45M-view buzz video pushes water out of the speaker only; ends teasing the waterproof video) (2026-12-17-phone-in-rice-myth)
-- [ ] is your "waterproof" phone really waterproof? (IP ratings tested in fresh water only, not pools/salt/soda; seals age; teased at the end of the rice video, make it soon)
+- [x] is your "waterproof" phone really waterproof? (Apple IP68 6 m/30 min, Galaxy 1.5 m fresh water; 6 = top dust score, 8 = past 1 m, maker sets depth; test = new phone, still fresh water, gentle; mostly glue, iFixit "a year or two"; liquid damage not under warranty; ACCC 2022 A$14M for pool/sea ads, charging wet corrodes port; ends "ever drowned one?"; short cut 52 s) (2026-12-18-waterproof-phone-myth)
+- [ ] does a phone case really protect your phone? (or: why do phone screens crack from a tiny drop?)
 
 ## Numbers that sound fake (big `Count` animations, size comparisons)
 - [x] how heavy is a cloud? (2026-11-25-how-heavy-is-a-cloud)

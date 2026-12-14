@@ -1341,6 +1341,21 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-17T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7441760241247535226"
+  },
+  {
+   "file": "videos/2026-12-18-waterproof-phone-myth.mp4",
+   "kind": "short",
+   "episode": "2026-12-18-waterproof-phone-myth",
+   "chapter": 0,
+   "title": "is your waterproof phone really waterproof? (IP68, explained)",
+   "sources": [
+    "https://support.apple.com/en-us/108039",
+    "https://www.samsung.com/au/support/mobile-devices/water-and-dust-protection-ip68-rating/",
+    "https://www.engadget.com/2222493/phone-ip68-rating-misleading-heres-why/",
+    "https://www.ifixit.com/News/your-phone-is-never-waterproof-no-matter-what-the-maker-says",
+    "https://www.accc.gov.au/media-release/samsung-australia-to-pay-14m-penalty-for-misleading-water-resistance-claims"
+   ],
+   "status": "ready"
   }
  ]
 }
