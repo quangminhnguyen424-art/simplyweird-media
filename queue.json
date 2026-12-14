@@ -1374,7 +1374,9 @@
     "https://science.nasa.gov/earth/earth-observatory/slowdown-of-the-motion-of-the-ocean/",
     "https://oceanservice.noaa.gov/facts/amoc.html"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-18T12:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7175059609658410579"
   }
  ]
 }
