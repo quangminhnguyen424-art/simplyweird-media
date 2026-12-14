@@ -2,61 +2,61 @@
  {
   "id": "hook",
   "say": "Every house is standing on giant concrete feet you never see.",
-  "dur": 3.614
+  "dur": 3.772
  },
  {
   "id": "dirt",
   "say": "Because dirt is squishy. A heavy wall on soft ground slowly sinks, like sneakers in deep snow.",
-  "dur": 6.218
+  "dur": 6.894
  },
  {
   "id": "footing",
   "say": "So builders pour a footing first. A concrete strip wider than the wall, spreading the weight out like a snowshoe.",
-  "dur": 6.731
+  "dur": 6.547
  },
  {
   "id": "frost",
   "say": "And it goes deep. Water in soil grows about nine percent when it freezes, and the ice can lift the ground, house and all.",
-  "dur": 7.728
+  "dur": 8.321
  },
  {
   "id": "depth",
   "say": "So footings sit below the frost line. That's a few inches in Florida, but more than six feet in the far north.",
-  "dur": 6.706
+  "dur": 6.532
  },
  {
   "id": "squeeze",
   "say": "Next comes steel. Concrete is amazing when you squeeze it, but pull on it, and it gives up at less than a tenth of that.",
-  "dur": 6.916
+  "dur": 7.026
  },
  {
   "id": "rebar",
   "say": "So steel rebar goes inside to handle the pulling, and its bumpy ridges grip the concrete, so the two work as one.",
-  "dur": 7.427
+  "dur": 7.38
  },
  {
   "id": "pour",
   "say": "Wooden forms shape the walls, and the concrete goes in all at once, so there's no weak seam between old and new.",
-  "dur": 7.297
+  "dur": 6.748
  },
  {
   "id": "weird",
   "say": "Now the weird part. Concrete doesn't dry. It reacts with water, so builders keep it wet to make it stronger.",
-  "dur": 6.987
+  "dur": 7.6
  },
  {
   "id": "years",
   "say": "Most of the strength shows up in the first month, but that reaction keeps going, slowly, for years.",
-  "dur": 5.695
+  "dur": 6.709
  },
  {
   "id": "bolts",
   "say": "Last, steel bolts go seven inches into the concrete, so the wind can't slide your house off.",
-  "dur": 5.855
+  "dur": 5.642
  },
  {
   "id": "cta",
   "say": "So, did you know your house was still getting stronger? Tell me in the comments.",
-  "dur": 4.141
+  "dur": 4.509
  }
 ]
