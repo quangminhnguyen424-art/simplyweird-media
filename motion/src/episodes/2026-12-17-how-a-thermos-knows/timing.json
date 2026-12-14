@@ -2,36 +2,36 @@
  {
   "id": "hook",
   "say": "Your thermos can't tell hot from cold. It just traps heat.",
-  "dur": 3.42
+  "dur": 3.602
  },
  {
   "id": "doors",
   "say": "Heat escapes three ways: by touch, by swirling air, and by an invisible infrared glow. A thermos blocks all three.",
-  "dur": 7.878
+  "dur": 7.746
  },
  {
   "id": "vacuum",
   "say": "It's two walls with almost no air between them. No air means nothing to touch and nothing to swirl, so heat is stuck.",
-  "dur": 7.493
+  "dur": 6.791
  },
  {
   "id": "mirror",
   "say": "And the walls are shiny like a mirror, so the infrared glow bounces back. Hot coffee stays hot, and summer heat stays out.",
-  "dur": 8.039
+  "dur": 7.309
  },
  {
   "id": "dewar",
   "say": "A scientist named James Dewar built it in eighteen ninety-two to hold liquid oxygen, which boils at minus one eighty-three Celsius.",
-  "dur": 9.159
+  "dur": 7.006
  },
  {
   "id": "name",
   "say": "He never patented it. Two German glassblowers did, in nineteen oh four, and a contest named it Thermos, from the Greek word for heat.",
-  "dur": 8.41
+  "dur": 7.229
  },
  {
   "id": "cta",
   "say": "Its weak spot is the cap, where heat sneaks out. So screw it tight, because your thermos still can't tell hot from cold.",
-  "dur": 7.487
+  "dur": 6.619
  }
 ]

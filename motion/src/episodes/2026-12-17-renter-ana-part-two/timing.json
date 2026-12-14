@@ -2,51 +2,51 @@
  {
   "id": "hook",
   "say": "Renter Ana owns nothing, and she might still beat Ben.",
-  "dur": 3.207
+  "dur": 3.94
  },
  {
   "id": "recap",
   "say": "Part one: Ben bought a four hundred thousand dollar house. Ana rented and kept the fifty-two thousand Ben spent to buy.",
-  "dur": 7.689
+  "dur": 7.161
  },
  {
   "id": "lump",
   "say": "Ana puts all fifty-two thousand into a simple stock fund. We'll assume seven percent a year, less than the long-run average of about ten.",
-  "dur": 8.877
+  "dur": 6.981
  },
  {
   "id": "grow",
   "say": "Five years later, that pile alone grows to about seventy-three thousand dollars.",
-  "dur": 4.952
+  "dur": 4.608
  },
  {
   "id": "bills",
   "say": "With taxes and insurance, Ben pays about two thousand nine hundred sixty a month. Ana's rent starts at twenty-three hundred.",
-  "dur": 7.917
+  "dur": 6.398
  },
  {
   "id": "gap",
   "say": "So Ana invests the gap, about six hundred sixty a month. Her rent rises every year, so the gap shrinks.",
-  "dur": 7.105
+  "dur": 6.497
  },
  {
   "id": "total",
   "say": "Those monthly leftovers grow to about thirty-six thousand. Ana's total after five years: about one hundred nine thousand dollars.",
-  "dur": 8.86
+  "dur": 7.398
  },
  {
   "id": "versus",
   "say": "If prices stay flat, Ben walks away with thirty-six thousand, so Ana has three times more. If prices grow four percent a year, Ben wins by about eight thousand.",
-  "dur": 11.234
+  "dur": 9.353
  },
  {
   "id": "catch",
   "say": "The catch? Ana has to really invest every spare dollar, and stocks can crash. But Ben's leaky roof isn't even counted yet.",
-  "dur": 7.991
+  "dur": 7.664
  },
  {
   "id": "cta",
   "say": "Team Ben or team Ana? Comment your rent or mortgage, and follow for more.",
-  "dur": 4.727
+  "dur": 4.16
  }
 ]
