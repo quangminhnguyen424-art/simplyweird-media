@@ -1,0 +1,50 @@
+[
+ {
+  "id": "hook",
+  "say": "Every house is standing on giant concrete feet you never see."
+ },
+ {
+  "id": "dirt",
+  "say": "Because dirt is squishy. A heavy wall on soft ground slowly sinks, like sneakers in deep snow."
+ },
+ {
+  "id": "footing",
+  "say": "So builders pour a footing first. A concrete strip wider than the wall, spreading the weight out like a snowshoe."
+ },
+ {
+  "id": "frost",
+  "say": "And it goes deep. Water in soil grows about nine percent when it freezes, and the ice can lift the ground, house and all."
+ },
+ {
+  "id": "depth",
+  "say": "So footings sit below the frost line. That's a few inches in Florida, but more than six feet in the far north."
+ },
+ {
+  "id": "squeeze",
+  "say": "Next comes steel. Concrete is amazing when you squeeze it, but pull on it, and it gives up at less than a tenth of that."
+ },
+ {
+  "id": "rebar",
+  "say": "So steel rebar goes inside to handle the pulling, and its bumpy ridges grip the concrete, so the two work as one."
+ },
+ {
+  "id": "pour",
+  "say": "Wooden forms shape the walls, and the concrete goes in all at once, so there's no weak seam between old and new."
+ },
+ {
+  "id": "weird",
+  "say": "Now the weird part. Concrete doesn't dry. It reacts with water, so builders keep it wet to make it stronger."
+ },
+ {
+  "id": "years",
+  "say": "Most of the strength shows up in the first month, but that reaction keeps going, slowly, for years."
+ },
+ {
+  "id": "bolts",
+  "say": "Last, steel bolts go seven inches into the concrete, so the wind can't slide your house off."
+ },
+ {
+  "id": "cta",
+  "say": "So, did you know your house was still getting stronger? Tell me in the comments."
+ }
+]

@@ -76,3 +76,6 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] two friends: brand-new car vs the same car 3 years old (KBB 16/12/11% -> $50k worth $30,500 at yr 3, Leo keeps $19,500; Nov 2026 avg new $51,091; loans 6.35% new vs 11.19% used Q2 2026; warranty 3 yr/36k) (2026-12-15-new-car-vs-three-year-old)
 - [x] two friends: renting vs buying the same home for 5 years (Ben buys $400k, 10% down + 3% closing = $52k; 7.23% Freddie Mac Dec 10 2026; first payment $2,451 = $2,169 interest / $282 principal; 5 yrs $126,751 interest vs $20,306 principal; sell at ~6%: flat -> $36,306, +4%/yr -> $117,768; NAR Nov 2026 median $409,400, -0.1%; ends teasing part 2) (2026-12-16-rent-vs-buy-five-years)
 - [x] PART 2: what Ana's $52,000 became (7% assumed vs S&P ~10% since 1928 -> $72,933; Ben's real monthly $2,959 = P&I + 0.9% tax (ATTOM) + $2,490/yr insurance (NerdWallet); Ana rent $2,300 (Zillow SFR $2,266) +3.3%/yr (ZORI Oct 2026); gap $659 -> $36,478; Ana $109,411: flat prices 3x Ben's $36k, +4% Ben wins by $8,357; repairs not counted; comment-your-rent ending) (2026-12-17-renter-ana-part-two)
+
+## House-building series (owner request, Dec 2026)
+- [x] how a house foundation works (footing, frost line, rebar, pour, curing, anchor bolts) (2026-12-19-how-house-foundations-work)
