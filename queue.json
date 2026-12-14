@@ -1358,6 +1358,23 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-18T08:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3981520602969063244"
+  },
+  {
+   "file": "videos/2026-12-18-ice-melts-slower-salt-water.mp4",
+   "kind": "short",
+   "episode": "2026-12-18-ice-melts-slower-salt-water",
+   "chapter": 0,
+   "title": "does ice melt faster in salt water? (try it tonight)",
+   "sources": [
+    "https://van.physics.illinois.edu/qa/listing.php?id=13496",
+    "https://web.mit.edu/blossoms/sites/default/files/video/transcript/Ice-CubeMelt-Transcript.pdf",
+    "https://mirjamglessmer.com/2018/07/23/experiment-ice-cubes-melting-in-fresh-water-and-salt-water/",
+    "https://ronnyerrmann.uk/2022/02/24/expiment-melting-a-dyed-ice-cube-in-salt-water-and-fresh-water-which-one-melts-first/",
+    "https://www.scientificamerican.com/article/salt-on-ice/",
+    "https://science.nasa.gov/earth/earth-observatory/slowdown-of-the-motion-of-the-ocean/",
+    "https://oceanservice.noaa.gov/facts/amoc.html"
+   ],
+   "status": "ready"
   }
  ]
 }

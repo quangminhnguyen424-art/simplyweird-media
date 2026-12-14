@@ -32,6 +32,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] why fingers wrinkle in water (nerves not soaking: 1930s damaged-nerve fingers stay smooth = nerve test; vessels constrict, pad shrinks, skin buckles; Changizi 2011 rain treads; Newcastle 2013 wet marbles 12% faster, dry no difference; Berlin 2014 PLOS ONE no boost; Binghamton 2025 same pattern every time; ends on wet-soap test) (2026-12-16-why-fingers-wrinkle)
 - [x] how does a thermos know hot from cold? (it doesn't: 3 heat doors touch/swirl/glow, 2 walls + vacuum, silvered walls bounce infrared, works both ways; cap = weak spot; Dewar 1892 liquid oxygen -183 C, never patented; 1904 two German glassblowers + naming contest, Greek therme = heat; loop ending; short cut 55 s) (2026-12-17-how-a-thermos-knows)
 
+- [x] does ice melt faster in salt water? (no: cold meltwater floats on denser salt water as a blanket, no convection; fresh: cold melt sinks, warm rises; one home test ~2x as long; road salt works by touching + lower freezing point; NASA: Arctic melt freshens North Atlantic, harder to sink, AMOC can slow; NOAA 1,000-yr loop; food-colouring tip; loop ending) (2026-12-18-ice-melts-slower-salt-water)
 ## Countdown lists (use the `Counter` "n/N" bar, one item per scene)
 - [x] 5 animals with superpowers that sound fake (2026-12-08-animal-superpowers-sound-fake)
 - [x] 5 animals that are basically immortal (or close) (2026-11-26-basically-immortal-animals)

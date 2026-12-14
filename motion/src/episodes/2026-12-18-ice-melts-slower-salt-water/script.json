@@ -1,0 +1,12 @@
+[
+ {"id": "hook", "say": "This ice cube melts slower in salt water. Way slower."},
+ {"id": "roads", "say": "Wait. We dump salt on icy roads to melt them. So the salty glass should win, right?"},
+ {"id": "test", "say": "Try it. Two glasses of room temperature water, a few spoons of salt in one, and one ice cube in each."},
+ {"id": "race", "say": "Plain water wins easily. In one home test, the salty ice cube lasted about twice as long."},
+ {"id": "sink", "say": "Here's why. Meltwater is ice cold, and cold water is heavier than warm water. So it sinks, and warm water rushes up to the ice."},
+ {"id": "float", "say": "But salt water is even heavier. So the cold meltwater can't sink. It floats on top, like a blanket."},
+ {"id": "blanket", "say": "Now the ice sits in its own freezing puddle, cut off from the warm water below. No stirring, slow melting."},
+ {"id": "salt", "say": "And the roads? Salt only melts ice it actually touches, because salty water has to get much colder before it can freeze."},
+ {"id": "ocean", "say": "It gets weirder. Melting Arctic ice makes the Atlantic less salty, so its water is harder to sink, and that can slow a giant ocean current."},
+ {"id": "cta", "say": "Add food coloring and you'll actually see the blanket. Follow for more, and remember."}
+]

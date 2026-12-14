@@ -1,0 +1,52 @@
+[
+ {
+  "id": "hook",
+  "say": "This ice cube melts slower in salt water. Way slower.",
+  "dur": 3.564
+ },
+ {
+  "id": "roads",
+  "say": "Wait. We dump salt on icy roads to melt them. So the salty glass should win, right?",
+  "dur": 5.329
+ },
+ {
+  "id": "test",
+  "say": "Try it. Two glasses of room temperature water, a few spoons of salt in one, and one ice cube in each.",
+  "dur": 6.81
+ },
+ {
+  "id": "race",
+  "say": "Plain water wins easily. In one home test, the salty ice cube lasted about twice as long.",
+  "dur": 6.205
+ },
+ {
+  "id": "sink",
+  "say": "Here's why. Meltwater is ice cold, and cold water is heavier than warm water. So it sinks, and warm water rushes up to the ice.",
+  "dur": 8.953
+ },
+ {
+  "id": "float",
+  "say": "But salt water is even heavier. So the cold meltwater can't sink. It floats on top, like a blanket.",
+  "dur": 6.557
+ },
+ {
+  "id": "blanket",
+  "say": "Now the ice sits in its own freezing puddle, cut off from the warm water below. No stirring, slow melting.",
+  "dur": 6.722
+ },
+ {
+  "id": "salt",
+  "say": "And the roads? Salt only melts ice it actually touches, because salty water has to get much colder before it can freeze.",
+  "dur": 7.935
+ },
+ {
+  "id": "ocean",
+  "say": "It gets weirder. Melting Arctic ice makes the Atlantic less salty, so its water is harder to sink, and that can slow a giant ocean current.",
+  "dur": 9.283
+ },
+ {
+  "id": "cta",
+  "say": "Add food coloring and you'll actually see the blanket. Follow for more, and remember.",
+  "dur": 4.786
+ }
+]

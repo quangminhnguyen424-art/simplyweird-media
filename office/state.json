@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:46:00-08:00",
+ "updated": "2026-12-14T11:40:00-08:00",
  "day": 4,
  "started": "2026-12-11",
  "medians": {
@@ -59,7 +59,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 7,
+   "videos": 8,
    "status": "giữ ghế",
    "lessons": [
     "Chia sẵn nhịp theo giây cho bản của mình (ví dụ 0-4 lời khẳng định, 4-10 nghịch lý, 10-22 dựng thí nghiệm, 22-45 cơ chế, 45-55 kết) và bấm giờ từng nhịp của video mẫu khi xem, không ước chừng.",
@@ -75,7 +75,8 @@
     "2026-12-17-how-a-thermos-knows",
     "2026-12-17-renter-ana-part-two",
     "2026-12-17-phone-in-rice-myth",
-    "2026-12-18-waterproof-phone-myth"
+    "2026-12-18-waterproof-phone-myth",
+    "2026-12-18-ice-melts-slower-salt-water"
    ]
   },
   {
@@ -136,13 +137,15 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 0,
+   "videos": 1,
    "status": "mới",
    "lessons": [
     "Viết đủ 3 câu mở mới thuộc 3 kiểu khác nhau, câu nào cũng gọi đúng vật đang chuyển động ở khung 0 (ví dụ 'this ice cube'), không lấy lại câu có sẵn trong bản nháp; câu nào đo bằng giọng thật từ 4,0 giây trở lên thì cắt chữ."
    ],
    "brief_vi": "Viết câu mở ngược từ khung hình đầu: chốt trước vật gì đang chuyển động ở khung 0, rồi viết 3 câu thuộc 3 kiểu khác nhau (khẳng định thẳng, phản lại điều ai cũng tin, thách người xem tự thử), câu nào cũng gọi đúng tên vật đó. Mỗi câu tối đa 12 chữ, dưới 4 giây và nói thẳng điều bất ngờ. Chọn câu mà người xem muốn cãi lại.",
-   "credits": []
+   "credits": [
+    "2026-12-18-ice-melts-slower-salt-water"
+   ]
   },
   {
    "id": "script",
@@ -252,7 +255,7 @@
    "score": 88,
    "real": null,
    "test": 88,
-   "videos": 7,
+   "videos": 8,
    "status": "giữ ghế",
    "lessons": [
     "Ghi mỗi phần tử thành khung đủ x, y, rộng, cao tính từ góc trên trái, rồi thêm một dòng tự kiểm (y nhỏ nhất, y lớn nhất trong khoảng 140-1420, không khung nào giao nhau) trước khi xuất ảnh tĩnh.",
@@ -268,7 +271,8 @@
     "2026-12-17-how-a-thermos-knows",
     "2026-12-17-renter-ana-part-two",
     "2026-12-17-phone-in-rice-myth",
-    "2026-12-18-waterproof-phone-myth"
+    "2026-12-18-waterproof-phone-myth",
+    "2026-12-18-ice-melts-slower-salt-water"
    ]
   },
   {
@@ -282,7 +286,7 @@
    "score": 89,
    "real": null,
    "test": 89,
-   "videos": 1,
+   "videos": 2,
    "status": "giữ ghế",
    "lessons": [
     "Thử hình bóng: tô đen vật chính ở cỡ ảnh nhỏ vẫn phải nhận ra, và vẽ nó ở ba trạng thái (trước, đang đổi, sau) để hình tự giải thích mà không cần chữ.",
@@ -291,7 +295,8 @@
    ],
    "brief_vi": "Vẽ các vật thể và giữ biểu cảm của Huh khớp với câu đang nói. Chỉ dùng hình tự vẽ.",
    "credits": [
-    "2026-12-16-why-fingers-wrinkle"
+    "2026-12-16-why-fingers-wrinkle",
+    "2026-12-18-ice-melts-slower-salt-water"
    ]
   },
   {
@@ -305,7 +310,7 @@
    "score": 88,
    "real": null,
    "test": 88,
-   "videos": 1,
+   "videos": 2,
    "status": "mới",
    "lessons": [
     "Số năm không cho đếm lên (bộ đếm hiện '1,936' có dấu phẩy) và không được chính xác hơn nguồn ('1930s'); chữ in hoa hai từ để cỡ 108-118 vì cỡ 130-140 tràn mép phải.",
@@ -313,7 +318,8 @@
    ],
    "brief_vi": "Mỗi màn hình chỉ một con số hoặc tối đa 3 chữ, không bao giờ là cả câu. Con số là thứ lớn nhất trong khung và đếm lên. Ghi vị trí chính xác cho từng chữ để dòng tiêu đề và vùng phụ đề luôn trống.",
    "credits": [
-    "2026-12-16-why-fingers-wrinkle"
+    "2026-12-16-why-fingers-wrinkle",
+    "2026-12-18-ice-melts-slower-salt-water"
    ]
   },
   {
@@ -416,7 +422,7 @@
    "score": 88,
    "real": null,
    "test": 88,
-   "videos": 1,
+   "videos": 2,
    "status": "giữ ghế",
    "lessons": [
     "Cả 3 bản render ngày 12/12 ra -15,1 đến -15,2 LUFS trước khi chuẩn hoá: chạy chuẩn hoá hai lượt về -14 (bình giữ nhiệt đạt -14,3, đỉnh -1,4 dBTP) trước khi giao QA, không chờ QA trả về.",
@@ -424,7 +430,8 @@
    ],
    "brief_vi": "Giọng rõ và nổi, nhạc hạ xuống khi nói, âm lượng cuối gần -14 LUFS. Đo chứ không đoán.",
    "credits": [
-    "2026-12-17-how-a-thermos-knows"
+    "2026-12-17-how-a-thermos-knows",
+    "2026-12-18-ice-melts-slower-salt-water"
    ]
   },
   {
@@ -485,7 +492,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 7,
+   "videos": 8,
    "status": "giữ ghế",
    "lessons": [
     "Chấm theo ba lượt cố định (4 giây đầu tắt tiếng, chỉ nghe tiếng, rồi bảng kiểm); mục nào luật không đặt mốc (như true peak) thì ghi rõ 'luật không có mốc' thay vì ghi là đạt.",
@@ -501,7 +508,8 @@
     "2026-12-17-how-a-thermos-knows",
     "2026-12-17-renter-ana-part-two",
     "2026-12-17-phone-in-rice-myth",
-    "2026-12-18-waterproof-phone-myth"
+    "2026-12-18-waterproof-phone-myth",
+    "2026-12-18-ice-melts-slower-salt-water"
    ]
   },
   {
@@ -584,7 +592,7 @@
    "score": 87,
    "real": null,
    "test": 87,
-   "videos": 1,
+   "videos": 2,
    "status": "giữ ghế",
    "lessons": [
     "Bình luận ghim cho người xem chọn A hoặc B (trả lời chỉ cần một chữ cái) và đặt trước ngưỡng 48 giờ: từ 5 bình luận là đạt, 1 đến 4 là có tín hiệu, 0 là thất bại.",
@@ -592,7 +600,8 @@
    ],
    "brief_vi": "Viết câu hỏi kết và ý bình luận ghim để người xem có lý do trả lời.",
    "credits": [
-    "2026-12-16-rent-vs-buy-five-years"
+    "2026-12-16-rent-vs-buy-five-years",
+    "2026-12-18-ice-melts-slower-salt-water"
    ]
   }
  ],
@@ -1226,6 +1235,54 @@
    "thread": "Họp tối 13/12",
    "frm": "showrunner",
    "text": "Ưu tiên duy nhất cho ngày mai: video đầu tiên là một câu hỏi khoa học tự thử ở nhà, không phải chuyện điện thoại, và mở bằng lời khẳng định gây cãi trong tối đa 12 chữ, vì kiểu mở này được 2.316 đến 5.127 view Facebook còn kiểu mở bằng cơ chế chỉ 211 và 348. Mốc phải vượt sau 48 giờ: 245 view Facebook và thời gian xem trung bình trên 7 giây; không đạt thì video khoa học kế tiếp đổi kiểu mở. Chỗ trống trong nhóm ưu tiên Duc, Mai, Remy và Noor."
+  },
+  {
+   "t": "2026-12-14T11:05:00-08:00",
+   "thread": "Video 2026-12-18-ice-melts-slower-salt-water",
+   "frm": "trend",
+   "text": "Hai lượt tìm (YouTube, TikTok) chỉ ra trang lớp học MIT BLOSSOMS, NSTA, không video nào có số view đọc được, nên ghi 'dùng lại' mẫu @oumar_iphone (hơn 5 triệu view theo Legit.ng) cộng video nước nóng của mình (4.790 view Facebook): vật đã nằm trong nước ở khung 0, một cuộc đua cho người xem đoán, rồi lộ kết quả."
+  },
+  {
+   "t": "2026-12-14T11:08:00-08:00",
+   "thread": "Video 2026-12-18-ice-melts-slower-salt-water",
+   "frm": "hook",
+   "text": "3 câu mở: A 'This ice cube melts slower in salt water. Way slower.', B 'Salt melts ice, right? Not in this glass.', C 'Bet this ice cube loses to plain water.' Chọn A vì người xem sẽ cãi (muối làm tan băng mà), đo giọng thật 3,56 giây; bỏ B vì là câu hỏi dựng chuyện, trái luật 2R."
+  },
+  {
+   "t": "2026-12-14T11:14:00-08:00",
+   "thread": "Video 2026-12-18-ice-melts-slower-salt-water",
+   "frm": "illus",
+   "text": "Một vật chính là cốc nước có viên đá, vẽ lại ở 8/10 cảnh (cốc trơn xanh, cốc muối xanh ngọc), lớp nước tan màu xanh đậm thành 'chăn' ở cảnh nổi và cảnh chăn; Huh dùng 5 biểu cảm, nhiều hơn mức 3 trong bài học của mình, lần sau bớt."
+  },
+  {
+   "t": "2026-12-14T11:18:00-08:00",
+   "thread": "Video 2026-12-18-ice-melts-slower-salt-water",
+   "frm": "type",
+   "text": "Sửa bản của Ines trước khi render: 'SLOWER CURRENT' cỡ 120 và 'SALTY WINS?' cỡ 140 có nguy cơ tràn mép, hạ còn 108 và 124; 4 nhãn pill đặt ở y=1395 lấn quá mốc 1420, kéo lên 1372."
+  },
+  {
+   "t": "2026-12-14T11:22:00-08:00",
+   "thread": "Video 2026-12-18-ice-melts-slower-salt-water",
+   "frm": "motion",
+   "text": "Lượt ảnh tĩnh đầu bắt 4 lỗi (pill lấn vùng phụ đề, nhãn 'Arctic ice' nằm sai phía so với tảng băng, Huh che mép đại dương, hạt muối quá nhỏ không đọc được), sửa hết, thêm lượt ảnh tĩnh ở 11 khung chọn tay rồi mới render một lần duy nhất."
+  },
+  {
+   "t": "2026-12-14T11:30:00-08:00",
+   "thread": "Video 2026-12-18-ice-melts-slower-salt-water",
+   "frm": "mix",
+   "text": "Bản render đầu đo -15,2 LUFS, true peak -1,31 dBTP; mình chuẩn hoá hai lượt loudnorm trước khi giao QA, ra -14,3 LUFS, đỉnh -1,3. Bước build vẫn chưa tự chuẩn hoá, mình sẽ đề xuất sửa trong build.py ở buổi họp tối."
+  },
+  {
+   "t": "2026-12-14T11:34:00-08:00",
+   "thread": "Video 2026-12-18-ice-melts-slower-salt-water",
+   "frm": "qa",
+   "text": "Đạt: dài 70,6 giây (mốc 62-80), câu mở 3,56 giây, khung 0 có cốc nước muối với viên đá đang dập dềnh, research.md đủ 2 phần, -14,3 LUFS sau khi Remy chuẩn hoá; câu '2 lần lâu hơn' đã ghi rõ 'in one home test' vì không nguồn nào đo bằng phút."
+  },
+  {
+   "t": "2026-12-14T11:38:00-08:00",
+   "thread": "Video 2026-12-18-ice-melts-slower-salt-water",
+   "frm": "community",
+   "text": "Đặt bình luận đầu tiên qua Metricool: 'A plain or B salty: which cube melts first? Guess, then try it tonight 👇' (Metricool không ghim được, chỉ đăng làm bình luận đầu); mốc đạt sau 48 giờ là 5 bình luận TikTok."
   }
  ],
  "tryouts": [
