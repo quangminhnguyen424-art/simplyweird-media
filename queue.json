@@ -1128,7 +1128,7 @@
    "episode": "2026-12-14-how-a-zipper-works",
    "chapter": 0,
    "title": "how does a zipper work? (explained simply)",
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "voice": "elevenlabs:Liam TX3LPaxmHKxFdv7VOQHJ (re-voiced Dec 14)",
    "sources": [
     "https://en.wikipedia.org/wiki/Zipper",
     "https://science.howstuffworks.com/innovation/everyday-innovations/zipper2.htm",
@@ -1156,7 +1156,7 @@
     "https://www.mentalfloss.com/transportation/planes-airports/why-airplane-windows-have-tiny-holes",
     "https://www.snopes.com/fact-check/holes-pen-caps-prevent-choking/"
    ],
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "voice": "elevenlabs:Liam TX3LPaxmHKxFdv7VOQHJ (re-voiced Dec 14)",
    "status": "scheduled",
    "scheduled_for": "2026-12-14T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1905372435908609784"
@@ -1173,7 +1173,7 @@
     "https://en.wikipedia.org/wiki/Soda_geyser",
     "https://hilo.hawaii.edu/depts/geology/mentos.php"
    ],
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "voice": "elevenlabs:Liam TX3LPaxmHKxFdv7VOQHJ (re-voiced Dec 14)",
    "length": "short cut 49.8 s",
    "status": "scheduled",
    "scheduled_for": "2026-12-15T08:07:00-08:00",
@@ -1192,7 +1192,7 @@
     "https://www.experian.com/blogs/ask-experian/auto-loan-rates-financing/",
     "https://www.aarp.org/auto/car-buying/new-vs-used-car-depreciation"
    ],
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "voice": "elevenlabs:Liam TX3LPaxmHKxFdv7VOQHJ (re-voiced Dec 14)",
    "length": "79.2 s",
    "status": "scheduled",
    "scheduled_for": "2026-12-15T12:07:00-08:00",
@@ -1211,7 +1211,7 @@
     "https://science.howstuffworks.com/science-vs-myth/everyday-myths/question730.htm",
     "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm"
    ],
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "voice": "elevenlabs:Liam TX3LPaxmHKxFdv7VOQHJ (re-voiced Dec 14)",
    "length": "79.4 s",
    "status": "scheduled",
    "scheduled_for": "2026-12-15T17:07:00-08:00",
@@ -1229,7 +1229,7 @@
     "https://abc7news.com/post/does-the-elevator-close-door-button-really-work/3187917/",
     "https://www.aol.com/article/lifestyle/2016/11/02/door-close-buttons-on-most-elevators-don-t-work-for-a-reason/21597268/"
    ],
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "voice": "elevenlabs:Liam TX3LPaxmHKxFdv7VOQHJ (re-voiced Dec 14)",
    "length": "49.1 s (short cut)",
    "status": "scheduled",
    "scheduled_for": "2026-12-16T08:07:00-08:00",
@@ -1248,7 +1248,7 @@
     "https://www.redfin.com/blog/what-are-closing-costs/",
     "https://www.experian.com/blogs/ask-experian/cost-of-selling-house/"
    ],
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+   "voice": "elevenlabs:Liam TX3LPaxmHKxFdv7VOQHJ (re-voiced Dec 14)",
    "length": "80.0 s",
    "status": "scheduled",
    "scheduled_for": "2026-12-16T12:07:00-08:00",
@@ -1282,7 +1282,8 @@
    ],
    "status": "scheduled",
    "scheduled_for": "2026-12-16T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8929190978654091415"
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8929190978654091415",
+   "voice": "elevenlabs:Liam TX3LPaxmHKxFdv7VOQHJ (re-voiced Dec 14)"
   },
   {
    "file": "videos/2026-12-17-how-a-thermos-knows.mp4",
@@ -1301,7 +1302,8 @@
    ],
    "status": "scheduled",
    "scheduled_for": "2026-12-17T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7152510250642553475"
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7152510250642553475",
+   "voice": "elevenlabs:Liam TX3LPaxmHKxFdv7VOQHJ (re-voiced Dec 14)"
   },
   {
    "file": "videos/2026-12-17-renter-ana-part-two.mp4",
@@ -1320,7 +1322,8 @@
    ],
    "status": "scheduled",
    "scheduled_for": "2026-12-17T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2850031983730510508"
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2850031983730510508",
+   "voice": "elevenlabs:Liam TX3LPaxmHKxFdv7VOQHJ (re-voiced Dec 14)"
   },
   {
    "file": "videos/2026-12-17-phone-in-rice-myth.mp4",
@@ -1340,7 +1343,8 @@
    ],
    "status": "scheduled",
    "scheduled_for": "2026-12-17T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7441760241247535226"
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7441760241247535226",
+   "voice": "elevenlabs:Liam TX3LPaxmHKxFdv7VOQHJ (re-voiced Dec 14)"
   },
   {
    "file": "videos/2026-12-18-waterproof-phone-myth.mp4",
@@ -1357,7 +1361,8 @@
    ],
    "status": "scheduled",
    "scheduled_for": "2026-12-18T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3981520602969063244"
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3981520602969063244",
+   "voice": "elevenlabs:Liam TX3LPaxmHKxFdv7VOQHJ (re-voiced Dec 14)"
   }
  ]
 }

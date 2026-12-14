@@ -52,11 +52,13 @@ Account: Creator tier, ~131,000 credits a month (~1 credit per character on `ele
 - Voice per format (voice ids from creative_list_voices):
   - Daily how-it-works / science explainers: **Liam** `TX3LPaxmHKxFdv7VOQHJ` (energetic social-media narrator).
   - Higgsfield cinematic premium Shorts and the weekly compilation: **Warm, Grounded Storyteller** `MFZUKuGQUsGJPQjTS4wC` (documentary feel).
-  - Money parables: **George** `JBFqnCBsd6RMkjVDRZzb` (warm storyteller).
+  - Money parables and two-character money stories: **Liam** too (owner asked for "the most popular voice" on Dec 14, 2026; Liam is the No. 1 male social-media voice in the ElevenLabs library by 1-year usage). George `JBFqnCBsd6RMkjVDRZzb` is retired for the daily Shorts.
   - Brainrot / funny formats: **Jessica** `cgSgspJ2msm6clMCkdW9` (playful).
   Keep one voice per format so the channel sounds consistent.
 - Getting the audio: after the batch, call `creative_get_flow_run_status` once with all session_ids to get each `content_url`. Download with `curl` into `out/motion/<slug>/<id>.mp3` and convert: `ffmpeg -i <id>.mp3 -af "silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,apad=pad_dur=0.05" -ar 24000 -ac 1 -c:a pcm_s16le <id>.wav`. Do not put the signature through encodeURIComponent.
 - Before generating, test the domain for free: `curl -sS -o /dev/null -w "%{http_code}" https://elevenlabsusercontent.com/` (a proxy 403 / `CONNECT tunnel failed` means blocked: skip ElevenLabs and use Kokoro, so no credits are wasted).
+- **Cheaper, steadier way (used Dec 14, 2026): one long take.** Send the whole script as ONE `creative_generate_speech` call (scenes joined by a blank line, hook prefixed `[excited] `, cta `[warmly] `). Then `creative_transcribe_audio` with `connect_from` = that speech node (eleven_scribe_v1, free) to get word timings; download its `words_download_url` with the FULL signed URL (keep `response-content-disposition`, or it returns 403). Split with `python3 tools/split_take.py take.mp3 words.json motion/src/episodes/<slug>/script.json out/motion/<slug>` (cuts at the quietest point between scenes, writes one wav per scene), then `build.py tts <slug>`. One voice take sounds more natural than 10 separate calls.
+- `elevenlabsusercontent.com` was added to the cloud environment's allowlist on Dec 14, 2026 (owner approved). Videos from Dec 7 to Dec 13 had shipped with Kokoro because of the block; the ones still scheduled were re-voiced with Liam on Dec 14.
 - If `elevenlabsusercontent.com` is blocked (403 from the proxy), the run cannot fetch the audio: fall back to Kokoro for that video and tell the owner the domain must be allowed in Settings. Never save voice files to the owner's computer; they are working files only.
 
 ## 2O. The virtual office (owner rule, Dec 11, 2026: a 25-agent editing team that talks while it works)
