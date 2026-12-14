@@ -2,51 +2,51 @@
  {
   "id": "hook",
   "say": "Ben's first house payment was almost ninety percent interest.",
-  "dur": 3.818
+  "dur": 3.603
  },
  {
   "id": "meet",
   "say": "Ben and Ana want the same four hundred thousand dollar house, right about the U.S. median. Ben buys. Ana rents.",
-  "dur": 7.552
+  "dur": 6.735
  },
  {
   "id": "keys",
   "say": "To get the keys, Ben puts down forty thousand, plus twelve thousand in closing costs he never gets back.",
-  "dur": 6.613
+  "dur": 5.426
  },
  {
   "id": "ana",
   "say": "Ana keeps that fifty-two thousand and invests it. Her catch? Her landlord can raise the rent every single year.",
-  "dur": 7.164
+  "dur": 6.359
  },
  {
   "id": "payment",
   "say": "Ben borrows three hundred sixty thousand at about seven point two percent. First payment: twenty-four fifty-one. Only two hundred eighty-two dollars pays off the house.",
-  "dur": 11.069
+  "dur": 9.145
  },
  {
   "id": "fiveyears",
   "say": "Five years later, Ben has paid about one hundred twenty-seven thousand in interest. His loan shrank by just twenty thousand.",
-  "dur": 7.915
+  "dur": 6.8
  },
  {
   "id": "debate",
   "say": "People say renters throw money away. But early on, mortgage interest is basically rent you pay the bank.",
-  "dur": 6.73
+  "dur": 5.801
  },
  {
   "id": "sell",
   "say": "Now Ben sells. Agents and fees eat about six percent. If prices stayed flat, he walks out with thirty-six thousand.",
-  "dur": 7.774
+  "dur": 6.717
  },
  {
   "id": "twist",
   "say": "But if prices grew four percent a year, he walks out with about one hundred eighteen thousand. Same house, three times the money.",
-  "dur": 8.203
+  "dur": 7.273
  },
  {
   "id": "cta",
   "say": "This year, prices were basically flat, so time picks the winner. Next: what Ana's fifty-two thousand became. Follow for part two.",
-  "dur": 8.635
+  "dur": 8.04
  }
 ]

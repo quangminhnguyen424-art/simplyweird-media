@@ -2,51 +2,51 @@
  {
   "id": "hook",
   "say": "A brand-new car loses eight thousand dollars in its first year.",
-  "dur": 3.507
+  "dur": 3.941
  },
  {
   "id": "meet",
   "say": "Meet Max and Leo. They both want the exact same fifty thousand dollar SUV, about the average new car today.",
-  "dur": 7.538
+  "dur": 6.339
  },
  {
   "id": "max",
   "say": "Max buys it brand new. Shiny paint, that new-car smell, and a fifty thousand dollar price tag.",
-  "dur": 6.412
+  "dur": 6.123
  },
  {
   "id": "yearone",
   "say": "One year later, his car is worth about forty two thousand. Sixteen percent, gone, just for being driven.",
-  "dur": 7.062
+  "dur": 6.529
  },
  {
   "id": "yearthree",
   "say": "By year three, it has lost thirty nine percent. Max's fifty thousand dollar car is now worth about thirty thousand five hundred.",
-  "dur": 8.751
+  "dur": 7.312
  },
  {
   "id": "leo",
   "say": "That's when Leo shows up. He buys the exact same model, three years old, for about thirty thousand five hundred.",
-  "dur": 7.202
+  "dur": 6.07
  },
  {
   "id": "saved",
   "say": "Same seats, same engine, same cup holders. Leo just kept nineteen thousand five hundred dollars, because Max paid for the steepest part of the drop.",
-  "dur": 9.985
+  "dur": 8.804
  },
  {
   "id": "slower",
   "say": "And here's the weird part. Cars lose money fastest at the start. After year three, Leo's car loses value way more slowly.",
-  "dur": 8.366
+  "dur": 7.376
  },
  {
   "id": "catch",
   "say": "The honest catch? Used-car loans averaged about eleven percent interest this year, new ones about six. And Leo's basic warranty is about to run out.",
-  "dur": 10.105
+  "dur": 8.432
  },
  {
   "id": "cta",
   "say": "So, is that new-car smell worth nineteen grand? Tell me below, and follow. Because remember...",
-  "dur": 5.773
+  "dur": 5.916
  }
 ]
