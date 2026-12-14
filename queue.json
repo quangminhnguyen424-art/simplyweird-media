@@ -1355,7 +1355,9 @@
     "https://www.ifixit.com/News/your-phone-is-never-waterproof-no-matter-what-the-maker-says",
     "https://www.accc.gov.au/media-release/samsung-australia-to-pay-14m-penalty-for-misleading-water-resistance-claims"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-18T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3981520602969063244"
   }
  ]
 }
