@@ -1389,7 +1389,9 @@
     "https://www.investor.gov/investing-basics/guiding-principles/understanding-fees",
     "https://www.morningstar.com/business/insights/blog/us-fund-fee-study"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-18T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=5114856129241238006"
   }
  ]
 }
