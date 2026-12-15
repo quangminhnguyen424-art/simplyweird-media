@@ -67,6 +67,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] your phone has 19 billion switches (count = 600 years, ENIAC tubes, 1947, 4004, x8 million, 2.6 trillion record) (2026-12-11-phone-billion-switches)
 - [x] how many ants are on Earth? (20 quadrillion, 2.5 million each, 634 million years to count, pitfall cups + 1 m2 leaf litter, ~500 surveys, outweigh wild birds + mammals, humans 5x) (2026-12-13-how-many-ants-on-earth)
 
+- [x] all the gold ever mined fits in one cube (WGC Q3 2026: 224,200 t, cube ~22.6 m / 74 ft, ~7 stories, fits inside a 90 ft infield, 4.6 Olympic pools, 19x water, 2/3 mined since 1950, jewelry 44% / bars+coins 21% / central banks 18%, <1 oz each for 8.2 bn people ≈ $3,000, reserves cube ~15 m; A/B comment ending) (2026-12-19-all-the-gold-cube)
 ## Money parables (approved Nov 26, 2026; story with 2 simple characters, numbers that count up, always a "simplified story, not financial advice" card; math only, no product names)
 - [x] two friends, same $100: jar vs growing money, compound interest + rule of 72 (2026-11-27-two-friends-100-dollars)
 - [x] the latte that costs a house? small daily spending over 30 years (keep numbers as plain math) (2026-12-03-latte-costs-a-house)

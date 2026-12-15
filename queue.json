@@ -1408,6 +1408,20 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-19T08:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-4145015136882176472"
+  },
+  {
+   "file": "videos/2026-12-19-all-the-gold-cube.mp4",
+   "kind": "short",
+   "episode": "2026-12-19-all-the-gold-cube",
+   "chapter": 0,
+   "title": "all the gold ever mined fits in one small cube",
+   "sources": [
+    "https://www.gold.org/goldhub/data/how-much-gold",
+    "https://www.mlb.com/glossary/rules/field-dimensions",
+    "https://www.census.gov/newsroom/stories/world-population-day.html",
+    "https://pricegold.net/2026/december/11/"
+   ],
+   "status": "ready"
   }
  ]
 }
