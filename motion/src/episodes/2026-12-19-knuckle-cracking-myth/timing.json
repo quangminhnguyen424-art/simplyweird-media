@@ -1,0 +1,37 @@
+[
+ {
+  "id": "hook",
+  "say": "Cracking your knuckles does not give you arthritis.",
+  "dur": 2.989
+ },
+ {
+  "id": "pop",
+  "say": "That pop isn't bones grinding. Pulling the joint drops the pressure, and a gas bubble suddenly forms in the fluid.",
+  "dur": 7.178
+ },
+ {
+  "id": "mri",
+  "say": "In twenty fifteen, scientists filmed it inside an MRI. The crack is the bubble appearing, not popping.",
+  "dur": 6.926
+ },
+ {
+  "id": "wait",
+  "say": "That's why the same knuckle won't crack again right away. The gas needs about twenty minutes to dissolve back.",
+  "dur": 6.613
+ },
+ {
+  "id": "doctor",
+  "say": "One doctor cracked only his left hand for fifty years. Neither hand got arthritis, and he won an Ig Nobel Prize.",
+  "dur": 7.871
+ },
+ {
+  "id": "study",
+  "say": "A bigger study X-rayed two hundred fifteen people's hands. The crackers had no extra arthritis. One catch: another study found weaker grip.",
+  "dur": 9.743
+ },
+ {
+  "id": "cta",
+  "say": "Follow for more, and remember: cracking your knuckles does not give you arthritis.",
+  "dur": 5.091
+ }
+]

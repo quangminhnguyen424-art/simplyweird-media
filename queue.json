@@ -1392,6 +1392,20 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-18T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=5114856129241238006"
+  },
+  {
+   "file": "videos/2026-12-19-knuckle-cracking-myth.mp4",
+   "kind": "short",
+   "episode": "2026-12-19-knuckle-cracking-myth",
+   "chapter": 0,
+   "title": "does cracking your knuckles cause arthritis? (nope)",
+   "sources": [
+    "https://www.ualberta.ca/rehabilitation/news-and-events/news/2015/april/pull-my-finger-say-scientists-who-solve-knuckle-cracking-riddle.html",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549",
+    "https://www.news-medical.net/health/MythBusting-Does-Knuckle-Cracking-Really-Lead-to-Arthritis.aspx",
+    "https://www.popsci.com/knuckle-cracking-health-myths/"
+   ],
+   "status": "ready"
   }
  ]
 }
