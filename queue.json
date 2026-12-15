@@ -1405,7 +1405,9 @@
     "https://www.news-medical.net/health/MythBusting-Does-Knuckle-Cracking-Really-Lead-to-Arthritis.aspx",
     "https://www.popsci.com/knuckle-cracking-health-myths/"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-19T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-4145015136882176472"
   }
  ]
 }
