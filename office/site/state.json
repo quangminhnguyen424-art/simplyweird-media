@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:47:00-08:00",
+ "updated": "2026-12-15T15:50:00-08:00",
  "day": 5,
  "started": "2026-12-11",
  "medians": {
@@ -68,11 +68,11 @@
    "videos": 11,
    "status": "giữ ghế",
    "lessons": [
+    "Mẫu 15/12 do chủ kênh gửi (Things Explained, máy bay 747 chở tiêm kích): khi YouTube bị chặn thì dùng phân tích video của Higgsfield cho link YouTube và ghi rõ số giây là ước lượng của công cụ.",
     "Khi 2 lượt tìm không ra video mẫu có số view đọc được (cả 2 video ngày 14/12), được dùng mẫu 'lật ngược thói quen' của chính kênh (pin 0% 5.107, máy bay 4.902 view Facebook, khoảng 20 lần trung vị 245) và ghi rõ là mẫu nội bộ.",
     "Chia sẵn nhịp theo giây cho bản của mình (ví dụ 0-4 lời khẳng định, 4-10 nghịch lý, 10-22 dựng thí nghiệm, 22-45 cơ chế, 45-55 kết) và bấm giờ từng nhịp của video mẫu khi xem, không ước chừng.",
     "Ngày 13/12 có 2 trong 3 video tìm được mẫu có số nhờ bài báo dẫn số view (45 triệu theo HotHardware, hơn 5 triệu theo Legit.ng): khi trang gốc không hiện số thì tìm bài báo có dẫn số, ghi tên báo và ngày bài, rồi mới tính tới 'dùng lại'.",
-    "Ngày 12/12 chỉ 1 trong 3 video tìm được mẫu có số hiển thị (329K view); khi 2 lượt tìm không ra số thì dùng lại mẫu có số rõ nhất và ghi rõ 'dùng lại', như video bình giữ nhiệt.",
-    "Chỉ chọn video mẫu khi ghi được số view hoặc like hiển thị; video thang máy chọn mẫu không có số nên không chứng minh được là nhiều like hơn."
+    "Ngày 12/12 chỉ 1 trong 3 video tìm được mẫu có số hiển thị (329K view); khi 2 lượt tìm không ra số thì dùng lại mẫu có số rõ nhất và ghi rõ 'dùng lại', như video bình giữ nhiệt."
    ],
    "brief_vi": "Mỗi lần tìm một video mẫu nhiều like hơn và ghi công thức: kiểu hook, độ dài, nhịp, cách kết. Không mang về thứ gì để chép nguyên.",
    "credits": [
@@ -153,6 +153,7 @@
    "videos": 4,
    "status": "mới",
    "lessons": [
+    "Câu mở có thể là bức tranh vô lý nói như sự thật ('This 747 has ten fighter jets in its belly'), câu 2 chứng minh là thật rồi mới hỏi 'vậy sao chưa ai thấy?'.",
     "Hai câu mở ngày 14/12 đo giọng thật 3,56 và 3,45 giây: đo mỗi câu mở bằng giọng đã tạo và ghi số giây vào research.md trước khi giao cảnh; câu nào từ 3,8 giây trở lên thì cắt chữ.",
     "Viết đủ 3 câu mở mới thuộc 3 kiểu khác nhau, câu nào cũng gọi đúng vật đang chuyển động ở khung 0 (ví dụ 'this ice cube'), không lấy lại câu có sẵn trong bản nháp; câu nào đo bằng giọng thật từ 4,0 giây trở lên thì cắt chữ."
    ],
@@ -178,6 +179,7 @@
    "videos": 2,
    "status": "giữ ghế",
    "lessons": [
+    "Câu kết phải là một câu chốt ngắn quay về câu mở (mẫu 747: 'a fighter doesn't need a ride; it needs a drink'), và mỗi nhân vật phụ chỉ nói hoặc làm đúng một dòng.",
     "Video lật ngược quan niệm có thể dựng như phiên toà: ba bằng chứng mỗi cái một cảnh và câu phán quyết ('Verdict: not guilty') ở khoảng giây 50.",
     "Video 'short cut' giữ 7 cảnh và ra 52,4 giây (mốc 45-60); chi tiết nào nguồn không tải được (chuyện thử 12 ngày dưới nước, trang GSMArena) thì bỏ khỏi kịch bản ngay, không viết trước rồi chờ kiểm.",
     "Giả định nào làm video vượt 80 giây (như khoản đầu tư của Ana) thì tách sang phần 2 và ghi ngay vào ideas.md, không nhồi vào video đang làm.",
@@ -253,6 +255,7 @@
    "videos": 1,
    "status": "mới",
    "lessons": [
+    "Kiểu 'bạn là kỹ sư' (mẫu 747, 15/12): cho người xem một vai, một năm, một sếp và hạn chót, rồi đi qua thử 1 hỏng, thử 2, thế kẹt hai đầu, ý tưởng loé ra từ đồ vật đời thường, và lộ ra cách thật ngoài đời.",
     "Bảng tỉ số 'EVIDENCE 0/3 -> 3/3' cố định ở góc trên phải (y 290-400, dưới dòng tiêu đề) xâu chuỗi cả video, và mỗi dòng phân cảnh có cột kiểm vùng cấm."
    ],
    "brief_vi": "Phân cảnh quanh một vật chính đổi trạng thái qua từng cảnh, kèm một bảng tỉ số nhỏ luôn ở cùng một góc để người xem theo được tiến độ.",
@@ -411,6 +414,7 @@
    "videos": 1,
    "status": "giữ ghế",
    "lessons": [
+    "Mỗi vật chuyển động trên màn hình có tiếng của chính nó (nắp bụng máy bay 'clunk', gió rít, bút chì, ống hút), khoảng 10-12 tiếng trong 2 phút, lấy từ kho Epidemic Sound qua Higgsfield và khai trong script.json bằng 'sfx'; không dùng tiếng whoosh chung cho mọi thứ.",
     "Âm minh hoạ cho ý trừu tượng (ví dụ tiếng 'click' rỗng cho 20 phút khớp tay chưa nạp lại) đặt ở đầu cảnh, không âm nào đè lên chữ đầu của câu mở.",
     "Tiếng 'ding' chỉ đặt ở chỗ lộ con số chính (video Ana phần 2 có đúng 3 chỗ: $72.933, $109.411 và lúc gạt sang +4%) và khai báo trong script.json để build.py dùng lại; đối chiếu lại khi video 17/12 có số liệu.",
     "Mỗi video dùng bộ 3 âm thanh, mỗi âm một nghĩa (tiền vào, tiền ra, lộ đáp án), và để im nửa giây trước con số chính."
@@ -434,6 +438,7 @@
    "videos": 1,
    "status": "giữ ghế",
    "lessons": [
+    "Nhạc đổi theo đoạn truyện (nhanh cho vấn đề, mỏng và trầm cho đoạn nguy hiểm, treo ở chỗ bế tắc), tắt hẳn ở câu 'loé ra' bằng 'drop': true, rồi lên mạnh và kết bằng một tiếng chốt.",
     "Bỏ nhạc hẳn dưới đoạn lộ đáp án (ví dụ 41,0-50,0 trong video 70 giây) để câu đáp án nghe rõ nhất.",
     "Nhạc nền hiện là bản tự tạo bằng code trong engine, thấp hơn giọng khoảng 25 dB và chưa khớp nhịp cắt: ghi đúng như vậy thay vì ghi một nguồn giấy phép bên ngoài, và video sau phải ghi bao nhiêu điểm cắt rơi đúng đầu ô nhịp.",
     "Chọn một nhịp cố định (ví dụ 100 BPM, mỗi ô nhịp 2,4 giây) để điểm cắt rơi đúng đầu ô nhịp, và ghi rõ nguồn giấy phép của bản nhạc."

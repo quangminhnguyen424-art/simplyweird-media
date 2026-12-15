@@ -86,6 +86,21 @@ Full review: `reviews/2026-12-10-self-review.md`.
 - **Verify publishing:** at the start of every run, call getScheduledPosts for the last 48 hours. For any provider with status ERROR, set the Sheet status to "Lỗi đăng", write the error text in the note, and put the failure first in the run report. Do not re-schedule failed posts while the error is an account limit.
 - **Metricool plan (Dec 11, 2026):** the owner upgraded to Starter (no monthly post limit). The 14 posts that failed Dec 7-11 were moved to extra catch-up slots 10:07 and 20:07 from Dec 11 to Dec 18; leave those alone and keep using 08:07, 12:07 and 17:07 for new videos. If a post fails again for another reason, re-date it once to the next free catch-up slot with updateScheduledPost and report it.
 
+## 2S. Sound and story upgrade (owner rule, Dec 15, 2026: more sound in every video, more interesting storytelling)
+
+Model studied: `research/models/2026-12-15-things-explained-747.md`. Apply to every new Short from Dec 16.
+
+**Story.** At least 1 video in every 3 uses the "you're the engineer" format; the others borrow its pieces:
+- Put the viewer in a role with a year, a boss and a deadline ("It's 1973. You're the new engineer. Your drawing is due Friday.").
+- Beats: impossible picture stated as fact -> prove it's real, ask why we never see it -> the role -> attempt 1 fails (a true, sourced incident told with one vivid detail) -> attempt 2 -> the catch-22 in two mirrored lines -> eureka from an everyday object -> the real-world answer -> a short punchline that loops back to the first line.
+- Side characters (Huh, a boss, an old mechanic) get one line or one reaction each. Every historical detail needs a source in research.md like any other fact.
+
+**Sound.** Every Short gets a sound plan, written in research.md under `## Sound plan` before rendering:
+- **Foley on objects, not generic whooshes:** 6 to 12 effects per Short, each the sound of the thing moving on screen (hatch clunk, pencil scribble, straw slurp, engine roar). Find them with Higgsfield `search_sound_effects` (Epidemic Sound catalog), then `download_sound_effect` (quality normal) only for the ones used, once per video; never reuse a file from another video. Save to `out/motion/<slug>/sfx/<name>.mp3` (working files, not committed).
+- Declare them per scene in script.json: `"sfx": [{"file": "hatch.mp3", "at": 0.4, "gain": 0.7}]` (`at` = seconds after the scene starts). Never on the first word of the hook line.
+- **Music follows the story:** cut the music to silence on the eureka or reveal line with `"drop": true` on that scene, and let it come back on the payoff. A licensed or generated track saved as `out/motion/<slug>/music.mp3` (or .wav) replaces the synthesized bed; note its source and licence in research.md.
+- QA listens for: every listed effect audible, no effect over a hook word, the silence drop present.
+
 ## 2H. Higgsfield premium clips (owner rule, Nov 27, 2026)
 
 **Hard budget: 800 Higgsfield credits per calendar month for this project.** Track every spend in `higgsfield-credits.md` (date, video, model, credits). Never exceed it; stop generating at 750 used and say so in the report. Also stop if the Higgsfield balance is under 150.

@@ -79,19 +79,37 @@ def stills(slug):
     print("stills in", d)
 
 
+def load_mono(path, sr):
+    """Any audio file -> mono float32 at sr (ffmpeg decodes mp3/wav)."""
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", path, "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"], capture_output=True, check=True).stdout
+    return np.frombuffer(raw, dtype=np.float32).copy()
+
+
 def render(slug):
     from make import mix_audio
     segs, lens, starts, total = layout(slug)
     w = work(slug); silent = os.path.join(w, "silent.mp4")
     remotion("render", "src/index.ts", comp_id(slug), silent, "--concurrency=2", "--log=error")
-    tl = []
-    # optional per-scene SFX from script.json: "ding": true adds a ding on the reveal (engine mix_audio "num")
+    tl = []; fx = []; drops = []
+    # optional per-scene sound from script.json (see RUNBOOK 2S):
+    #   "ding": true                      ding on the reveal (engine mix_audio "num")
+    #   "sfx": [{"file": "hatch.mp3", "at": 0.4, "gain": 0.7}]  real effects from out/motion/SLUG/sfx/, "at" = seconds after scene start
+    #   "drop": true                      music cut to silence for this scene (the beat before the reveal)
+    # out/motion/SLUG/music.(wav|mp3) replaces the synthesized music bed when present.
     extra = {x["id"]: x for x in json.load(open(os.path.join(epdir(slug), "script.json")))}
     for s, st in zip(segs, starts):
         a, sr = sf.read(os.path.join(w, s["id"] + ".wav"), dtype="float32")
-        b = {"num": True} if extra.get(s["id"], {}).get("ding") else {}
-        tl.append((b, st / FPS, st / FPS + len(a) / sr, a, sr))
-    wav = mix_audio(w, tl, total / FPS, "mix", seed=sum(map(ord, slug)))
+        e = extra.get(s["id"], {})
+        b = {"num": True} if e.get("ding") else {}
+        t0 = st / FPS
+        tl.append((b, t0, t0 + len(a) / sr, a, sr))
+        for x in e.get("sfx", []):
+            fx.append((t0 + float(x.get("at", 0)), load_mono(os.path.join(w, "sfx", x["file"]), sr), float(x.get("gain", 0.7))))
+        if e.get("drop"): drops.append((t0 - 0.1, t0 + len(a) / sr))
+    music = None
+    for name in ("music.wav", "music.mp3"):
+        if os.path.exists(os.path.join(w, name)): music = load_mono(os.path.join(w, name), tl[0][4]); break
+    wav = mix_audio(w, tl, total / FPS, "mix", seed=sum(map(ord, slug)), extra_fx=fx, drops=drops, music=music)
     out = os.path.join(ROOT, "out", slug + ".mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", silent, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out], check=True)
     print("done:", out, round(total / FPS, 1), "s")
