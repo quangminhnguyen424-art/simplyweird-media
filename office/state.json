@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:40:00-08:00",
+ "updated": "2026-12-14T19:34:00-08:00",
  "day": 4,
  "started": "2026-12-11",
  "medians": {
@@ -59,7 +59,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 8,
+   "videos": 9,
    "status": "giữ ghế",
    "lessons": [
     "Chia sẵn nhịp theo giây cho bản của mình (ví dụ 0-4 lời khẳng định, 4-10 nghịch lý, 10-22 dựng thí nghiệm, 22-45 cơ chế, 45-55 kết) và bấm giờ từng nhịp của video mẫu khi xem, không ước chừng.",
@@ -76,7 +76,8 @@
     "2026-12-17-renter-ana-part-two",
     "2026-12-17-phone-in-rice-myth",
     "2026-12-18-waterproof-phone-myth",
-    "2026-12-18-ice-melts-slower-salt-water"
+    "2026-12-18-ice-melts-slower-salt-water",
+    "2026-12-18-one-percent-fee"
    ]
   },
   {
@@ -115,7 +116,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 1,
+   "videos": 2,
    "status": "mới",
    "lessons": [
     "Số của bài thử không được mang thẳng sang video: tiền thuê $2.400 và +4%/năm của bài thử 12/12 phải đổi thành $2.300 và +3,3% theo Zillow ngày 13/12, nên mỗi con số ghi kèm nguồn và ngày lấy trước khi tính lại.",
@@ -123,7 +124,8 @@
    ],
    "brief_vi": "Tự tính lại mọi con số chứ không chỉ so với ghi chú, và đối chiếu lời nói với số trên màn hình để bắt lệch do làm tròn, cũng như mâu thuẫn với các câu trước. Trả về một bảng: dòng, nội dung, kết luận, cách sửa.",
    "credits": [
-    "2026-12-17-renter-ana-part-two"
+    "2026-12-17-renter-ana-part-two",
+    "2026-12-18-one-percent-fee"
    ]
   },
   {
@@ -137,14 +139,15 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 1,
+   "videos": 2,
    "status": "mới",
    "lessons": [
     "Viết đủ 3 câu mở mới thuộc 3 kiểu khác nhau, câu nào cũng gọi đúng vật đang chuyển động ở khung 0 (ví dụ 'this ice cube'), không lấy lại câu có sẵn trong bản nháp; câu nào đo bằng giọng thật từ 4,0 giây trở lên thì cắt chữ."
    ],
    "brief_vi": "Viết câu mở ngược từ khung hình đầu: chốt trước vật gì đang chuyển động ở khung 0, rồi viết 3 câu thuộc 3 kiểu khác nhau (khẳng định thẳng, phản lại điều ai cũng tin, thách người xem tự thử), câu nào cũng gọi đúng tên vật đó. Mỗi câu tối đa 12 chữ, dưới 4 giây và nói thẳng điều bất ngờ. Chọn câu mà người xem muốn cãi lại.",
    "credits": [
-    "2026-12-18-ice-melts-slower-salt-water"
+    "2026-12-18-ice-melts-slower-salt-water",
+    "2026-12-18-one-percent-fee"
    ]
   },
   {
@@ -231,7 +234,7 @@
    "score": 87,
    "real": null,
    "test": 87,
-   "videos": 2,
+   "videos": 3,
    "status": "giữ ghế",
    "lessons": [
     "Ghi trong bảng phân cảnh vật chính có mặt ở cảnh nào (video gạo: chiếc điện thoại ở 8/10 cảnh) và hình gì đổi đúng giây 7,0, rồi so thời gian xem trung bình trên Facebook của video đó với mức 7 giây khi có số liệu.",
@@ -241,7 +244,8 @@
    "brief_vi": "Biến mỗi câu thoại thành một ý hình rõ ràng. Mỗi ý mới thì màn hình đổi một thứ.",
    "credits": [
     "2026-12-16-elevator-close-button",
-    "2026-12-17-phone-in-rice-myth"
+    "2026-12-17-phone-in-rice-myth",
+    "2026-12-18-one-percent-fee"
    ]
   },
   {
@@ -255,7 +259,7 @@
    "score": 88,
    "real": null,
    "test": 88,
-   "videos": 8,
+   "videos": 9,
    "status": "giữ ghế",
    "lessons": [
     "Ghi mỗi phần tử thành khung đủ x, y, rộng, cao tính từ góc trên trái, rồi thêm một dòng tự kiểm (y nhỏ nhất, y lớn nhất trong khoảng 140-1420, không khung nào giao nhau) trước khi xuất ảnh tĩnh.",
@@ -272,7 +276,8 @@
     "2026-12-17-renter-ana-part-two",
     "2026-12-17-phone-in-rice-myth",
     "2026-12-18-waterproof-phone-myth",
-    "2026-12-18-ice-melts-slower-salt-water"
+    "2026-12-18-ice-melts-slower-salt-water",
+    "2026-12-18-one-percent-fee"
    ]
   },
   {
@@ -333,7 +338,7 @@
    "score": 89,
    "real": null,
    "test": 89,
-   "videos": 1,
+   "videos": 2,
    "status": "mới",
    "lessons": [
     "Kết kiểu vòng lặp thì hình cuối trùng hình mở đầu nhưng đổi đúng một chữ ('NO CLUE' thành 'STILL NO CLUE'), để người xem thấy video quay lại chứ không tưởng bị giật.",
@@ -341,7 +346,8 @@
    ],
    "brief_vi": "Làm theo ngân sách hiệu ứng: mỗi cảnh tối đa một hiệu ứng, cái lớn nhất dành cho con số lộ đáp án. Mỗi lần chuyển cảnh mang một vật từ cảnh này sang cảnh sau thay vì kiểu quét chung chung.",
    "credits": [
-    "2026-12-17-how-a-thermos-knows"
+    "2026-12-17-how-a-thermos-knows",
+    "2026-12-18-one-percent-fee"
    ]
   },
   {
@@ -355,7 +361,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 1,
+   "videos": 2,
    "status": "giữ ghế",
    "lessons": [
     "Đặt thời lượng mục tiêu cho từng cảnh (ghi rõ là ước lượng tới khi đo giọng thật); đoạn nào lệch thì chỉnh quãng nghỉ lúc dựng, không tạo lại đoạn thu.",
@@ -364,7 +370,8 @@
    ],
    "brief_vi": "Chọn giọng theo thể loại, kiểm tra nhịp và nhấn của từng đoạn. Ưu tiên ElevenLabs, ghi rõ khi phải dùng giọng dự phòng.",
    "credits": [
-    "2026-12-16-why-fingers-wrinkle"
+    "2026-12-16-why-fingers-wrinkle",
+    "2026-12-18-one-percent-fee"
    ]
   },
   {
@@ -492,7 +499,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 8,
+   "videos": 9,
    "status": "giữ ghế",
    "lessons": [
     "Chấm theo ba lượt cố định (4 giây đầu tắt tiếng, chỉ nghe tiếng, rồi bảng kiểm); mục nào luật không đặt mốc (như true peak) thì ghi rõ 'luật không có mốc' thay vì ghi là đạt.",
@@ -509,7 +516,8 @@
     "2026-12-17-renter-ana-part-two",
     "2026-12-17-phone-in-rice-myth",
     "2026-12-18-waterproof-phone-myth",
-    "2026-12-18-ice-melts-slower-salt-water"
+    "2026-12-18-ice-melts-slower-salt-water",
+    "2026-12-18-one-percent-fee"
    ]
   },
   {
@@ -606,12 +614,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-11T18:20:00-08:00",
-   "thread": "Họp khởi động 11/12",
-   "frm": "showrunner",
-   "text": "Chào cả team. Ngày đầu, 25 ghế. Việc của mình: mỗi ngày 3 video mới, và mỗi video phải tốt hơn video trước. Linh báo số liệu trước nhé."
-  },
   {
    "t": "2026-12-11T18:20:30-08:00",
    "thread": "Họp khởi động 11/12",
@@ -1283,6 +1285,54 @@
    "thread": "Video 2026-12-18-ice-melts-slower-salt-water",
    "frm": "community",
    "text": "Đặt bình luận đầu tiên qua Metricool: 'A plain or B salty: which cube melts first? Guess, then try it tonight 👇' (Metricool không ghim được, chỉ đăng làm bình luận đầu); mốc đạt sau 48 giờ là 5 bình luận TikTok."
+  },
+  {
+   "t": "2026-12-14T19:26:00-08:00",
+   "thread": "Video 2026-12-18-one-percent-fee",
+   "frm": "trend",
+   "text": "Tìm 2 lượt Short về phí quỹ có số like rõ nhưng chỉ ra podcast và bài báo, nên dùng lại mẫu Graham Stephan (329 nghìn view) đã ghi ngày 17/12: mở bằng lời khẳng định, một ví dụ số thật, cú lật ở giữa."
+  },
+  {
+   "t": "2026-12-14T19:27:00-08:00",
+   "thread": "Video 2026-12-18-one-percent-fee",
+   "frm": "factcheck",
+   "text": "Sửa phí của Zoe từ 0,05% thành 0,09% vì Morningstar 2026 ghi quỹ chỉ số trung bình 0,09%; tính lại: Zoe $144.447, Max $100.175, Max trả phí $16.271 nhưng thua $44.272 (30,6%, nói 'một phần ba')."
+  },
+  {
+   "t": "2026-12-14T19:28:00-08:00",
+   "thread": "Video 2026-12-18-one-percent-fee",
+   "frm": "hook",
+   "text": "Câu mở 11 chữ, đo giọng thật 3,45 giây: 'A one percent fee quietly ate a third of Max's money.' Khung 0 là con '1%' đang gặm hũ tiền của Max."
+  },
+  {
+   "t": "2026-12-14T19:29:00-08:00",
+   "thread": "Video 2026-12-18-one-percent-fee",
+   "frm": "voice",
+   "text": "elevenlabsusercontent.com vẫn trả 403 trong lượt này nên dùng giọng dự phòng Kokoro am_michael, không tạo thêm ElevenLabs để khỏi tốn credit; tổng 72,3 giây."
+  },
+  {
+   "t": "2026-12-14T19:30:00-08:00",
+   "thread": "Video 2026-12-18-one-percent-fee",
+   "frm": "story",
+   "text": "Mỗi câu một hình: hũ bị gặm, hai thẻ giá phí, cái muỗng xúc '1%' từ cả đống xu, cột $144k vs $100k, mầm cây bị gạch để nói tiền phí mất cả phần lớn lên sau này."
+  },
+  {
+   "t": "2026-12-14T19:31:00-08:00",
+   "thread": "Video 2026-12-18-one-percent-fee",
+   "frm": "motion",
+   "text": "Ảnh tĩnh lượt đầu bắt 2 lỗi: biểu tượng 🛑 đè lên biểu đồ ở cảnh 'catch' và kính lúp che chữ 'expense' ở cảnh cuối; đã bỏ biểu tượng và hạ kính lúp xuống dưới thẻ."
+  },
+  {
+   "t": "2026-12-14T19:32:00-08:00",
+   "thread": "Video 2026-12-18-one-percent-fee",
+   "frm": "vfx",
+   "text": "Hiệu ứng lớn nhất để dành cho số $44.272 (bật lò xo mạnh hơn), các cảnh khác chỉ một chuyển động chính."
+  },
+  {
+   "t": "2026-12-14T19:34:00-08:00",
+   "thread": "Video 2026-12-18-one-percent-fee",
+   "frm": "qa",
+   "text": "Bản render ra -15,1 LUFS, chuẩn hoá hai lượt về -14,3, đỉnh -1,4 dB; 72,3 giây; hook dưới 4 giây, có 'example numbers', có câu gây tranh luận: đạt, cho lên lịch."
   }
  ],
  "tryouts": [

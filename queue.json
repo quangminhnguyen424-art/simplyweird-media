@@ -1377,6 +1377,19 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-18T12:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7175059609658410579"
+  },
+  {
+   "file": "videos/2026-12-18-one-percent-fee.mp4",
+   "kind": "short",
+   "episode": "2026-12-18-one-percent-fee",
+   "chapter": 0,
+   "title": "a 1% fee ate a third of his money (same fund, 40 years)",
+   "sources": [
+    "https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-how-fees-expenses-affect-your",
+    "https://www.investor.gov/investing-basics/guiding-principles/understanding-fees",
+    "https://www.morningstar.com/business/insights/blog/us-fund-fee-study"
+   ],
+   "status": "ready"
   }
  ]
 }

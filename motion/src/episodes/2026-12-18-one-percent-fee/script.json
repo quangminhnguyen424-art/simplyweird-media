@@ -1,0 +1,12 @@
+[
+ {"id": "hook", "say": "A one percent fee quietly ate a third of Max's money."},
+ {"id": "setup", "say": "Max and Zoe each put ten thousand dollars into a stock fund at age twenty-five."},
+ {"id": "grow", "say": "Both funds grow seven percent a year in our example, and neither friend touches a cent for forty years."},
+ {"id": "fees", "say": "The only difference is the fee. Zoe's index fund charges nine hundredths of a percent. Max's fund charges one percent."},
+ {"id": "pile", "say": "One percent sounds like nothing. But it's taken from the whole pile, every single year, not just from the gains."},
+ {"id": "result", "say": "At sixty-five, Zoe has about one hundred forty-four thousand dollars. Max has about one hundred thousand.", "ding": true},
+ {"id": "weird", "say": "Here's the weird part. Max paid only sixteen thousand in fees, yet he ended forty-four thousand behind. Every fee dollar lost its future growth too."},
+ {"id": "real", "say": "The SEC warns about exactly this. And the average fund fee dropped from point eight percent in two thousand six to about point three today."},
+ {"id": "catch", "say": "The catch? A good adviser might be worth one percent if they stop you from panic selling. But you should know what you pay."},
+ {"id": "cta", "say": "Do you know your fund's fee? Check it, comment the number, and follow for more."}
+]
