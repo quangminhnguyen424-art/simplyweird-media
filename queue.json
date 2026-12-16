@@ -1466,7 +1466,9 @@
     "https://nrmca.org/wp-content/uploads/2020/04/TIP17w.pdf",
     "https://www.engr.psu.edu/ce/courses/ce584/concrete/library/cracking/dryshrinkage/dryingshrinkage.html"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-20T12:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1078439978689315473"
   }
  ]
 }
