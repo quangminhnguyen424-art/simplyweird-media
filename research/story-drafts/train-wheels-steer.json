@@ -1,0 +1,28 @@
+{
+ "title": "how does a train turn with no steering wheel?",
+ "format": "story (RUNBOOK 2S, research/models/story-format-playbook.md)",
+ "status": "draft: re-check facts on the day, then copy scenes into motion/src/episodes/<date>-train-wheels-steer/script.json",
+ "meter": "a 'wheel wear' bar top-left: climbs at each failure, drops at the answer",
+ "scenes": [
+  {"id": "hook", "say": "This train turns corners with no steering wheel at all.", "sfx_plan": ["train horn far off", "rail clack rhythm"]},
+  {"id": "proof", "say": "Both wheels are welded to one solid axle. They must spin at the same speed. So how does it turn?", "sfx_plan": ["metal clank as axle locks"]},
+  {"id": "role", "say": "Your first week at the railway. The boss has one rule: no squealing, and nobody leaves the track. Test run is Friday.", "sfx_plan": ["pencil scribble", "boss desk thump"]},
+  {"id": "flat", "say": "You fit nice flat wheels. On the first curve the outer rail is longer, so the outer wheel has farther to go.", "sfx_plan": ["train rolling", "rising metal squeal"]},
+  {"id": "slip", "say": "Same axle, same speed. Something has to slide. Steel scrapes on steel, and the whole station covers its ears.", "sfx_plan": ["loud wheel squeal", "people groan"]},
+  {"id": "flange", "say": "Boss says: \"Bigger lips on the wheels. Hold it on.\" Now the wheel edges grind the rail on every bend.", "sfx_plan": ["grinding metal", "sparks crackle"]},
+  {"id": "stuck", "say": "Flat wheels slide. Bigger edges grind. And it's Thursday night.", "drop": false, "sfx_plan": ["clock tick speeding up"]},
+  {"id": "cup", "say": "Your coffee cup tips over and rolls off the desk. Not straight. In a perfect circle.", "sfx_plan": ["cup tips clink", "cup rolling on wood"]},
+  {"id": "look", "say": "You look at the cup. You look at your wheels.", "drop": true, "sfx_plan": ["lightbulb ding after half a second of silence"]},
+  {"id": "cone", "say": "Real train wheels are shaped like that cup, a gentle cone, about one in twenty. On a curve the train slides outward a little.", "sfx_plan": ["smooth rolling", "soft whoosh"]},
+  {"id": "why", "say": "Now the outer wheel rides on its fat part and the inner one on its thin part. Bigger circle, farther each turn. No sliding.", "sfx_plan": ["calm rail clack", "satisfied chime"]},
+  {"id": "today", "say": "San Francisco's BART trains had flat wheels, and riders complained about the squeal. In twenty sixteen they started reshaping them into cones.", "sfx_plan": ["subway rolling quietly"]},
+  {"id": "punch", "say": "A train doesn't steer by turning its wheels. It steers by changing their size.", "sfx_plan": ["final sting"]}
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Wheelset_(rail_transport) (taper about 1 in 20; outer wheel's effective diameter grows; BART re-profiled cylindrical wheels from 2016 after squeal complaints)",
+  "https://en.wikipedia.org/wiki/Train_wheel",
+  "https://scientificamerican.com/article/train-wheel-science (outside wheel rides the wider part on a curve)",
+  "https://practical.engineering/blog/2023/10/3/why-are-rails-shaped-like-that"
+ ],
+ "check_on_the_day": ["BART 2016 date and squeal reason against a BART or news source", "a paper or plastic cup rolling in a circle is basic geometry; film it or draw it"]
+}

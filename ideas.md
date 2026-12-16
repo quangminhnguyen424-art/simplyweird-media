@@ -3,6 +3,11 @@
 Each idea = one surprising question + a clear "how it works" that can be drawn as flat vector animation.
 Mark `[x]` when used, with the slug. Facts must still be checked against sources on the day.
 
+## Story format ("you're the engineer", RUNBOOK 2S): drafts in research/story-drafts/
+- [ ] how does a train turn with no steering wheel? (train-wheels-steer.json)
+- [ ] why do bridges have gaps in the road? (bridge-gaps.json)
+- [ ] why do power lines droop on purpose? (power-lines-sag.json)
+
 ## How it works (one question, step by step, like the cat video)
 - [x] why cats land on their feet (2026-11-24-cats-land-on-feet)
 - [x] why your ears pop on a plane (2026-11-25-ears-pop-on-planes)
