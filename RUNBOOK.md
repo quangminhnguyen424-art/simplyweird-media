@@ -96,6 +96,7 @@ Models studied (2 Shorts from Things Explained): `research/models/2026-12-15-thi
 - Give a boss one rule that causes the conflict ("Nothing goes in the sky."). Each order the boss gives is the obvious fix and makes it worse. Add one outside complication at the worst moment (port full, storm, part out of stock).
 - Keep one tension meter on screen the whole video (gauge, fuel bar, countdown): it climbs at each failure and settles at the answer, with a tick sound that speeds up.
 - End on the opposite-of-instinct line: "You don't [goal] by [what everyone tries]. You [goal] by [the opposite]."
+- The "you" in this format is the channel's toy engineer avatar (owner picked design A, Dec 15): pink hard hat with Huh's question-mark antenna, navy overalls, tan rounded-cube head. References in `engine/assets/avatar-engineer/` (base, turnaround, expressions); for Higgsfield images or clips attach Higgsfield job `f703bfe9-bed3-40ba-ae9f-6004ed016b90` as the reference so it stays on-model. Huh rides along as the one who asks. Never make it look like a branded minifigure (no yellow skin, no C-shaped hands, no studs).
 - Side characters (Huh, a boss, an old mechanic) get one line or one reaction each. Every historical detail needs a source in research.md like any other fact.
 - Length test: this format may run 90 to 130 seconds (the two model Shorts are about 2:10). Note "story format" in the Sheet note so it can be compared with the 62-80 s videos.
 
