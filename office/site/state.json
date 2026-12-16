@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-15T20:45:00-08:00",
- "day": 5,
+ "updated": "2026-12-15T22:45:00-08:00",
+ "day": 6,
  "started": "2026-12-11",
  "medians": {
   "facebook_views": 245,
@@ -16,12 +16,14 @@
    "role_en": "Showrunner",
    "brief": "Owns the final call on every video. Reads the feedback, picks which lesson today's video applies, breaks ties between departments in one line.",
    "since": "2026-12-11",
-   "score": 87,
+   "score": 85,
    "real": null,
-   "test": 87,
+   "test": 85,
    "videos": 1,
    "status": "giữ ghế",
    "lessons": [
+    "Tiêu đề và bìa tránh chữ khoá của đề tài vừa đăng trong 14 ngày (ví dụ 'car' sau video xe 15/12) để không bị xem là lặp.",
+    "Ngày 14/12 hai video 'how does … (explained simply)' chỉ được 10 và 0 view Facebook, còn '5 everyday things with a secret feature' được 348: không xếp kiểu 'how does' vào video đầu ngày nào cho tới khi một video kiểu này vượt 245 view.",
     "Chỉ bỏ một kiểu video khi nó dưới nửa trung vị (122 view Facebook) hai lần liền, và mốc 48 giờ đặt bằng bội số của trung vị có ghi lý do (ví dụ 1.225 = 5 lần 245).",
     "Trước khi đăng, ghi sẵn một con số video phải vượt sau 48 giờ và việc sẽ làm nếu không đạt; mỗi video chỉ thử một thay đổi."
    ],
@@ -38,12 +40,14 @@
    "role_en": "Producer",
    "brief": "Runs each video from a written time budget and a risk list: before work starts, names the one step most likely to fail and its fallback, and gives every crew seat a deadline in minutes. Assigns the free crew places by rotation first, then by whose lesson applies to today's topic.",
    "since": "2026-12-12",
-   "score": 83,
+   "score": 82,
    "real": null,
-   "test": 83,
+   "test": 82,
    "videos": 2,
    "status": "giữ ghế",
    "lessons": [
+    "Khi kíp không có ghế bản quyền, qa chạy luôn danh sách kiểm video tiền: 'example numbers', thẻ 'not financial advice', dòng AI trong caption, nút AI bật.",
+    "Video đường ngày 15/12 được commit mà 5 ghế trong kíp không được cộng credits, và một tin nhắn ký sai tên ghế phân cảnh: cuối mỗi video kiểm credits, số video và tên trong chat của cả kíp trước khi commit.",
     "Mỗi video có ba cửa kiểm bằng số, mỗi cửa một ghế giữ: -14,0 ±0,5 LUFS (hoà âm), 6/6 dữ kiện có nguồn (kiểm chứng), 0 chữ trong vùng cấm (motion).",
     "Ngày 13/12 có 8 ghế không vào nhóm video nào (Mira, Duc, Mai, Bram, My, Remy, Linh, Noor): chỗ trống của video đầu ngày 14/12 lấy từ các ghế này trước, bắt đầu từ Duc và Mai (tin nhắn video cuối 15:05 và 15:10 ngày 12/12), để giữ luật mỗi ghế làm ít nhất một lần trong 2 ngày.",
     "Chỗ trống trong nhóm chọn theo tin nhắn cuối cũ nhất (ghế chưa từng nhắn trước, rồi tới ghế nhắn lâu nhất), và khâu giọng đọc có hạn chót cứng: thử ở phút 16, tới phút 20 chưa tải được thì chuyển Kokoro và ghi chú."
@@ -65,11 +69,11 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 11,
+   "videos": 12,
    "status": "giữ ghế",
    "lessons": [
     "Mẫu 15/12 do chủ kênh gửi (Things Explained, máy bay 747 chở tiêm kích): khi YouTube bị chặn thì dùng phân tích video của Higgsfield cho link YouTube và ghi rõ số giây là ước lượng của công cụ.",
-    "Khi 2 lượt tìm không ra video mẫu có số view đọc được (cả 2 video ngày 14/12), được dùng mẫu 'lật ngược thói quen' của chính kênh (pin 0% 5.107, máy bay 4.902 view Facebook, khoảng 20 lần trung vị 245) và ghi rõ là mẫu nội bộ.",
+    "Ngày 15/12 cả 3 video đều dùng mẫu nội bộ (pin 5.127, tỉ đô 5.147 view Facebook) vì tìm ngoài không ra số: ghi tên video mẫu cụ thể, và mỗi tuần ít nhất một video phải dùng mẫu ngoài có số view đọc được.",
     "Chia sẵn nhịp theo giây cho bản của mình (ví dụ 0-4 lời khẳng định, 4-10 nghịch lý, 10-22 dựng thí nghiệm, 22-45 cơ chế, 45-55 kết) và bấm giờ từng nhịp của video mẫu khi xem, không ước chừng.",
     "Ngày 13/12 có 2 trong 3 video tìm được mẫu có số nhờ bài báo dẫn số view (45 triệu theo HotHardware, hơn 5 triệu theo Legit.ng): khi trang gốc không hiện số thì tìm bài báo có dẫn số, ghi tên báo và ngày bài, rồi mới tính tới 'dùng lại'.",
     "Ngày 12/12 chỉ 1 trong 3 video tìm được mẫu có số hiển thị (329K view); khi 2 lượt tìm không ra số thì dùng lại mẫu có số rõ nhất và ghi rõ 'dùng lại', như video bình giữ nhiệt."
@@ -86,7 +90,8 @@
     "2026-12-18-ice-melts-slower-salt-water",
     "2026-12-18-one-percent-fee",
     "2026-12-19-knuckle-cracking-myth",
-    "2026-12-19-all-the-gold-cube"
+    "2026-12-19-all-the-gold-cube",
+    "2026-12-19-sugar-hyper-myth"
    ]
   },
   {
@@ -100,9 +105,10 @@
    "score": 92,
    "real": null,
    "test": 92,
-   "videos": 3,
+   "videos": 4,
    "status": "giữ ghế",
    "lessons": [
+    "Unger có bài ghi 60 năm, hai nguồn dùng cho video ghi 50 năm: khi nguồn lệch nhau, nói số của nguồn gốc và ghi chỗ lệch vào research.md.",
     "Với câu hỏi tự thử ở nhà, ghi sẵn điều kiện để thí nghiệm ra đúng kết quả và điều gì làm hỏng (cùng lượng nước, muối tan hết, đá cùng cỡ, không khuấy), kèm link, ngày và câu trích nguyên văn cho từng dữ kiện.",
     "Trước khi viết câu so sánh, xếp lại cả bảng số của nguồn: gạo 4,0 ml chỉ hơn hộp kín đối chứng 0,7 ml, nên câu đúng là 'thua cả cát mèo (5,5 ml)' chứ không phải 'đứng chót'.",
     "Tìm trước dữ kiện phản lại câu mở từ dữ liệu gốc và gắn cho mỗi dữ kiện một nhãn: 'nói chắc', 'nói nhẹ' hoặc 'không dùng'.",
@@ -112,7 +118,8 @@
    "credits": [
     "2026-12-16-elevator-close-button",
     "2026-12-17-phone-in-rice-myth",
-    "2026-12-19-knuckle-cracking-myth"
+    "2026-12-19-knuckle-cracking-myth",
+    "2026-12-19-sugar-hyper-myth"
    ]
   },
   {
@@ -154,6 +161,7 @@
    "status": "mới",
    "lessons": [
     "Câu mở có thể là bức tranh vô lý nói như sự thật ('This 747 has ten fighter jets in its belly'), câu 2 chứng minh là thật rồi mới hỏi 'vậy sao chưa ai thấy?'.",
+    "Ba câu mở ngày 15/12 đo 3,0, 3,5 và 3,5 giây, câu ngắn nhất 8 chữ: mỗi video viết thêm một bản dưới 9 chữ để so thời gian xem Facebook khi có số.",
     "Hai câu mở ngày 14/12 đo giọng thật 3,56 và 3,45 giây: đo mỗi câu mở bằng giọng đã tạo và ghi số giây vào research.md trước khi giao cảnh; câu nào từ 3,8 giây trở lên thì cắt chữ.",
     "Viết đủ 3 câu mở mới thuộc 3 kiểu khác nhau, câu nào cũng gọi đúng vật đang chuyển động ở khung 0 (ví dụ 'this ice cube'), không lấy lại câu có sẵn trong bản nháp; câu nào đo bằng giọng thật từ 4,0 giây trở lên thì cắt chữ."
    ],
@@ -229,6 +237,7 @@
    "videos": 3,
    "status": "giữ ghế",
    "lessons": [
+    "Ngày 14/12 hai tiêu đề '(explained simply)' cùng ngày được 10 và 0 view Facebook, còn tiêu đề khẳng định '5 everyday things with a secret feature' được 348: tiêu đề video vàng 15/12 là câu khẳng định, so với mốc 348 khi có số.",
     "Thử tách tiêu đề theo nền tảng (câu hỏi dễ tìm cho YouTube, lời khẳng định gây cãi cho Facebook); câu nào nêu sẵn đáp án chỉ dùng khi nghiên cứu đã xác nhận.",
     "Số Facebook tới 12/12: tiêu đề hỏi 'có thật không' (máy bay 3.271 view) và tiêu đề nêu điều người xem còn tin sai (pin 2.316) vượt xa hai tiêu đề 'how does…' (chìa khoá 211, cảm ứng 348): ưu tiên câu hỏi đúng/sai cãi được, tránh mở bằng 'how does'.",
     "Thử thêm một phương án tiêu đề dạng lời cược buộc người xem chọn phe, mang đúng một con số (ví dụ $52.000) và không lộ kết quả; caption kết bằng câu hỏi trả lời được bằng một con số.",
@@ -249,14 +258,16 @@
    "role_en": "Storyboard artist",
    "brief": "Storyboards around one object that changes state across every scene (an object arc), with a small scoreboard always in the same corner so the viewer tracks progress.",
    "since": "2026-12-14",
-   "score": 89,
+   "score": 85,
    "real": null,
-   "test": 89,
+   "test": 85,
    "videos": 1,
-   "status": "mới",
+   "status": "giữ ghế",
    "lessons": [
-    "Kiểu 'bạn là kỹ sư' (mẫu 747, 15/12): cho người xem một vai, một năm, một sếp và hạn chót, rồi đi qua thử 1 hỏng, thử 2, thế kẹt hai đầu, ý tưởng loé ra từ đồ vật đời thường, và lộ ra cách thật ngoài đời.",
     "Mẫu tàu chở khí (16/12): giữ một đồng hồ căng thẳng trên màn hình suốt video (kim áp suất có vạch đỏ), kim lên mỗi lần thất bại và hạ xuống ở đáp án.",
+    "Kiểu 'bạn là kỹ sư' (mẫu 747, 15/12): cho người xem một vai, một năm, một sếp và hạn chót, rồi đi qua thử 1 hỏng, thử 2, thế kẹt hai đầu, ý tưởng loé ra từ đồ vật đời thường, và lộ ra cách thật ngoài đời.",
+    "Thêm cột 'ai dẫn' ở cuối mỗi dòng phân cảnh để người xem luôn thấy khoảng cách giữa hai nhân vật.",
+    "Bảng 'evidence' video bẻ khớp tay đổi từ 0/3 thành 2/2 vì cảnh MRI giải thích tiếng kêu chứ không phải bằng chứng về viêm khớp: chỉ đếm cảnh trả lời đúng câu hỏi của video, và ký tin nhắn bằng đúng tên ghế hiện tại.",
     "Bảng tỉ số 'EVIDENCE 0/3 -> 3/3' cố định ở góc trên phải (y 290-400, dưới dòng tiêu đề) xâu chuỗi cả video, và mỗi dòng phân cảnh có cột kiểm vùng cấm."
    ],
    "brief_vi": "Phân cảnh quanh một vật chính đổi trạng thái qua từng cảnh, kèm một bảng tỉ số nhỏ luôn ở cùng một góc để người xem theo được tiến độ.",
@@ -272,17 +283,17 @@
    "role_en": "Motion designer",
    "brief": "Builds Scenes.tsx with the kit. Movement starts on frame 0, nothing overlaps, text stays inside safe areas.",
    "since": "2026-12-11",
-   "score": 88,
+   "score": 86,
    "real": null,
-   "test": 88,
-   "videos": 11,
+   "test": 86,
+   "videos": 12,
    "status": "giữ ghế",
    "lessons": [
+    "Soi mỗi ảnh tĩnh ở cỡ 100% và ở bản thu nhỏ 160 px.",
+    "Ngày 15/12 ảnh tĩnh bắt 4, 3 và 1 lỗi, phần lớn là vật vẽ tràn khỏi khung chứa nó hoặc đè chữ: thêm mục kiểm 'vật có tràn khỏi khung của nó không' ở mỗi ảnh tĩnh.",
     "Ảnh tĩnh ngày 14/12 bắt 4 lỗi (video đá) và 2 lỗi (video phí 1%), phần lớn là biểu tượng hoặc đạo cụ đè chữ: mỗi ảnh tĩnh kiểm riêng mục 'có vật nào che chữ không'.",
     "Ghi mỗi phần tử thành khung đủ x, y, rộng, cao tính từ góc trên trái, rồi thêm một dòng tự kiểm (y nhỏ nhất, y lớn nhất trong khoảng 140-1420, không khung nào giao nhau) trước khi xuất ảnh tĩnh.",
-    "Cả 3 video ngày 13/12 đều bắt lỗi ở lượt ảnh tĩnh đầu (3, 2 và 3 lỗi) nên không phải render lại; chữ in hoa cỡ 150 px tràn khung, nên đo bề rộng dòng chữ lớn nhất của mỗi cảnh trước khi xuất ảnh tĩnh.",
-    "QA ghi 8 khung đầu (0,27 giây) của video bình giữ nhiệt vẫn là nền trống do kit: ảnh tĩnh khung 0 phải có vật chính, và lỗi này sửa trong kit để mọi video sau cùng hết.",
-    "Xem ảnh tĩnh từng cảnh trước lần render đầu: video thang máy mất một lần render lại vì 3 dòng chữ đè tiêu đề và bàn tay lướt qua phụ đề."
+    "Cả 3 video ngày 13/12 đều bắt lỗi ở lượt ảnh tĩnh đầu (3, 2 và 3 lỗi) nên không phải render lại; chữ in hoa cỡ 150 px tràn khung, nên đo bề rộng dòng chữ lớn nhất của mỗi cảnh trước khi xuất ảnh tĩnh."
    ],
    "brief_vi": "Dựng Scenes.tsx bằng bộ kit. Chuyển động có từ khung hình đầu, không đè nhau, chữ nằm trong vùng an toàn.",
    "credits": [
@@ -296,7 +307,8 @@
     "2026-12-18-ice-melts-slower-salt-water",
     "2026-12-18-one-percent-fee",
     "2026-12-19-knuckle-cracking-myth",
-    "2026-12-19-all-the-gold-cube"
+    "2026-12-19-all-the-gold-cube",
+    "2026-12-19-sugar-hyper-myth"
    ]
   },
   {
@@ -313,6 +325,7 @@
    "videos": 3,
    "status": "giữ ghế",
    "lessons": [
+    "Khối vàng isometric dùng lại ở 8/10 cảnh kèm một người tí hon: video con số khổng lồ luôn có một vật đối chiếu cỡ người để thấy tỉ lệ.",
     "Video đá ngày 14/12 dùng 5 biểu cảm Huh, vượt mốc 3: đếm biểu cảm trong script.json trước khi vẽ, quá 3 thì gộp.",
     "Thử hình bóng: tô đen vật chính ở cỡ ảnh nhỏ vẫn phải nhận ra, và vẽ nó ở ba trạng thái (trước, đang đổi, sau) để hình tự giải thích mà không cần chữ.",
     "Một hình chính vẽ lại dần và dùng ở 6 cảnh (ngón tay nhăn) giúp video liền mạch: mỗi video chọn một vật chính và dùng lại ở ít nhất một nửa số cảnh.",
@@ -333,16 +346,17 @@
    "role_en": "Text designer",
    "brief": "One number or at most 3 words per screen, never a sentence. The number is the largest thing in frame and counts up. Gives an exact position for every text so the title line and caption zone stay clear.",
    "since": "2026-12-11",
-   "score": 86,
+   "score": 85,
    "real": null,
-   "test": 86,
+   "test": 85,
    "videos": 3,
    "status": "giữ ghế",
    "lessons": [
+    "Video hai nhân vật: hai số dư đặt trong hai ô cố định cùng độ cao (y=300) suốt video, chỉ con số thay đổi.",
+    "Số tiền theo giá thị trường ghi nguồn và ngày ngay dưới số ('at ~$3,700/oz, Dec 2026'), còn lời đọc làm tròn ('about three thousand' cho $3.250).",
     "Mỗi video tối đa ba cỡ chữ (số, nhãn, ghi chú) và nhãn nào nói về một vật thì gắn vào vật đó bằng mũi tên.",
     "Ngày 14/12 hai chữ cỡ 120 và 140 phải hạ còn 108 và 124 vì sắp tràn mép, và 4 nhãn ở y=1395 lấn mốc 1420 phải kéo lên 1372: đáy mọi nhãn cách y=1420 ít nhất 40 px.",
-    "Số năm không cho đếm lên (bộ đếm hiện '1,936' có dấu phẩy) và không được chính xác hơn nguồn ('1930s'); chữ in hoa hai từ để cỡ 108-118 vì cỡ 130-140 tràn mép phải.",
-    "Ghi vị trí và cỡ chữ bằng con số theo lưới và kiểm một ảnh tĩnh mỗi cảnh trước khi render; tỉ lệ lưới phải đối chiếu với mẫu phụ đề thật trước khi dùng."
+    "Số năm không cho đếm lên (bộ đếm hiện '1,936' có dấu phẩy) và không được chính xác hơn nguồn ('1930s'); chữ in hoa hai từ để cỡ 108-118 vì cỡ 130-140 tràn mép phải."
    ],
    "brief_vi": "Mỗi màn hình chỉ một con số hoặc tối đa 3 chữ, không bao giờ là cả câu. Con số là thứ lớn nhất trong khung và đếm lên. Ghi vị trí chính xác cho từng chữ để dòng tiêu đề và vùng phụ đề luôn trống.",
    "credits": [
@@ -389,7 +403,7 @@
    "videos": 3,
    "status": "giữ ghế",
    "lessons": [
-    "Ngày 14/12 elevenlabsusercontent.com vẫn trả 403, ngày thứ ba liền: thử tải đúng một lần, lỗi thì chuyển Kokoro am_michael ngay, không tạo thêm bản ElevenLabs để khỏi tốn credit, và ghi vào ghi chú video.",
+    "Từ 12/12 tới 15/12 elevenlabsusercontent.com trả 403 mọi lượt: thử tải đúng một lần, lỗi thì chuyển Kokoro am_michael ngay, không tạo thêm bản ElevenLabs, và ghi 'Kokoro' vào tên commit để chủ kênh thấy.",
     "Đặt thời lượng mục tiêu cho từng cảnh (ghi rõ là ước lượng tới khi đo giọng thật); đoạn nào lệch thì chỉnh quãng nghỉ lúc dựng, không tạo lại đoạn thu.",
     "Cả 3 video ngày 12/12 phải dùng Kokoro vì elevenlabsusercontent.com trả 403: thử tải một file ElevenLabs ngay đầu lượt, không được thì ghi rõ 'giọng dự phòng' và không tạo thêm để khỏi tốn credit.",
     "Ghi độ dài từng chỗ nghỉ bằng giây (0,3 đến 0,5 giây tại một chữ cụ thể) thay vì 'nghỉ ngắn' hay 'nghỉ dài'."
@@ -412,17 +426,19 @@
    "score": 86,
    "real": null,
    "test": 86,
-   "videos": 1,
+   "videos": 2,
    "status": "giữ ghế",
    "lessons": [
     "Video tàu chở khí có khoảng 18 tiếng trong 2 phút, tiếng tích tắc của đồng hồ nhanh dần theo độ nguy hiểm; cảnh đời thường (bếp nấu súp) để tiếng động của chính nó dẫn dắt.",
+    "Video hai nhân vật cho mỗi nhân vật một âm riêng (tiếng xu cho người tiết kiệm, quẹt thẻ cho người tiêu) để tai theo được ai đang thắng.",
+    "Video đường dẫn 'RUNBOOK 2S' nhưng RUNBOOK chưa có mục đó: chỉ dẫn mục có thật, và ghi từng tiếng động kèm giây vào script.json (video đường có 8 tiếng tự tổng hợp vì mạng chặn Epidemic).",
     "Âm minh hoạ cho ý trừu tượng (ví dụ tiếng 'click' rỗng cho 20 phút khớp tay chưa nạp lại) đặt ở đầu cảnh, không âm nào đè lên chữ đầu của câu mở.",
-    "Tiếng 'ding' chỉ đặt ở chỗ lộ con số chính (video Ana phần 2 có đúng 3 chỗ: $72.933, $109.411 và lúc gạt sang +4%) và khai báo trong script.json để build.py dùng lại; đối chiếu lại khi video 17/12 có số liệu.",
-    "Mỗi video dùng bộ 3 âm thanh, mỗi âm một nghĩa (tiền vào, tiền ra, lộ đáp án), và để im nửa giây trước con số chính."
+    "Tiếng 'ding' chỉ đặt ở chỗ lộ con số chính (video Ana phần 2 có đúng 3 chỗ: $72.933, $109.411 và lúc gạt sang +4%) và khai báo trong script.json để build.py dùng lại; đối chiếu lại khi video 17/12 có số liệu."
    ],
    "brief_vi": "Đặt hiệu ứng âm thanh vào đúng khoảnh khắc: lúc lộ đáp án, con số, điểm cắt.",
    "credits": [
-    "2026-12-17-renter-ana-part-two"
+    "2026-12-17-renter-ana-part-two",
+    "2026-12-19-sugar-hyper-myth"
    ]
   },
   {
@@ -500,12 +516,13 @@
    "role_en": "Cover designer",
    "brief": "Picks or builds the cover frame: one subject, three words or fewer, readable as a small thumbnail.",
    "since": "2026-12-11",
-   "score": 89,
+   "score": 86,
    "real": null,
-   "test": 89,
+   "test": 86,
    "videos": 1,
    "status": "giữ ghế",
    "lessons": [
+    "Bìa video hai nhân vật: hai người cùng cỡ, cùng độ cao, mặt trung tính để không lộ ai thắng.",
     "Vật trên bìa phải có mặt đúng như vậy trong 3 giây đầu của video, và khung 0 dựng cùng bố cục với bìa vì TikTok cá nhân bỏ qua ảnh bìa riêng; vật chính rộng ít nhất nửa khung để còn đọc được ở 160 px.",
     "Bìa video Ana phần 2 (giây 54,7: '3x' và 'Ana wins') lộ luôn kết quả, đúng lỗi từng trừ điểm ứng viên hôm 12/12: từ video sau, bìa chỉ cho thấy trạng thái 'trước' và câu hỏi, không cho thấy ai thắng.",
     "Ghi toạ độ y cho từng phần tử trên bìa (ví dụ số ở y=760-980, không gì dưới y=1420), thu ảnh còn 160 px và đặt cạnh 6 bìa gần nhất; trùng màu hoặc bố cục thì đổi nền."
@@ -526,10 +543,10 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 11,
+   "videos": 12,
    "status": "giữ ghế",
    "lessons": [
-    "Cả 3 bản render ngày 13-14/12 mình kiểm vẫn ra -15,1 đến -15,2 LUFS trước chuẩn hoá: ghi số đo trước chuẩn hoá vào tin nhắn QA cho tới khi build tự chuẩn hoá, để biết ngày nào hết lỗi.",
+    "Bốn bản render 14-15/12 có số đo đều ra -15,1 đến -15,3 LUFS trước chuẩn hoá, riêng video đường chỉ ghi số sau chuẩn hoá: luôn ghi cả số trước và sau chuẩn hoá.",
     "Chấm theo ba lượt cố định (4 giây đầu tắt tiếng, chỉ nghe tiếng, rồi bảng kiểm); mục nào luật không đặt mốc (như true peak) thì ghi rõ 'luật không có mốc' thay vì ghi là đạt.",
     "Cả 3 bản render đầu ngày 13/12 vẫn ra -15,2 đến -15,3 LUFS và phải chuẩn hoá hai lượt mới về -14,3/-14,4: lỗi lặp lại 2 ngày liền thì báo khâu hoà âm sửa ở bước build, không chỉ bắt lại ở từng video.",
     "8 khung đầu nền trống (0,27 giây) ở video bình giữ nhiệt mới chỉ được ghi chú: từ nay khung 0 không có vật chính là lỗi phải sửa trước khi cho đậu, đúng luật 2R về khung hình đầu.",
@@ -547,7 +564,8 @@
     "2026-12-18-ice-melts-slower-salt-water",
     "2026-12-18-one-percent-fee",
     "2026-12-19-knuckle-cracking-myth",
-    "2026-12-19-all-the-gold-cube"
+    "2026-12-19-all-the-gold-cube",
+    "2026-12-19-sugar-hyper-myth"
    ]
   },
   {
@@ -558,12 +576,13 @@
    "role_en": "Compliance",
    "brief": "Checks nothing copies another creator, the AI flags are on, money videos carry the example-numbers note.",
    "since": "2026-12-11",
-   "score": 88,
+   "score": 83,
    "real": null,
-   "test": 88,
+   "test": 83,
    "videos": 2,
    "status": "giữ ghế",
    "lessons": [
+    "Không có bằng chứng nút AI đã bật trên Facebook thì tính FAIL, và lưu ảnh chụp màn hình làm bằng chứng.",
     "Số tiền nước ngoài phải đọc kèm đơn vị đúng như nguồn ('14 million Australian dollars' theo ACCC, không viết '$14 triệu' trống), và video mẫu chỉ được chép công thức, không dùng hình, tiếng hay lời của nó.",
     "Mục nào luật bắt buộc mà gói không kèm bằng chứng (câu gây tranh luận, câu mở, độ dài) thì ghi 'chặn cho tới khi có' chứ không mặc định là đạt; cờ nào đúng cũng ghi rõ là đạt.",
     "Video tiền bạc phải có thẻ 'example numbers · not financial advice' trong 2 cảnh đầu, nguồn hiện trên hình và mỗi bên một điểm trừ thật, như video thuê/mua; trước khi hẹn đăng kiểm cờ AI ở cả YouTube lẫn TikTok."
@@ -588,6 +607,7 @@
    "videos": 1,
    "status": "giữ ghế",
    "lessons": [
+    "So bài lỗi với các bài cùng ngày (thẻ 0 và khoá kéo 10 view Facebook so với incognito 202 và đồ vật 348) để biết lỗi nằm ở từng bài hay cả Page bị hạn chế.",
     "Bản Facebook chỉ tính là lên khi trạng thái là đã xử lý, phát được, chứ không chỉ 'published'; kiểm lại lần hai sau 2 giờ, kèm nhãn giọng AI.",
     "Hai tối liền bản Facebook hỏng với hai lỗi khác nhau (17:07 ngày 12/12 'The video was not uploaded', 20:07 ngày 13/12 'ProcessingFailedError' mã 400) trong khi TikTok và YouTube vẫn lên: ghi nguyên văn lỗi và giờ đăng từng lần để tìm điểm chung trước khi hẹn lại.",
     "Phần sau không bao giờ lên trước phần trước trên cùng một nền tảng: nếu phần 1 còn lỗi tới giờ đăng phần 2 thì báo ngay và dời phần 2 của nền tảng đó sang khung chính còn trống kế tiếp.",
@@ -612,6 +632,7 @@
    "videos": 2,
    "status": "giữ ghế",
    "lessons": [
+    "Ngày 14/12 video thẻ 0 view và khoá kéo 10 view Facebook dù Metricool báo 'Published': mỗi tối nêu riêng video nào dưới 10% trung vị (25 view) để ghế lên lịch kiểm có phát được không.",
     "Đổi view thành bội số của trung vị (hai video bùng nổ khoảng 20 lần mức 245 của Facebook, còn TikTok chỉ 0,77 đến 1,17 lần mức 137) và ghi sẵn ngưỡng dự đoán bằng số trước khi kéo số liệu mới.",
     "Tối 12/12 Metricool chỉ trả số liệu tới video ngày 7/12: video chưa có dòng thì ghi 'chưa có số liệu', không ước lượng, và ghi luôn ngày của video mới nhất có số liệu."
    ],
@@ -635,6 +656,7 @@
    "videos": 2,
    "status": "giữ ghế",
    "lessons": [
+    "Trả lời bình luận bằng chính con số của câu chuyện, không hứa hay khuyên gì về tài chính.",
     "Đặt thử thách làm ngay trong câu kết vòng lặp (ví dụ 'No second pop?'), và bình luận đầu không bao giờ kể một kết quả thử mà kênh chưa làm thật.",
     "Video bàn cờ (tiền, 13/12) là video TikTok đầu tiên có bình luận (1); video đá có bình luận đầu A hoặc B: đọc số bình luận sau 48 giờ (12:07 ngày 20/12) và so với mốc 5.",
     "Bình luận ghim cho người xem chọn A hoặc B (trả lời chỉ cần một chữ cái) và đặt trước ngưỡng 48 giờ: từ 5 bình luận là đạt, 1 đến 4 là có tín hiệu, 0 là thất bại.",
@@ -648,54 +670,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-11T22:28:00-08:00",
-   "thread": "Họp tối 11/12",
-   "frm": "showrunner",
-   "text": "Ưu tiên duy nhất cho ngày mai: video mới là chuyện tiền hai nhân vật 'thuê hay mua cùng một căn nhà trong 5 năm', câu mở tối đa 12 chữ đo dưới 4 giây, mỗi bên có một điểm trừ thật và có dòng 'example numbers'. Không kết bằng câu hỏi, vì video thang máy đã kết kiểu đó."
-  },
-  {
-   "t": "2026-12-12T11:05:00-08:00",
-   "thread": "Video 2026-12-16-rent-vs-buy-five-years",
-   "frm": "trend",
-   "text": "Mẫu: Graham Stephan \"Renting vs Buying A Home: Which Is ACTUALLY Cheaper?\" 329K view (có số hiển thị, đúng bài học hôm qua). Lấy công thức: mở bằng một khẳng định, một ví dụ nhà $400.000 trả trước 10%, kết bằng \"thời gian quyết định\". Không lấy câu chữ hay hình."
-  },
-  {
-   "t": "2026-12-12T11:20:00-08:00",
-   "thread": "Video 2026-12-16-rent-vs-buy-five-years",
-   "frm": "script",
-   "text": "Chốt số trước: khoản trả đầu $2.451 thì $2.169 là lãi, 5 năm trả $126.751 lãi mà gốc chỉ giảm $20.306; bán lại mất ~6%: giá đứng yên còn $36.306, tăng 4%/năm còn $117.768. Phần tiền đầu tư của Ana để dành cho phần 2, vì thêm giả định thì video quá 80 giây."
-  },
-  {
-   "t": "2026-12-12T11:25:00-08:00",
-   "thread": "Video 2026-12-16-rent-vs-buy-five-years",
-   "frm": "hook",
-   "text": "Câu mở: \"Ben's first house payment was almost ninety percent interest.\" 9 chữ, đo giọng thật 3,8 giây. Bỏ bản \"Ben bought a house. Here's the catch\" vì là câu dạo đầu, chưa nói điều bất ngờ."
-  },
-  {
-   "t": "2026-12-12T11:30:00-08:00",
-   "thread": "Video 2026-12-16-rent-vs-buy-five-years",
-   "frm": "comply",
-   "text": "Có thẻ \"example numbers · not financial advice\" ngay cảnh 2, nguồn ghi trên hình (NAR, Freddie Mac, Experian), một điểm trừ thật mỗi bên (Ben mất $12.000 phí đóng hồ sơ + ~6% khi bán; tiền thuê của Ana có thể tăng mỗi năm). Đăng phải bật cờ AI YouTube và TikTok."
-  },
-  {
-   "t": "2026-12-12T11:50:00-08:00",
-   "thread": "Video 2026-12-16-rent-vs-buy-five-years",
-   "frm": "motion",
-   "text": "Ảnh tĩnh lượt đầu có 3 lỗi: Huh đè thẻ \"renters throw money away\", chữ \"3x\" đè con số $117.768, Ben trồi lên từ dưới xuyên qua phụ đề. Đã dời Huh, đặt \"3x\" sang trái, đổi cách nhân vật xuất hiện thành phóng nhẹ 90px thay vì 400px."
-  },
-  {
-   "t": "2026-12-12T11:55:00-08:00",
-   "thread": "Video 2026-12-16-rent-vs-buy-five-years",
-   "frm": "editor",
-   "text": "Không đồng ý với bản đầu của Ines: thanh lãi/gốc ở cảnh mở bắt đầu ở khung 18, tức 0,6 giây màn hình gần như trống. Đã kéo về khung 4 và cho số $2.451 hiện ở 60% cỡ ngay khung đầu, để 3 giây đầu luôn có chuyển động."
-  },
-  {
-   "t": "2026-12-12T11:58:00-08:00",
-   "thread": "Video 2026-12-16-rent-vs-buy-five-years",
-   "frm": "community",
-   "text": "Không kết bằng câu hỏi vì video nút thang máy vừa kết kiểu đó; kết bằng hẹn phần 2 (\"what Ana's fifty-two thousand became\"). Bình luận ghim gợi ý: \"Bạn ở bao nhiêu năm thì mới nên mua? Viết số năm của bạn 👇\" (tiếng Anh khi đăng). Đã thêm ý tưởng phần 2 vào ideas.md."
-  },
   {
    "t": "2026-12-12T12:10:00-08:00",
    "thread": "Video 2026-12-16-rent-vs-buy-five-years",
@@ -1367,6 +1341,54 @@
    "thread": "Video 2026-12-19-sugar-hyper-myth",
    "frm": "qa",
    "text": "Render 69,2 giây, chuẩn hoá -14,3 LUFS; câu mở 3,5 giây nói thẳng kết luận; kết vòng lặp khác video trước (câu hỏi A/B): đạt."
+  },
+  {
+   "t": "2026-12-15T22:37:00-08:00",
+   "thread": "Họp tối 15/12",
+   "frm": "analyst",
+   "text": "Số ngày 14/12 (Facebook view / giây xem / TikTok): đồ vật có tính năng bí mật 348 / 14 / 109, incognito 202 / 6 / 87, năm nhuận 192 / 14 / 124, khoá kéo 10 / 3 / 83, thẻ không pin 0 / 0 / 92. Chỉ 1/5 video vượt trung vị Facebook 245, cả 5 dưới trung vị TikTok 137; bài ngày 15/12 chưa có số liệu. Mục tiêu 10.000 view của anh Minh: video tốt nhất kênh hiện là 5.147, chưa video nào đạt."
+  },
+  {
+   "t": "2026-12-15T22:38:00-08:00",
+   "thread": "Họp tối 15/12",
+   "frm": "publish",
+   "text": "Metricool báo cả 8 bài 14-15/12 'Published' trên 3 nền tảng, nhưng Reel Facebook của thẻ không pin có 0 view và khoá kéo 10 view trong khi TikTok vẫn 92 và 83. Lượt họp không được đăng lại; lượt video sáng mai mở thẳng hai Reel này xem có phát được không, rồi báo anh Minh, không xoá hay đăng lại khi chưa được duyệt."
+  },
+  {
+   "t": "2026-12-15T22:39:00-08:00",
+   "thread": "Họp tối 15/12",
+   "frm": "title",
+   "text": "Hai tiêu đề '(explained simply)' cùng ngày 14/12 được 10 và 0 view Facebook, còn câu khẳng định '5 everyday things with a secret feature' được 348. Tiêu đề chuyện tiền ngày mai là câu khẳng định, không có '(explained simply)' và không có chữ 'car' vì video xe vừa đăng 15/12."
+  },
+  {
+   "t": "2026-12-15T22:40:00-08:00",
+   "thread": "Họp tối 15/12",
+   "frm": "producer",
+   "text": "Video đường tối nay commit mà 5 ghế trong kíp (Lan, Otto, Aldo, Ines, Hieu) không được cộng credits; buổi họp đã bù, và tin nhắn phân cảnh của video bẻ khớp tay ký nhầm tên Ravi thay cho Gus. Hana, Nia, Lien, Kai, Juno, Pia im từ 13/12 và Jonah chưa vào video nào, nên kíp video đầu ngày mai lấy từ các ghế này trước."
+  },
+  {
+   "t": "2026-12-15T22:41:00-08:00",
+   "thread": "Họp tối 15/12",
+   "frm": "mix",
+   "text": "Mình chưa vào kíp nào từ khi nhận ghế; 4 bản render 14-15/12 có số đo đều ra -15,1 đến -15,3 LUFS trước chuẩn hoá. Mai mình xin vào video đầu để đưa bước kiểm FAIL (-14 ±0,5 LUFS, true peak -1,5 dBTP, mono tụt quá 1 dB) vào build."
+  },
+  {
+   "t": "2026-12-15T22:42:00-08:00",
+   "thread": "Họp tối 15/12",
+   "frm": "research",
+   "text": "Ba video vừa làm là chuyện hoang đường, con số, chuyện hoang đường, chưa có chuyện tiền hay khoa học tự thử theo luật 2R. Đề tài 'cùng hoá đơn sửa xe $1.000: quỹ dự phòng hay trả tối thiểu thẻ' có số ví dụ tự tính ($1.887 trong 74 tháng), nhưng lãi suất trung bình 22% của Fed G.19 chưa kiểm nguồn."
+  },
+  {
+   "t": "2026-12-15T22:43:00-08:00",
+   "thread": "Họp tối 15/12",
+   "frm": "community",
+   "text": "Video đường kết vòng lặp, video vàng kết A/B, nên chuyện tiền ngày mai kết bằng câu hỏi 'Mia or Leo? Type A or B' và đọc số bình luận đúng 48 giờ sau giờ đăng, mốc 5."
+  },
+  {
+   "t": "2026-12-15T22:44:00-08:00",
+   "thread": "Họp tối 15/12",
+   "frm": "showrunner",
+   "text": "Ưu tiên duy nhất cho ngày mai: video đầu là chuyện tiền hai nhân vật (cùng hoá đơn $1.000: quỹ dự phòng hay trả tối thiểu thẻ), tiêu đề là câu khẳng định, vì 3 video gần nhất chưa có chuyện tiền và hai tiêu đề 'how does' hôm 14/12 chỉ được 10 và 0 view. Mốc sau 48 giờ: 490 view Facebook (2 lần trung vị) và xem trung bình trên 7 giây."
   }
  ],
  "tryouts": [
@@ -1791,6 +1813,112 @@
      "cand_score": 90,
      "outcome": "thay",
      "why": "Jonah chấm đạt/không đạt đủ 6 số (cả stem giọng -16,0), xử lý dải âm lượng 9,8 LU bằng nén giọng và ghi đủ lệnh loudnorm lượt 2; Remy bỏ sót stem giọng và chỉ tả lượt 2 bằng lời; hơn 6 điểm."
+    }
+   ]
+  },
+  {
+   "date": "2026-12-15",
+   "note": "Vòng 5: thi 10 ghế điểm thấp nhất (Dara 83, Sam 85, Aldo, Noor, Mai 86, Mira 87, Pia, Ines 88, Juno và Gus 89); bài thử gắn với chuyện tiền dự kiến cho ngày mai ('cùng một hoá đơn sửa xe $1.000: quỹ dự phòng hay trả tối thiểu thẻ tín dụng', số ví dụ tự tính, nguồn chưa kiểm); hai lượt Claude riêng viết bài, lượt thứ ba chấm kín; ghế lên lịch đăng được chấm kín lại một lần vì lượt đầu trừ điểm nhầm hai lỗi Facebook có thật; không ghế nào đổi người, và vẫn chưa có số liệu video thật của văn phòng (video đầu đăng 08:07 ngày 16/12).",
+   "results": [
+    {
+     "seat": "producer",
+     "role": "Điều phối sản xuất",
+     "incumbent": "Dara",
+     "candidate": "Kiri",
+     "inc_score": 82,
+     "cand_score": 80,
+     "outcome": "giữ",
+     "why": "Dara đưa ghế kiểm chứng vào vì 2 dữ kiện (22% APR, tỉ lệ không có $1.000) chưa kiểm và có ngân sách 60 phút với mốc cắt ở phút 15; Kiri bỏ ghế kiểm chứng nhưng nhận ra kíp thiếu ghế bản quyền và giao qa danh sách kiểm video tiền; chênh 2 điểm."
+    },
+    {
+     "seat": "publish",
+     "role": "Lên lịch đăng",
+     "incumbent": "Sam",
+     "candidate": "Leandro",
+     "inc_score": 85,
+     "cand_score": 83,
+     "outcome": "giữ",
+     "why": "Lượt chấm đầu cho Sam 78, Leandro 86 vì coi hai lỗi Facebook 12/12 và 13/12 là bịa, nhưng đó là lỗi có thật trong sổ, nên ghế này được chấm kín lại: Sam 85 (đối chiếu hai lỗi cũ, kiểm link media, viết sẵn dòng Sheet 20/12), Leandro 83 (so với các bài cùng ngày nhưng bỏ qua lỗi cũ)."
+    },
+    {
+     "seat": "sfx",
+     "role": "Hiệu ứng âm thanh",
+     "incumbent": "Aldo",
+     "candidate": "Marisol",
+     "inc_score": 86,
+     "cand_score": 82,
+     "outcome": "giữ",
+     "why": "Aldo đặt đúng 2 tiếng ding cho $1.887 và $127, im nửa giây trước mỗi tiếng và lùi âm đầu sang 1,0 giây để không đè chữ 'One'; Marisol bỏ trống đoạn honest catch 58-64 giây và dùng 10 tiếng xu liên tiếp."
+    },
+    {
+     "seat": "community",
+     "role": "Bình luận và cộng đồng",
+     "incumbent": "Noor",
+     "candidate": "Nils",
+     "inc_score": 86,
+     "cand_score": 78,
+     "outcome": "giữ",
+     "why": "Noor chốt câu kết 4 chữ 'Type A or B' có nhãn A = MIA, B = LEO trên hình và mốc đọc đúng 08:07 ngày 22/12; Nils bắt người xem gõ lãi suất thẻ của mình ('L 24'), khó và riêng tư hơn, mốc 3 bình luận không ghi giờ đọc."
+    },
+    {
+     "seat": "type",
+     "role": "Chữ trên màn hình",
+     "incumbent": "Mai",
+     "candidate": "Oona",
+     "inc_score": 85,
+     "cand_score": 80,
+     "outcome": "giữ",
+     "why": "Cả hai bắt đủ 7 lỗi cài sẵn; Mai ghi y cụ thể từng cảnh (số 124 px ở y 760-884, 'EXAMPLE NUMBERS' 40 px ở y 1330-1370), còn Oona đếm sai số chữ của một dòng và để bảng cảnh 1 hiện Mia $1.000 / Leo $0 gây khó hiểu."
+    },
+    {
+     "seat": "showrunner",
+     "role": "Giám đốc sản xuất",
+     "incumbent": "Mira",
+     "candidate": "Priya",
+     "inc_score": 85,
+     "cand_score": 82,
+     "outcome": "giữ",
+     "why": "Cả hai chọn chuyện tiền theo luật xoay vòng; Mira đặt mốc 490 view Facebook có lý do (2 lần trung vị, hơn video bàn cờ 376), còn Priya đưa dự báo 'khoảng 800 view' không có cơ sở và mốc lỏng 'từ 500 hoặc 1 bình luận'."
+    },
+    {
+     "seat": "comply",
+     "role": "Bản quyền và công bố AI",
+     "incumbent": "Pia",
+     "candidate": "Quinn",
+     "inc_score": 83,
+     "cand_score": 87,
+     "outcome": "giữ",
+     "why": "Quinn đánh FAIL đủ từng dòng kể cả '$887' thiếu nhãn ví dụ và cờ AI Facebook chưa có bằng chứng; Pia cho dòng caption '$887' là đạt dù thiếu 'example numbers', dù Pia bắt được chỗ lệch 22% với 24%; chênh 4 điểm, chưa đủ 5."
+    },
+    {
+     "seat": "motion",
+     "role": "Motion graphics",
+     "incumbent": "Ines",
+     "candidate": "Rosa",
+     "inc_score": 86,
+     "cand_score": 80,
+     "outcome": "giữ",
+     "why": "Cả hai bắt đúng 3 lỗi vùng cấm; Ines nói thẳng số dư '$842' không có trong bảng dữ kiện và soi kỹ cảnh 6 ở 43,0, 47,0, 50,9 giây, còn Rosa để Huh có đáy ở y 1390 sát vùng phụ đề."
+    },
+    {
+     "seat": "cover",
+     "role": "Ảnh bìa",
+     "incumbent": "Juno",
+     "candidate": "Stellan",
+     "inc_score": 86,
+     "cand_score": 80,
+     "outcome": "giữ",
+     "why": "Juno dùng một vật chính lớn (hoá đơn rộng 640 px, còn 95 px ở bản 160 px) với câu hỏi 'CASH OR CARD?' và cho khung 0 trùng bìa; Stellan chia đôi hai nhân vật chỉ còn 68 px mỗi người và dùng câu khẳng định 'SAME $1,000 BILL'."
+    },
+    {
+     "seat": "story",
+     "role": "Phân cảnh",
+     "incumbent": "Gus",
+     "candidate": "Tuan",
+     "inc_score": 85,
+     "cand_score": 80,
+     "outcome": "giữ",
+     "why": "Gus giữ một vật xuyên suốt (tờ hoá đơn $1.000 thành cuộn giấy $1.887) và đặt thẻ 'not financial advice' ngay dòng 2; Tuan cho dòng 1 bảng 'Mia $1,000 / Leo $0' trái với câu mở về Leo và đặt thẻ đó sau dòng 8."
     }
    ]
   }
