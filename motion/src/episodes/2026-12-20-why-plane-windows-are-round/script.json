@@ -1,0 +1,145 @@
+[
+ {
+  "id": "hook",
+  "say": "Square windows tore the first jet airliner apart in the sky."
+ },
+ {
+  "id": "real",
+  "say": "That really happened. And it's the reason every plane window you've ever looked through has round corners.",
+  "sfx": [
+   {
+    "file": "jet.wav",
+    "at": 0.3,
+    "gain": 0.5
+   }
+  ]
+ },
+ {
+  "id": "role",
+  "say": "It's nineteen forty-nine. You're the new engineer on the Comet, the first jet airliner. Your boss has one rule: higher and faster than anyone.",
+  "sfx": [
+   {
+    "file": "pencil.wav",
+    "at": 2.2,
+    "gain": 0.6
+   }
+  ]
+ },
+ {
+  "id": "pump",
+  "say": "Up at thirty-five thousand feet, the air is too thin to breathe. So every flight, you pump the cabin up like a balloon, then let it down again.",
+  "sfx": [
+   {
+    "file": "hiss.wav",
+    "at": 3.0,
+    "gain": 0.6
+   }
+  ]
+ },
+ {
+  "id": "view",
+  "say": "You give it big, almost square windows. Passengers love the view. In nineteen fifty-two, the Comet starts flying people around the world.",
+  "sfx": [
+   {
+    "file": "camera.wav",
+    "at": 2.6,
+    "gain": 0.6
+   }
+  ]
+ },
+ {
+  "id": "elba",
+  "say": "Then, in January nineteen fifty-four, one breaks apart over the sea near Elba. All thirty-five people on board are lost.",
+  "sfx": [
+   {
+    "file": "creak.wav",
+    "at": 0.2,
+    "gain": 0.5
+   },
+   {
+    "file": "bang.wav",
+    "at": 3.4,
+    "gain": 0.9
+   },
+   {
+    "file": "wind.wav",
+    "at": 3.6,
+    "gain": 0.5
+   }
+  ]
+ },
+ {
+  "id": "boss",
+  "say": "Your boss says, probably a fire. Fix it, and fly again. Sixteen days after the planes return, a second Comet falls into the sea near Naples.",
+  "sfx": [
+   {
+    "file": "tick.wav",
+    "at": 0.0,
+    "gain": 0.4
+   },
+   {
+    "file": "bang.wav",
+    "at": 7.0,
+    "gain": 0.7
+   }
+  ]
+ },
+ {
+  "id": "tank",
+  "say": "So investigators sink a whole Comet in a giant water tank, and pump it up and down, flight after flight after flight.",
+  "sfx": [
+   {
+    "file": "splash.wav",
+    "at": 1.6,
+    "gain": 0.8
+   },
+   {
+    "file": "hiss.wav",
+    "at": 4.5,
+    "gain": 0.4
+   }
+  ]
+ },
+ {
+  "id": "crack",
+  "say": "After about eighteen hundred fake flights, it splits open. The crack starts at one tiny place: the corner of a window.",
+  "drop": true,
+  "sfx": [
+   {
+    "file": "tick.wav",
+    "at": 0.0,
+    "gain": 0.5
+   },
+   {
+    "file": "rip.wav",
+    "at": 3.2,
+    "gain": 0.9
+   }
+  ]
+ },
+ {
+  "id": "paper",
+  "say": "Try it with paper. Cut a sharp notch and pull, and it rips from the point. Punch a round hole and pull, and it holds.",
+  "sfx": [
+   {
+    "file": "rip.wav",
+    "at": 2.6,
+    "gain": 0.8
+   },
+   {
+    "file": "punch.wav",
+    "at": 4.6,
+    "gain": 0.8
+   }
+  ]
+ },
+ {
+  "id": "answer",
+  "say": "A sharp corner squeezes all the stress into one spot. A curve spreads it out. So every jet since has rounded windows.",
+  "ding": true
+ },
+ {
+  "id": "cta",
+  "say": "You don't make a window strong with thicker metal. You make it strong by giving it no corners. Follow for more."
+ }
+]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:30:00-08:00",
+ "updated": "2026-12-15T20:45:00-08:00",
  "day": 5,
  "started": "2026-12-11",
  "medians": {
@@ -179,11 +179,11 @@
    "videos": 2,
    "status": "giữ ghế",
    "lessons": [
-    "Cho sếp một luật gây ra xung đột ('không gì được bay lên trời'), mỗi lệnh của sếp là cách sửa hiển nhiên nhưng làm tệ hơn, và thêm một rắc rối bên ngoài đúng lúc tệ nhất (cảng đầy, neo 4 ngày).",
     "Câu kết phải là một câu chốt ngắn quay về câu mở (mẫu 747: 'a fighter doesn't need a ride; it needs a drink'), và mỗi nhân vật phụ chỉ nói hoặc làm đúng một dòng.",
     "Video lật ngược quan niệm có thể dựng như phiên toà: ba bằng chứng mỗi cái một cảnh và câu phán quyết ('Verdict: not guilty') ở khoảng giây 50.",
     "Video 'short cut' giữ 7 cảnh và ra 52,4 giây (mốc 45-60); chi tiết nào nguồn không tải được (chuyện thử 12 ngày dưới nước, trang GSMArena) thì bỏ khỏi kịch bản ngay, không viết trước rồi chờ kiểm.",
-    "Giả định nào làm video vượt 80 giây (như khoản đầu tư của Ana) thì tách sang phần 2 và ghi ngay vào ideas.md, không nhồi vào video đang làm."
+    "Giả định nào làm video vượt 80 giây (như khoản đầu tư của Ana) thì tách sang phần 2 và ghi ngay vào ideas.md, không nhồi vào video đang làm.",
+    "Mỗi cảnh phải đổi người đang dẫn trước (bảng tỉ số chạy suốt video) và đổi phần trăm thành số tiền cụ thể, ví dụ 6% của $400.000 là $24.000 (số ví dụ)."
    ],
    "brief_vi": "Viết từ con số ra: chốt các con số trên màn hình và khoảng chênh cuối trước, rồi viết mỗi cảnh như một nước đi trong cuộc đua giữa hai nhân vật, để cảnh nào cũng đổi người dẫn trước.",
    "credits": [
@@ -255,8 +255,8 @@
    "videos": 1,
    "status": "mới",
    "lessons": [
-    "Mẫu tàu chở khí (16/12): giữ một đồng hồ căng thẳng trên màn hình suốt video (kim áp suất có vạch đỏ), kim lên mỗi lần thất bại và hạ xuống ở đáp án.",
     "Kiểu 'bạn là kỹ sư' (mẫu 747, 15/12): cho người xem một vai, một năm, một sếp và hạn chót, rồi đi qua thử 1 hỏng, thử 2, thế kẹt hai đầu, ý tưởng loé ra từ đồ vật đời thường, và lộ ra cách thật ngoài đời.",
+    "Mẫu tàu chở khí (16/12): giữ một đồng hồ căng thẳng trên màn hình suốt video (kim áp suất có vạch đỏ), kim lên mỗi lần thất bại và hạ xuống ở đáp án.",
     "Bảng tỉ số 'EVIDENCE 0/3 -> 3/3' cố định ở góc trên phải (y 290-400, dưới dòng tiêu đề) xâu chuỗi cả video, và mỗi dòng phân cảnh có cột kiểm vùng cấm."
    ],
    "brief_vi": "Phân cảnh quanh một vật chính đổi trạng thái qua từng cảnh, kèm một bảng tỉ số nhỏ luôn ở cùng một góc để người xem theo được tiến độ.",
@@ -416,7 +416,6 @@
    "status": "giữ ghế",
    "lessons": [
     "Video tàu chở khí có khoảng 18 tiếng trong 2 phút, tiếng tích tắc của đồng hồ nhanh dần theo độ nguy hiểm; cảnh đời thường (bếp nấu súp) để tiếng động của chính nó dẫn dắt.",
-    "Mỗi vật chuyển động trên màn hình có tiếng của chính nó (nắp bụng máy bay 'clunk', gió rít, bút chì, ống hút), khoảng 10-12 tiếng trong 2 phút, lấy từ kho Epidemic Sound qua Higgsfield và khai trong script.json bằng 'sfx'; không dùng tiếng whoosh chung cho mọi thứ.",
     "Âm minh hoạ cho ý trừu tượng (ví dụ tiếng 'click' rỗng cho 20 phút khớp tay chưa nạp lại) đặt ở đầu cảnh, không âm nào đè lên chữ đầu của câu mở.",
     "Tiếng 'ding' chỉ đặt ở chỗ lộ con số chính (video Ana phần 2 có đúng 3 chỗ: $72.933, $109.411 và lúc gạt sang +4%) và khai báo trong script.json để build.py dùng lại; đối chiếu lại khi video 17/12 có số liệu.",
     "Mỗi video dùng bộ 3 âm thanh, mỗi âm một nghĩa (tiền vào, tiền ra, lộ đáp án), và để im nửa giây trước con số chính."
@@ -441,7 +440,6 @@
    "status": "giữ ghế",
    "lessons": [
     "Rút nhạc gần hết dưới cảnh đời thường để tiếng động dẫn, và để im nửa giây ngay trước câu quan trọng nhất (mẫu tàu chở khí 16/12).",
-    "Nhạc đổi theo đoạn truyện (nhanh cho vấn đề, mỏng và trầm cho đoạn nguy hiểm, treo ở chỗ bế tắc), tắt hẳn ở câu 'loé ra' bằng 'drop': true, rồi lên mạnh và kết bằng một tiếng chốt.",
     "Bỏ nhạc hẳn dưới đoạn lộ đáp án (ví dụ 41,0-50,0 trong video 70 giây) để câu đáp án nghe rõ nhất.",
     "Nhạc nền hiện là bản tự tạo bằng code trong engine, thấp hơn giọng khoảng 25 dB và chưa khớp nhịp cắt: ghi đúng như vậy thay vì ghi một nguồn giấy phép bên ngoài, và video sau phải ghi bao nhiêu điểm cắt rơi đúng đầu ô nhịp.",
     "Chọn một nhịp cố định (ví dụ 100 BPM, mỗi ô nhịp 2,4 giây) để điểm cắt rơi đúng đầu ô nhịp, và ghi rõ nguồn giấy phép của bản nhạc."
@@ -650,36 +648,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-11T22:23:00-08:00",
-   "thread": "Họp tối 11/12",
-   "frm": "title",
-   "text": "3 trong 5 tiêu đề ngày mai có '(explained simply)' (chìa khoá, màn hình cảm ứng, pin điện thoại), vượt mức 1 trên 3. Chúng làm trước luật mới nên mình không đụng vào; mình dùng làm nhóm so sánh với tiêu đề dạng câu hỏi tự thử được."
-  },
-  {
-   "t": "2026-12-11T22:24:00-08:00",
-   "thread": "Họp tối 11/12",
-   "frm": "trend",
-   "text": "Lỗi của mình ở video thang máy: chọn video mẫu mà không tìm được số view. Ngày mai chỉ nhận mẫu có số view hoặc like hiển thị, không có thì ghi 'chưa có số liệu' và tìm cái khác."
-  },
-  {
-   "t": "2026-12-11T22:25:00-08:00",
-   "thread": "Họp tối 11/12",
-   "frm": "qa",
-   "text": "Mình cho đậu video thang máy ở -15,2 LUFS, lệch 1,2 so với mốc -14. Từ mai mình ghi độ lệch vào kết quả chấm và báo Remy khi lệch quá 1 LU."
-  },
-  {
-   "t": "2026-12-11T22:26:00-08:00",
-   "thread": "Họp tối 11/12",
-   "frm": "voice",
-   "text": "Video thang máy vẫn là giọng Kokoro vì máy chưa tải được file ElevenLabs. Ngày mai mình thử ElevenLabs trước, không được thì ghi rõ là giọng dự phòng trong ghi chú."
-  },
-  {
-   "t": "2026-12-11T22:27:00-08:00",
-   "thread": "Họp tối 11/12",
-   "frm": "producer",
-   "text": "Còn 16 trên 25 ghế chưa làm video nào. Video ngày mai, ngoài 4 ghế bắt buộc, các chỗ còn lại dành cho ghế có số video bằng 0."
-  },
   {
    "t": "2026-12-11T22:28:00-08:00",
    "thread": "Họp tối 11/12",
@@ -1369,6 +1337,36 @@
    "thread": "Video 2026-12-19-all-the-gold-cube",
    "frm": "qa",
    "text": "Bản render 67,9 giây, -15,3 LUFS chuẩn hoá về -14,3, đỉnh -1,3 dB; kết A/B khác video trước (vòng lặp); số 224.200 t, 22,6 m, 4,6 bể kiểm lại khớp: đạt."
+  },
+  {
+   "t": "2026-12-15T19:30:00-08:00",
+   "thread": "Video 2026-12-19-sugar-hyper-myth",
+   "frm": "trend",
+   "text": "Chủ kênh đặt mục tiêu 10k view mỗi video. Chọn chuyện hoang đường 'đường làm trẻ quậy' vì nhóm chuyện hoang đường là nhóm từng bùng nổ trên Facebook (pin 5.107, chế độ máy bay 4.902)."
+  },
+  {
+   "t": "2026-12-15T19:40:00-08:00",
+   "thread": "Video 2026-12-19-sugar-hyper-myth",
+   "frm": "research",
+   "text": "Ba nguồn gốc: NEJM 1994 mù đôi 39 chỉ số không khác; JAMA 1995 gộp 16 báo cáo; nghiên cứu 1994 35 bé trai đều uống nước không đường, mẹ được bảo là có đường thì chấm con 'quậy' hơn."
+  },
+  {
+   "t": "2026-12-15T19:55:00-08:00",
+   "thread": "Video 2026-12-19-sugar-hyper-myth",
+   "frm": "sfx",
+   "text": "Theo RUNBOOK 2S: 8 tiếng động (bóng nổ, soda, trẻ con, thìa, phong bì, đóng dấu, rót, máy ảnh) + nhạc ngắt ở câu kết quả. Phải tự tổng hợp vì mạng chặn Epidemic."
+  },
+  {
+   "t": "2026-12-15T20:20:00-08:00",
+   "thread": "Video 2026-12-19-sugar-hyper-myth",
+   "frm": "motion",
+   "text": "Ảnh tĩnh bắt 1 lỗi: chữ '???' và tên chế độ ăn đè nhau lúc chuyển; xếp chồng lại thành 1 ô cố định. Thêm thanh đo 'hyper' tụt dần theo bằng chứng."
+  },
+  {
+   "t": "2026-12-15T20:45:00-08:00",
+   "thread": "Video 2026-12-19-sugar-hyper-myth",
+   "frm": "qa",
+   "text": "Render 69,2 giây, chuẩn hoá -14,3 LUFS; câu mở 3,5 giây nói thẳng kết luận; kết vòng lặp khác video trước (câu hỏi A/B): đạt."
   }
  ],
  "tryouts": [

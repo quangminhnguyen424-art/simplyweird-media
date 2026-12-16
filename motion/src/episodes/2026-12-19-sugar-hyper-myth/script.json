@@ -1,0 +1,96 @@
+[
+ {
+  "id": "hook",
+  "say": "Sugar doesn't make kids hyper. Science checked, for weeks."
+ },
+ {
+  "id": "party",
+  "say": "It's your kid's birthday party. Cake, candy, soda. Twenty minutes later, they're bouncing off the walls. Obviously, it's the sugar.",
+  "sfx": [
+   {
+    "file": "balloon.wav",
+    "at": 1.0,
+    "gain": 0.6
+   },
+   {
+    "file": "fizz.wav",
+    "at": 2.6,
+    "gain": 0.6
+   },
+   {
+    "file": "kids.wav",
+    "at": 4.0,
+    "gain": 0.5
+   }
+  ]
+ },
+ {
+  "id": "test",
+  "say": "In nineteen ninety-four, researchers fed kids a high-sugar diet for three weeks, then two sweetener diets that tasted just as sweet.",
+  "sfx": [
+   {
+    "file": "spoon.wav",
+    "at": 1.8,
+    "gain": 0.6
+   }
+  ]
+ },
+ {
+  "id": "blind",
+  "say": "Nobody knew which week was which. Not the kids, not the parents, not the testers.",
+  "sfx": [
+   {
+    "file": "envelope.wav",
+    "at": 0.6,
+    "gain": 0.6
+   }
+  ]
+ },
+ {
+  "id": "result",
+  "say": "Even the kids whose parents swore they were sugar-sensitive? No difference, across thirty-nine measures.",
+  "drop": true,
+  "ding": true
+ },
+ {
+  "id": "review",
+  "say": "A year later, a review of sixteen reports found the same thing. Sugar did not change how kids behaved.",
+  "sfx": [
+   {
+    "file": "stamp.wav",
+    "at": 4.6,
+    "gain": 0.8
+   }
+  ]
+ },
+ {
+  "id": "weird",
+  "say": "Here's the weird part. Another study gave thirty-five boys a drink with no sugar at all, then told half the moms it was full of sugar.",
+  "sfx": [
+   {
+    "file": "pour.wav",
+    "at": 2.6,
+    "gain": 0.6
+   }
+  ]
+ },
+ {
+  "id": "moms",
+  "say": "Those moms rated their sons as more hyper. On video, they hovered closer and criticized more.",
+  "sfx": [
+   {
+    "file": "click.wav",
+    "at": 2.8,
+    "gain": 0.6
+   }
+  ]
+ },
+ {
+  "id": "catch",
+  "say": "Scientists can't rule out a small effect in a few kids. But the wild party? That's friends, games, noise and late nights."
+ },
+ {
+  "id": "cta",
+  "say": "Sugar doesn't make kids wild. The party does. Follow for more."
+ }
+]
