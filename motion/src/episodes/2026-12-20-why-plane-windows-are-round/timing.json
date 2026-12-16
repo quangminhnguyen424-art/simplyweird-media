@@ -1,0 +1,62 @@
+[
+ {
+  "id": "hook",
+  "say": "Square windows tore the first jet airliner apart in the sky.",
+  "dur": 3.648
+ },
+ {
+  "id": "real",
+  "say": "That really happened. And it's the reason every plane window you've ever looked through has round corners.",
+  "dur": 5.943
+ },
+ {
+  "id": "role",
+  "say": "It's nineteen forty-nine. You're the new engineer on the Comet, the first jet airliner. Your boss has one rule: higher and faster than anyone.",
+  "dur": 9.191
+ },
+ {
+  "id": "pump",
+  "say": "Up at thirty-five thousand feet, the air is too thin to breathe. So every flight, you pump the cabin up like a balloon, then let it down again.",
+  "dur": 8.734
+ },
+ {
+  "id": "view",
+  "say": "You give it big, almost square windows. Passengers love the view. In nineteen fifty-two, the Comet starts flying people around the world.",
+  "dur": 8.887
+ },
+ {
+  "id": "elba",
+  "say": "Then, in January nineteen fifty-four, one breaks apart over the sea near Elba. All thirty-five people on board are lost.",
+  "dur": 8.244
+ },
+ {
+  "id": "boss",
+  "say": "Your boss says, probably a fire. Fix it, and fly again. Sixteen days after the planes return, a second Comet falls into the sea near Naples.",
+  "dur": 9.619
+ },
+ {
+  "id": "tank",
+  "say": "So investigators sink a whole Comet in a giant water tank, and pump it up and down, flight after flight after flight.",
+  "dur": 7.376
+ },
+ {
+  "id": "crack",
+  "say": "After about eighteen hundred fake flights, it splits open. The crack starts at one tiny place: the corner of a window.",
+  "dur": 7.526
+ },
+ {
+  "id": "paper",
+  "say": "Try it with paper. Cut a sharp notch and pull, and it rips from the point. Punch a round hole and pull, and it holds.",
+  "dur": 6.965
+ },
+ {
+  "id": "answer",
+  "say": "A sharp corner squeezes all the stress into one spot. A curve spreads it out. So every jet since has rounded windows.",
+  "dur": 7.966
+ },
+ {
+  "id": "cta",
+  "say": "You don't make a window strong with thicker metal. You make it strong by giving it no corners. Follow for more.",
+  "dur": 6.378
+ }
+]

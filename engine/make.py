@@ -120,7 +120,10 @@ def music_bed(n, sr, seed):
     return out / max(1e-6, np.abs(out).max())
 
 
-def mix_audio(work, tl, total, name, seed):
+def mix_audio(work, tl, total, name, seed, extra_fx=None, drops=None, music=None):
+    """extra_fx: [(time_s, mono_float32_at_sr, gain)] real sound effects placed on the timeline.
+    drops: [(t0, t1)] spans where the music bed is cut to silence (the beat before a reveal).
+    music: mono float32 array at sr to use instead of the synthesized bed (looped to length)."""
     sr = tl[0][4]; n = int(total * sr); v = np.zeros(n, dtype=np.float32)
     for (b, t0, t1, a, _) in tl:
         s = int(t0 * sr); v[s:s + len(a)] += a[: max(0, n - s)]
@@ -137,8 +140,18 @@ def mix_audio(work, tl, total, name, seed):
         if k: add(t0 - 0.12, whoosh)
         for j in range(len(b.get("icons", [])[:3])): add(t0 + 0.15 * j + 0.06, pop)
         if b.get("num"): add(t0 + 0.55, ding)
+    for (at, clip, gain) in (extra_fx or []):
+        add(at, (clip * gain / max(1e-6, np.abs(clip).max())).astype(np.float32))
     v = v + fx * 0.5
-    m = music_bed(n, sr, seed)
+    if music is not None and len(music):
+        m = np.tile(music, n // len(music) + 1)[:n]; m = m / max(1e-6, np.abs(m).max())
+    else:
+        m = music_bed(n, sr, seed)
+    if drops:
+        gate = np.ones(n); ramp = int(0.08 * sr)
+        for (d0, d1) in drops:
+            i0, i1 = max(0, int(d0 * sr)), min(n, int(d1 * sr)); gate[i0:i1] = 0
+        gate = np.convolve(gate, np.ones(ramp) / ramp, "same"); m = m * gate
     duck = np.convolve((np.abs(v) > 0.02).astype(float), np.ones(int(0.25 * sr)) / int(0.25 * sr), "same")
     mix = v / max(1e-6, np.abs(v).max()) * 0.9 + m * (0.10 - 0.05 * np.clip(duck * 3, 0, 1))
     raw = f"{work}/{name}_raw.wav"; out = f"{work}/{name}.wav"
