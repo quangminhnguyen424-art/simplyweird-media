@@ -37,3 +37,11 @@ Writing rules: second person throughout; sentences under 14 words; the boss and 
 2. The obvious fix is something a viewer would suggest, and it fails for a real, sourced reason.
 3. An everyday object shows the principle (cup, pot, jar, straw, balloon).
 4. The real answer is in use today and can be named.
+
+## 5. Twists from model 3 (derail block, Dec 16)
+
+- **Plant the answer object early, disguised** (beat 3): the tool that saves the day appears in the first 15 seconds as something else (a doorstop, a paperweight, "that giant nutcracker"). The eureka is discovering what it really is.
+- **Run the everyday thread twice**: show the kid / family scene once at the setup (beat 3-4), once at the eureka (beat 7). The second time it teaches the principle.
+- **A named deadline that counts down**: "the 4:10 passenger train", "six sharp", "by noon", with minutes left said out loud.
+- Ending variant: "Sometimes the safest place for X is <the opposite>."
+- Railway is a strong vein for this format: real machines, backwards-sounding rules, clear sounds (horns, clanks, air brakes). Drafts: rail-stretched-before-laying, coupler-slack, locomotive-sand, train-wheels-steer.

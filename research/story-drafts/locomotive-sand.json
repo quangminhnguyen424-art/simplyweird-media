@@ -1,0 +1,29 @@
+{
+ "title": "why do trains pour sand on their own rails?",
+ "format": "story (RUNBOOK 2S; derail-model twists)",
+ "status": "draft: re-check facts on the day",
+ "meter": "a grade sign 'HILL' top-left and a speed needle that drops toward zero",
+ "planted_object": "a dusty box on top of the old engine full of dry sand, which you think is for putting out fires",
+ "everyday_thread": "the boss's kid on an icy driveway, sliding in socks, then their grandpa throwing kitty litter on the ice",
+ "scenes": [
+  {"id": "hook", "say": "This train is pouring sand onto its own rails, on purpose.", "sfx_plan": ["sand hiss", "engine rumble"]},
+  {"id": "proof", "say": "Smooth steel wheels on smooth steel rails roll easily. So why throw grit under them?", "sfx_plan": ["smooth rolling"]},
+  {"id": "role", "say": "It's your first autumn driving freight over the mountain. On the engine sits a box of dry sand. Must be for fires, you think.", "sfx_plan": ["box lid creak", "sand pour"]},
+  {"id": "job", "say": "Dispatch has one rule: clear the summit by noon, or a passenger train waits behind you.", "sfx_plan": ["radio crackle"]},
+  {"id": "ice", "say": "At breakfast, the boss's kid runs out onto the icy driveway in socks and spins in place, going nowhere.", "sfx_plan": ["kid squeal", "sliding swish"]},
+  {"id": "rain", "say": "Rain starts on the climb. Steel on wet steel gets slippery. You give it more power.", "sfx_plan": ["rain on metal", "engine roars"]},
+  {"id": "spin", "say": "The wheels spin like the kid's socks. The train slows. The speed needle drops.", "sfx_plan": ["wheel slip screech", "gauge tick slowing"]},
+  {"id": "less", "say": "Dispatch says: \"Back off the throttle.\" Less power, less spinning. But now the train is barely crawling uphill. Eleven forty.", "sfx_plan": ["engine winding down", "clock tick speeding up"]},
+  {"id": "grandpa", "say": "You remember the end of breakfast: grandpa walked out and tossed kitty litter on the ice. The kid ran right across.", "sfx_plan": ["litter scatter", "footsteps crunch"]},
+  {"id": "look", "say": "You look at the ice. You look at the box of sand.", "drop": true, "sfx_plan": ["lightbulb ding after half a second of silence"]},
+  {"id": "answer", "say": "It's not for fires. It's the sandbox. One switch, and air blows dry sand onto the rail right in front of the driving wheels.", "sfx_plan": ["air blast", "sand hiss"]},
+  {"id": "grip", "say": "The grit gives the wheels something to bite. The spinning stops, and the train pulls up the hill.", "sfx_plan": ["engine pulling hard", "steady clack"]},
+  {"id": "today", "say": "Locomotives still carry sand today, for wet rails and steep hills. Too much can cause trouble, so drivers use it in short bursts.", "sfx_plan": ["summit horn"]},
+  {"id": "punch", "say": "Sometimes the way to roll better is to add a little friction.", "sfx_plan": ["final sting"]}
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Sandbox_(locomotive) (sand dropped 'on the rail in front of the driving wheels in wet and slippery conditions and on steep grades to improve traction'; delivered by gravity, steam or compressed air; must be dry; too much sand causes problems)",
+  "Kitty litter or sand on icy driveways for grip: common winter advice; add one source on the day."
+ ],
+ "check_on_the_day": ["keep 'short bursts' as general advice or find a source; otherwise say 'too much causes problems' only"]
+}
