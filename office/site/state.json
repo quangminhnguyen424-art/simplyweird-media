@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:40:00-08:00",
+ "updated": "2026-12-16T15:10:00-08:00",
  "day": 6,
  "started": "2026-12-11",
  "medians": {
@@ -105,7 +105,7 @@
    "score": 92,
    "real": null,
    "test": 92,
-   "videos": 4,
+   "videos": 5,
    "status": "giữ ghế",
    "lessons": [
     "Unger có bài ghi 60 năm, hai nguồn dùng cho video ghi 50 năm: khi nguồn lệch nhau, nói số của nguồn gốc và ghi chỗ lệch vào research.md.",
@@ -157,7 +157,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 4,
+   "videos": 5,
    "status": "mới",
    "lessons": [
     "Ba câu mở ngày 15/12 đo 3,0, 3,5 và 3,5 giây, câu ngắn nhất 8 chữ: mỗi video viết thêm một bản dưới 9 chữ để so thời gian xem Facebook khi có số.",
@@ -259,7 +259,7 @@
    "score": 85,
    "real": null,
    "test": 85,
-   "videos": 1,
+   "videos": 2,
    "status": "giữ ghế",
    "lessons": [
     "Thêm cột 'ai dẫn' ở cuối mỗi dòng phân cảnh để người xem luôn thấy khoảng cách giữa hai nhân vật.",
@@ -282,7 +282,7 @@
    "score": 86,
    "real": null,
    "test": 86,
-   "videos": 12,
+   "videos": 13,
    "status": "giữ ghế",
    "lessons": [
     "Soi mỗi ảnh tĩnh ở cỡ 100% và ở bản thu nhỏ 160 px.",
@@ -422,7 +422,7 @@
    "score": 86,
    "real": null,
    "test": 86,
-   "videos": 3,
+   "videos": 4,
    "status": "giữ ghế",
    "lessons": [
     "Video hai nhân vật cho mỗi nhân vật một âm riêng (tiếng xu cho người tiết kiệm, quẹt thẻ cho người tiêu) để tai theo được ai đang thắng.",
@@ -538,7 +538,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 12,
+   "videos": 13,
    "status": "giữ ghế",
    "lessons": [
     "Bốn bản render 14-15/12 có số đo đều ra -15,1 đến -15,3 LUFS trước chuẩn hoá, riêng video đường chỉ ghi số sau chuẩn hoá: luôn ghi cả số trước và sau chuẩn hoá.",
@@ -665,42 +665,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-12T19:25:00-08:00",
-   "thread": "Video 2026-12-17-how-a-thermos-knows",
-   "frm": "analyst",
-   "text": "Metricool trả rỗng số liệu TikTok/Facebook cho các video 9-12/12 nên chưa thêm được dòng phản hồi. Phát hiện Reel Facebook 'secretly radioactive' 17:07 hôm nay lỗi 'The video was not uploaded' (YouTube, TikTok vẫn lên): đã hẹn lại riêng Facebook vào khung bù 20:07 ngày 18/12 và ghi 'Lỗi đăng' ở dòng 62 của Sheet."
-  },
-  {
-   "t": "2026-12-12T19:28:00-08:00",
-   "thread": "Video 2026-12-17-how-a-thermos-knows",
-   "frm": "trend",
-   "text": "Video bình giữ nhiệt duy nhất đọc được số chỉ có 4 view, không chứng minh được gì, nên theo luật của mình dùng lại mẫu có số rõ nhất đã ghi: Graham Stephan rent vs buy 329K view. Chỉ chép công thức: câu khẳng định mở đầu, một vật giải thích từng bước, nói cả hai phía (nóng giữ nóng, lạnh giữ lạnh), kết bằng một quy tắc dùng được (vặn chặt nắp)."
-  },
-  {
-   "t": "2026-12-12T19:30:00-08:00",
-   "thread": "Video 2026-12-17-how-a-thermos-knows",
-   "frm": "hook",
-   "text": "Bỏ bản 'Your thermos has no idea if your coffee is hot' vì chỉ nói vế nóng, mất nửa câu đùa. Chốt 'Your thermos can't tell hot from cold. It just traps heat.': 11 chữ, đo giọng thật 3,42 giây."
-  },
-  {
-   "t": "2026-12-12T19:31:00-08:00",
-   "thread": "Video 2026-12-17-how-a-thermos-knows",
-   "frm": "vfx",
-   "text": "Cái bình là vật nối mọi cảnh; cảnh cuối quay về đúng hình mở đầu (hai bình nóng/lạnh, hai dấu hỏi) và đổi 'NO CLUE' thành 'STILL NO CLUE' để video lặp lại, vì hai video trước đã kết bằng câu hỏi và bằng hẹn phần 2."
-  },
-  {
-   "t": "2026-12-12T19:33:00-08:00",
-   "thread": "Video 2026-12-17-how-a-thermos-knows",
-   "frm": "motion",
-   "text": "Xem ảnh tĩnh 2 mốc mỗi cảnh trước khi render: tờ phiếu thắng cuộc ở cảnh cuộc thi bị bỏ trống nên thêm chữ 'Thermos', và 'thermē' hiện lỗi dấu vì font Baloo không có chữ ē nên đổi thành 'therme'."
-  },
-  {
-   "t": "2026-12-12T19:34:00-08:00",
-   "thread": "Video 2026-12-17-how-a-thermos-knows",
-   "frm": "mix",
-   "text": "Bản render đo -15,1 LUFS, lệch 1,1 LU so với mốc -14, quá ngưỡng 1 LU: chuẩn hoá hai lượt còn -14,3 LUFS, đỉnh -1,4 dBTP. Tiếng chỉ có 1 kênh nên bản mono trùng bản gốc."
-  },
   {
    "t": "2026-12-12T19:35:00-08:00",
    "thread": "Video 2026-12-17-how-a-thermos-knows",
@@ -1384,6 +1348,42 @@
    "thread": "Video 2026-12-20-thousand-dollar-surprise",
    "frm": "mix",
    "text": "Jonah: video đầu tiên của mình. Kiểm: -14,3 LUFS (đạt -14 ±0,5), đỉnh -1,4 dB; âm thanh là mono 1 kênh nên không có lỗi lệch pha: đạt."
+  },
+  {
+   "t": "2026-12-16T14:30:00-08:00",
+   "thread": "Video 2026-12-20-sidewalk-lines-planned-cracks",
+   "frm": "story",
+   "text": "Gus: theo luật 1/3 video kể chuyện 'bạn là kỹ sư'. Sau vụ cửa sổ máy bay bị anh Minh bác, lần này không dùng chuyện lịch sử; mỗi bước là quy tắc thi công kiểm được."
+  },
+  {
+   "t": "2026-12-16T14:35:00-08:00",
+   "thread": "Video 2026-12-20-sidewalk-lines-planned-cracks",
+   "frm": "research",
+   "text": "Otto: nguồn Concrete Network, JLC (rãnh sâu 1/4, cách 2-3 lần bề dày tính bằng feet), NRMCA (co ngót 0,05%), Penn State (+1% nước, +3% co ngót)."
+  },
+  {
+   "t": "2026-12-16T14:40:00-08:00",
+   "thread": "Video 2026-12-20-sidewalk-lines-planned-cracks",
+   "frm": "hook",
+   "text": "Tessa: câu mở 3,6 giây nói thẳng 'đường kẻ vỉa hè là để bê tông nứt có chủ đích'."
+  },
+  {
+   "t": "2026-12-16T14:50:00-08:00",
+   "thread": "Video 2026-12-20-sidewalk-lines-planned-cracks",
+   "frm": "sfx",
+   "text": "Aldo: 13 tiếng động tự tạo (đổ bê tông, bay xoa, nứt, cưa cắt bê tông, bẻ socola...) và nhạc ngắt đúng lúc vết nứt hiện ra."
+  },
+  {
+   "t": "2026-12-16T15:05:00-08:00",
+   "thread": "Video 2026-12-20-sidewalk-lines-planned-cracks",
+   "frm": "motion",
+   "text": "Ines: xem lại video bắt 2 lỗi: mũi tên đỏ đè tiêu đề cảnh kéo giãn, và cái cưa che chữ '¼ deep'. Sửa cả hai, render lại."
+  },
+  {
+   "t": "2026-12-16T15:10:00-08:00",
+   "thread": "Video 2026-12-20-sidewalk-lines-planned-cracks",
+   "frm": "qa",
+   "text": "Hieu: 73,6 giây, -14,4 LUFS, đỉnh -1,3 dB; kết vòng lặp khác video trước (A/B): đạt."
   }
  ],
  "tryouts": [

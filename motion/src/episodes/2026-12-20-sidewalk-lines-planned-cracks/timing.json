@@ -1,0 +1,62 @@
+[
+ {
+  "id": "hook",
+  "say": "Sidewalk lines are there so the concrete cracks on purpose.",
+  "dur": 3.56
+ },
+ {
+  "id": "boss",
+  "say": "You're the engineer. Your boss wants a hundred feet of sidewalk, with one rule. No ugly cracks.",
+  "dur": 6.026
+ },
+ {
+  "id": "pour",
+  "say": "So you pour one long, perfect slab. Smooth as glass. You go home proud.",
+  "dur": 4.85
+ },
+ {
+  "id": "crack",
+  "say": "Next morning? A crack, zigzagging right across it.",
+  "dur": 3.304
+ },
+ {
+  "id": "why",
+  "say": "Here's why. As concrete dries, it shrinks. A common limit is five hundredths of a percent. That's more than half an inch over a hundred feet.",
+  "dur": 8.935
+ },
+ {
+  "id": "pull",
+  "say": "But the ground grips the bottom, so the slab gets pulled apart. Concrete loves being squeezed. It hates being pulled.",
+  "dur": 7.254
+ },
+ {
+  "id": "water",
+  "say": "Try two. Add water so it's easier to smooth? Worse. One percent more water means about three percent more shrinkage.",
+  "dur": 7.865
+ },
+ {
+  "id": "eureka",
+  "say": "Then at lunch, you snap a chocolate bar. It breaks right on the grooves.",
+  "dur": 4.269
+ },
+ {
+  "id": "groove",
+  "say": "That's it. You can't stop the crack, so you tell it where to go. Cut a groove a quarter of the way through.",
+  "dur": 5.653
+ },
+ {
+  "id": "spacing",
+  "say": "For a four-inch sidewalk, one groove every eight to twelve feet. And cut it within hours, before the concrete picks its own spot.",
+  "dur": 7.937
+ },
+ {
+  "id": "hidden",
+  "say": "The crack still happens. It just hides at the bottom of the groove, perfectly straight.",
+  "dur": 4.673
+ },
+ {
+  "id": "cta",
+  "say": "So every sidewalk line is a crack someone planned. Follow for more.",
+  "dur": 4.125
+ }
+]

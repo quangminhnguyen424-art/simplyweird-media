@@ -33,6 +33,8 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] how does a thermos know hot from cold? (it doesn't: 3 heat doors touch/swirl/glow, 2 walls + vacuum, silvered walls bounce infrared, works both ways; cap = weak spot; Dewar 1892 liquid oxygen -183 C, never patented; 1904 two German glassblowers + naming contest, Greek therme = heat; loop ending; short cut 55 s) (2026-12-17-how-a-thermos-knows)
 
 - [x] does ice melt faster in salt water? (no: cold meltwater floats on denser salt water as a blanket, no convection; fresh: cold melt sinks, warm rises; one home test ~2x as long; road salt works by touching + lower freezing point; NASA: Arctic melt freshens North Atlantic, harder to sink, AMOC can slow; NOAA 1,000-yr loop; food-colouring tip; loop ending) (2026-12-18-ice-melts-slower-salt-water)
+- [x] why do sidewalks have lines? (story format: you're the engineer; drying shrinkage ~0.05% = >1/2 in per 100 ft, ground grips the bottom, +1% water -> ~+3% shrinkage, chocolate-bar eureka, contraction joint 1/4 deep every 2-3x thickness in ft (4 in -> 8-12 ft), cut within hours; crack hides in the groove; loop ending) (2026-12-20-sidewalk-lines-planned-cracks)
+
 ## Countdown lists (use the `Counter` "n/N" bar, one item per scene)
 - [x] 5 animals with superpowers that sound fake (2026-12-08-animal-superpowers-sound-fake)
 - [x] 5 animals that are basically immortal (or close) (2026-11-26-basically-immortal-animals)
