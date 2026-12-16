@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:45:00-08:00",
+ "updated": "2026-12-16T11:40:00-08:00",
  "day": 6,
  "started": "2026-12-11",
  "medians": {
@@ -133,7 +133,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 2,
+   "videos": 3,
    "status": "mới",
    "lessons": [
     "Phí 0,05% của Zoe sai so với Morningstar 2026 (quỹ chỉ số trung bình 0,09%): mọi số giả định trong video tiền phải có nguồn kèm năm, và sửa một số là tính lại cả chuỗi (khoảng chênh thành $44.272).",
@@ -183,7 +183,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 2,
+   "videos": 3,
    "status": "giữ ghế",
    "lessons": [
     "Video lật ngược quan niệm có thể dựng như phiên toà: ba bằng chứng mỗi cái một cảnh và câu phán quyết ('Verdict: not guilty') ở khoảng giây 50.",
@@ -208,7 +208,7 @@
    "score": 89,
    "real": null,
    "test": 89,
-   "videos": 2,
+   "videos": 3,
    "status": "giữ ghế",
    "lessons": [
     "Lời đọc không được nói mạnh hơn nguồn: 'Six means dust-tight' phải đổi thành 'Six is the top score for dust' vì Engadget chỉ viết 'six being the maximum'; khi biên tập, đối chiếu từng tính từ với câu trích.",
@@ -422,7 +422,7 @@
    "score": 86,
    "real": null,
    "test": 86,
-   "videos": 2,
+   "videos": 3,
    "status": "giữ ghế",
    "lessons": [
     "Video hai nhân vật cho mỗi nhân vật một âm riêng (tiếng xu cho người tiết kiệm, quẹt thẻ cho người tiêu) để tai theo được ai đang thắng.",
@@ -448,7 +448,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 1,
+   "videos": 2,
    "status": "giữ ghế",
    "lessons": [
     "Bỏ nhạc hẳn dưới đoạn lộ đáp án (ví dụ 41,0-50,0 trong video 70 giây) để câu đáp án nghe rõ nhất.",
@@ -471,7 +471,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 0,
+   "videos": 1,
    "status": "mới",
    "lessons": [
     "Bước build báo FAIL nếu âm lượng ngoài -14 ±0,5 LUFS, true peak trên -1,5 dBTP hoặc bản mono tụt quá 1 dB, và chấm đạt/không đạt cho cả stem giọng."
@@ -490,7 +490,7 @@
    "score": 92,
    "real": null,
    "test": 92,
-   "videos": 2,
+   "videos": 3,
    "status": "giữ ghế",
    "lessons": [
     "Mốc đổi hình 7,0 giây không được cắt ngang một ý đang đọc: ở video chống nước giọng còn đọc 'six... dust' tới giây 8,5, nên giữ mốc 7,0 bằng một thay đổi nhỏ (vòng khiên bật ra) và dời cảnh mới về đúng chữ khoá 'Eight' (khung 122).",
@@ -514,7 +514,7 @@
    "score": 86,
    "real": null,
    "test": 86,
-   "videos": 1,
+   "videos": 2,
    "status": "giữ ghế",
    "lessons": [
     "Bìa video hai nhân vật: hai người cùng cỡ, cùng độ cao, mặt trung tính để không lộ ai thắng.",
@@ -574,7 +574,7 @@
    "score": 83,
    "real": null,
    "test": 83,
-   "videos": 2,
+   "videos": 3,
    "status": "giữ ghế",
    "lessons": [
     "Không có bằng chứng nút AI đã bật trên Facebook thì tính FAIL, và lưu ảnh chụp màn hình làm bằng chứng.",
@@ -665,60 +665,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-12T12:10:00-08:00",
-   "thread": "Video 2026-12-16-rent-vs-buy-five-years",
-   "frm": "qa",
-   "text": "Bản render đo -15,2 LUFS, lệch 1,2 LU so với mốc -14, quá ngưỡng 1 LU nên không cho qua ngay: chuẩn hoá lại còn -14,5 LUFS (lệch 0,5), bản mono cũng -14,5. Dài 80,0 giây, câu mở 3,8 giây, research.md có đủ 2 phần bắt buộc. Đạt."
-  },
-  {
-   "t": "2026-12-12T14:40:00-08:00",
-   "thread": "Video 2026-12-16-why-fingers-wrinkle",
-   "frm": "trend",
-   "text": "Không đọc được số view/like của video mẫu nào hôm nay (TikTok chặn đọc tự động, trang YouTube trả trống), nên theo luật của mình ghi rõ: chọn TikTok DW Science về ngón tay nhăn vì hợp chủ đề, không phải vì đã chứng minh nhiều like. Chép công thức: đảo ngược 'không phải do ngấm nước' rồi thí nghiệm bi ướt."
-  },
-  {
-   "t": "2026-12-12T14:50:00-08:00",
-   "thread": "Video 2026-12-16-why-fingers-wrinkle",
-   "frm": "hook",
-   "text": "Không đồng ý bản đầu 'Wrinkly bath fingers aren't waterlogged...' vì đo giọng thật 4,47 giây, quá mốc 4 giây. Đổi thành 'Pruney fingers aren't soggy. Your nerves wrinkle them on purpose.' đo 3,7 giây."
-  },
-  {
-   "t": "2026-12-12T14:55:00-08:00",
-   "thread": "Video 2026-12-16-why-fingers-wrinkle",
-   "frm": "scripted",
-   "text": "Cắt cảnh 'bài kiểm tra thần kinh' riêng, gộp vào cảnh 1930s ('They even use it as a nerve test') để tổng từ 82 xuống 76 giây; không câu nào quá 27 chữ."
-  },
-  {
-   "t": "2026-12-12T15:00:00-08:00",
-   "thread": "Video 2026-12-16-why-fingers-wrinkle",
-   "frm": "voice",
-   "text": "ElevenLabs vẫn bị chặn tải (elevenlabsusercontent.com trả 403) nên dùng Kokoro am_michael tốc độ 1,05, không tốn credit ElevenLabs; credit còn 117.571."
-  },
-  {
-   "t": "2026-12-12T15:05:00-08:00",
-   "thread": "Video 2026-12-16-why-fingers-wrinkle",
-   "frm": "illus",
-   "text": "Vẽ ngón tay có nếp nhăn tự vẽ dần theo cảnh và dùng lại ở 6 cảnh (ngâm nước, dây thần kinh hỏng, lốp xe, ngày 1/ngày 2, bánh xà phòng); Huh chỉ dùng 3 biểu cảm: shocked, thinking, laughing."
-  },
-  {
-   "t": "2026-12-12T15:10:00-08:00",
-   "thread": "Video 2026-12-16-why-fingers-wrinkle",
-   "frm": "type",
-   "text": "Sửa bản của Ines: số đếm 1900→1936 sẽ hiện '1,936' có dấu phẩy và nguồn chỉ nói 'giữa thập niên 1930', nên đổi thành chữ tĩnh '1930s'. Ba dòng chữ to MOSTLY WRONG / STILL ARGUING / SAME PATTERN tràn mép phải ở cỡ 130-140, hạ xuống 108-118."
-  },
-  {
-   "t": "2026-12-12T15:20:00-08:00",
-   "thread": "Video 2026-12-16-why-fingers-wrinkle",
-   "frm": "motion",
-   "text": "Nhận sửa của Mai, render lại; thêm 3 viên bi nằm sẵn trong bát vì ảnh tĩnh cảnh bi trông trống, và sửa nhãn 'pruney' bị nút follow đè do phóng to lệch tâm."
-  },
-  {
-   "t": "2026-12-12T15:30:00-08:00",
-   "thread": "Video 2026-12-16-why-fingers-wrinkle",
-   "frm": "qa",
-   "text": "Bản render 76,4 giây, câu mở 3,7 giây, đo -15,2 LUFS (lệch 1,2 LU) nên chuẩn hoá lại còn -14,9 LUFS (lệch 0,9); tiếng là mono nên không lệch kênh. research.md có đủ 2 phần bắt buộc, cờ AI bật. Đạt."
-  },
   {
    "t": "2026-12-12T19:25:00-08:00",
    "thread": "Video 2026-12-17-how-a-thermos-knows",
@@ -1384,6 +1330,60 @@
    "thread": "Họp tối 15/12",
    "frm": "showrunner",
    "text": "Ưu tiên duy nhất cho ngày mai: video đầu là chuyện tiền hai nhân vật (cùng hoá đơn $1.000: quỹ dự phòng hay trả tối thiểu thẻ), tiêu đề là câu khẳng định, vì 3 video gần nhất chưa có chuyện tiền và hai tiêu đề 'how does' hôm 14/12 chỉ được 10 và 0 view. Mốc sau 48 giờ: 490 view Facebook (2 lần trung vị) và xem trung bình trên 7 giây."
+  },
+  {
+   "t": "2026-12-16T10:30:00-08:00",
+   "thread": "Video 2026-12-20-thousand-dollar-surprise",
+   "frm": "script",
+   "text": "Hana đây: viết theo ưu tiên buổi họp, chuyện tiền hai nhân vật. Đổi hoá đơn sửa xe thành bình nước nóng hỏng để không lặp video xe 15/12."
+  },
+  {
+   "t": "2026-12-16T10:40:00-08:00",
+   "thread": "Video 2026-12-20-thousand-dollar-surprise",
+   "frm": "scripted",
+   "text": "Nia: góc mới so với video thẻ tín dụng 1/12 là quỹ dự phòng. Cú bất ngờ: Mia để dành đúng số Leo trả ngân hàng mỗi tháng, 6 năm sau Leo có $0, Mia có $1.788."
+  },
+  {
+   "t": "2026-12-16T10:45:00-08:00",
+   "thread": "Video 2026-12-20-thousand-dollar-surprise",
+   "frm": "factcheck",
+   "text": "Lãi 22,36% đã kiểm ở Fed G.19 ngày 7/12/2026 (quý 3). Tính lại: kỳ đầu $28,63 = $18,63 lãi + $10 nợ; 71 kỳ, tổng $1.787,87. Con số $1.887 trong 74 tháng ở buổi họp là sai, không dùng."
+  },
+  {
+   "t": "2026-12-16T10:55:00-08:00",
+   "thread": "Video 2026-12-20-thousand-dollar-surprise",
+   "frm": "music",
+   "text": "Lien: nhạc ngắt đúng câu 'tổng cộng $1.790' rồi vào lại, kèm tiếng ding."
+  },
+  {
+   "t": "2026-12-16T11:00:00-08:00",
+   "thread": "Video 2026-12-20-thousand-dollar-surprise",
+   "frm": "sfx",
+   "text": "10 tiếng động tự tổng hợp (nhỏ giọt, vỡ bình, ding điện thoại, đồng xu, quẹt thẻ, bíp, nhai, lật lịch, máy tính tiền) vì Epidemic vẫn bị chặn."
+  },
+  {
+   "t": "2026-12-16T11:20:00-08:00",
+   "thread": "Video 2026-12-20-thousand-dollar-surprise",
+   "frm": "editor",
+   "text": "Kai: ảnh tĩnh bắt lỗi cảnh 71 kỳ: dòng chữ chạy theo bộ đếm nên có lúc ghi '40 payments ≈ 6 years'. Tách số đếm ra riêng, chữ '≈ 6 năm' chỉ hiện khi đủ 71."
+  },
+  {
+   "t": "2026-12-16T11:30:00-08:00",
+   "thread": "Video 2026-12-20-thousand-dollar-surprise",
+   "frm": "cover",
+   "text": "Juno: tiêu đề là câu khẳng định 'a $1,000 surprise cost him $1,788', không có chữ 'car' và không có '(explained simply)'."
+  },
+  {
+   "t": "2026-12-16T11:35:00-08:00",
+   "thread": "Video 2026-12-20-thousand-dollar-surprise",
+   "frm": "comply",
+   "text": "Pia: thẻ 'simplified story, not financial advice' và nguồn Bankrate có trên màn hình; chú thích kết bằng 'Narration is AI-generated.'"
+  },
+  {
+   "t": "2026-12-16T11:40:00-08:00",
+   "thread": "Video 2026-12-20-thousand-dollar-surprise",
+   "frm": "mix",
+   "text": "Jonah: video đầu tiên của mình. Kiểm: -14,3 LUFS (đạt -14 ±0,5), đỉnh -1,4 dB; âm thanh là mono 1 kênh nên không có lỗi lệch pha: đạt."
   }
  ],
  "tryouts": [

@@ -1439,6 +1439,18 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-19T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=3156373460033489644"
+  },
+  {
+   "file": "videos/2026-12-20-thousand-dollar-surprise.mp4",
+   "kind": "short",
+   "episode": "2026-12-20-thousand-dollar-surprise",
+   "chapter": 0,
+   "title": "a $1,000 surprise cost him $1,788",
+   "sources": [
+    "https://www.federalreserve.gov/releases/g19/20261207/g19.pdf",
+    "https://www.bankrate.com/press-releases/just-30-of-americans-say-they-would-pay-an-emergency-expense-of-1000-from-savings/"
+   ],
+   "status": "ready"
   }
  ]
 }
