@@ -45,3 +45,14 @@ Writing rules: second person throughout; sentences under 14 words; the boss and 
 - **A named deadline that counts down**: "the 4:10 passenger train", "six sharp", "by noon", with minutes left said out loud.
 - Ending variant: "Sometimes the safest place for X is <the opposite>."
 - Railway is a strong vein for this format: real machines, backwards-sounding rules, clear sounds (horns, clanks, air brakes). Drafts: rail-stretched-before-laying, coupler-slack, locomotive-sand, train-wheels-steer.
+
+## 6. Corrections from the channel deep dive (11 videos, Dec 16) — see things-explained-deep-dive.md
+
+- Topic first: everyday heavy vehicles, roads and job sites beat abstract science 100x on this channel. Prefer "the truck / road / machine you pass every day".
+- Every winner has all 5: "you" as a rookie, a mentor with one quirk, a planted object, an everyday parallel, an on-screen HUD meter. The one video with none of these (candle, 61 s) is their weakest.
+- Add a running gag owned by the mentor (sleeping trainer, your name on the jackhammer) and pay it off in the last scene.
+- Common opener: "It's your first day driving a <vehicle>." Title "WHY ...?" pinned at the top the whole video.
+- Length 2:05-2:16 for this format.
+- Music: a steady quirky bed, not big drops; 8-14 literal SFX plus a "ding" on the eureka. The silence drop is optional, not required.
+- Ending: payoff of the running gag, then a two-part contrast line ("Mud dries, concrete cooks").
+- Drop the locomotive-sand draft (their "Why Trains Spray Sand Under Their Own Wheels?").

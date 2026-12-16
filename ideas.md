@@ -9,7 +9,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [ ] why do power lines droop on purpose? (power-lines-sag.json)
 - [ ] why do railways stretch their rails before bolting them down? (rail-stretched-before-laying.json)
 - [ ] why are train cars hooked together loosely on purpose? (coupler-slack.json)
-- [ ] why do trains pour sand on their own rails? (locomotive-sand.json)
+- [-] dropped: why do trains pour sand on their own rails? (duplicates a Things Explained video)
 
 ## How it works (one question, step by step, like the cat video)
 - [x] why cats land on their feet (2026-11-24-cats-land-on-feet)
