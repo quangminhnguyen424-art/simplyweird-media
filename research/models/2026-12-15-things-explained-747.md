@@ -27,3 +27,19 @@
 
 Copy: the problem-solving roleplay structure, the try-fail-try beats, the everyday-object eureka, the loop punchline, music that changes per section with a silence drop, and object-specific foley.
 Change: our own topics, facts with our own sources, our own words, Huh and our motion-graphics look, Liam's voice. Never reuse its script, title, footage, music or characters.
+
+---
+
+# Model video 2: "Why Does This Ship Burn Its Own Cargo?" (same channel)
+
+- Link: https://www.youtube.com/shorts/xmH_Oka_Hrg (sent by the owner Dec 16, 2026). Read the same way (Higgsfield deep analysis); about 2:10.
+- **Same formula confirmed:** paradox stated as fact ("This ship is burning the cargo it's paid to deliver, on purpose.") -> one hard fact (liquid gas at minus 162 C, no fridge) -> "You're the new cargo officer" -> try, fail, try -> everyday-kitchen eureka (soup won't get hotter than boiling while the steam can escape) -> real answer (boil-off keeps it cold; the extra is burned in a gas combustion unit) -> paradox aphorism: "You don't keep it cold by holding it in. You keep it cold by letting it go."
+
+## New pieces this one adds
+
+1. **A boss with one rule that causes the conflict:** "Nobody breaks. Nothing goes in the sky." Every order the boss gives ("stop burning my cargo", "slow down") is the obvious fix and makes it worse. Short spoken lines in quotes for the boss.
+2. **A tension meter on screen the whole time:** a pressure gauge with a red arc pinned in a corner; the needle climbs at each failure and settles at the end. Its ticking speeds up with the danger.
+3. **An outside complication at the worst moment:** "the berth is full, four days at anchor, engines stopped."
+4. **One physical comedy beat that teaches a fact:** the boss's sleeve freezes to the pipe.
+5. **Sound:** about 18 cues in 2 minutes, all literal (valve wheel squeak, cryogenic hiss, ice crack, valve thud, gauge ticks, steam vent, lever snap, anchor chain, spoon on bowl, stove igniter tick-tick-whoosh, rattling pot lid, lid pop, burner rumble). Music thins to near nothing for the kitchen scene so the foley carries it, and there is a half-second silence before the key line ("The boiling is what keeps it cold").
+6. **Ending formula:** "You don't [goal] by [what everyone tries]. You [goal] by [the opposite]."

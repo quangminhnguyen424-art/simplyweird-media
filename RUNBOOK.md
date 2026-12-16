@@ -88,17 +88,21 @@ Full review: `reviews/2026-12-10-self-review.md`.
 
 ## 2S. Sound and story upgrade (owner rule, Dec 15, 2026: more sound in every video, more interesting storytelling)
 
-Model studied: `research/models/2026-12-15-things-explained-747.md`. Apply to every new Short from Dec 16.
+Models studied (2 Shorts from Things Explained): `research/models/2026-12-15-things-explained-747.md`. Apply to every new Short from Dec 16.
 
 **Story.** At least 1 video in every 3 uses the "you're the engineer" format; the others borrow its pieces:
 - Put the viewer in a role with a year, a boss and a deadline ("It's 1973. You're the new engineer. Your drawing is due Friday.").
 - Beats: impossible picture stated as fact -> prove it's real, ask why we never see it -> the role -> attempt 1 fails (a true, sourced incident told with one vivid detail) -> attempt 2 -> the catch-22 in two mirrored lines -> eureka from an everyday object -> the real-world answer -> a short punchline that loops back to the first line.
+- Give a boss one rule that causes the conflict ("Nothing goes in the sky."). Each order the boss gives is the obvious fix and makes it worse. Add one outside complication at the worst moment (port full, storm, part out of stock).
+- Keep one tension meter on screen the whole video (gauge, fuel bar, countdown): it climbs at each failure and settles at the answer, with a tick sound that speeds up.
+- End on the opposite-of-instinct line: "You don't [goal] by [what everyone tries]. You [goal] by [the opposite]."
 - Side characters (Huh, a boss, an old mechanic) get one line or one reaction each. Every historical detail needs a source in research.md like any other fact.
+- Length test: this format may run 90 to 130 seconds (the two model Shorts are about 2:10). Note "story format" in the Sheet note so it can be compared with the 62-80 s videos.
 
 **Sound.** Every Short gets a sound plan, written in research.md under `## Sound plan` before rendering:
 - **Foley on objects, not generic whooshes:** 6 to 12 effects per Short, each the sound of the thing moving on screen (hatch clunk, pencil scribble, straw slurp, engine roar). Find them with Higgsfield `search_sound_effects` (Epidemic Sound catalog), then `download_sound_effect` (quality normal) only for the ones used, once per video; never reuse a file from another video. Save to `out/motion/<slug>/sfx/<name>.mp3` (working files, not committed).
 - Declare them per scene in script.json: `"sfx": [{"file": "hatch.mp3", "at": 0.4, "gain": 0.7}]` (`at` = seconds after the scene starts). Never on the first word of the hook line.
-- **Music follows the story:** cut the music to silence on the eureka or reveal line with `"drop": true` on that scene, and let it come back on the payoff. A licensed or generated track saved as `out/motion/<slug>/music.mp3` (or .wav) replaces the synthesized bed; note its source and licence in research.md.
+- **Music follows the story:** pull the music almost out under an everyday-life scene so its foley carries it; leave half a second of silence before the key line; cut the music to silence on the eureka or reveal line with `"drop": true` on that scene, and let it come back on the payoff. A licensed or generated track saved as `out/motion/<slug>/music.mp3` (or .wav) replaces the synthesized bed; note its source and licence in research.md.
 - QA listens for: every listed effect audible, no effect over a hook word, the silence drop present.
 
 ## 2H. Higgsfield premium clips (owner rule, Nov 27, 2026)
