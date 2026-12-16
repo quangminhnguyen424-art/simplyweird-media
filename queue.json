@@ -1436,7 +1436,9 @@
     "https://pubmed.ncbi.nlm.nih.gov/7474248/",
     "https://pubmed.ncbi.nlm.nih.gov/7963081/"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-19T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=3156373460033489644"
   }
  ]
 }
