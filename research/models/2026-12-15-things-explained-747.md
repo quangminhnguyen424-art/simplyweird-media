@@ -43,3 +43,16 @@ Change: our own topics, facts with our own sources, our own words, Huh and our m
 4. **One physical comedy beat that teaches a fact:** the boss's sleeve freezes to the pipe.
 5. **Sound:** about 18 cues in 2 minutes, all literal (valve wheel squeak, cryogenic hiss, ice crack, valve thud, gauge ticks, steam vent, lever snap, anchor chain, spoon on bowl, stove igniter tick-tick-whoosh, rattling pot lid, lid pop, burner rumble). Music thins to near nothing for the kitchen scene so the foley carries it, and there is a half-second silence before the key line ("The boiling is what keeps it cold").
 6. **Ending formula:** "You don't [goal] by [what everyone tries]. You [goal] by [the opposite]."
+
+---
+
+# Model video 3: "Why Would a Railroad Derail Its Own Car?" (same channel)
+
+- Link: https://www.youtube.com/shorts/bvv76ZcnpMg (sent by the owner Dec 16, 2026), about 2:13, read with Higgsfield deep analysis. Paraphrased notes only; do not copy its script.
+- Same formula, three new twists:
+  1. **The answer object is planted in the first 15 seconds as something else** (a rusty yellow "doorstop" found by the shed), and the eureka is discovering what it really is (a derail block). Plant the solution early, disguised.
+  2. **The everyday eureka runs as a parallel thread from the start** (the boss's kid sledding with no brakes, steering into a snowbank), shown twice: once as setup (0:25), once as the payoff that triggers the idea (1:28).
+  3. **Real countdown with a named deadline:** the "4:10 passenger train" plus "two minutes to the switch, three to the train".
+- Failures: locked switch is useless (a rolling car shoves the points aside); chocks hold standing cars, not rolling ones.
+- Ending shape: "Sometimes the safest place for X is <the opposite>."
+- Sound: ~14 literal cues (train horn, metal clunk, sled crash in snow, lock click, air-brake hiss, wind, handbrake ratchet, chock screech, ding, clamp, crunch into ballast, horn). Music is a steady tense bed that builds in the climax, dips at the reveal and the horn, and lightens at the end.
