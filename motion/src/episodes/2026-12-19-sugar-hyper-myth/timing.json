@@ -1,0 +1,52 @@
+[
+ {
+  "id": "hook",
+  "say": "Sugar doesn't make kids hyper. Science checked, for weeks.",
+  "dur": 3.539
+ },
+ {
+  "id": "party",
+  "say": "It's your kid's birthday party. Cake, candy, soda. Twenty minutes later, they're bouncing off the walls. Obviously, it's the sugar.",
+  "dur": 8.302
+ },
+ {
+  "id": "test",
+  "say": "In nineteen ninety-four, researchers fed kids a high-sugar diet for three weeks, then two sweetener diets that tasted just as sweet.",
+  "dur": 8.442
+ },
+ {
+  "id": "blind",
+  "say": "Nobody knew which week was which. Not the kids, not the parents, not the testers.",
+  "dur": 4.871
+ },
+ {
+  "id": "result",
+  "say": "Even the kids whose parents swore they were sugar-sensitive? No difference, across thirty-nine measures.",
+  "dur": 6.264
+ },
+ {
+  "id": "review",
+  "say": "A year later, a review of sixteen reports found the same thing. Sugar did not change how kids behaved.",
+  "dur": 6.649
+ },
+ {
+  "id": "weird",
+  "say": "Here's the weird part. Another study gave thirty-five boys a drink with no sugar at all, then told half the moms it was full of sugar.",
+  "dur": 8.537
+ },
+ {
+  "id": "moms",
+  "say": "Those moms rated their sons as more hyper. On video, they hovered closer and criticized more.",
+  "dur": 6.202
+ },
+ {
+  "id": "catch",
+  "say": "Scientists can't rule out a small effect in a few kids. But the wild party? That's friends, games, noise and late nights.",
+  "dur": 7.982
+ },
+ {
+  "id": "cta",
+  "say": "Sugar doesn't make kids wild. The party does. Follow for more.",
+  "dur": 3.934
+ }
+]

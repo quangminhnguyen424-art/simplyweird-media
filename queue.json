@@ -1424,6 +1424,19 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-19T12:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-4911012146012010240"
+  },
+  {
+   "file": "videos/2026-12-19-sugar-hyper-myth.mp4",
+   "kind": "short",
+   "episode": "2026-12-19-sugar-hyper-myth",
+   "chapter": 0,
+   "title": "does sugar really make kids hyper?",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/8277950/",
+    "https://pubmed.ncbi.nlm.nih.gov/7474248/",
+    "https://pubmed.ncbi.nlm.nih.gov/7963081/"
+   ],
+   "status": "ready"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:47:00-08:00",
+ "updated": "2026-12-15T20:45:00-08:00",
  "day": 5,
  "started": "2026-12-11",
  "medians": {
@@ -642,36 +642,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-11T22:23:00-08:00",
-   "thread": "Họp tối 11/12",
-   "frm": "title",
-   "text": "3 trong 5 tiêu đề ngày mai có '(explained simply)' (chìa khoá, màn hình cảm ứng, pin điện thoại), vượt mức 1 trên 3. Chúng làm trước luật mới nên mình không đụng vào; mình dùng làm nhóm so sánh với tiêu đề dạng câu hỏi tự thử được."
-  },
-  {
-   "t": "2026-12-11T22:24:00-08:00",
-   "thread": "Họp tối 11/12",
-   "frm": "trend",
-   "text": "Lỗi của mình ở video thang máy: chọn video mẫu mà không tìm được số view. Ngày mai chỉ nhận mẫu có số view hoặc like hiển thị, không có thì ghi 'chưa có số liệu' và tìm cái khác."
-  },
-  {
-   "t": "2026-12-11T22:25:00-08:00",
-   "thread": "Họp tối 11/12",
-   "frm": "qa",
-   "text": "Mình cho đậu video thang máy ở -15,2 LUFS, lệch 1,2 so với mốc -14. Từ mai mình ghi độ lệch vào kết quả chấm và báo Remy khi lệch quá 1 LU."
-  },
-  {
-   "t": "2026-12-11T22:26:00-08:00",
-   "thread": "Họp tối 11/12",
-   "frm": "voice",
-   "text": "Video thang máy vẫn là giọng Kokoro vì máy chưa tải được file ElevenLabs. Ngày mai mình thử ElevenLabs trước, không được thì ghi rõ là giọng dự phòng trong ghi chú."
-  },
-  {
-   "t": "2026-12-11T22:27:00-08:00",
-   "thread": "Họp tối 11/12",
-   "frm": "producer",
-   "text": "Còn 16 trên 25 ghế chưa làm video nào. Video ngày mai, ngoài 4 ghế bắt buộc, các chỗ còn lại dành cho ghế có số video bằng 0."
-  },
   {
    "t": "2026-12-11T22:28:00-08:00",
    "thread": "Họp tối 11/12",
@@ -1361,6 +1331,36 @@
    "thread": "Video 2026-12-19-all-the-gold-cube",
    "frm": "qa",
    "text": "Bản render 67,9 giây, -15,3 LUFS chuẩn hoá về -14,3, đỉnh -1,3 dB; kết A/B khác video trước (vòng lặp); số 224.200 t, 22,6 m, 4,6 bể kiểm lại khớp: đạt."
+  },
+  {
+   "t": "2026-12-15T19:30:00-08:00",
+   "thread": "Video 2026-12-19-sugar-hyper-myth",
+   "frm": "trend",
+   "text": "Chủ kênh đặt mục tiêu 10k view mỗi video. Chọn chuyện hoang đường 'đường làm trẻ quậy' vì nhóm chuyện hoang đường là nhóm từng bùng nổ trên Facebook (pin 5.107, chế độ máy bay 4.902)."
+  },
+  {
+   "t": "2026-12-15T19:40:00-08:00",
+   "thread": "Video 2026-12-19-sugar-hyper-myth",
+   "frm": "research",
+   "text": "Ba nguồn gốc: NEJM 1994 mù đôi 39 chỉ số không khác; JAMA 1995 gộp 16 báo cáo; nghiên cứu 1994 35 bé trai đều uống nước không đường, mẹ được bảo là có đường thì chấm con 'quậy' hơn."
+  },
+  {
+   "t": "2026-12-15T19:55:00-08:00",
+   "thread": "Video 2026-12-19-sugar-hyper-myth",
+   "frm": "sfx",
+   "text": "Theo RUNBOOK 2S: 8 tiếng động (bóng nổ, soda, trẻ con, thìa, phong bì, đóng dấu, rót, máy ảnh) + nhạc ngắt ở câu kết quả. Phải tự tổng hợp vì mạng chặn Epidemic."
+  },
+  {
+   "t": "2026-12-15T20:20:00-08:00",
+   "thread": "Video 2026-12-19-sugar-hyper-myth",
+   "frm": "motion",
+   "text": "Ảnh tĩnh bắt 1 lỗi: chữ '???' và tên chế độ ăn đè nhau lúc chuyển; xếp chồng lại thành 1 ô cố định. Thêm thanh đo 'hyper' tụt dần theo bằng chứng."
+  },
+  {
+   "t": "2026-12-15T20:45:00-08:00",
+   "thread": "Video 2026-12-19-sugar-hyper-myth",
+   "frm": "qa",
+   "text": "Render 69,2 giây, chuẩn hoá -14,3 LUFS; câu mở 3,5 giây nói thẳng kết luận; kết vòng lặp khác video trước (câu hỏi A/B): đạt."
   }
  ],
  "tryouts": [
