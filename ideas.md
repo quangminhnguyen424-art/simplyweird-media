@@ -59,7 +59,8 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] is your "waterproof" phone really waterproof? (Apple IP68 6 m/30 min, Galaxy 1.5 m fresh water; 6 = top dust score, 8 = past 1 m, maker sets depth; test = new phone, still fresh water, gentle; mostly glue, iFixit "a year or two"; liquid damage not under warranty; ACCC 2022 A$14M for pool/sea ads, charging wet corrodes port; ends "ever drowned one?"; short cut 52 s) (2026-12-18-waterproof-phone-myth)
 - [x] does cracking your knuckles cause arthritis? (no: gas cavity forms when the joint is pulled, MRI 2015 PLOS ONE Alberta; ~20 min before re-crack; Unger left hand 50 years, Ig Nobel 2009; deWeber 215 people X-rays no link; catch: weaker grip, Castellanos 1990; short cut 50 s; loop ending) (2026-12-19-knuckle-cracking-myth)
 - [x] does sugar make kids hyper? (no: Wolraich 1994 NEJM double-blind 3-week diets, 39 measures no difference even in 'sugar-sensitive' kids; 1995 JAMA meta-analysis 16 reports; Hoover & Milich 1994 35 boys all got aspartame, moms told 'sugar' rated them hyper and hovered/criticized; catch: small effect in some kids not ruled out; loop ending 'the party does') (2026-12-19-sugar-hyper-myth)
-- [ ] does a phone case really protect your phone? (or: why do phone screens crack from a tiny drop?)
+- [x] why do phone screens crack from a tiny drop? told as: your screen was cooked in hot salt (Corning ion exchange: K+ swaps Na+ in ~400 C molten potassium salt, squeezed skin keeps flaws shut; since the 2007 iPhone; still breaks on concrete/asphalt because a sharp grain digs past the compression layer; question ending) (2026-12-20-phone-glass-salt-bath)
+- [ ] does a phone case really protect your phone?
 
 ## Numbers that sound fake (big `Count` animations, size comparisons)
 - [x] how heavy is a cloud? (2026-11-25-how-heavy-is-a-cloud)

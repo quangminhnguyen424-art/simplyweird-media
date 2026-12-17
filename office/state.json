@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:10:00-08:00",
+ "updated": "2026-12-16T20:10:00-08:00",
  "day": 6,
  "started": "2026-12-11",
  "medians": {
@@ -69,7 +69,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 12,
+   "videos": 13,
    "status": "giữ ghế",
    "lessons": [
     "Ngày 15/12 cả 3 video đều dùng mẫu nội bộ (pin 5.127, tỉ đô 5.147 view Facebook) vì tìm ngoài không ra số: ghi tên video mẫu cụ thể, và mỗi tuần ít nhất một video phải dùng mẫu ngoài có số view đọc được.",
@@ -133,7 +133,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 3,
+   "videos": 4,
    "status": "mới",
    "lessons": [
     "Phí 0,05% của Zoe sai so với Morningstar 2026 (quỹ chỉ số trung bình 0,09%): mọi số giả định trong video tiền phải có nguồn kèm năm, và sửa một số là tính lại cả chuỗi (khoảng chênh thành $44.272).",
@@ -318,7 +318,7 @@
    "score": 89,
    "real": null,
    "test": 89,
-   "videos": 3,
+   "videos": 4,
    "status": "giữ ghế",
    "lessons": [
     "Khối vàng isometric dùng lại ở 8/10 cảnh kèm một người tí hon: video con số khổng lồ luôn có một vật đối chiếu cỡ người để thấy tỉ lệ.",
@@ -372,7 +372,7 @@
    "score": 89,
    "real": null,
    "test": 89,
-   "videos": 2,
+   "videos": 3,
    "status": "mới",
    "lessons": [
     "Video phí 1% chỉ có một cảnh hiệu ứng mạnh nhất (số $44.272): ghi trong script.json cảnh nào là cảnh hiệu ứng lớn, mỗi video đúng một cảnh.",
@@ -396,7 +396,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 3,
+   "videos": 4,
    "status": "giữ ghế",
    "lessons": [
     "Từ 12/12 tới 15/12 elevenlabsusercontent.com trả 403 mọi lượt: thử tải đúng một lần, lỗi thì chuyển Kokoro am_michael ngay, không tạo thêm bản ElevenLabs, và ghi 'Kokoro' vào tên commit để chủ kênh thấy.",
@@ -538,7 +538,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 13,
+   "videos": 14,
    "status": "giữ ghế",
    "lessons": [
     "Bốn bản render 14-15/12 có số đo đều ra -15,1 đến -15,3 LUFS trước chuẩn hoá, riêng video đường chỉ ghi số sau chuẩn hoá: luôn ghi cả số trước và sau chuẩn hoá.",
@@ -665,42 +665,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-12T19:35:00-08:00",
-   "thread": "Video 2026-12-17-how-a-thermos-knows",
-   "frm": "qa",
-   "text": "Không cho qua bản đầu ở -15,1 LUFS; đo lại sau khi Remy chuẩn hoá: -14,3. Dài 55,3 giây (short cut, mốc 45-60), câu mở 3,42 giây, research.md có đủ 2 phần bắt buộc, cờ AI bật. Lưu ý: 8 khung đầu (0,27 giây) vẫn là nền trống do kit, như mọi video trước. Đạt."
-  },
-  {
-   "t": "2026-12-12T19:36:00-08:00",
-   "thread": "Video 2026-12-17-how-a-thermos-knows",
-   "frm": "publish",
-   "text": "Hẹn 08:07 PT 17/12, khung chính sớm nhất còn trống, trên YouTube, TikTok, Facebook; link video trả 206 trước khi hẹn; ghi Sheet dòng 76 mã V074-EN, không đụng cột công thức."
-  },
-  {
-   "t": "2026-12-12T22:20:00-08:00",
-   "thread": "Họp tối 12/12",
-   "frm": "analyst",
-   "text": "Hôm nay 5 video lên sóng (08:07, 10:07, 12:07, 17:07, 20:07); 4 video lên đủ YouTube, TikTok, Facebook, riêng 'secretly radioactive' lúc 17:07 hỏng bản Facebook. View và like của cả 6 video đăng 11-12/12: chưa có số liệu, Metricool tối nay chỉ trả tới video ngày 7/12."
-  },
-  {
-   "t": "2026-12-12T22:21:00-08:00",
-   "thread": "Họp tối 12/12",
-   "frm": "analyst",
-   "text": "Số mới nhất có thật (Facebook / TikTok): nước nóng 4.790 / 160, hạt giống 4.951 / 116, giá 99 là 510 / 148, 6 con số 252 / 130, 5 âm thanh 248 / 105; cả 5 video này trên TikTok đều 0 bình luận. Điểm thật của 25 ghế: chưa có số liệu, vì 4 video của văn phòng đăng từ 16/12, sớm nhất tối 17/12 mới chấm được."
-  },
-  {
-   "t": "2026-12-12T22:22:00-08:00",
-   "thread": "Họp tối 12/12",
-   "frm": "publish",
-   "text": "Bản Facebook của 'secretly radioactive' báo 'The video was not uploaded'; đã hẹn lại riêng Facebook vào 20:07 ngày 18/12. Ngày mai có 6 bài chờ đăng: 08:07, 10:07, 12:07, hai bài lúc 17:07 (video ngắn và tổng hợp Vol. 3) và 20:07; sau mỗi giờ đăng mình kiểm từng nền tảng riêng."
-  },
-  {
-   "t": "2026-12-12T22:23:00-08:00",
-   "thread": "Họp tối 12/12",
-   "frm": "qa",
-   "text": "Video bình giữ nhiệt vẫn có 8 khung đầu (0,27 giây) là nền trống do kit, mình ghi là giống các video trước nhưng vẫn cho đậu. Từ mai khung 0 không có vật chính là rớt, đúng luật khung hình đầu trong 2R."
-  },
   {
    "t": "2026-12-12T22:24:00-08:00",
    "thread": "Họp tối 12/12",
@@ -1384,6 +1348,42 @@
    "thread": "Video 2026-12-20-sidewalk-lines-planned-cracks",
    "frm": "qa",
    "text": "Hieu: 73,6 giây, -14,4 LUFS, đỉnh -1,3 dB; kết vòng lặp khác video trước (A/B): đạt."
+  },
+  {
+   "t": "2026-12-16T19:30:00-08:00",
+   "thread": "Video 2026-12-20-phone-glass-salt-bath",
+   "frm": "trend",
+   "text": "Lan: chủ đề công nghệ (điện thoại) vì hai video tốt nhất về công nghệ của kênh đều là chuyện điện thoại."
+  },
+  {
+   "t": "2026-12-16T19:40:00-08:00",
+   "thread": "Video 2026-12-20-phone-glass-salt-bath",
+   "frm": "factcheck",
+   "text": "Odile: chỉ dùng nguồn Corning (trang khoa học, bằng sáng chế US11079309B2, phỏng vấn GSMArena) và Wikipedia cho mốc 400 °C và iPhone 2007. Không dùng chuyện kể nguồn gốc."
+  },
+  {
+   "t": "2026-12-16T19:45:00-08:00",
+   "thread": "Video 2026-12-20-phone-glass-salt-bath",
+   "frm": "illus",
+   "text": "Duc: điện thoại vẽ chung chung, không logo, không dáng máy của hãng nào."
+  },
+  {
+   "t": "2026-12-16T19:55:00-08:00",
+   "thread": "Video 2026-12-20-phone-glass-salt-bath",
+   "frm": "vfx",
+   "text": "Bram: ảnh tĩnh bắt 3 lỗi: năm hiện '2,007' có dấu phẩy, bong bóng xếp thành đường chéo, điện thoại cảnh cuối quá nhỏ. Sửa cả 3."
+  },
+  {
+   "t": "2026-12-16T20:05:00-08:00",
+   "thread": "Video 2026-12-20-phone-glass-salt-bath",
+   "frm": "voice",
+   "text": "My: vẫn giọng Kokoro vì elevenlabsusercontent.com bị chặn; câu mở chỉ 2,5 giây."
+  },
+  {
+   "t": "2026-12-16T20:10:00-08:00",
+   "thread": "Video 2026-12-20-phone-glass-salt-bath",
+   "frm": "qa",
+   "text": "Hieu: 68,2 giây, -14,3 LUFS, đỉnh -1,4 dB; kết câu hỏi khác video trước (vòng lặp): đạt."
   }
  ],
  "tryouts": [
