@@ -136,7 +136,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 4,
+   "videos": 5,
    "status": "mới",
    "lessons": [
     "Số $1.887 trong 74 tháng của buổi họp 15/12 dựa trên giả định 24% và trả tối thiểu 3%; tính lại theo Fed G.19 (22,36%) và luật 1% + lãi ra $1.787,87 trong 71 kỳ: số nào trong đề bài của buổi họp cũng phải tính lại theo nguồn trước khi dùng.",
@@ -191,7 +191,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 3,
+   "videos": 4,
    "status": "giữ ghế",
    "lessons": [
     "Đổi hoá đơn sửa xe thành bình nước nóng hỏng để không lặp video xe 15/12: dò từ khoá đề tài trong tiêu đề 14 ngày của queue.json trước khi viết.",
@@ -334,7 +334,7 @@
    "score": 89,
    "real": null,
    "test": 89,
-   "videos": 4,
+   "videos": 5,
    "status": "giữ ghế",
    "lessons": [
     "Điện thoại trong video kính được vẽ chung chung, không logo, không dáng máy của hãng nào: vật có thương hiệu luôn vẽ dạng chung.",
@@ -389,7 +389,7 @@
    "score": 89,
    "real": null,
    "test": 89,
-   "videos": 3,
+   "videos": 4,
    "status": "mới",
    "lessons": [
     "Ảnh tĩnh bắt năm '2,007' có dấu phẩy, bong bóng xếp thành đường chéo và điện thoại cảnh cuối quá nhỏ: bộ đếm năm luôn tắt dấu phẩy.",
@@ -415,7 +415,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 4,
+   "videos": 5,
    "status": "giữ ghế",
    "lessons": [
     "Câu mở video kính chỉ 2,5 giây với giọng Kokoro: ghi số giây câu mở của từng video để so với thời gian xem trung bình khi có số liệu.",
@@ -443,7 +443,7 @@
    "score": 89,
    "real": null,
    "test": 89,
-   "videos": 4,
+   "videos": 5,
    "status": "giữ ghế",
    "lessons": [
     "Tiếng cuối video lặp đúng tiếng ở giây 0 để vòng lặp về khung đầu liền mạch.",
@@ -518,7 +518,7 @@
    "score": 92,
    "real": null,
    "test": 92,
-   "videos": 3,
+   "videos": 4,
    "status": "giữ ghế",
    "lessons": [
     "Ảnh tĩnh bắt dòng '40 payments ≈ 6 years' vì chữ chạy theo bộ đếm: chữ diễn giải chỉ hiện khi bộ đếm đã dừng ở số cuối.",
@@ -570,7 +570,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 14,
+   "videos": 15,
    "status": "giữ ghế",
    "lessons": [
     "Ba video 16/12 chỉ ghi số sau chuẩn hoá (-14,3 và -14,4 LUFS) và cả ba được commit mà kíp không có credits: trước khi cho đạt, ghi số trước chuẩn hoá và kiểm credits của cả kíp.",
@@ -635,7 +635,7 @@
    "score": 83,
    "real": null,
    "test": 83,
-   "videos": 1,
+   "videos": 2,
    "status": "giữ ghế",
    "lessons": [
     "Khi thứ tự khung giờ khác ưu tiên của buổi họp, đưa giám đốc sản xuất hoặc chủ kênh chốt trước khi hẹn, không tự quyết.",
@@ -701,36 +701,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-13T10:31:00-08:00",
-   "thread": "Video 2026-12-17-renter-ana-part-two",
-   "frm": "hook",
-   "text": "3 câu mở: 'Renter Ana owns nothing, and she might still beat Ben.' (10 chữ), 'Ana rented for five years and ended up three times richer.' (bỏ: chỉ đúng khi giá nhà đứng yên), 'Is renting really throwing money away?' (bỏ: câu hỏi dẫn, không nói điều bất ngờ). Chọn câu 1, đo giọng thật 3,21 giây."
-  },
-  {
-   "t": "2026-12-13T10:36:00-08:00",
-   "thread": "Video 2026-12-17-renter-ana-part-two",
-   "frm": "factcheck",
-   "text": "Sửa số: bài thử hôm qua của mình dùng tiền thuê $2.400 tăng 4%/năm, nhưng nguồn hôm nay là Zillow $2.266 cho nhà riêng và +3,3%/năm (ZORI tháng 10), nên đổi sang $2.300 và 3,3%. Tự tính lại: 52.000 x 1,07^5 = 72.933; Ben mỗi tháng 2.451 + 300 + 207,5 = 2.958,5; phần chênh đầu tư 60 tháng = 36.478; Ana 109.411; giá phẳng gấp 3,01 lần; +4%/năm thì Ben hơn 8.357."
-  },
-  {
-   "t": "2026-12-13T10:37:00-08:00",
-   "thread": "Video 2026-12-17-renter-ana-part-two",
-   "frm": "factcheck",
-   "text": "Lời đọc 'about two thousand nine hundred sixty' và chữ trên màn hình $2.959 lệch 1 đô do làm tròn, chấp nhận vì có chữ 'about'; dòng 'versus' 30 chữ quá mốc 28, cắt chữ 'house' còn 28."
-  },
-  {
-   "t": "2026-12-13T10:40:00-08:00",
-   "thread": "Video 2026-12-17-renter-ana-part-two",
-   "frm": "motion",
-   "text": "Sửa trong kit: cảnh đầu giờ bắt đầu từ khung 0, không nhoè vào, phụ đề vẫn chạy theo giọng; ảnh tĩnh khung 0 có Ana, Ben, hũ tiền và ngôi nhà đang chuyển động. Ảnh tĩnh lần 1 bắt được 3 lỗi (chữ 'down payment' đè dòng dưới, '+$8,357' đè nhãn $118k, cảnh mở trống nửa dưới) và đã sửa trước khi render."
-  },
-  {
-   "t": "2026-12-13T10:41:00-08:00",
-   "thread": "Video 2026-12-17-renter-ana-part-two",
-   "frm": "sfx",
-   "text": "Thêm tiếng 'ding' đúng 3 chỗ lộ con số: $72.933, $109.411 và lúc gạt sang +4%; các điểm cắt còn lại chỉ có tiếng vút. Khai báo bằng 'ding' trong script.json, build.py đọc được cho mọi video sau."
-  },
   {
    "t": "2026-12-13T10:42:00-08:00",
    "thread": "Video 2026-12-17-renter-ana-part-two",
@@ -1420,6 +1390,36 @@
    "thread": "Họp tối 16/12",
    "frm": "showrunner",
    "text": "Ưu tiên duy nhất cho ngày mai: video đầu là một câu hỏi khoa học tự thử ở nhà, không phải viên đá và không phải điện thoại, với kết quả phép thử hiện ngay trong 3 giây đầu, vì video tự thử kẹo bạc hà chỉ giữ người xem 3 giây. Mốc sau 48 giờ: 490 view Facebook và xem trung bình trên 7 giây."
+  },
+  {
+   "t": "2026-12-17T18:38:02Z",
+   "thread": "Video 2026-12-21-power-lines-droop",
+   "frm": "illus",
+   "text": "Picture plan: Higgsfield toy stills for 11 story beats, code for the math, sag diagrams and ending. 11 stills, about 16 credits."
+  },
+  {
+   "t": "2026-12-17T18:38:02Z",
+   "thread": "Video 2026-12-21-power-lines-droop",
+   "frm": "factcheck",
+   "text": "Physics locked: H = wS²/8D, half the sag doubles the pull (USDA RUS). Summer sag from heat + current and the 2003 tree contact are FERC wording. Wire must clear the tree until the blackout beat."
+  },
+  {
+   "t": "2026-12-17T18:38:02Z",
+   "thread": "Video 2026-12-21-power-lines-droop",
+   "frm": "vfx",
+   "text": "Download of the Higgsfield stills blocked here (cloudfront 403). Rebuilt every scene in code with our toy rookie and Gus cut-outs; wire is a real parabola."
+  },
+  {
+   "t": "2026-12-17T18:38:02Z",
+   "thread": "Video 2026-12-21-power-lines-droop",
+   "frm": "sfx",
+   "text": "12 foley cues synthesized: 60 Hz hum, ratchet, twang, wind, groan, cicadas, arc zap, power-down."
+  },
+  {
+   "t": "2026-12-17T18:38:02Z",
+   "thread": "Video 2026-12-21-power-lines-droop",
+   "frm": "qa",
+   "text": "107.4 s, -14.2 LUFS, peak -1.4 dB. Stills checked, no text over captions after two fixes."
   }
  ],
  "tryouts": [

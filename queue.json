@@ -1484,6 +1484,19 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-20T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6480261478017711513"
+  },
+  {
+   "file": "videos/2026-12-21-power-lines-droop.mp4",
+   "kind": "short",
+   "episode": "2026-12-21-power-lines-droop",
+   "chapter": 0,
+   "title": "Why do power lines droop?",
+   "sources": [
+    "https://rd.usda.gov/sites/default/files/UEP_Bulletin_1724E-152.pdf",
+    "https://ferc.gov/frequently-asked-questions-faqs-0/tree-trimming-and-vegetation-management-landowners-faq",
+    "https://www.cbc.ca/news2/background/poweroutage/explained.html"
+   ],
+   "status": "ready"
   }
  ]
 }
