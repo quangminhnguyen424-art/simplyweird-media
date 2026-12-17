@@ -86,6 +86,15 @@ Full review: `reviews/2026-12-10-self-review.md`.
 - **Verify publishing:** at the start of every run, call getScheduledPosts for the last 48 hours. For any provider with status ERROR, set the Sheet status to "Lỗi đăng", write the error text in the note, and put the failure first in the run report. Do not re-schedule failed posts while the error is an account limit.
 - **Metricool plan (Dec 11, 2026):** the owner upgraded to Starter (no monthly post limit). The 14 posts that failed Dec 7-11 were moved to extra catch-up slots 10:07 and 20:07 from Dec 11 to Dec 18; leave those alone and keep using 08:07, 12:07 and 17:07 for new videos. If a post fails again for another reason, re-date it once to the next free catch-up slot with updateScheduledPost and report it.
 
+## 2Z. Zack D Films style (owner rule, Dec 17, 2026: the 14:23 PT run)
+
+Copy the recipe of @zackdfilms, never its scripts, titles, characters or visuals. First example: episode `motion/src/episodes/2026-12-22-hold-in-a-sneeze`.
+- 35-60 s, 8-10 scenes. First line is the question itself: "what happens if / what happens to your body when / how does X really work", at most 10 words, under 3 s.
+- Second-person narration ("you"), calm deadpan, short sentences. Escalating stakes, then the real-world answer from a primary source (case report, agency, paper). Ends on a short surprising last line; CTA at most one short line.
+- Look: realistic glossy 3D render (close-ups, cutaway or x-ray views inside the body or machine). A new picture or camera cut every 1.5-3 s with a slow push-in. Few words on screen: captions plus 1-2 small labels per scene.
+- Pictures: Higgsfield stills for hero shots when the result host (d8j0ntlcm91z4.cloudfront.net) can be downloaded; code (Remotion/SVG cutaways) for anatomy, diagrams and numbers. Test the host with `curl -sI` before generating; if blocked, draw everything in code and say so in the report.
+- Sound: 2S rules (8-12 foley cues, music drop on the turn). Caption disclosure: "Narration is AI-generated. Images are AI-generated." Sheet note: "Zack D Films format".
+
 ## 2H. Higgsfield premium clips (owner rule, Nov 27, 2026)
 
 **Budget: 900 Higgsfield credits per calendar month for this project (owner, Dec 17, 2026; was 800).** The owner wants the whole budget used before the month resets, spread across video ideas, and will raise it if videos get views. In the last 3 days before the month resets, also use whatever is left of the real estate video edit project's 400-credit allowance (owner, Dec 17, 2026); log those spends in `higgsfield-credits.md` marked "(từ hạn mức real estate)". Plan the shots with the crew before generating (office/OFFICE.md part A step 5). Track every spend in `higgsfield-credits.md` (date, video, model, credits). Never exceed it; stop generating at 880 used and say so in the report. Also stop if the Higgsfield balance is under 150.

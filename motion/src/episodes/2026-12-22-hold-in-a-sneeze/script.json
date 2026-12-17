@@ -1,0 +1,12 @@
+[
+ {"id": "hook", "say": "What happens if you hold in a sneeze?", "sfx": [{"file": "inhale.wav", "at": 0.6, "gain": 0.6}]},
+ {"id": "pinch", "say": "You feel it coming. So you pinch your nose and clamp your mouth shut.", "sfx": [{"file": "squeak.wav", "at": 1.6, "gain": 0.5}]},
+ {"id": "squeeze", "say": "Too late. Your chest has already squeezed, and that blast of air just hit two closed doors.", "sfx": [{"file": "thud.wav", "at": 3.4, "gain": 0.7}], "drop": true},
+ {"id": "pressure", "say": "Now the pressure has nowhere to go. In your throat and windpipe, it can climb past twenty times a normal sneeze.", "sfx": [{"file": "rumble.wav", "at": 0.2, "gain": 0.6}]},
+ {"id": "usually", "say": "Usually, you just get away with it.", "sfx": []},
+ {"id": "driver", "say": "But in twenty twenty three, a driver in Scotland with hay fever did exactly this.", "sfx": [{"file": "car.wav", "at": 0.0, "gain": 0.4}]},
+ {"id": "pop", "say": "His neck swelled up on both sides, and it crackled when doctors pressed on it.", "sfx": [{"file": "sting.wav", "at": 0.3, "gain": 0.8}, {"file": "crackle.wav", "at": 3.2, "gain": 0.6}]},
+ {"id": "hole", "say": "The scan found a hole in his windpipe, about two millimeters wide. Air was leaking into his neck.", "sfx": [{"file": "beep.wav", "at": 0.2, "gain": 0.4}, {"file": "hiss.wav", "at": 3.6, "gain": 0.5}], "ding": true},
+ {"id": "first", "say": "And he wasn't the first. In twenty eighteen, a man in England tore the back of his throat the same way.", "sfx": [{"file": "whoosh.wav", "at": 0.1, "gain": 0.5}]},
+ {"id": "end", "say": "Both healed. So let it out, into your elbow. Some things are not worth holding in.", "sfx": [{"file": "sneeze.wav", "at": 2.0, "gain": 0.6}]}
+]
