@@ -1,0 +1,12 @@
+[
+ {"id": "hook", "say": "Your phone screen was cooked in a bath of hot salt."},
+ {"id": "glass", "say": "Glass is weird. It's super strong when you squeeze it, but weak when you pull it. And its surface is full of tiny, invisible cracks.", "sfx": [{"file": "tink.wav", "at": 1.2, "gain": 0.6}, {"file": "creak.wav", "at": 3.6, "gain": 0.5}]},
+ {"id": "drop", "say": "When a phone hits the floor, the glass bends for a split second. That bend pulls those tiny cracks open.", "sfx": [{"file": "whoosh.wav", "at": 0.6, "gain": 0.5}, {"file": "thud.wav", "at": 1.5, "gain": 0.8}, {"file": "crack.wav", "at": 4.6, "gain": 0.8}]},
+ {"id": "bath", "say": "So makers dunk the glass in melted potassium salt, at about four hundred degrees Celsius. Way hotter than your kitchen oven.", "sfx": [{"file": "splash.wav", "at": 0.9, "gain": 0.6}, {"file": "bubble.wav", "at": 2.2, "gain": 0.6}]},
+ {"id": "swap", "say": "In the bath, small sodium ions slip out of the glass surface, and bigger potassium ions squeeze into their spots.", "sfx": [{"file": "pops.wav", "at": 2.0, "gain": 0.6}]},
+ {"id": "squeeze", "say": "It's like cramming bigger books onto a full shelf. Now the whole skin of the glass is squeezed tight.", "sfx": [{"file": "slide.wav", "at": 1.0, "gain": 0.6}]},
+ {"id": "result", "say": "So when the phone bends, that squeeze fights the pull, and the tiny cracks stay shut.", "drop": true, "ding": true},
+ {"id": "weird", "say": "Here's the weird part. Glass made this way has been on phones since the very first iPhone, in two thousand seven."},
+ {"id": "catch", "say": "So why does yours still break? Concrete and asphalt. A sharp grain digs a flaw deeper than the squeezed skin, and then it opens.", "sfx": [{"file": "scrape.wav", "at": 3.4, "gain": 0.6}, {"file": "shatter.wav", "at": 6.6, "gain": 0.7}]},
+ {"id": "cta", "say": "Where did yours crack? Concrete, tile, or the kitchen floor? Comment, and follow for more."}
+]

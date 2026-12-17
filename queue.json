@@ -1469,6 +1469,21 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-20T12:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1078439978689315473"
+  },
+  {
+   "file": "videos/2026-12-20-phone-glass-salt-bath.mp4",
+   "kind": "short",
+   "episode": "2026-12-20-phone-glass-salt-bath",
+   "chapter": 0,
+   "title": "your phone screen was cooked in hot salt",
+   "sources": [
+    "https://www.corning.com/worldwide/en/innovation/the-glass-age/science-of-glass/how-it-works-strengthening-glass.html",
+    "https://en.wikipedia.org/wiki/Gorilla_Glass",
+    "https://patents.google.com/patent/US11079309B2"
+   ],
+   "status": "scheduled",
+   "scheduled_for": "2026-12-20T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6480261478017711513"
   }
  ]
 }
