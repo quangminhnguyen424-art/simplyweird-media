@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Văn phòng Simply Weird 3D</title>
-<meta name="claude:search" content="Văn phòng ảo 3D của đội dựng video Simply Weird: 25 nhân vật AI ngồi theo 8 phòng ban, mỗi người đang làm đúng việc của mình (gõ phím, vẽ bảng, nghe tai nghe, đóng dấu duyệt, gọi điện). Xoay, phóng to, bấm vào từng người để xem việc được giao, chỉ tiêu và tin nhắn mới nhất. Giống một trò mô phỏng văn phòng nhìn từ trên cao.">
+<meta name="claude:search" content="Văn phòng ảo 3D của đội dựng video Simply Weird: 25 nhân vật AI ngồi theo 8 phòng ban, mỗi người đang làm đúng việc của mình (gõ phím, vẽ bảng, nghe tai nghe, đóng dấu duyệt, gọi điện). Xoay, phóng to, bấm vào từng người để xem việc được giao. Có bảng báo cáo view thật từng video, tủ cúp video hit, phòng họp, ghế ứng viên và quầy cà phê. Giống một trò mô phỏng văn phòng nhìn từ trên cao.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -25,7 +25,7 @@ nav{position:fixed;left:14px;right:394px;bottom:14px;display:flex;gap:6px;overfl
 nav button{flex:none;font:500 14px/1 inherit;font-family:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:999px;min-height:40px;padding:0 14px;cursor:pointer;display:flex;align-items:center;gap:7px}
 nav button i{width:11px;height:11px;border-radius:3px;display:inline-block}
 nav button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-aside{position:fixed;top:0;right:0;bottom:0;width:380px;background:var(--card);border-left:1px solid var(--line);overflow-y:auto;padding:18px 18px 40px;z-index:4}
+aside{position:fixed;top:0;right:0;bottom:0;width:380px;background:var(--card);border-left:1px solid var(--line);overflow-y:auto;padding:0 18px 40px;z-index:4}
 aside h2{font-size:22px;line-height:1.15;margin:0}
 aside h3{font-size:13px;margin:16px 0 4px;color:var(--muted);font-weight:600}
 aside p{margin:0}
@@ -52,6 +52,20 @@ ul.les{margin:0;padding-left:18px;font-size:14px}ul.les li{margin:4px 0}
 .bub::after{content:"";position:absolute;left:50%;bottom:-7px;margin-left:-7px;border:7px solid transparent;border-bottom:0;border-top-color:#fff}
 .bub b{color:#d42a6f}
 #load{position:fixed;inset:0;right:380px;display:grid;place-items:center;color:var(--muted);font-weight:600;z-index:1}
+.tabs{position:sticky;top:0;margin:0 -18px 8px;padding:10px 18px;background:var(--card);display:flex;gap:6px;z-index:2;border-bottom:1px solid var(--line)}
+.tabs button{flex:1;font:600 14px inherit;font-family:inherit;min-height:40px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}
+.kpis div{background:var(--soft);border-radius:10px;padding:8px 10px}.kpis b{display:block;font-size:22px;line-height:1.2;font-variant-numeric:tabular-nums}.kpis span{font-size:12.5px;color:var(--muted);display:block}
+.kpis em{display:block;font-style:normal;font-weight:600}.kpis .up{color:#0c8a78}.kpis .down{color:#c23a2e}
+ol.chal{list-style:none;padding:0;margin:0;display:grid;gap:4px}
+ol.chal li{display:grid;grid-template-columns:28px 1fr auto;gap:8px;align-items:center;font-size:13.5px;padding:5px 8px;border-radius:8px;border:1px dashed var(--line);color:var(--muted)}
+ol.chal li.wait{border-style:solid;color:var(--ink)}ol.chal li.ok{background:#0c8a7822;border-color:#0c8a78;color:var(--ink)}
+ol.chal b{font-size:15px;text-align:center}ol.chal em{font-style:normal;font-size:12.5px;color:var(--muted);white-space:nowrap}
+.chart svg{display:block;width:100%;cursor:pointer}.pick{font-size:13px;color:var(--muted);min-height:2.6em;margin-top:2px}
+.bars div{display:grid;grid-template-columns:minmax(0,1fr) 54px;gap:2px 8px;align-items:center;font-size:13.5px;margin:6px 0}
+.bars span{grid-column:1/-1}.bars small{color:var(--muted)}.bars i{height:12px;border-radius:4px;background:var(--accent);display:block}.bars b{text-align:right;font-variant-numeric:tabular-nums}
+ol.rank5{margin:0;padding-left:20px;font-size:14px}ol.rank5 li{margin:5px 0}ol.rank5 li{display:list-item}ol.rank5 span small{display:block;color:var(--muted);font-size:12.5px}ol.rank5 b{float:right;margin-left:8px;font-variant-numeric:tabular-nums}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 @media(max-width:820px){
 #stage,#tags,#bubs,#load{right:0;bottom:44vh}
@@ -73,7 +87,7 @@ header{max-width:calc(100% - 28px);padding:8px 12px;top:8px;left:8px}h1{font-siz
 <p class="how">Kéo để xoay, cuộn để phóng to, bấm vào một người để xem việc. <a href="bang.html">Bảng chi tiết</a></p>
 </header>
 <nav id="nav" aria-label="Phòng ban"></nav>
-<aside id="panel" aria-live="polite"></aside>
+<aside id="side"><div class="tabs" role="tablist"><button type="button" role="tab" id="tA" aria-selected="true">Giao việc</button><button type="button" role="tab" id="tR" aria-selected="false">Báo cáo thực tế</button></div><div id="panel" aria-live="polite"></div></aside>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
 <script>
@@ -113,21 +127,25 @@ function canvasTex(w,h){const c=document.createElement("canvas");c.width=w;c.hei
 function signSprite(text,color){const {c,g,t}=canvasTex(512,128);g.fillStyle=color;g.beginPath();g.roundRect?g.roundRect(4,14,504,100,26):g.rect(4,14,504,100);g.fill();g.fillStyle="#fff";g.font="700 50px 'Be Vietnam Pro',sans-serif";g.textAlign="center";g.textBaseline="middle";g.fillText(text,256,66,480);const s=new THREE.Sprite(new THREE.SpriteMaterial({map:t,depthWrite:false}));s.scale.set(3.6,0.9,1);return s}
 
 /* room */
-const floor=box(42,0.2,25,"#e7e1d6",0,-0.1,-0.9);
+const floor=box(53,0.2,25,"#e7e1d6",5.5,-0.1,-0.9);
 const wallM=new THREE.MeshStandardMaterial({color:"#f4f1ec",roughness:0.95});
-box(42,5,0.3,wallM,0,2.5,-13.5);box(0.3,5,25,wallM,-21,2.5,-0.9);
+box(53,5,0.3,wallM,5.5,2.5,-13.5);box(0.3,5,25,wallM,-21,2.5,-0.9);
 const winM=new THREE.MeshStandardMaterial({color:"#9fd2f0",emissive:"#5aa7d8",emissiveIntensity:0.35,roughness:0.2});
 for(let i=0;i<4;i++){box(0.08,2.4,4,winM,-20.8,2.7,-9.5+i*5.6)}
 for(const x of[-16,-9,9,16])box(4.6,2.4,0.08,winM,x,2.7,-13.3);
 const wall=canvasTex(1024,384);
 const scr=new THREE.Mesh(new THREE.PlaneGeometry(10,3.75),new THREE.MeshBasicMaterial({map:wall.t}));scr.position.set(0,2.8,-13.3);scene.add(scr);
 box(10.4,4.1,0.12,"#1d2430",0,2.8,-13.38);
-function drawWall(t){const g=wall.g;g.fillStyle="#141b24";g.fillRect(0,0,1024,384);g.fillStyle="#ff6ea6";g.font="700 40px 'Be Vietnam Pro',sans-serif";g.fillText("MỤC TIÊU",40,70);g.fillStyle="#fff";g.font="700 92px 'Be Vietnam Pro',sans-serif";g.fillText("10.000 view / video",40,170);g.font="500 34px 'Be Vietnam Pro',sans-serif";g.fillStyle="#b9c6d4";g.fillText(S?`Ngày ${S.day} · trung vị Facebook ${S.medians.facebook_views} · TikTok ${S.medians.tiktok_views}`:"",40,240);
- const n=10;for(let i=0;i<n;i++){const x=40+i*94;g.fillStyle="#26313f";g.fillRect(x,280,80,70);g.fillStyle=i===0?"#ff6ea6":"#3c4a5c";g.fillRect(x,280+70*(1-((t*0.07+i*0.13)%1)*(i===0?1:0.15)),80,70*((t*0.07+i*0.13)%1)*(i===0?1:0.15));g.fillStyle="#fff";g.font="600 22px sans-serif";g.fillText("V"+(i+1),x+22,340)}
+function drawWall(t){const g=wall.g;g.fillStyle="#141b24";g.fillRect(0,0,1024,384);g.fillStyle="#ff6ea6";g.font="700 34px 'Be Vietnam Pro',sans-serif";g.fillText("THỬ THÁCH: 10 VIDEO × 10.000 VIEW",40,58);
+ const best=R?Math.max(...R.videos.map(v=>v.total)):0;g.fillStyle="#fff";g.font="700 64px 'Be Vietnam Pro',sans-serif";g.fillText(R?`Kỷ lục kênh: ${nf(best)} view`:"10.000 view / video",40,140);
+ g.font="500 28px 'Be Vietnam Pro',sans-serif";g.fillStyle="#b9c6d4";g.fillText(S?`Ngày ${S.day} của văn phòng · trung vị Facebook ${S.medians.facebook_views} · TikTok ${S.medians.tiktok_views}`:"",40,190);
+ const ch=R?R.challenge:[];for(let i=0;i<10;i++){const c=ch[i]||{},x=40+i*96,ok=c.total!=null&&c.total>=10000;g.fillStyle=ok?"#3cc7b2":c.title?"#3c4a5c":"#232c38";g.fillRect(x,225,84,120);
+  if(c.title&&!ok){const u=(t*0.15+i*0.2)%1;g.fillStyle="#ff6ea6";g.fillRect(x,339,84*u,6)}
+  g.fillStyle="#fff";g.font="700 34px sans-serif";g.fillText(String(i+1),x+30,272);g.font="500 17px 'Be Vietnam Pro',sans-serif";g.fillStyle="#b9c6d4";g.fillText(ok?"đạt":c.title?"chờ đăng":"chưa làm",x+8,318)}
  wall.t.needsUpdate=true}
 /* plants */
 function plant(x,z){box(0.6,0.6,0.6,"#c9b9a3",x,0.3,z);const l=new THREE.Mesh(new THREE.IcosahedronGeometry(0.75,0),mat("#3f8f4a"));l.position.set(x,1.25,z);l.castShadow=true;scene.add(l)}
-[[-20,-12.5],[20,-12.5],[-20,10.5],[0,-0.7],[10,-0.7],[-10,-0.7],[20,10.5]].forEach(([x,z])=>plant(x,z));
+[[-20,-12.5],[20,-12.5],[-20,10.5],[20,10.5],[-20,-0.75]].forEach(([x,z])=>plant(x,z));
 
 /* screens per act */
 const SCREEN={
@@ -259,9 +277,9 @@ function pickBubbles(){const bubs=$("bubs");if(!S)return;const cand=people.filte
 
 /* panel */
 function chips(){const nav=$("nav");const b=[["Toàn cảnh",null,null]].concat(DEPTS.map(([n,c])=>[n,c,n]));
- nav.innerHTML=b.map(([n,c,id],i)=>`<button type="button" data-d="${i}" aria-pressed="${i===0}">${c?`<i style="background:${c}"></i>`:""}${esc(n)}</button>`).join("");
- nav.onclick=e=>{const bt=e.target.closest("button");if(!bt)return;const i=+bt.dataset.d;[...nav.children].forEach(x=>x.setAttribute("aria-pressed",x===bt));if(!i){fly(homeP(),HOME.t);overview()}else{const c=zoneCenter(i-1);fly(new THREE.Vector3(c.x+7,11,c.z+13),new THREE.Vector3(c.x,0.8,c.z));overview(DEPTS[i-1][0])}}}
-function overview(only){sel=null;people.forEach(P=>{P.ring.visible=false;P.tag.classList.remove("on")});
+ nav.innerHTML=b.map(([n,c,id],i)=>`<button type="button" data-d="${i}" aria-pressed="${i===0}">${c?`<i style="background:${c}"></i>`:""}${esc(n)}</button>`).join("")+`<button type="button" data-d="L" aria-pressed="false"><i style="background:#e7b416"></i>Phòng họp, cúp, cà phê</button>`;
+ nav.onclick=e=>{const bt=e.target.closest("button");if(!bt)return;[...nav.children].forEach(x=>x.setAttribute("aria-pressed",x===bt));if(bt.dataset.d==="L"){fly(new THREE.Vector3(LX+9,12,13),new THREE.Vector3(LX,0.8,-1.5));report();return}const i=+bt.dataset.d;if(!i){fly(homeP(),HOME.t);overview()}else{const c=zoneCenter(i-1);fly(new THREE.Vector3(c.x+7,11,c.z+13),new THREE.Vector3(c.x,0.8,c.z));overview(DEPTS[i-1][0])}}}
+function overview(only){setTab(0);sel=null;people.forEach(P=>{P.ring.visible=false;P.tag.classList.remove("on")});
  const byDept={};S.seats.forEach(s=>(byDept[s.dept]=byDept[s.dept]||[]).push(s));
  const ds=DEPTS.filter(([n])=>!only||n===only);
  $("panel").innerHTML=`${only?`<button class="back" type="button" id="all">← Tất cả phòng ban</button>`:""}<h2>${only?esc(only):"Bảng giao việc"}</h2>
@@ -269,8 +287,8 @@ function overview(only){sel=null;people.forEach(P=>{P.ring.visible=false;P.tag.c
  ds.map(([n,c])=>`<div class="dept"><h3><i style="background:${c}"></i>${esc(n)}</h3>${(byDept[n]||[]).map(s=>{const a=A[s.id]||{};return`<button type="button" data-id="${esc(s.id)}"><b>${esc(s.name)} · ${esc(s.role)}</b><span title="Điểm">${esc(s.score??"–")}</span><em>${esc(a.task||"Chưa giao việc")}</em></button>`}).join("")}</div>`).join("");
  const all=$("all");if(all)all.onclick=()=>{$("nav").children[0].click()};
  $("panel").querySelectorAll(".dept button").forEach(b=>b.onclick=()=>select(people.findIndex(P=>P.s.id===b.dataset.id)));
- $("panel").scrollTop=0}
-function select(i,noFly){const P=people[i];if(!P)return;sel=i;people.forEach((Q,j)=>{Q.ring.visible=j===i;Q.tag.classList.toggle("on",j===i)});
+ $("side").scrollTop=0}
+function select(i,noFly){const P=people[i];if(!P)return;setTab(0);sel=i;people.forEach((Q,j)=>{Q.ring.visible=j===i;Q.tag.classList.toggle("on",j===i)});
  const s=P.s,a=P.a,m=lastMsg[s.id],ds=DEPTS.find(d=>d[0]===s.dept);
  const fmt=t=>{try{return new Date(t).toLocaleString("vi-VN",{day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit",timeZone:"America/Los_Angeles"})}catch(e){return t}};
  $("panel").innerHTML=`<button class="back" type="button" id="all">← Tất cả phòng ban</button>
@@ -283,9 +301,108 @@ function select(i,noFly){const P=people[i];if(!P)return;sel=i;people.forEach((Q,
  <h3>Cách làm</h3><p>${esc(s.brief_vi||s.brief||"")}</p>
  ${m?`<h3>Tin nhắn mới nhất</h3><div class="msg">${esc(m.text)}<small>${esc(m.thread)} · ${esc(fmt(m.t))}</small></div>`:""}
  ${(s.lessons||[]).length?`<h3>Bài học đang áp dụng</h3><ul class="les">${s.lessons.slice(0,3).map(l=>`<li>${esc(l)}</li>`).join("")}</ul>`:""}`;
- $("all").onclick=()=>{$("nav").children[0].click()};$("panel").scrollTop=0;
+ $("all").onclick=()=>{$("nav").children[0].click()};$("side").scrollTop=0;
  if(!noFly){const p=P.root.position;fly(new THREE.Vector3(p.x+4,4.6,p.z+6.5),new THREE.Vector3(p.x,1.1,p.z-0.5))}
  window.claude?.hot?.snapshot?.(()=>({sel:s.id}))}
+
+/* ---------- report ---------- */
+let R=null;
+const nf=n=>n==null?"–":Number(n).toLocaleString("vi-VN");
+const dd=t=>{const[d,h]=String(t).split("T");const p=d.split("-");return`${p[2]}/${p[1]}`+(h?` ${h.slice(0,5)}`:"")};
+const GROUPS=[["Lật ngược quan niệm",/myth|really|can your|does hot|wasn't|believe|only use|strike twice|kill you|incognito|crash a plane/i],["Con số khổng lồ",/billion|quadrillion|numbers|660-ton|heart beats|grain of wheat/i],["Tiền bạc",/\$|money|debt|latte|inflation|prices|house|car or/i],["Giải thích và chủ đề khác",/./]];
+function setTab(r){$("tA").setAttribute("aria-selected",!r);$("tR").setAttribute("aria-selected",!!r)}
+function report(){
+ setTab(1);sel=null;people.forEach(P=>{P.ring.visible=false;P.tag.classList.remove("on")});
+ if(!R){$("panel").innerHTML=`<h2>Báo cáo thực tế</h2><p class="intro">Chưa có số liệu báo cáo.</p>`;return}
+ const sh=R.videos.filter(v=>v.kind==="short"),last=sh[sh.length-1];
+ const best=[...R.videos].sort((a,b)=>b.total-a.total);
+ const med=[...sh].map(v=>v.total).sort((a,b)=>a-b)[Math.floor(sh.length/2)];
+ const end=new Date(last.t.slice(0,10)+"T23:59");const ago=d=>(end-new Date(d.slice(0,10)+"T12:00"))/864e5;
+ const w1=sh.filter(v=>ago(v.t)<7),w0=sh.filter(v=>ago(v.t)>=7&&ago(v.t)<14);const sum=a=>a.reduce((s,v)=>s+v.total,0);
+ const hits=R.videos.filter(v=>v.total>=5000).length,reached=R.videos.filter(v=>v.total>=R.goal).length;
+ const ch=R.challenge||[],done=ch.filter(c=>c.total!=null&&c.total>=R.goal).length,sched=ch.filter(c=>c.title).length;
+ const ttC=sh.reduce((s,v)=>s+(v.tt?v.tt.c:0),0),fbV=R.videos.reduce((s,v)=>s+(v.fb?v.fb.v:0),0),ttV=sh.reduce((s,v)=>s+(v.tt?v.tt.v:0),0);
+ const gs=GROUPS.map(([n,re])=>({n,v:[]}));sh.forEach(v=>{const i=GROUPS.findIndex(([n,re])=>re.test(v.title));gs[i].v.push(v)});
+ const gmax=Math.max(...gs.map(g=>g.v.length?sum(g.v)/g.v.length:0));
+ const pct=(a,b)=>b?Math.round((a-b)/b*100):0,wd=pct(sum(w1),sum(w0));
+ $("panel").innerHTML=`<h2>Video cao nhất mới đạt ${nf(best[0].total)} view, còn cách mục tiêu ${nf(R.goal-best[0].total)}</h2>
+ <p class="intro">${esc(R.source)}</p>
+ <div class="kpis">
+  <div><b>${nf(sum(w1))}</b><span>view 7 ngày cuối (${w1.length} video) <em class="${wd>=0?"up":"down"}">${wd>=0?"+":""}${wd}% so với 7 ngày trước</em></span></div>
+  <div><b>${nf(med)}</b><span>view trung vị mỗi Short</span></div>
+  <div><b>${hits}</b><span>video vượt 5.000 view, ${reached} video đạt 10.000</span></div>
+  <div><b>${done}/10</b><span>thử thách 10k đạt, ${sched} video đã lên lịch</span></div>
+ </div>
+ <h3>Thử thách 10 video, mỗi video 10.000 view</h3>
+ <ol class="chal">${ch.map(c=>`<li class="${c.total!=null&&c.total>=R.goal?"ok":c.title?"wait":""}"><b>${c.n}</b><span>${c.title?esc(c.title):"Chưa làm"}</span><em>${c.total!=null?nf(c.total)+" view":c.when?"Đăng "+esc(dd(c.when)):"–"}</em></li>`).join("")}</ol>
+ <h3>View từng Short (Facebook + TikTok), vạch đứt là mục tiêu 10.000</h3>
+ <div class="chart"><svg id="chart" role="img" aria-label="Biểu đồ view từng video"></svg></div>
+ <p class="pick" id="pick">Chạm vào một cột để xem tên video.</p>
+ <h3>Đề tài nào kéo view (trung bình mỗi Short)</h3>
+ <div class="bars">${gs.filter(g=>g.v.length).map(g=>{const a=sum(g.v)/g.v.length;return`<div><span>${esc(g.n)} <small>${g.v.length} video, ${g.v.filter(v=>v.total>=5000).length} hit</small></span><i style="width:${Math.max(3,a/gmax*100)}%"></i><b>${nf(Math.round(a))}</b></div>`}).join("")}</div>
+ <h3>Top 5</h3><ol class="rank5">${best.slice(0,5).map(v=>`<li><span>${esc(v.title)}<small>${esc(dd(v.t))} · Facebook ${nf(v.fb?.v)} · TikTok ${nf(v.tt?.v)}</small></span><b>${nf(v.total)}</b></li>`).join("")}</ol>
+ <h3>Thấp nhất 5</h3><ol class="rank5">${best.filter(v=>v.kind==="short").slice(-5).reverse().map(v=>`<li><span>${esc(v.title)}<small>${esc(dd(v.t))} · Facebook ${v.fb?nf(v.fb.v):"không đăng được"} · TikTok ${nf(v.tt?.v)}</small></span><b>${nf(v.total)}</b></li>`).join("")}</ol>
+ <h3>Theo nền tảng</h3>
+ <p>Facebook mang về <b>${nf(fbV)}</b> view, TikTok <b>${nf(ttV)}</b>. Facebook tạo ra mọi hit; TikTok dao động từ ${nf(Math.min(...sh.filter(v=>v.tt).map(v=>v.tt.v)))} đến ${nf(Math.max(...sh.filter(v=>v.tt).map(v=>v.tt.v)))} view mỗi video và chỉ có <b>${ttC}</b> bình luận trên ${sh.filter(v=>v.tt).length} video, nên việc của Noor (bình luận) là cấp bách.</p>`;
+ $("side").scrollTop=0;drawChart();
+ window.claude?.hot?.snapshot?.(()=>({tab:"r"}))}
+function drawChart(){const svg=$("chart");if(!svg||!R)return;const sh=R.videos.filter(v=>v.kind==="short");const W=svg.clientWidth||320,H=190,pad=26,max=R.goal*1.08;
+ const bw=(W-pad)/sh.length,y=v=>H-18-(v/max)*(H-30);
+ let s=`<line x1="${pad}" x2="${W}" y1="${y(R.goal)}" y2="${y(R.goal)}" stroke="var(--accent)" stroke-dasharray="5 4"/><text x="${W-4}" y="${y(R.goal)-5}" text-anchor="end" font-size="12" fill="var(--accent)">10.000</text><text x="${W-4}" y="${y(5000)-4}" text-anchor="end" font-size="11" fill="var(--muted)">5.000</text><line x1="${pad}" x2="${W}" y1="${y(5000)}" y2="${y(5000)}" stroke="var(--line)"/>`;
+ sh.forEach((v,i)=>{const fb=v.fb?v.fb.v:0,tt=v.tt?v.tt.v:0,x=pad+i*bw;s+=`<g data-i="${i}"><rect x="${x}" y="0" width="${bw}" height="${H}" fill="transparent"/><rect x="${x+bw*0.15}" y="${y(fb+tt)}" width="${bw*0.7}" height="${H-18-y(tt)}" fill="#e08a1e"/><rect x="${x+bw*0.15}" y="${y(fb)}" width="${bw*0.7}" height="${H-18-y(fb)}" fill="#2a7fd4"/></g>`});
+ const months=[sh[0],sh[Math.floor(sh.length/2)],sh[sh.length-1]];s+=months.map((v,j)=>`<text x="${j===0?pad:j===1?W/2:W}" y="${H-3}" font-size="11" fill="var(--muted)" text-anchor="${["start","middle","end"][j]}">${esc(dd(v.t).slice(0,5))}</text>`).join("");
+ s+=`<text x="${pad}" y="12" font-size="11" fill="var(--muted)"><tspan fill="#2a7fd4">■</tspan> Facebook  <tspan fill="#e08a1e">■</tspan> TikTok</text>`;
+ svg.setAttribute("viewBox",`0 0 ${W} ${H}`);svg.setAttribute("height",H);svg.innerHTML=s;
+ svg.onclick=e=>{const g=e.target.closest("g[data-i]");if(!g)return;const v=sh[+g.dataset.i];$("pick").textContent=`${dd(v.t)}: ${v.title}. Facebook ${nf(v.fb?.v)}, TikTok ${nf(v.tt?.v)}, tổng ${nf(v.total)} view.`}}
+
+/* ---------- lounge: meeting room, trophies, candidates, coffee, clock, vacuum ---------- */
+const LX=26;let clock,meet,steam=[],vac,cands=[];
+function lounge(){
+ const rug=new THREE.Mesh(new THREE.BoxGeometry(10,0.04,23),new THREE.MeshStandardMaterial({color:"#efe7da",roughness:1}));rug.position.set(LX,0.02,-0.9);rug.receiveShadow=true;scene.add(rug);
+ const glass=new THREE.MeshStandardMaterial({color:"#cfe8f5",transparent:true,opacity:0.3,roughness:0.1});
+ for(const [w,d,x,z] of [[9,0.08,LX,-4.2],[0.08,9,LX-4.5,-8.7]]){const m=new THREE.Mesh(new THREE.BoxGeometry(w,2.4,d),glass);m.position.set(x,1.2,z);scene.add(m)}
+ box(5.4,0.1,1.8,"#7a5a3a",LX,0.78,-8.6);for(const a of[-2.4,2.4])box(0.15,0.75,1.2,"#4a3a2a",LX+a,0.38,-8.6);
+ for(let i=0;i<4;i++)for(const s of[-1,1]){box(0.55,0.08,0.55,"#2f3640",LX-1.8+i*1.2,0.5,-8.6+s*1.3);box(0.55,0.6,0.08,"#2f3640",LX-1.8+i*1.2,0.85,-8.6+s*1.6)}
+ meet=canvasTex(768,384);const ms=new THREE.Mesh(new THREE.PlaneGeometry(6,3),new THREE.MeshBasicMaterial({map:meet.t}));ms.position.set(LX,2.4,-13.3);ms.userData.report=1;scene.add(ms);box(6.2,3.2,0.1,"#1d2430",LX,2.4,-13.38);
+ const s1=signSprite("Phòng họp tối 22:17","#1d2430");s1.position.set(LX,3.6,-4.4);scene.add(s1);
+ /* trophies */
+ box(8.4,1.1,0.7,"#5b4636",LX,0.55,-2.6);box(8.4,0.08,0.7,"#3e2f24",LX,1.12,-2.6);
+ const top=R?[...R.videos].sort((a,b)=>b.total-a.total).slice(0,5):[];const gold=new THREE.MeshStandardMaterial({color:"#e7b416",metalness:0.7,roughness:0.25});
+ top.forEach((v,i)=>{const x=LX-3.2+i*1.6;const c=new THREE.Mesh(new THREE.CylinderGeometry(0.28,0.12,0.45,16),gold);c.position.set(x,1.6,-2.6);c.castShadow=true;scene.add(c);const b=new THREE.Mesh(new THREE.CylinderGeometry(0.06,0.06,0.25,8),gold);b.position.set(x,1.28,-2.6);scene.add(b);box(0.4,0.08,0.4,"#222",x,1.18,-2.6);
+  const lab=label2(nf(v.total),v.title.length>26?v.title.slice(0,25)+"…":v.title);lab.position.set(x,2.25,-2.6);scene.add(lab);c.userData.report=1});
+ const tp=canvasTex(1024,128);tp.g.fillStyle="#b8860b";tp.g.fillRect(0,0,1024,128);tp.g.fillStyle="#fff";tp.g.font="700 64px 'Be Vietnam Pro',sans-serif";tp.g.textAlign="center";tp.g.textBaseline="middle";tp.g.fillText("Tủ cúp: 5 video nhiều view nhất",512,66,990);const s2=new THREE.Mesh(new THREE.PlaneGeometry(6.4,0.8),new THREE.MeshBasicMaterial({map:tp.t}));s2.position.set(LX,0.6,-2.24);scene.add(s2);
+ /* candidate bench */
+ box(7.5,0.45,0.8,"#8a8f98",LX,0.42,2.6);box(7.5,0.7,0.12,"#8a8f98",LX,0.9,2.2);
+ const tr=S.tryouts&&S.tryouts[S.tryouts.length-1];const names=tr?tr.results.slice(0,5):[];
+ names.forEach((r,i)=>{const p=makePerson(i+7,"#9aa3ad");p.body.position.y=0.92-0.42+0.12;p.L.hip.rotation.x=-1.5;p.R.hip.rotation.x=-1.5;p.L.knee.rotation.x=1.5;p.R.knee.rotation.x=1.5;p.root.position.set(LX-3+i*1.5,0,2.75);p.root.rotation.y=0;scene.add(p.root);
+  const lb=label2(r.candidate,`thi ghế ${r.role}: ${r.cand_score} vs ${r.inc_score}`);lb.position.set(LX-3+i*1.5,2.15,2.75);lb.scale.multiplyScalar(0.85);scene.add(lb);cands.push(p)});
+ const s3=signSprite(tr?`Ghế ứng viên · vòng ${dd(tr.date).slice(0,5)}`:"Ghế ứng viên","#4f6072");s3.position.set(LX,3.5,1.9);scene.add(s3);
+ /* coffee */
+ box(6,1.0,1.0,"#3d4651",LX,0.5,8.2);box(6.1,0.08,1.1,"#d9d4cc",LX,1.04,8.2);
+ box(0.7,0.8,0.6,"#22262c",LX-1.5,1.48,8.1);box(0.3,0.1,0.2,"#c0c4ca",LX-1.5,1.2,7.75);
+ for(let i=0;i<4;i++){const m=new THREE.Mesh(new THREE.CylinderGeometry(0.1,0.09,0.2,12),mat(["#d42a6f","#2a7fd4","#f5f5f5","#e08a1e"][i]));m.position.set(LX+0.3+i*0.45,1.18,8.0);m.castShadow=true;scene.add(m)}
+ const sm=new THREE.SpriteMaterial({color:"#ffffff",transparent:true,opacity:0.5,depthWrite:false});
+ for(let i=0;i<6;i++){const s=new THREE.Sprite(sm.clone());s.scale.set(0.25,0.25,1);scene.add(s);steam.push(s)}
+ const s4=signSprite("Quầy cà phê","#6b4f3a");s4.position.set(LX,2.6,8.2);s4.scale.set(2.4,0.6,1);scene.add(s4);
+ plant(LX+4,10.2);plant(LX+4.2,-0.6);
+ /* clock */
+ clock=canvasTex(256,256);const cm=new THREE.Mesh(new THREE.CircleGeometry(0.9,40),new THREE.MeshBasicMaterial({map:clock.t}));cm.position.set(-7.5,3.4,-13.3);scene.add(cm);
+ /* vacuum */
+ vac=new THREE.Group();const vb=new THREE.Mesh(new THREE.CylinderGeometry(0.4,0.4,0.15,24),mat("#30343b"));vb.position.y=0.1;vb.castShadow=true;vac.add(vb);const vl=new THREE.Mesh(new THREE.CylinderGeometry(0.08,0.08,0.05,12),new THREE.MeshBasicMaterial({color:"#4fe0c4"}));vl.position.set(0,0.2,0.2);vac.add(vl);scene.add(vac)}
+function label2(a,b){const {c,g,t}=canvasTex(512,160);g.fillStyle="#ffffffee";g.beginPath();g.roundRect?g.roundRect(4,4,504,152,22):g.rect(4,4,504,152);g.fill();g.fillStyle="#16202b";g.textAlign="center";g.font="700 56px 'Be Vietnam Pro',sans-serif";g.fillText(a,256,66,490);g.font="500 34px 'Be Vietnam Pro',sans-serif";g.fillStyle="#566271";g.fillText(b,256,122,490);const s=new THREE.Sprite(new THREE.SpriteMaterial({map:t,depthWrite:false}));s.scale.set(1.9,0.6,1);return s}
+const seaNow=()=>{const p=new Intl.DateTimeFormat("en-US",{timeZone:"America/Los_Angeles",hour:"numeric",minute:"numeric",second:"numeric",hour12:false}).formatToParts(new Date());const o={};p.forEach(x=>o[x.type]=+x.value);return{h:o.hour%24,m:o.minute,s:o.second}};
+function drawClock(){if(!clock)return;const g=clock.g,{h,m,s}=seaNow();g.fillStyle="#fff";g.beginPath();g.arc(128,128,124,0,7);g.fill();g.lineWidth=8;g.strokeStyle="#1d2430";g.stroke();
+ for(let i=0;i<12;i++){const a=i/12*Math.PI*2;g.fillStyle="#1d2430";g.fillRect(128+Math.sin(a)*100-3,128-Math.cos(a)*100-3,6,6)}
+ const hand=(a,l,w,c)=>{g.strokeStyle=c;g.lineWidth=w;g.lineCap="round";g.beginPath();g.moveTo(128,128);g.lineTo(128+Math.sin(a)*l,128-Math.cos(a)*l);g.stroke()};
+ hand(((h%12)+m/60)/12*Math.PI*2,60,10,"#1d2430");hand((m+s/60)/60*Math.PI*2,90,6,"#1d2430");hand(s/60*Math.PI*2,96,2,"#d42a6f");
+ g.fillStyle="#566271";g.font="600 22px sans-serif";g.textAlign="center";g.fillText("Seattle",128,186);clock.t.needsUpdate=true}
+function drawMeet(){if(!meet||!R)return;const g=meet.g;g.fillStyle="#141b24";g.fillRect(0,0,768,384);g.fillStyle="#ff6ea6";g.font="700 34px 'Be Vietnam Pro',sans-serif";g.fillText("BÁO CÁO THỰC TẾ",30,52);
+ const sh=R.videos.filter(v=>v.kind==="short").slice(-24),mx=6000;sh.forEach((v,i)=>{const h=Math.min(1,v.total/mx)*230;g.fillStyle=v.total>=5000?"#ffd166":"#4f8fd8";g.fillRect(30+i*29,340-h,22,h)});
+ g.fillStyle="#b9c6d4";g.font="500 24px 'Be Vietnam Pro',sans-serif";g.fillText("24 Short gần nhất · vàng = vượt 5.000 view",30,372);meet.t.needsUpdate=true}
+function tickLounge(t,now){
+ steam.forEach((s,i)=>{const u=((t*0.5+i/steam.length)%1);s.position.set(LX-1.5+Math.sin(u*6+i)*0.08,1.95+u*1.1,8.1);s.material.opacity=0.5*(1-u);s.scale.setScalar(0.2+u*0.35)});
+ cands.forEach((p,i)=>{p.head.rotation.y=Math.sin(t*0.6+i*1.7)*0.5;p.L.knee.rotation.x=1.5+Math.max(0,Math.sin(t*3+i))*0.25;p.AR.sh.rotation.x=-0.3+Math.sin(t*0.4+i)*0.05});
+ if(vac){const u=(t*0.025)%1,x=-19+Math.abs(u*2-1)*0,path=t*0.9;const L=46,pp=(path%(2*L));const X=-19+(pp<L?pp:2*L-pp);vac.position.set(X,0,-0.75+Math.sin(t*0.7)*0.25);vac.rotation.y=pp<L?Math.PI/2:-Math.PI/2}}
 
 /* camera fly */
 let flyT=null;
@@ -294,10 +411,11 @@ function fly(p,t){moved=true;flyT={p0:cam.position.clone(),t0:ctl.target.clone()
 /* picking */
 const ray=new THREE.Raycaster(),mv=new THREE.Vector2();let down=null;
 renderer.domElement.addEventListener("pointerdown",e=>{down=[e.clientX,e.clientY];moved=true});renderer.domElement.addEventListener("wheel",()=>moved=true,{passive:true});
-renderer.domElement.addEventListener("pointerup",e=>{if(!down||Math.hypot(e.clientX-down[0],e.clientY-down[1])>6)return;const r=renderer.domElement.getBoundingClientRect();mv.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(mv,cam);const hit=ray.intersectObjects(people.map(P=>P.root),true)[0];if(hit&&hit.object.userData.pid!=null)select(hit.object.userData.pid)});
+renderer.domElement.addEventListener("pointerup",e=>{if(!down||Math.hypot(e.clientX-down[0],e.clientY-down[1])>6)return;const r=renderer.domElement.getBoundingClientRect();mv.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(mv,cam);const rp=[];scene.traverse(o=>o.userData.report&&rp.push(o));const hr=ray.intersectObjects(rp,false)[0];const hit=ray.intersectObjects(people.map(P=>P.root),true)[0];if(hr&&(!hit||hr.distance<hit.distance)){report();return}if(hit&&hit.object.userData.pid!=null)select(hit.object.userData.pid)});
 
 /* theme */
 function theme(){const d=isDark();scene.background=new THREE.Color(d?"#0e131a":"#dfe5ea");hemi.intensity=d?0.45:0.75;sun.intensity=d?0.45:0.85;winM.color.set(d?"#1b2b44":"#9fd2f0");winM.emissive.set(d?"#22406b":"#5aa7d8");wallM.color.set(d?"#2a313b":"#f4f1ec");floor.material.color.set(d?"#3a3934":"#e7e1d6")}
+$("tA").onclick=()=>overview();$("tR").onclick=()=>report();new ResizeObserver(()=>$("chart")&&drawChart()).observe($("side"));
 theme();matchMedia("(prefers-color-scheme: dark)").addEventListener("change",theme);new MutationObserver(theme).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});
 
 function size(){const w=stage.clientWidth,h=stage.clientHeight;renderer.setSize(w,h,false);cam.aspect=w/Math.max(1,h);cam.updateProjectionMatrix();if(!moved){cam.position.copy(homeP());ctl.target.copy(HOME.t)}}
@@ -308,7 +426,8 @@ function loop(now){requestAnimationFrame(loop);if(document.hidden)return;const t
  if(flyT){flyT.u=Math.min(1,flyT.u+0.025);const e=1-Math.pow(1-flyT.u,3);cam.position.lerpVectors(flyT.p0,flyT.p,e);ctl.target.lerpVectors(flyT.t0,flyT.t,e);if(flyT.u>=1)flyT=null}
  ctl.update();
  for(const P of people)animate(P,t);
- if(now-lastScr>220||!lastScr){lastScr=now;for(const P of people){if(P.scr){(SCREEN[P.act]||SCREEN.typing)(P.scr.g,t,P.k);P.scr.t.needsUpdate=true}if(P.board)drawBoard(P,P.act,t,P.k)}drawWall(t)}
+ if(now-lastScr>220||!lastScr){lastScr=now;for(const P of people){if(P.scr){(SCREEN[P.act]||SCREEN.typing)(P.scr.g,t,P.k);P.scr.t.needsUpdate=true}if(P.board)drawBoard(P,P.act,t,P.k)}drawWall(t);drawClock()}
+ tickLounge(t,now);
  for(const P of people){if(P.ring.visible){P.ring.position.x=P.root.position.x;P.ring.position.z=P.root.position.z;P.ring.material.opacity=0.6+Math.sin(now/200)*0.3}}
  renderer.render(scene,cam);
  const w=stage.clientWidth,h=stage.clientHeight;
@@ -317,12 +436,12 @@ function loop(now){requestAnimationFrame(loop);if(document.hidden)return;const t
   if(P.bub){P.bub.style.display=vis?"":"none";P.bub.style.left=x+"px";P.bub.style.top=(y-26)+"px"}}}
 
 let G={};
-Promise.all([fetch("state.json").then(r=>r.json()),fetch("assignments.json").then(r=>r.ok?r.json():{}).catch(()=>({}))]).then(([st,as])=>{
+Promise.all([fetch("state.json").then(r=>r.json()),fetch("assignments.json").then(r=>r.ok?r.json():{}).catch(()=>({})),fetch("report.json").then(r=>r.ok?r.json():null).catch(()=>null)]).then(([st,as,rp])=>{R=rp;
  S=st;G=as||{};(G.assignments||[]).forEach(a=>A[a.id]=a);
  for(const m of S.chat||[]){if(!lastMsg[m.frm]||m.t>lastMsg[m.frm].t)lastMsg[m.frm]=m}
  $("sub").textContent=`Ngày ${S.day} · ${S.seats.length} ghế AI · 8 phòng ban. Mỗi ghế là một vai do Claude đảm nhận, cập nhật mỗi tối.`;
- build();chips();
- const boot=d=>{const i=d&&d.sel?people.findIndex(P=>P.s.id===d.sel):-1;if(i>=0)select(i,true);else overview()};
+ build();lounge();chips();drawMeet();
+ const boot=d=>{if(d&&d.tab==="r")return report();const i=d&&d.sel?people.findIndex(P=>P.s.id===d.sel):-1;if(i>=0)select(i,true);else overview()};
  window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
  $("load").remove();requestAnimationFrame(loop);
  if(!reduce){setTimeout(pickBubbles,800);setInterval(pickBubbles,2600)}

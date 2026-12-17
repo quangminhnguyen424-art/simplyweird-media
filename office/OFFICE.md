@@ -14,6 +14,10 @@ What an "agent" is here: a seat in `office/state.json` with a name, a role, a br
 - At the evening meeting (B.3) the showrunner may revise at most 3 assignments, each because of a number from that day; change `updated`. When a candidate takes a seat, it inherits the seat's assignment.
 - The office page (`office/site/index.html`, 3D) reads `state.json` and `assignments.json`; `bang.html` is the older table view. When an assignment changes, republish `assignments.json` too (same publish_files patch call as `state.json`).
 
+## Real report (owner ask, Dec 17, 2026: "bảng báo cáo thực tế")
+
+`office/report.json` (copy in `office/site/`) feeds the "Báo cáo thực tế" tab and the meeting-room screen of the office page: `videos` = every published video with TikTok (TKPO07 views, 08 likes, 09 comments) and Facebook Reels (FBRE10 views, 08 likes, 13 avg watch s) numbers and `total` = TikTok + Facebook; `challenge` = the 10 videos of the owner's 10,000-views goal with `title`, `when` (PT) and `total` (null until Metricool has numbers). At the evening meeting (B.1) rebuild it from the same Metricool pull, set `updated` and `source`, and republish it with `state.json`. Never fill a number Metricool did not return.
+
 ## A. During every video run (cost level: medium)
 
 1. **Crew.** Tobi (producer) picks 6 to 8 seats for this video: always `trend`, `hook`, `motion`, `qa`; plus 2 to 4 others so that every seat works at least once every 2 days (pick the seats with the oldest last message in `chat`).
@@ -37,7 +41,7 @@ What an "agent" is here: a seat in `office/state.json` with a name, a role, a br
    - **Swap rule:** the candidate takes the seat only if its test score beats the incumbent's by 5 points or more. Then move the incumbent to `alumni` (`{id, name, role, dept, since, left, score}`), and put the candidate in the seat with `since` = today, `videos` 0, `real` null, `test` = its score, `score` = its score, `lessons` = [the one thing it did better, as a lesson], status `mới`. Otherwise the incumbent stays, gets status `giữ ghế`, and adds the candidate's best idea as a lesson.
    - Append to `tryouts`: `{"date":"YYYY-MM-DD","note":"<one sentence>","results":[{"seat","role","incumbent","candidate","inc_score","cand_score","outcome":"thay"|"giữ","why":"<one sentence>"}]}`. Keep the last 14 rounds.
 5. Increase `day` by 1, set `updated`, keep `alumni` to the last 60, copy to `office/site/state.json`, commit "Office: daily meeting and tryout <date>", push.
-6. **Office page.** If artifact publishing tools are available (search tools for `claude-artifacts`), republish `office/site/state.json` (and `office/site/assignments.json` if it changed) to the office artifact (slug in `office/artifact.txt`) with publish_files in patch mode, as `state.json` / `assignments.json`, using the base version from get_artifact. If those tools are not available, skip this and say in the report that the page shows the last snapshot.
+6. **Office page.** If artifact publishing tools are available (search tools for `claude-artifacts`), republish `office/site/state.json` (plus `office/site/report.json`, and `office/site/assignments.json` if it changed) to the office artifact (slug in `office/artifact.txt`) with publish_files in patch mode, as `state.json` / `assignments.json`, using the base version from get_artifact. If those tools are not available, skip this and say in the report that the page shows the last snapshot.
 7. **Report to the owner** (Vietnamese, short, phone-friendly): tomorrow's priority, who joined and who left with the scores, top 3 and bottom 3, and whether the page was refreshed.
 
 ## Fairness notes
