@@ -1,0 +1,184 @@
+[
+ {
+  "id": "hook",
+  "say": "Your first day on a power line crew. Your wires must droop.",
+  "sfx": [
+   {
+    "file": "hum.wav",
+    "at": 0.0,
+    "gain": 0.4
+   }
+  ]
+ },
+ {
+  "id": "gus",
+  "say": "This is Gus. Thirty years up on poles, and he naps in a hammock every lunch. His one rule: never pull a wire tight.",
+  "sfx": [
+   {
+    "file": "creak.wav",
+    "at": 3.4,
+    "gain": 0.5
+   }
+  ]
+ },
+ {
+  "id": "job",
+  "say": "Your job today: string a new line between two poles. Inspection is Monday morning.",
+  "sfx": [
+   {
+    "file": "clip.wav",
+    "at": 3.6,
+    "gain": 0.6
+   }
+  ]
+ },
+ {
+  "id": "instinct",
+  "say": "But that droop looks sloppy. Why not crank it tight and straight? It would sit higher, away from the trees."
+ },
+ {
+  "id": "crank",
+  "say": "So while Gus naps, you crank the wire tight, like a guitar string.",
+  "sfx": [
+   {
+    "file": "ratchet.wav",
+    "at": 0.4,
+    "gain": 0.6
+   },
+   {
+    "file": "twang.wav",
+    "at": 3.1,
+    "gain": 0.7
+   }
+  ]
+ },
+ {
+  "id": "math",
+  "say": "Here's the catch. The flatter a wire hangs, the harder it pulls on its poles. Cut the droop in half, and the pull doubles.",
+  "ding": true
+ },
+ {
+  "id": "cold",
+  "say": "Sunday night, a cold snap. Metal shrinks in the cold. Your wire has no slack to give, so it pulls even harder.",
+  "drop": true,
+  "sfx": [
+   {
+    "file": "wind.wav",
+    "at": 0.3,
+    "gain": 0.6
+   },
+   {
+    "file": "creak.wav",
+    "at": 4.6,
+    "gain": 0.7
+   }
+  ]
+ },
+ {
+  "id": "pole",
+  "say": "By morning, the clamps are groaning, and your poles are carrying a load they were never built for.",
+  "sfx": [
+   {
+    "file": "groan.wav",
+    "at": 1.4,
+    "gain": 0.7
+   }
+  ]
+ },
+ {
+  "id": "loose",
+  "say": "Gus wakes up and lets it back out. Fine, you think. Then leave it loose. Really loose.",
+  "sfx": [
+   {
+    "file": "ratchet.wav",
+    "at": 0.5,
+    "gain": 0.5
+   }
+  ]
+ },
+ {
+  "id": "summer",
+  "say": "But heat makes wires longer. Hot summer air, plus all that current for air conditioners, and the wire sags lower and lower.",
+  "sfx": [
+   {
+    "file": "cicada.wav",
+    "at": 0.5,
+    "gain": 0.5
+   }
+  ]
+ },
+ {
+  "id": "blackout",
+  "say": "That really happened. In August two thousand three, sagging lines in Ohio hit trees that hadn't been trimmed. It helped black out fifty million people.",
+  "sfx": [
+   {
+    "file": "zap.wav",
+    "at": 5.0,
+    "gain": 0.7
+   },
+   {
+    "file": "powerdown.wav",
+    "at": 5.5,
+    "gain": 0.7
+   }
+  ]
+ },
+ {
+  "id": "stuck",
+  "say": "Too tight, and the cold pulls it apart. Too loose, and the heat drops it into the trees.",
+  "sfx": [
+   {
+    "file": "tick.wav",
+    "at": 0.5,
+    "gain": 0.5
+   }
+  ]
+ },
+ {
+  "id": "hammock",
+  "say": "At lunch, you try to pull Gus's hammock flat so you can sit too. The ropes fight back like crazy.",
+  "sfx": [
+   {
+    "file": "creak.wav",
+    "at": 1.0,
+    "gain": 0.7
+   },
+   {
+    "file": "grunt.wav",
+    "at": 2.5,
+    "gain": 0.5
+   }
+  ]
+ },
+ {
+  "id": "eureka",
+  "say": "Same problem as your wire. Same answer.",
+  "ding": true
+ },
+ {
+  "id": "answer",
+  "say": "So engineers pick the droop on purpose. Enough slack for the coldest night, still high enough on the hottest day. And the trees get trimmed.",
+  "sfx": [
+   {
+    "file": "saw.wav",
+    "at": 7.0,
+    "gain": 0.4
+   }
+  ]
+ },
+ {
+  "id": "payoff",
+  "say": "Gus swings in his saggy hammock. Loose is strong, rookie.",
+  "sfx": [
+   {
+    "file": "creak.wav",
+    "at": 0.4,
+    "gain": 0.5
+   }
+  ]
+ },
+ {
+  "id": "end",
+  "say": "A tight wire fights the weather. A droopy wire rides it out. Would you have cranked it tight?"
+ }
+]
