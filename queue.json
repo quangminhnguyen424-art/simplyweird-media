@@ -1439,6 +1439,36 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-19T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=3156373460033489644"
+  },
+  {
+   "file": "videos/2026-12-20-thousand-dollar-surprise.mp4",
+   "kind": "short",
+   "episode": "2026-12-20-thousand-dollar-surprise",
+   "chapter": 0,
+   "title": "a $1,000 surprise cost him $1,788",
+   "sources": [
+    "https://www.federalreserve.gov/releases/g19/20261207/g19.pdf",
+    "https://www.bankrate.com/press-releases/just-30-of-americans-say-they-would-pay-an-emergency-expense-of-1000-from-savings/"
+   ],
+   "status": "scheduled",
+   "scheduled_for": "2026-12-20T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=3590155892234538620"
+  },
+  {
+   "file": "videos/2026-12-20-sidewalk-lines-planned-cracks.mp4",
+   "kind": "short",
+   "episode": "2026-12-20-sidewalk-lines-planned-cracks",
+   "chapter": 0,
+   "title": "sidewalk lines are cracks someone planned",
+   "sources": [
+    "https://www.concretenetwork.com/concrete-joints/contraction-joints.html",
+    "https://www.jlconline.com/how-to/foundations/q-a-preventing-cracks-in-concrete-slabs_o",
+    "https://nrmca.org/wp-content/uploads/2020/04/TIP17w.pdf",
+    "https://www.engr.psu.edu/ce/courses/ce584/concrete/library/cracking/dryshrinkage/dryingshrinkage.html"
+   ],
+   "status": "scheduled",
+   "scheduled_for": "2026-12-20T12:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1078439978689315473"
   }
  ]
 }

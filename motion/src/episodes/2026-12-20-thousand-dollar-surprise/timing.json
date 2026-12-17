@@ -1,0 +1,57 @@
+[
+ {
+  "id": "hook",
+  "say": "A thousand-dollar surprise cost Leo almost eighteen hundred.",
+  "dur": 3.73
+ },
+ {
+  "id": "setup",
+  "say": "Leo and Mia earn the same. Same week, both water heaters die. The bill? One thousand dollars.",
+  "dur": 6.444
+ },
+ {
+  "id": "mia",
+  "say": "Mia pays it from her emergency fund. Done. Then she puts twenty-nine dollars a month back in.",
+  "dur": 6.08
+ },
+ {
+  "id": "leo",
+  "say": "Leo puts it on his card, at twenty-two percent, close to the US average, and pays the minimum. Also twenty-nine dollars.",
+  "dur": 7.985
+ },
+ {
+  "id": "inside",
+  "say": "But look inside. Nineteen of those dollars are interest. Only ten touches the debt.",
+  "dur": 5.433
+ },
+ {
+  "id": "time",
+  "say": "And the minimum shrinks as the debt shrinks. So Leo keeps paying. Seventy-one payments. Almost six years.",
+  "dur": 6.796
+ },
+ {
+  "id": "result",
+  "say": "In total, about seventeen hundred ninety dollars, for a thousand-dollar water heater.",
+  "dur": 5.294
+ },
+ {
+  "id": "weird",
+  "say": "Here's the weird part. Every month, Mia saved the exact amount Leo paid the bank. Six years later, Leo has zero. Mia has seventeen hundred ninety.",
+  "dur": 10.202
+ },
+ {
+  "id": "real",
+  "say": "And Leo is normal. In a Bankrate survey, only thirty percent of Americans would pay a thousand-dollar surprise from savings.",
+  "dur": 8.347
+ },
+ {
+  "id": "catch",
+  "say": "Real cards vary, and paying in full by the due date usually means no interest. Simplified story, not advice. But an emergency fund is insurance you pay yourself.",
+  "dur": 11.345
+ },
+ {
+  "id": "cta",
+  "say": "Mia or Leo, who are you right now? Type A or B, and follow for more.",
+  "dur": 4.43
+ }
+]

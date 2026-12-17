@@ -1,0 +1,14 @@
+[
+ {"id": "hook", "say": "Sidewalk lines are there so the concrete cracks on purpose."},
+ {"id": "boss", "say": "You're the engineer. Your boss wants a hundred feet of sidewalk, with one rule. No ugly cracks.", "sfx": [{"file": "beep.wav", "at": 0.3, "gain": 0.4}, {"file": "stamp.wav", "at": 4.6, "gain": 0.7}]},
+ {"id": "pour", "say": "So you pour one long, perfect slab. Smooth as glass. You go home proud.", "sfx": [{"file": "pour.wav", "at": 0.6, "gain": 0.7}, {"file": "trowel.wav", "at": 2.6, "gain": 0.6}]},
+ {"id": "crack", "say": "Next morning? A crack, zigzagging right across it.", "drop": true, "sfx": [{"file": "crack.wav", "at": 1.0, "gain": 0.9}]},
+ {"id": "why", "say": "Here's why. As concrete dries, it shrinks. A common limit is five hundredths of a percent. That's more than half an inch over a hundred feet."},
+ {"id": "pull", "say": "But the ground grips the bottom, so the slab gets pulled apart. Concrete loves being squeezed. It hates being pulled.", "sfx": [{"file": "creak.wav", "at": 1.6, "gain": 0.7}]},
+ {"id": "water", "say": "Try two. Add water so it's easier to smooth? Worse. One percent more water means about three percent more shrinkage.", "sfx": [{"file": "splash.wav", "at": 1.0, "gain": 0.6}, {"file": "buzzer.wav", "at": 3.6, "gain": 0.5}]},
+ {"id": "eureka", "say": "Then at lunch, you snap a chocolate bar. It breaks right on the grooves.", "sfx": [{"file": "wrapper.wav", "at": 0.8, "gain": 0.6}, {"file": "snap.wav", "at": 2.5, "gain": 0.9}]},
+ {"id": "groove", "say": "That's it. You can't stop the crack, so you tell it where to go. Cut a groove a quarter of the way through.", "sfx": [{"file": "saw.wav", "at": 4.2, "gain": 0.6}]},
+ {"id": "spacing", "say": "For a four-inch sidewalk, one groove every eight to twelve feet. And cut it within hours, before the concrete picks its own spot.", "sfx": [{"file": "tick.wav", "at": 5.2, "gain": 0.5}]},
+ {"id": "hidden", "say": "The crack still happens. It just hides at the bottom of the groove, perfectly straight.", "ding": true, "sfx": [{"file": "crack.wav", "at": 1.0, "gain": 0.4}]},
+ {"id": "cta", "say": "So every sidewalk line is a crack someone planned. Follow for more."}
+]
