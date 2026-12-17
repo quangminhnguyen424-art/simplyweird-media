@@ -19,7 +19,7 @@
    "score": 82,
    "real": null,
    "test": 82,
-   "videos": 1,
+   "videos": 2,
    "status": "giữ ghế",
    "lessons": [
     "Video có 0 view Facebook như video thẻ 14/12 thì xử lý lỗi phân phối trước, không kết luận gì về nội dung.",
@@ -137,7 +137,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 5,
+   "videos": 6,
    "status": "mới",
    "lessons": [
     "Số $1.887 trong 74 tháng của buổi họp 15/12 dựa trên giả định 24% và trả tối thiểu 3%; tính lại theo Fed G.19 (22,36%) và luật 1% + lãi ra $1.787,87 trong 71 kỳ: số nào trong đề bài của buổi họp cũng phải tính lại theo nguồn trước khi dùng.",
@@ -193,7 +193,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 4,
+   "videos": 5,
    "status": "giữ ghế",
    "lessons": [
     "Câu kết phải là một câu chốt ngắn quay về câu mở (mẫu 747: 'a fighter doesn't need a ride; it needs a drink'), và mỗi nhân vật phụ chỉ nói hoặc làm đúng một dòng.",
@@ -339,7 +339,7 @@
    "score": 89,
    "real": null,
    "test": 89,
-   "videos": 5,
+   "videos": 6,
    "status": "giữ ghế",
    "lessons": [
     "Điện thoại trong video kính được vẽ chung chung, không logo, không dáng máy của hãng nào: vật có thương hiệu luôn vẽ dạng chung.",
@@ -420,7 +420,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 5,
+   "videos": 6,
    "status": "giữ ghế",
    "lessons": [
     "Câu mở video kính chỉ 2,5 giây với giọng Kokoro: ghi số giây câu mở của từng video để so với thời gian xem trung bình khi có số liệu.",
@@ -448,7 +448,7 @@
    "score": 89,
    "real": null,
    "test": 89,
-   "videos": 5,
+   "videos": 6,
    "status": "giữ ghế",
    "lessons": [
     "Video tàu chở khí có khoảng 18 tiếng trong 2 phút, tiếng tích tắc của đồng hồ nhanh dần theo độ nguy hiểm; cảnh đời thường (bếp nấu súp) để tiếng động của chính nó dẫn dắt.",
@@ -525,7 +525,7 @@
    "score": 92,
    "real": null,
    "test": 92,
-   "videos": 4,
+   "videos": 5,
    "status": "giữ ghế",
    "lessons": [
     "Ảnh tĩnh bắt dòng '40 payments ≈ 6 years' vì chữ chạy theo bộ đếm: chữ diễn giải chỉ hiện khi bộ đếm đã dừng ở số cuối.",
@@ -577,7 +577,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 15,
+   "videos": 16,
    "status": "giữ ghế",
    "lessons": [
     "Ba video 16/12 chỉ ghi số sau chuẩn hoá (-14,3 và -14,4 LUFS) và cả ba được commit mà kíp không có credits: trước khi cho đạt, ghi số trước chuẩn hoá và kiểm credits của cả kíp.",
@@ -642,7 +642,7 @@
    "score": 83,
    "real": null,
    "test": 83,
-   "videos": 2,
+   "videos": 3,
    "status": "giữ ghế",
    "lessons": [
     "Khi thứ tự khung giờ khác ưu tiên của buổi họp, đưa giám đốc sản xuất hoặc chủ kênh chốt trước khi hẹn, không tự quyết.",
@@ -708,36 +708,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-13T10:42:00-08:00",
-   "thread": "Video 2026-12-17-renter-ana-part-two",
-   "frm": "music",
-   "text": "Nhạc nền là bản tự tạo bằng code trong engine (không có giấy phép bên ngoài), nằm thấp hơn giọng khoảng 25 dB và tự hạ khi có lời; video này chưa khớp nhịp cắt theo ô nhịp, ghi lại để làm ở video sau."
-  },
-  {
-   "t": "2026-12-13T10:43:00-08:00",
-   "thread": "Video 2026-12-17-renter-ana-part-two",
-   "frm": "cover",
-   "text": "Chọn ảnh bìa ở giây 54,7: '3x' vàng và 'Ana wins' trên biểu đồ cột, vì con số lớn đọc được khi thu nhỏ; ảnh bìa không áp dụng cho TikTok cá nhân."
-  },
-  {
-   "t": "2026-12-13T10:45:00-08:00",
-   "thread": "Video 2026-12-17-renter-ana-part-two",
-   "frm": "qa",
-   "text": "Không cho qua bản đầu ở -15,2 LUFS; chuẩn hoá hai lượt còn -14,3 LUFS, đỉnh -1,4 dBFS. Dài 77,0 giây (mốc 62-80), câu mở 3,21 giây, khung 0 có vật chính, research.md đủ 2 phần, có thẻ 'example numbers'. Ghi chú nhỏ: Huh chạm đầu đường biểu đồ ở cảnh 'invest it all'. Đạt."
-  },
-  {
-   "t": "2026-12-13T10:50:00-08:00",
-   "thread": "Video 2026-12-17-renter-ana-part-two",
-   "frm": "publish",
-   "text": "Hẹn 12:07 PT 17/12 (khung chính sớm nhất còn trống) trên YouTube, TikTok, Facebook, cờ AI bật, ảnh bìa giây 54,7; link video trả 206 trước khi hẹn; ghi Sheet dòng 77 mã V075-EN, không đụng cột công thức. Kiểm 48 giờ qua: chỉ bản Facebook 'radioactive' lỗi, đã hẹn lại 18/12."
-  },
-  {
-   "t": "2026-12-13T14:26:00-08:00",
-   "thread": "Video 2026-12-17-phone-in-rice-myth",
-   "frm": "producer",
-   "text": "Nhóm 8 ghế cho video gạo: trend, research, hook, story, title, motion, qa cộng Dara; chọn research, story, title vì tin nhắn cuối cũ nhất (11/12). Thử tải ElevenLabs ở phút đầu: 403, chuyển Kokoro ngay, không tốn credit."
-  },
   {
    "t": "2026-12-13T14:29:00-08:00",
    "thread": "Video 2026-12-17-phone-in-rice-myth",
@@ -1427,6 +1397,36 @@
    "thread": "Video 2026-12-21-power-lines-droop",
    "frm": "qa",
    "text": "107.4 s, -14.2 LUFS, peak -1.4 dB. Stills checked, no text over captions after two fixes."
+  },
+  {
+   "t": "2026-12-17T22:32:34Z",
+   "thread": "Video 2026-12-22-hold-in-a-sneeze",
+   "frm": "showrunner",
+   "text": "Lượt 14:23: kiểu Zack D Films. Câu hỏi \"nín hắt hơi thì sao\", 51 giây, giọng \"bạn\" bình thản."
+  },
+  {
+   "t": "2026-12-17T22:32:34Z",
+   "thread": "Video 2026-12-22-hold-in-a-sneeze",
+   "frm": "factcheck",
+   "text": "Hai ca thật trên BMJ Case Reports: 2018 Leicester (rách sau họng), 2023 Dundee (lỗ ~2 mm ở khí quản, lành sau 5 tuần). Áp suất >20 lần cái hắt hơi thường theo bác sĩ trong báo cáo."
+  },
+  {
+   "t": "2026-12-17T22:32:34Z",
+   "thread": "Video 2026-12-22-hold-in-a-sneeze",
+   "frm": "illus",
+   "text": "Picture plan: không dùng Higgsfield vì host cloudfront vẫn bị chặn (đã thử curl). Vẽ x-quang bằng code, cắt cảnh 1,5-3 giây."
+  },
+  {
+   "t": "2026-12-17T22:32:34Z",
+   "thread": "Video 2026-12-22-hold-in-a-sneeze",
+   "frm": "sfx",
+   "text": "11 tiếng động tự tổng hợp, ngắt nhạc lúc ngực ép."
+  },
+  {
+   "t": "2026-12-17T22:32:34Z",
+   "thread": "Video 2026-12-22-hold-in-a-sneeze",
+   "frm": "qa",
+   "text": "51,4 giây, -14,1 LUFS, đỉnh -1,4 dB. Đã sửa chữ đè, thẻ 2023 thiếu vòng đỏ."
   }
  ],
  "tryouts": [
