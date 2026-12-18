@@ -1,0 +1,12 @@
+[
+ {"id": "hook", "say": "Cold air can't give you a cold. But it does help one.", "sfx": [{"file": "wind.wav", "at": 0.0, "gain": 0.5}]},
+ {"id": "grandma", "say": "Grandma always said: put a hat on, or you'll catch a cold. Turns out she was only half right.", "sfx": [{"file": "pop.wav", "at": 0.3, "gain": 0.5}]},
+ {"id": "virus", "say": "Colds come from viruses, mostly rhinoviruses. No virus, no cold, no matter how freezing it gets.", "sfx": [{"file": "boing.wav", "at": 1.4, "gain": 0.5}]},
+ {"id": "carry", "say": "And about one in five people already carry rhinovirus in their nose at any given moment.", "sfx": [{"file": "pops.wav", "at": 1.0, "gain": 0.5}]},
+ {"id": "nose", "say": "Here's the weird part. Your nose is the coldest spot in your airway, around thirty three degrees Celsius, not thirty seven.", "sfx": [{"file": "tick.wav", "at": 2.5, "gain": 0.5}], "drop": true},
+ {"id": "yale", "say": "In twenty fifteen, Yale scientists grew the virus at both temperatures. At nose temperature, it multiplied better, because the cells' alarm system was weaker.", "sfx": [{"file": "alarm.wav", "at": 5.5, "gain": 0.4}]},
+ {"id": "decoys", "say": "Then in twenty twenty two, Harvard doctors found that your nose fires out tiny bubbles that work like decoys. Viruses grab the bubbles instead of your cells.", "sfx": [{"file": "bubbles.wav", "at": 2.0, "gain": 0.6}]},
+ {"id": "chill", "say": "Breathe air at about four degrees Celsius for fifteen minutes, and the inside of your nose cools by about five degrees. It makes about forty two percent fewer decoys.", "sfx": [{"file": "wind.wav", "at": 0.3, "gain": 0.4}, {"file": "down.wav", "at": 6.0, "gain": 0.6}], "ding": true},
+ {"id": "answer", "say": "So the cold doesn't bring the virus. It just lowers your nose's guard.", "sfx": [{"file": "shield.wav", "at": 2.4, "gain": 0.5}]},
+ {"id": "end", "say": "So was Grandma right, or wrong? Vote in the comments.", "sfx": [{"file": "pop.wav", "at": 0.5, "gain": 0.5}]}
+]

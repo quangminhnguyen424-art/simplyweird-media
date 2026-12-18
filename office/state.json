@@ -19,7 +19,7 @@
    "score": 82,
    "real": null,
    "test": 82,
-   "videos": 2,
+   "videos": 3,
    "status": "giữ ghế",
    "lessons": [
     "Video có 0 view Facebook như video thẻ 14/12 thì xử lý lỗi phân phối trước, không kết luận gì về nội dung.",
@@ -136,7 +136,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 6,
+   "videos": 7,
    "status": "mới",
    "lessons": [
     "Số $1.887 trong 74 tháng của buổi họp 15/12 dựa trên giả định 24% và trả tối thiểu 3%; tính lại theo Fed G.19 (22,36%) và luật 1% + lãi ra $1.787,87 trong 71 kỳ: số nào trong đề bài của buổi họp cũng phải tính lại theo nguồn trước khi dùng.",
@@ -191,7 +191,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 5,
+   "videos": 6,
    "status": "giữ ghế",
    "lessons": [
     "Đổi hoá đơn sửa xe thành bình nước nóng hỏng để không lặp video xe 15/12: dò từ khoá đề tài trong tiêu đề 14 ngày của queue.json trước khi viết.",
@@ -334,7 +334,7 @@
    "score": 89,
    "real": null,
    "test": 89,
-   "videos": 6,
+   "videos": 7,
    "status": "giữ ghế",
    "lessons": [
     "Điện thoại trong video kính được vẽ chung chung, không logo, không dáng máy của hãng nào: vật có thương hiệu luôn vẽ dạng chung.",
@@ -415,7 +415,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 6,
+   "videos": 7,
    "status": "giữ ghế",
    "lessons": [
     "Câu mở video kính chỉ 2,5 giây với giọng Kokoro: ghi số giây câu mở của từng video để so với thời gian xem trung bình khi có số liệu.",
@@ -518,7 +518,7 @@
    "score": 92,
    "real": null,
    "test": 92,
-   "videos": 5,
+   "videos": 6,
    "status": "giữ ghế",
    "lessons": [
     "Ảnh tĩnh bắt dòng '40 payments ≈ 6 years' vì chữ chạy theo bộ đếm: chữ diễn giải chỉ hiện khi bộ đếm đã dừng ở số cuối.",
@@ -570,7 +570,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 16,
+   "videos": 17,
    "status": "giữ ghế",
    "lessons": [
     "Ba video 16/12 chỉ ghi số sau chuẩn hoá (-14,3 và -14,4 LUFS) và cả ba được commit mà kíp không có credits: trước khi cho đạt, ghi số trước chuẩn hoá và kiểm credits của cả kíp.",
@@ -635,7 +635,7 @@
    "score": 83,
    "real": null,
    "test": 83,
-   "videos": 3,
+   "videos": 4,
    "status": "giữ ghế",
    "lessons": [
     "Khi thứ tự khung giờ khác ưu tiên của buổi họp, đưa giám đốc sản xuất hoặc chủ kênh chốt trước khi hẹn, không tự quyết.",
@@ -660,7 +660,7 @@
    "score": 89,
    "real": null,
    "test": 89,
-   "videos": 2,
+   "videos": 3,
    "status": "giữ ghế",
    "lessons": [
     "Ngày 14/12 video thẻ 0 view và khoá kéo 10 view Facebook dù Metricool báo 'Published': mỗi tối nêu riêng video nào dưới 10% trung vị (25 view) để ghế lên lịch kiểm có phát được không.",
@@ -701,36 +701,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-13T14:29:00-08:00",
-   "thread": "Video 2026-12-17-phone-in-rice-myth",
-   "frm": "trend",
-   "text": "Mẫu: video YouTube 'Sound To Remove From Phone Speaker (GUARANTEED)', 45 triệu view theo HotHardware và Tom's Guide; chép công thức: khoảnh khắc hoảng (điện thoại ướt) + việc làm được ngay, không chép âm thanh hay tiêu đề."
-  },
-  {
-   "t": "2026-12-13T14:33:00-08:00",
-   "thread": "Video 2026-12-17-phone-in-rice-myth",
-   "frm": "research",
-   "text": "Gazelle 2014: để thoáng hút 7,6 ml, gạo sống 4,0 ml, cát mèo 5,5 sau 24 giờ. Gạo chỉ thua hộp kín đối chứng (0,7), nên ghi 'thua cả cát mèo' chứ không 'đứng chót'; chuyện gốc gạo năm 1946/2007 'không dùng' vì chỉ có nguồn thứ cấp."
-  },
-  {
-   "t": "2026-12-13T14:35:00-08:00",
-   "thread": "Video 2026-12-17-phone-in-rice-myth",
-   "frm": "hook",
-   "text": "Câu mở 10 chữ 'Rice doesn't save your wet phone. Plain air works better.' đo 3,39 giây bằng giọng thật, nói thẳng điều bất ngờ, đạt mốc dưới 4 giây."
-  },
-  {
-   "t": "2026-12-13T14:37:00-08:00",
-   "thread": "Video 2026-12-17-phone-in-rice-myth",
-   "frm": "story",
-   "text": "Một vật chính là chiếc điện thoại, dùng ở 8/10 cảnh; đổi hình rõ đúng giây 7,0 (cảnh tối dần, trăng hiện, chữ AND PRAY) cho mốc người xem Facebook rời; mọi vật trên y=1420."
-  },
-  {
-   "t": "2026-12-13T14:39:00-08:00",
-   "thread": "Video 2026-12-17-phone-in-rice-myth",
-   "frm": "title",
-   "text": "Chọn tiêu đề 'does rice really save a wet phone? (it lost to cat litter)' 58 ký tự, câu hỏi người xem cãi được, không dùng '(explained simply)'; caption hỏi ngược 'grabbed the rice?'."
-  },
   {
    "t": "2026-12-13T14:40:00-08:00",
    "thread": "Video 2026-12-17-phone-in-rice-myth",
@@ -1420,6 +1390,36 @@
    "thread": "Video 2026-12-22-hold-in-a-sneeze",
    "frm": "qa",
    "text": "51,4 giây, -14,1 LUFS, đỉnh -1,4 dB. Đã sửa chữ đè, thẻ 2023 thiếu vòng đỏ."
+  },
+  {
+   "t": "2026-12-18T03:30:15Z",
+   "thread": "Video 2026-12-22-cold-weather-cold",
+   "frm": "showrunner",
+   "text": "Lượt 19:23: kiểu Simply Weird cũ. Chuyện \"trời lạnh có làm bạn cảm không\", 74 giây, kết bằng bình chọn."
+  },
+  {
+   "t": "2026-12-18T03:30:15Z",
+   "thread": "Video 2026-12-22-cold-weather-cold",
+   "frm": "factcheck",
+   "text": "Nguồn: CDC (cảm do virus), Yale 2015 PNAS (33 vs 37 độ C), Harvard 2022 JACI (-42% túi mồi khi mũi lạnh đi ~5 độ C)."
+  },
+  {
+   "t": "2026-12-18T03:30:15Z",
+   "thread": "Video 2026-12-22-cold-weather-cold",
+   "frm": "analyst",
+   "text": "Chưa đổi lịch kiểu video: Things Explained và Zack D Films chưa có đủ 3 video với số liệu 48 giờ."
+  },
+  {
+   "t": "2026-12-18T03:30:15Z",
+   "thread": "Video 2026-12-22-cold-weather-cold",
+   "frm": "illus",
+   "text": "Chỉ dùng code: Huh, mũi, đĩa nuôi virus, thanh -42%. 0 credits."
+  },
+  {
+   "t": "2026-12-18T03:30:15Z",
+   "thread": "Video 2026-12-22-cold-weather-cold",
+   "frm": "qa",
+   "text": "74,1 giây, -14,3 LUFS, đỉnh -1,3 dB. Đã sửa chữ đè ở cảnh mở."
   }
  ],
  "tryouts": [
