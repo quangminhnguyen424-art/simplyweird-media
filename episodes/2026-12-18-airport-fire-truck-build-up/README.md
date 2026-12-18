@@ -15,3 +15,9 @@ Format copied from the storm-chaser truck Short (@codebruh, IzzqN5A73O0): "If yo
 - All-wheel drive, pump-and-roll, under-body nozzles, roof and bumper turrets: Fire Apparatus Magazine "Anatomy of an ARFF Truck"; FAA AC 150/5220-10F.
 - Piercing nozzle punches the fuselage to put agent inside the cabin: NTSB via Wikipedia "Snozzle".
 - Jet fuel floats on water, foam blankets it: Fire Engineering "Fighting flammable liquid fires" primer.
+
+## v2 (Dec 18, owner feedback: not smooth, repeated scenes, parts must attach logically)
+- Studied the storm-chaser Short's visuals with Higgsfield video analysis: one truck, same side angle, every part drops/pops onto it and stays (cumulative), problem shots happen to that same truck, no shot is reused, ~5 s per shot, label pops next to the part.
+- Rebuilt: 8 stage stills made by editing the previous stage (empty truck > water tank > twin engines > 8x8 > foam tank > turrets > undertruck nozzles > piercing boom). The AI kept drawing 3 wheels per side, so the 4-wheel (8x8) side and the nozzle bar were fixed in code.
+- Part-attach shots are code (`stage.py`: difference mask, the new part falls/pops/rises in, landing shake, yellow glow). Problem shots are 11 minimax-2.3-fast clips. No shot repeats.
+- File: simply-weird/samples/2026-12-18-airport-fire-truck-build-up-v2.mp4 (86.5 s). About 79 more Higgsfield credits.
