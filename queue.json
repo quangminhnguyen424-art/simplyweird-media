@@ -1558,7 +1558,9 @@
     "https://businessinsider.in/articleshow/100624791.cms",
     "https://pubmed.ncbi.nlm.nih.gov/9685468/"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-22T12:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=3004420539554873766"
   }
  ]
 }
