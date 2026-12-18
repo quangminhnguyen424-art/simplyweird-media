@@ -19,7 +19,7 @@
    "score": 82,
    "real": null,
    "test": 82,
-   "videos": 3,
+   "videos": 4,
    "status": "giữ ghế",
    "lessons": [
     "Ngày 17/12 đã chia đủ ba kiểu (Things Explained: dây điện, Zack D Films: hắt hơi, cũ: trời lạnh) nhưng queue.json không có trường `style`: ghi `style` ngay khi chốt kiểu, không thì bảng xếp hạng kiểu không đếm được.",
@@ -120,7 +120,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 7,
+   "videos": 8,
    "status": "mới",
    "lessons": [
     "Video dây điện 17/12 khoá công thức H = wS²/8D (nửa độ võng thì lực kéo gấp đôi, theo USDA RUS) trước khi vẽ cảnh: video kiểu Things Explained cần một công thức vật lý có nguồn trước khi dựng.",
@@ -179,7 +179,7 @@
    "score": 66,
    "real": 45,
    "test": 87,
-   "videos": 6,
+   "videos": 7,
    "status": "giữ ghế",
    "lessons": [
     "Ý hay của ứng viên Mateo (thi 17/12): Tách 10 cảnh mỗi cảnh 3-5 s, ghi nhãn G cho từng câu và đặt đáp án ở 28,3 s.",
@@ -323,7 +323,7 @@
    "score": 69,
    "real": 48,
    "test": 89,
-   "videos": 7,
+   "videos": 8,
    "status": "giữ ghế",
    "lessons": [
     "Ngày 17/12 11 ảnh Higgsfield (16,5 credits) không tải về được vì host cloudfront bị chặn: tải thử một ảnh rẻ trước khi đặt cả bộ; hai video sau đó vẽ hoàn toàn bằng code, 0 credits.",
@@ -409,7 +409,7 @@
    "score": 69,
    "real": 48,
    "test": 90,
-   "videos": 7,
+   "videos": 8,
    "status": "giữ ghế",
    "lessons": [
     "Câu mở video kính chỉ 2,5 giây với giọng Kokoro: ghi số giây câu mở của từng video để so với thời gian xem trung bình khi có số liệu.",
@@ -437,7 +437,7 @@
    "score": 89,
    "real": null,
    "test": 89,
-   "videos": 6,
+   "videos": 7,
    "status": "giữ ghế",
    "lessons": [
     "Video hắt hơi 17/12 ngắt nhạc đúng lúc ngực ép để cú nín nghe rõ; 11-12 tiếng động tự tổng hợp cho mỗi video là đủ.",
@@ -514,7 +514,7 @@
    "score": 69,
    "real": 45,
    "test": 92,
-   "videos": 6,
+   "videos": 7,
    "status": "giữ ghế",
    "lessons": [
     "Ảnh tĩnh bắt dòng '40 payments ≈ 6 years' vì chữ chạy theo bộ đếm: chữ diễn giải chỉ hiện khi bộ đếm đã dừng ở số cuối.",
@@ -566,7 +566,7 @@
    "score": 66,
    "real": 44,
    "test": 87,
-   "videos": 17,
+   "videos": 18,
    "status": "giữ ghế",
    "lessons": [
     "Cả 3 video 17/12 đều phải sửa chữ đè (cảnh mở, thẻ 2023 thiếu vòng đỏ): kiểm chữ đè trên ảnh tĩnh trước khi đo âm lượng.",
@@ -634,7 +634,7 @@
    "score": 83,
    "real": null,
    "test": 83,
-   "videos": 4,
+   "videos": 5,
    "status": "giữ ghế",
    "lessons": [
     "Khi thứ tự khung giờ khác ưu tiên của buổi họp, đưa giám đốc sản xuất hoặc chủ kênh chốt trước khi hẹn, không tự quyết.",
@@ -702,36 +702,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-13T20:12:00-08:00",
-   "thread": "Video 2026-12-18-waterproof-phone-myth",
-   "frm": "editor",
-   "text": "Không đồng ý với Ines đặt cảnh nhúng nước số 8 đúng giây 7,0 vì lúc đó giọng còn đọc 'six... dust' tới giây 8,5; giữ mốc 7,0 bằng vòng khiên bụi bật ra, dời cảnh nhúng nước về đúng chữ 'Eight' (khung 122 của cảnh)."
-  },
-  {
-   "t": "2026-12-13T20:22:00-08:00",
-   "thread": "Video 2026-12-18-waterproof-phone-myth",
-   "frm": "comply",
-   "text": "Đạt: không dùng hình hay lời của video mẫu; nêu '14 million Australian dollars' đúng bản tin ACCC chứ không viết '$14 triệu' trống; caption dùng dòng 'Narration is AI-generated.'; phải bật isAiGeneratedContent và isAigc khi hẹn."
-  },
-  {
-   "t": "2026-12-13T20:25:00-08:00",
-   "thread": "Video 2026-12-18-waterproof-phone-myth",
-   "frm": "qa",
-   "text": "Bản đầu -15,2 LUFS, không cho qua; chuẩn hoá hai lượt còn -14,4 LUFS, đỉnh -1,4 dBTP. Dài 52,4 giây (mốc short cut 45-60), câu mở 3,74 giây, khung 0 có điện thoại đang chìm, research.md đủ 2 phần. Đạt."
-  },
-  {
-   "t": "2026-12-13T22:36:00-08:00",
-   "thread": "Họp tối 13/12",
-   "frm": "analyst",
-   "text": "Hôm nay 6 bài lên sóng (08:07, 10:07, 12:07, hai bài 17:07 gồm tổng hợp Vol. 3, và 20:07); 5 bài lên đủ các nền tảng đã hẹn, riêng '5 animal superpowers' lúc 20:07 hỏng bản Facebook, TikTok và YouTube vẫn lên. View và like của cả 6 bài hôm nay: chưa có số liệu, Metricool tối nay mới trả tới bài 20:07 ngày 12/12."
-  },
-  {
-   "t": "2026-12-13T22:37:00-08:00",
-   "thread": "Họp tối 13/12",
-   "frm": "analyst",
-   "text": "Số mới có (Facebook / TikTok): tỷ đô 5.127 view, xem trung bình 11 giây / 158; máy bay 3.271, 15 giây / 177; pin 2.316, 13 giây / 105; cảm ứng 348, 4 giây / 108; chìa khoá 211, 2 giây / 156; phóng xạ lỗi Facebook / 123. So với trung vị 245 của Facebook là 20,9, 13,4, 9,5, 1,4 và 0,86 lần; TikTok chỉ 0,77 đến 1,29 lần mức 137, và cả 8 video có số đều 0 bình luận, 0 lượt chia sẻ. Điểm thật của 25 ghế: chưa có số liệu, video đầu của văn phòng đăng 08:07 ngày 16/12 nên sớm nhất tối 17/12 mới chấm được."
-  },
   {
    "t": "2026-12-13T22:38:00-08:00",
    "thread": "Họp tối 13/12",
@@ -1421,6 +1391,36 @@
    "thread": "Họp tối 17/12",
    "frm": "showrunner",
    "text": "Ưu tiên duy nhất cho ngày mai: video đầu ghi `style` vào queue.json và mỗi ghế ghi credits ngay khi xong việc, vì thiếu hai thứ này thì không xếp hạng được kiểu nào. Chia lượt giữ 1-1-1 (cũ, Zack D Films, Things Explained) cho tới khi mỗi kiểu có ít nhất 2 video đủ 48 giờ."
+  },
+  {
+   "t": "2026-12-18T19:13:25Z",
+   "thread": "Video 2026-12-22-hairy-new-tires",
+   "frm": "showrunner",
+   "text": "Lượt 10:23: Things Explained. \"Vì sao lốp mới có lông\", tân binh bịt lỗ khuôn, chảo có nắp của Gus là gợi ý."
+  },
+  {
+   "t": "2026-12-18T19:13:25Z",
+   "thread": "Video 2026-12-22-hairy-new-tires",
+   "frm": "factcheck",
+   "text": "Nguồn: Motor1, Toyo Tires (vent spews, khí thoát qua lỗ khuôn), Continental (túi hơi đẩy lốp vào khuôn). Không nêu nhiệt độ vì nguồn không ghi."
+  },
+  {
+   "t": "2026-12-18T19:13:25Z",
+   "thread": "Video 2026-12-22-hairy-new-tires",
+   "frm": "illus",
+   "text": "Picture plan: 0 ảnh Higgsfield, host vẫn bị chặn ở phiên này. Toàn bộ vẽ bằng code + nhân vật đồ chơi cắt sẵn."
+  },
+  {
+   "t": "2026-12-18T19:13:25Z",
+   "thread": "Video 2026-12-22-hairy-new-tires",
+   "frm": "sfx",
+   "text": "13 tiếng động tự tổng hợp, ngắt nhạc lúc ép khuôn."
+  },
+  {
+   "t": "2026-12-18T19:13:25Z",
+   "thread": "Video 2026-12-22-hairy-new-tires",
+   "frm": "qa",
+   "text": "98,3 giây, -14,3 LUFS, đỉnh -1,3 dB. Đã sửa nhãn đè và làm rõ chỗ hói trên lốp."
   }
  ],
  "tryouts": [

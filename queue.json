@@ -1529,6 +1529,19 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-21T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-2248689158809566576"
+  },
+  {
+   "file": "videos/2026-12-22-hairy-new-tires.mp4",
+   "kind": "short",
+   "episode": "2026-12-22-hairy-new-tires",
+   "chapter": 0,
+   "title": "Why do new tires have hairs?",
+   "sources": [
+    "https://www.motor1.com/features/805426/why-new-tires-have-rubber-hairs/",
+    "https://www.toyotires.com.au/news/why-do-my-tyres-have-hairs",
+    "https://continental-tires.com/products/b2b/conti-bladders/curing-bladders"
+   ],
+   "status": "ready"
   }
  ]
 }
