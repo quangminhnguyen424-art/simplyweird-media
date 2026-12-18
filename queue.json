@@ -1541,7 +1541,9 @@
     "https://www.toyotires.com.au/news/why-do-my-tyres-have-hairs",
     "https://continental-tires.com/products/b2b/conti-bladders/curing-bladders"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-22T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8795169605745528571"
   }
  ]
 }
