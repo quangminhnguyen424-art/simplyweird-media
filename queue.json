@@ -1544,6 +1544,23 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-22T08:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8795169605745528571"
+  },
+  {
+   "file": "videos/2026-12-23-swallow-your-gum.mp4",
+   "kind": "short",
+   "episode": "2026-12-23-swallow-your-gum",
+   "chapter": 0,
+   "title": "What happens if you swallow your gum?",
+   "sources": [
+    "https://www.mayoclinic.org/digestive-system/expert-answers/faq-20058446",
+    "https://health.clevelandclinic.org/what-happens-when-you-swallow-gum/",
+    "https://www.scientificamerican.com/article/fact-or-fiction-chewing-gum-takes-seven-years-to-digest/",
+    "https://businessinsider.in/articleshow/100624791.cms",
+    "https://pubmed.ncbi.nlm.nih.gov/9685468/"
+   ],
+   "status": "scheduled",
+   "scheduled_for": "2026-12-22T12:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=3004420539554873766"
   }
  ]
 }

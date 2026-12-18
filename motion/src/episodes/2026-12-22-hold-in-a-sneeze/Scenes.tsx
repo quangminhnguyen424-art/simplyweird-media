@@ -31,7 +31,6 @@ const Body: React.FC<{cam: Cam; press?: number; lungs?: number; doors?: number; 
   return (
     <svg width={1080} height={1920} style={{position: 'absolute'}}>
       <defs>
-        <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation={8 + press * 10} result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
         <radialGradient id="lung" cx="50%" cy="40%"><stop offset="0%" stopColor="#3A6BD9" stopOpacity={0.6} /><stop offset="100%" stopColor="#1B3170" stopOpacity={0.35} /></radialGradient>
       </defs>
       <g transform={`translate(540 760) scale(${cam.s}) translate(${-cam.cx} ${-cam.cy})`}>
@@ -42,7 +41,10 @@ const Body: React.FC<{cam: Cam; press?: number; lungs?: number; doors?: number; 
         ))}
         <ellipse cx={430} cy={1720} rx={150 * lungs} ry={260 * lungs} fill="url(#lung)" stroke={SKIN} strokeWidth={5} />
         <ellipse cx={660} cy={1720} rx={140 * lungs} ry={250 * lungs} fill="url(#lung)" stroke={SKIN} strokeWidth={5} />
-        <g filter="url(#glow)">
+        {/* glow = wide faint strokes under the airway (an SVG blur filter on this zoomed layer made Chrome tile some frames) */}
+        <g>
+          {[NOSE_AIR, MOUTH_AIR, THROAT, BRONCHI].map((d, i) => <path key={'g' + i} d={d} fill="none" stroke={air} strokeWidth={w + 34 + press * 30} strokeLinecap="round" opacity={0.16} />)}
+          {[NOSE_AIR, MOUTH_AIR, THROAT, BRONCHI].map((d, i) => <path key={'h' + i} d={d} fill="none" stroke={air} strokeWidth={w + 14 + press * 12} strokeLinecap="round" opacity={0.22} />)}
           {[NOSE_AIR, MOUTH_AIR, THROAT, BRONCHI].map((d, i) => <path key={i} d={d} fill="none" stroke={air} strokeWidth={w} strokeLinecap="round" opacity={0.85} />)}
           {/* cartilage rings on the windpipe */}
           {Array.from({length: 12}, (_, i) => <line key={i} x1={510} y1={1000 + i * 40} x2={572} y2={1000 + i * 40} stroke={BG} strokeWidth={6} opacity={0.6} />)}

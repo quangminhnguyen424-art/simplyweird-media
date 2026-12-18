@@ -1,0 +1,62 @@
+[
+ {
+  "id": "hook",
+  "say": "What happens if you swallow your gum?",
+  "dur": 1.811
+ },
+ {
+  "id": "myth",
+  "say": "You were told it stays in your stomach for seven years. It doesn't.",
+  "dur": 3.547
+ },
+ {
+  "id": "down",
+  "say": "It slides down your food pipe and drops into your stomach. The acid gets to work.",
+  "dur": 4.94
+ },
+ {
+  "id": "acid",
+  "say": "The sugar and the flavor dissolve. But the gum base is a rubbery polymer, and your body can't break it down.",
+  "dur": 6.667
+ },
+ {
+  "id": "ride",
+  "say": "So it just rides along, through all the twists of your intestines, almost untouched.",
+  "dur": 5.042
+ },
+ {
+  "id": "out",
+  "say": "About forty hours later, it leaves the other end. Pretty much whole.",
+  "dur": 3.879
+ },
+ {
+  "id": "but",
+  "say": "But swallow a lot of it, and things change.",
+  "dur": 2.316
+ },
+ {
+  "id": "ohio",
+  "say": "A little boy in Ohio swallowed forty pieces, one after another, from a single pack.",
+  "dur": 5.392
+ },
+ {
+  "id": "scan",
+  "say": "The next day his stomach hurt. A scan found one big ball of gum, filling a quarter of his stomach.",
+  "dur": 6.334
+ },
+ {
+  "id": "pull",
+  "say": "Doctors had to pull it out, through his throat.",
+  "dur": 2.318
+ },
+ {
+  "id": "habit",
+  "say": "Back in nineteen ninety eight, doctors described kids who swallowed gum every day, until it built up into a taffy like plug.",
+  "dur": 7.826
+ },
+ {
+  "id": "end",
+  "say": "So one piece? It's fine. Just don't make it a habit.",
+  "dur": 2.922
+ }
+]

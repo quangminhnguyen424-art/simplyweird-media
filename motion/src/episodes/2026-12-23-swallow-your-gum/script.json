@@ -1,0 +1,14 @@
+[
+ {"id": "hook", "say": "What happens if you swallow your gum?", "sfx": [{"file": "gulp.wav", "at": 1.3, "gain": 0.7}]},
+ {"id": "myth", "say": "You were told it stays in your stomach for seven years. It doesn't.", "sfx": [{"file": "buzz.wav", "at": 2.7, "gain": 0.4}]},
+ {"id": "down", "say": "It slides down your food pipe and drops into your stomach. The acid gets to work.", "sfx": [{"file": "slide.wav", "at": 0.2, "gain": 0.6}, {"file": "splash.wav", "at": 2.5, "gain": 0.6}, {"file": "fizz.wav", "at": 3.8, "gain": 0.5}]},
+ {"id": "acid", "say": "The sugar and the flavor dissolve. But the gum base is a rubbery polymer, and your body can't break it down.", "sfx": [{"file": "squish.wav", "at": 3.3, "gain": 0.6}], "drop": true},
+ {"id": "ride", "say": "So it just rides along, through all the twists of your intestines, almost untouched.", "sfx": [{"file": "gurgle.wav", "at": 0.3, "gain": 0.6}]},
+ {"id": "out", "say": "About forty hours later, it leaves the other end. Pretty much whole.", "sfx": [{"file": "flush.wav", "at": 2.6, "gain": 0.6}]},
+ {"id": "but", "say": "But swallow a lot of it, and things change.", "sfx": [{"file": "sting.wav", "at": 0.2, "gain": 0.7}]},
+ {"id": "ohio", "say": "A little boy in Ohio swallowed forty pieces, one after another, from a single pack.", "sfx": [{"file": "pops.wav", "at": 2.2, "gain": 0.5}]},
+ {"id": "scan", "say": "The next day his stomach hurt. A scan found one big ball of gum, filling a quarter of his stomach.", "sfx": [{"file": "beep.wav", "at": 1.8, "gain": 0.4}], "ding": true},
+ {"id": "pull", "say": "Doctors had to pull it out, through his throat.", "sfx": [{"file": "pull.wav", "at": 1.2, "gain": 0.6}]},
+ {"id": "habit", "say": "Back in nineteen ninety eight, doctors described kids who swallowed gum every day, until it built up into a taffy like plug.", "sfx": [{"file": "thud.wav", "at": 4.6, "gain": 0.6}]},
+ {"id": "end", "say": "So one piece? It's fine. Just don't make it a habit.", "sfx": [{"file": "pop.wav", "at": 2.4, "gain": 0.6}]}
+]
