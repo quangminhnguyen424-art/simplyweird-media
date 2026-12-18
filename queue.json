@@ -1526,7 +1526,9 @@
     "https://news.yale.edu/2015/01/05/cold-virus-replicates-better-cooler-temperatures",
     "https://hms.harvard.edu/news/why-upper-respiratory-infections-are-more-common-colder-temperatures"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-21T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-2248689158809566576"
   }
  ]
 }
