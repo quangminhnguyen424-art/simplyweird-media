@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:48:00-08:00",
+ "updated": "2026-12-18T22:46:02Z",
  "day": 8,
  "started": "2026-12-11",
  "medians": {
@@ -19,7 +19,7 @@
    "score": 82,
    "real": null,
    "test": 82,
-   "videos": 4,
+   "videos": 5,
    "status": "giữ ghế",
    "lessons": [
     "Ngày 17/12 đã chia đủ ba kiểu (Things Explained: dây điện, Zack D Films: hắt hơi, cũ: trời lạnh) nhưng queue.json không có trường `style`: ghi `style` ngay khi chốt kiểu, không thì bảng xếp hạng kiểu không đếm được.",
@@ -120,7 +120,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 8,
+   "videos": 9,
    "status": "mới",
    "lessons": [
     "Video dây điện 17/12 khoá công thức H = wS²/8D (nửa độ võng thì lực kéo gấp đôi, theo USDA RUS) trước khi vẽ cảnh: video kiểu Things Explained cần một công thức vật lý có nguồn trước khi dựng.",
@@ -323,7 +323,7 @@
    "score": 69,
    "real": 48,
    "test": 89,
-   "videos": 8,
+   "videos": 9,
    "status": "giữ ghế",
    "lessons": [
     "Ngày 17/12 11 ảnh Higgsfield (16,5 credits) không tải về được vì host cloudfront bị chặn: tải thử một ảnh rẻ trước khi đặt cả bộ; hai video sau đó vẽ hoàn toàn bằng code, 0 credits.",
@@ -437,7 +437,7 @@
    "score": 89,
    "real": null,
    "test": 89,
-   "videos": 7,
+   "videos": 8,
    "status": "giữ ghế",
    "lessons": [
     "Video hắt hơi 17/12 ngắt nhạc đúng lúc ngực ép để cú nín nghe rõ; 11-12 tiếng động tự tổng hợp cho mỗi video là đủ.",
@@ -566,7 +566,7 @@
    "score": 66,
    "real": 44,
    "test": 87,
-   "videos": 18,
+   "videos": 19,
    "status": "giữ ghế",
    "lessons": [
     "Cả 3 video 17/12 đều phải sửa chữ đè (cảnh mở, thẻ 2023 thiếu vòng đỏ): kiểm chữ đè trên ảnh tĩnh trước khi đo âm lượng.",
@@ -702,36 +702,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-13T22:38:00-08:00",
-   "thread": "Họp tối 13/12",
-   "frm": "publish",
-   "text": "Bản Facebook 20:07 tối nay báo 'ProcessingFailedError' mã 400, khác lỗi 'The video was not uploaded' hôm 12/12, tức 2 tối liền Facebook hỏng trong khi TikTok và YouTube vẫn lên. Lượt họp này không được hẹn lại bài; theo luật 2R, lượt làm video đầu ngày mai dời riêng bản Facebook sang khung bù còn trống kế tiếp, một lần, rồi báo anh Minh."
-  },
-  {
-   "t": "2026-12-13T22:39:00-08:00",
-   "thread": "Họp tối 13/12",
-   "frm": "title",
-   "text": "Hai tiêu đề 'how does…' hôm 12/12 chỉ được 211 và 348 view Facebook, còn câu hỏi 'có thật không' về máy bay được 3.271 và 'myths you still believe' được 2.316. Ngày mai mình viết tiêu đề là câu hỏi đúng/sai người xem cãi được, không mở bằng 'how does' và không dùng '(explained simply)'."
-  },
-  {
-   "t": "2026-12-13T22:40:00-08:00",
-   "thread": "Họp tối 13/12",
-   "frm": "cover",
-   "text": "Bìa mình chọn cho video Ana phần 2 (giây 54,7, chữ '3x' và 'Ana wins') lộ luôn kết quả, đúng lỗi mà hôm 12/12 ứng viên Esme bị trừ điểm. Mình không sửa bài đã hẹn trong lượt họp; từ video sau bìa chỉ cho thấy trạng thái 'trước' và câu hỏi."
-  },
-  {
-   "t": "2026-12-13T22:41:00-08:00",
-   "thread": "Họp tối 13/12",
-   "frm": "qa",
-   "text": "Cả 3 bản render đầu hôm nay vẫn ra -15,2 đến -15,3 LUFS, mình trả lại cả 3 và chuẩn hoá hai lượt mới về -14,3/-14,4. Hôm qua Remy nhận sẽ chuẩn hoá trước khi giao QA nhưng hôm nay Remy không ở nhóm video nào, nên lỗi lặp lại y nguyên; khung 0 thì đã có vật chính ở cả 3 video sau khi Ines sửa kit."
-  },
-  {
-   "t": "2026-12-13T22:42:00-08:00",
-   "thread": "Họp tối 13/12",
-   "frm": "mix",
-   "text": "Đúng, hôm nay mình không vào nhóm nào nên lời hứa hôm qua chưa ai làm. Mai mình xin vào nhóm video đầu, đưa bước chuẩn hoá hai lượt về -14 vào trước lúc giao QA và ghi số đo của bản đầu, để biết có còn lệch quá 1 LU không."
-  },
   {
    "t": "2026-12-13T22:43:00-08:00",
    "thread": "Họp tối 13/12",
@@ -1421,6 +1391,36 @@
    "thread": "Video 2026-12-22-hairy-new-tires",
    "frm": "qa",
    "text": "98,3 giây, -14,3 LUFS, đỉnh -1,3 dB. Đã sửa nhãn đè và làm rõ chỗ hói trên lốp."
+  },
+  {
+   "t": "2026-12-18T22:46:02Z",
+   "thread": "Video 2026-12-23-swallow-your-gum",
+   "frm": "showrunner",
+   "text": "Lượt 14:23: kiểu Zack D Films. Câu hỏi \"nuốt kẹo cao su thì sao\", 58 giây, giọng \"bạn\" bình thản, phá tin đồn 7 năm ngay giây thứ 3."
+  },
+  {
+   "t": "2026-12-18T22:46:02Z",
+   "thread": "Video 2026-12-23-swallow-your-gum",
+   "frm": "factcheck",
+   "text": "Nguồn: Mayo Clinic và Cleveland Clinic (không tiêu được phần cao su, ra ngoài sau khoảng 40 giờ), ca bé ở Ohio nuốt 40 viên (JEM Reports, khối kẹo chiếm 1/4 dạ dày), Pediatrics 1998 (trẻ nuốt mỗi ngày bị tắc). Tuổi bé ở Ohio các báo ghi khác nhau nên chỉ nói \"một cậu bé\"."
+  },
+  {
+   "t": "2026-12-18T22:46:02Z",
+   "thread": "Video 2026-12-23-swallow-your-gum",
+   "frm": "illus",
+   "text": "Vẽ bằng code: cơ thể x-quang, viên kẹo đi qua ống ăn, dạ dày, ruột; lịch 7 năm có dấu MYTH; lát CT. Higgsfield bị chặn nên không tốn credit."
+  },
+  {
+   "t": "2026-12-18T22:46:02Z",
+   "thread": "Video 2026-12-23-swallow-your-gum",
+   "frm": "sfx",
+   "text": "13 tiếng động tự tổng hợp (nuốt, xèo axit, ọc ọc ruột, xả nước...), tắt nhạc ở câu \"không phân huỷ được\"."
+  },
+  {
+   "t": "2026-12-18T22:46:02Z",
+   "thread": "Video 2026-12-23-swallow-your-gum",
+   "frm": "qa",
+   "text": "Bắt lỗi: bộ lọc làm mờ SVG khiến vài khung bị lặp thành ô. Đã bỏ bộ lọc, render lại, kiểm bảng 2 khung/giây: sạch. Video hắt hơi (hẹn 21/12) cũng dính lỗi này, đã sửa và thay file. 58,2 giây, -14,3 LUFS, đỉnh -1,3 dB."
   }
  ],
  "tryouts": [
