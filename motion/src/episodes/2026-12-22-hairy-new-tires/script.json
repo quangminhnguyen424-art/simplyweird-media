@@ -1,0 +1,18 @@
+[
+ {"id": "hook", "say": "Your first day at a tire factory. Your tires come out hairy.", "sfx": [{"file": "factory.wav", "at": 0.0, "gain": 0.4}]},
+ {"id": "gus", "say": "This is Gus. Twenty years on the tire press, and he cooks lunch in a frying pan with a lid. His one rule: every mold needs its tiny holes.", "sfx": [{"file": "sizzle.wav", "at": 2.8, "gain": 0.4}]},
+ {"id": "job", "say": "Your job today: run the mold that turns a plain rubber tire into one with tread. The boss wants clean, smooth tires.", "sfx": [{"file": "clank.wav", "at": 0.5, "gain": 0.5}]},
+ {"id": "how", "say": "Here's how it works. A soft rubber tire goes into a hot steel mold. A rubber balloon inflates inside it and pushes the tire into every groove.", "sfx": [{"file": "inflate.wav", "at": 4.0, "gain": 0.5}]},
+ {"id": "instinct", "say": "But look at all those little hairs. They look cheap. Why not plug the tiny holes in the mold?", "sfx": []},
+ {"id": "plug", "say": "So while Gus eats lunch, you fill every hole with putty.", "sfx": [{"file": "squish.wav", "at": 1.0, "gain": 0.5}, {"file": "squish.wav", "at": 2.2, "gain": 0.5}]},
+ {"id": "press", "say": "The mold closes. The balloon inflates. The soft rubber squeezes outward.", "sfx": [{"file": "slam.wav", "at": 0.2, "gain": 0.7}, {"file": "inflate.wav", "at": 1.6, "gain": 0.5}], "drop": true},
+ {"id": "trapped", "say": "But the air between the rubber and the steel has nowhere to go. It gets trapped in little pockets.", "sfx": [{"file": "hiss.wav", "at": 2.5, "gain": 0.5}]},
+ {"id": "bald", "say": "Out comes a tire with bald spots, where the tread never formed because air was sitting there.", "sfx": [{"file": "thud.wav", "at": 0.3, "gain": 0.6}]},
+ {"id": "reject", "say": "Inspection rejects it. And the next one. And the next.", "sfx": [{"file": "buzz.wav", "at": 0.6, "gain": 0.5}, {"file": "buzz.wav", "at": 2.2, "gain": 0.5}, {"file": "buzz.wav", "at": 3.2, "gain": 0.5}]},
+ {"id": "lunch", "say": "Gus lifts the lid off his pan. A little jet of steam shoots out of a tiny hole in the lid.", "sfx": [{"file": "steam.wav", "at": 2.4, "gain": 0.6}]},
+ {"id": "eureka", "say": "The hole lets trapped air out. Same as the mold.", "sfx": [], "ding": true},
+ {"id": "answer", "say": "Those tiny vents let the air escape as the rubber fills the mold. A little rubber follows the air into each hole and hardens. That's the hair.", "sfx": [{"file": "pops.wav", "at": 4.0, "gain": 0.5}]},
+ {"id": "myth", "say": "They don't add grip, and they don't tell a tire's age. Hairs on the tread wear off fast. The ones on the side can stay for months.", "sfx": [{"file": "tick.wav", "at": 0.5, "gain": 0.4}]},
+ {"id": "payoff", "say": "Gus pulls the putty out. A hairy tire is a finished tire, rookie.", "sfx": [{"file": "pluck.wav", "at": 0.8, "gain": 0.5}]},
+ {"id": "end", "say": "No holes, no tread. Tiny holes, tiny hairs. Would you have plugged them?", "sfx": []}
+]
