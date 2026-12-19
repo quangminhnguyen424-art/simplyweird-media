@@ -1,0 +1,52 @@
+[
+ {
+  "id": "hook",
+  "say": "What happens if you stay awake for eleven days?",
+  "dur": 2.61
+ },
+ {
+  "id": "drunk",
+  "say": "After twenty four hours, your brain is as slow as someone over the drunk driving limit.",
+  "dur": 5.25
+ },
+ {
+  "id": "randy",
+  "say": "In nineteen sixty three, a seventeen year old named Randy Gardner tried it. For a high school science fair.",
+  "dur": 6.857
+ },
+ {
+  "id": "day3",
+  "say": "By day three, he felt sick. And he kept forgetting things.",
+  "dur": 3.341
+ },
+ {
+  "id": "dark",
+  "say": "Then came the mood swings. The paranoia. And things that weren't really there.",
+  "dur": 4.276
+ },
+ {
+  "id": "pinball",
+  "say": "Strangely, on day ten, he beat a Stanford sleep scientist at pinball.",
+  "dur": 4.418
+ },
+ {
+  "id": "math",
+  "say": "But on day eleven, they asked him to count down from one hundred by sevens. He got to sixty five, and stopped. He had forgotten what he was doing.",
+  "dur": 9.006
+ },
+ {
+  "id": "sleep",
+  "say": "After two hundred sixty four hours, he finally went to sleep. For fourteen hours and forty six minutes.",
+  "dur": 6.685
+ },
+ {
+  "id": "later",
+  "say": "Decades later, he said he had serious insomnia. And he blamed the experiment.",
+  "dur": 4.692
+ },
+ {
+  "id": "end",
+  "say": "Guinness stopped accepting this record in nineteen ninety seven. It's too dangerous. So go to bed.",
+  "dur": 5.884
+ }
+]

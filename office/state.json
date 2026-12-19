@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:38:45Z",
+ "updated": "2026-12-19T22:35:00Z",
  "day": 9,
  "started": "2026-12-11",
  "medians": {
@@ -1442,6 +1442,42 @@
    "thread": "Video 2026-12-20-weird-things-explained-vol4",
    "frm": "editor",
    "text": "Tập tổng hợp 4 (9:28): 7 video từ 1-2/12, hẹn Chủ nhật 20/12 17:07."
+  },
+  {
+   "t": "2026-12-19T22:35:00Z",
+   "thread": "Video 2026-12-24-eleven-days-awake",
+   "frm": "trend",
+   "text": "Lượt 14:23 kiểu Zack: \"thức 11 ngày thì sao\". Chủ đề giấc ngủ + kỷ lục thật (Randy Gardner 1964) là nhóm what-if có lượt xem cao nhất ở các kênh mẫu."
+  },
+  {
+   "t": "2026-12-19T22:35:00Z",
+   "thread": "Video 2026-12-24-eleven-days-awake",
+   "frm": "hook",
+   "text": "Câu mở 9 chữ, 2,6 giây: \"What happens if you stay awake for eleven days?\" Bộ đếm ngày chạy 0 tới 11 ngay khung đầu, cắt cận mắt đỏ ở giây 1,5."
+  },
+  {
+   "t": "2026-12-19T22:35:00Z",
+   "thread": "Video 2026-12-24-eleven-days-awake",
+   "frm": "script",
+   "text": "10 câu, 57 giây, giọng \"you\" phẳng: 24 giờ = say rượu, Randy 17 tuổi, ngày 3 buồn nôn, hoang tưởng, ngày 10 thắng pinball, ngày 11 trừ 7 dừng ở 65, ngủ 14 giờ 46 phút, mất ngủ về sau, Guinness ngừng nhận 1997."
+  },
+  {
+   "t": "2026-12-19T22:35:00Z",
+   "thread": "Video 2026-12-24-eleven-days-awake",
+   "frm": "factcheck",
+   "text": "Mọi số có nguồn trong research.md (NPR 2024, NPR 2017, Wikipedia, CDC/NIOSH). Bỏ chuyện \"biển báo thành người\" vì không có nguồn chính. Câu mất ngủ nói là anh ấy đổ lỗi, không nói khoa học chứng minh."
+  },
+  {
+   "t": "2026-12-19T22:35:00Z",
+   "thread": "Video 2026-12-24-eleven-days-awake",
+   "frm": "motion",
+   "text": "Host Higgsfield vẫn bị chặn nên toàn bộ vẽ code: nhân vật Kid tái dùng được, cắt cảnh 1,5-3 giây, không dùng SVG blur."
+  },
+  {
+   "t": "2026-12-19T22:35:00Z",
+   "thread": "Video 2026-12-24-eleven-days-awake",
+   "frm": "qa",
+   "text": "Đã xem sheet 2 khung/giây toàn video: không lỗi lặp khung, chữ không đè phụ đề, âm -14,2 LUFS, đỉnh -1,4 dB."
   }
  ],
  "tryouts": [

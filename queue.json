@@ -1615,6 +1615,22 @@
    "compilation": true,
    "scheduled_for": "2026-12-20T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-367038681727414659"
+  },
+  {
+   "file": "videos/2026-12-24-eleven-days-awake.mp4",
+   "kind": "short",
+   "episode": "2026-12-24-eleven-days-awake",
+   "chapter": 0,
+   "title": "What happens if you stay awake for 11 days?",
+   "sources": [
+    "https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record",
+    "https://en.wikipedia.org/wiki/Randy_Gardner_sleep_deprivation_experiment",
+    "https://archive.cdc.gov/www_cdc_gov/niosh/emres/longhourstraining/impaired.html"
+   ],
+   "status": "scheduled",
+   "style": "zack",
+   "scheduled_for": "2026-12-23T12:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2087338924074681383"
   }
  ]
 }
