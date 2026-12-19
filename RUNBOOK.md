@@ -86,6 +86,38 @@ Full review: `reviews/2026-12-10-self-review.md`.
 - **Verify publishing:** at the start of every run, call getScheduledPosts for the last 48 hours. For any provider with status ERROR, set the Sheet status to "Lỗi đăng", write the error text in the note, and put the failure first in the run report. Do not re-schedule failed posts while the error is an account limit.
 - **Metricool plan (Dec 11, 2026):** the owner upgraded to Starter (no monthly post limit). The 14 posts that failed Dec 7-11 were moved to extra catch-up slots 10:07 and 20:07 from Dec 11 to Dec 18; leave those alone and keep using 08:07, 12:07 and 17:07 for new videos. If a post fails again for another reason, re-date it once to the next free catch-up slot with updateScheduledPost and report it.
 
+## 2T. Things Explained format (owner rule, Dec 17, 2026: "làm giống videos của kênh thingsexplainedhere")
+
+The FIRST run of each day (the 10:23 PT run) makes this format; the other two runs make the usual motion Short with the 2S sound rules. Worked example to copy: episode `motion/src/episodes/2026-12-21-brine-before-snow` (script.json, research.md, Scenes.tsx). Recipe: `research/models/story-format-playbook.md` section 6 and `research/models/things-explained-deep-dive.md`.
+
+1. **Topic:** an everyday heavy vehicle, road or city machine people see but never question (trucks, roads, bridges, trains, cranes, power lines, ships). Check `research/models/things-explained-channel-list.md` and skip any topic they already made. Sources: government agencies (DOT, FHWA), manufacturers, textbooks.
+2. **Script (90-130 s, 14-17 scenes):** opener "Your first day driving/working a <machine>. <odd fact>." (at most 12 words); mentor **Gus** with ONE rule and a running gag that is planted early and pays off at the end; the instinct ("why not just...?") shown failing; the everyday parallel; a named deadline; the reveal; a two-part contrast line; a comment question as the last line. No real people quoted, no deaths.
+3. **Characters:** "you" = toy engineer A (Higgsfield job `f703bfe9-bed3-40ba-ae9f-6004ed016b90`), Gus = Higgsfield job `aa20990e-8618-4410-8ee7-173751a5f71b` (orange beanie, grey mustache, lime vest, frying pan). Pass both as `image_references` medias.
+4. **Pictures:** one `nano_banana_2_1` 9:16 still per scene with `generate_image_batch` (about 1.5 credits each, about 25 per video; prompt style: "Glossy 3D vinyl toy diorama, tilt-shift ... Vertical 9:16. No text."). Download to `motion/public/<slug-short>/<scene>.png`, look at a contact sheet, blur or skip any gibberish text, convert to .jpg before committing. If one image is stuck over 10 minutes, build that scene from other images instead of waiting. Log credits in higgsfield-credits.md (limit 800 a month).
+5. **Scenes.tsx:** copy the example: `Still` (Ken Burns), `Pill` labels at y=450, an `Overlay` export with the pinned "WHY ...?" title and a HUD meter that changes per scene (kit `Episode` renders `Overlay` when the episode exports one).
+6. **Voice:** ElevenLabs Liam, one call per scene (2V). **Sound:** 10-14 effects. Epidemic Sound downloads (pdn.epidemicsound.com) are blocked in the cloud environment, so make them with ElevenLabs `creative_generate_in_flow` node_type `sfx`, model `eleven_text_to_sound_v3`, generations_count 1, flow `RJn5R1TOeUOJrChy6mwH` (8 credits each), download the mp3 into `out/motion/<slug>/sfx/`. `"ding": true` on the two reveals, `"drop": true` on the deadline scene.
+7. Render, then re-encode for posting (`ffmpeg -c:v libx264 -crf 22 -c:a copy`, about 45 MB for 1:47). Caption ends with `Narration is AI-generated. Characters are fictional.` Sheet note: `Things Explained format`.
+
+## 2S. Sound and story upgrade (owner rule, Dec 15, 2026: more sound in every video, more interesting storytelling)
+
+Models studied (2 Shorts from Things Explained): `research/models/2026-12-15-things-explained-747.md`. Apply to every new Short from Dec 16.
+
+**Story.** At least 1 video in every 3 uses the "you're the engineer" format; the others borrow its pieces. The full decoded recipe (9 beats with seconds, edit, sound, topic test) is `research/models/story-format-playbook.md`. Ready drafts with sources wait in `research/story-drafts/`: use them first (re-check every fact on the day), mark them used in ideas.md, and add a new draft whenever one is used.
+- Put the viewer in a role with a year, a boss and a deadline ("It's 1973. You're the new engineer. Your drawing is due Friday.").
+- Beats: impossible picture stated as fact -> prove it's real, ask why we never see it -> the role -> attempt 1 fails (a true, sourced incident told with one vivid detail) -> attempt 2 -> the catch-22 in two mirrored lines -> eureka from an everyday object -> the real-world answer -> a short punchline that loops back to the first line.
+- Give a boss one rule that causes the conflict ("Nothing goes in the sky."). Each order the boss gives is the obvious fix and makes it worse. Add one outside complication at the worst moment (port full, storm, part out of stock).
+- Keep one tension meter on screen the whole video (gauge, fuel bar, countdown): it climbs at each failure and settles at the answer, with a tick sound that speeds up.
+- End on the opposite-of-instinct line: "You don't [goal] by [what everyone tries]. You [goal] by [the opposite]."
+- The "you" in this format is the channel's toy engineer avatar (owner picked design A, Dec 15): pink hard hat with Huh's question-mark antenna, navy overalls, tan rounded-cube head. References in `engine/assets/avatar-engineer/` (base, turnaround, expressions); for Higgsfield images or clips attach Higgsfield job `f703bfe9-bed3-40ba-ae9f-6004ed016b90` as the reference so it stays on-model. Huh rides along as the one who asks. Never make it look like a branded minifigure (no yellow skin, no C-shaped hands, no studs).
+- Side characters (Huh, a boss, an old mechanic) get one line or one reaction each. Every historical detail needs a source in research.md like any other fact.
+- Length test: this format may run 90 to 130 seconds (the two model Shorts are about 2:10). Note "story format" in the Sheet note so it can be compared with the 62-80 s videos.
+
+**Sound.** Every Short gets a sound plan, written in research.md under `## Sound plan` before rendering:
+- **Foley on objects, not generic whooshes:** 6 to 12 effects per Short, each the sound of the thing moving on screen (hatch clunk, pencil scribble, straw slurp, engine roar). Find them with Higgsfield `search_sound_effects` (Epidemic Sound catalog), then `download_sound_effect` (quality normal) only for the ones used, once per video; never reuse a file from another video. Save to `out/motion/<slug>/sfx/<name>.mp3` (working files, not committed).
+- Declare them per scene in script.json: `"sfx": [{"file": "hatch.mp3", "at": 0.4, "gain": 0.7}]` (`at` = seconds after the scene starts). Never on the first word of the hook line.
+- **Music follows the story:** pull the music almost out under an everyday-life scene so its foley carries it; leave half a second of silence before the key line; cut the music to silence on the eureka or reveal line with `"drop": true` on that scene, and let it come back on the payoff. A licensed or generated track saved as `out/motion/<slug>/music.mp3` (or .wav) replaces the synthesized bed; note its source and licence in research.md.
+- QA listens for: every listed effect audible, no effect over a hook word, the silence drop present.
+
 ## 2Z. Zack D Films style (owner rule, Dec 17, 2026: the 14:23 PT run)
 
 Copy the recipe of @zackdfilms, never its scripts, titles, characters or visuals. First example: episode `motion/src/episodes/2026-12-22-hold-in-a-sneeze`.

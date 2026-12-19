@@ -1,0 +1,82 @@
+[
+ {
+  "id": "hook",
+  "say": "Your first day driving a brine truck. The road is bone dry.",
+  "dur": 4.12
+ },
+ {
+  "id": "gus",
+  "say": "This is Gus. Thirty winters plowing roads, and he always packs a frying pan. His one rule: snow never touches bare road.",
+  "dur": 8.785
+ },
+ {
+  "id": "job",
+  "say": "Snow is coming at four A.M. And Gus wants you out right now, in the sunshine, spraying salt water on the road.",
+  "dur": 6.458
+ },
+ {
+  "id": "honk",
+  "say": "Drivers honk at you. Who wets a road before it freezes?",
+  "dur": 3.99
+ },
+ {
+  "id": "instinct",
+  "say": "Why not just wait, you ask, and throw rock salt on the snow later?",
+  "dur": 3.842
+ },
+ {
+  "id": "bounce",
+  "say": "Gus tosses a handful of dry salt on the road. It bounces. A car drives by, and half of it is gone.",
+  "dur": 7.457
+ },
+ {
+  "id": "dissolve",
+  "say": "And dry salt can't melt anything yet. It has to dissolve in water first. Brine already did that. It's about twenty-three percent salt.",
+  "dur": 7.741
+ },
+ {
+  "id": "stripes",
+  "say": "So you spray it in stripes. It dries into those weird white lines you've seen on highways. Now the road is ready.",
+  "dur": 6.462
+ },
+ {
+  "id": "pan",
+  "say": "At lunch, Gus wipes oil on his pan before he cracks an egg. Weird guy.",
+  "dur": 5.606
+ },
+ {
+  "id": "snow",
+  "say": "Four A.M. The snow starts.",
+  "dur": 2.861
+ },
+ {
+  "id": "bond",
+  "say": "On bare road, tires pack the first snow down, and it freezes right onto the pavement. Like glue. Now it's a fight.",
+  "dur": 7.495
+ },
+ {
+  "id": "slush",
+  "say": "But on your road, the first flakes land on salt. They turn to slush instead of ice. Nothing can stick.",
+  "dur": 6.395
+ },
+ {
+  "id": "plow",
+  "say": "The plow comes through, and the snow slides off in one pass.",
+  "dur": 3.637
+ },
+ {
+  "id": "other",
+  "say": "On roads nobody pretreated, crews pour on way more salt to break ice that's already stuck. In North Carolina, brine treats a lane mile for about six dollars. Rock salt costs about fourteen.",
+  "dur": 11.84
+ },
+ {
+  "id": "payoff",
+  "say": "Back at the yard, Gus fries an egg. It slides right off. Grease the pan first, rookie.",
+  "dur": 6.287
+ },
+ {
+  "id": "end",
+  "say": "Salt after the snow has to fight the ice. Brine before the snow means the ice never gets a grip. Would you have waited?",
+  "dur": 7.796
+ }
+]
