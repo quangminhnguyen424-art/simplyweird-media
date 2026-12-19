@@ -1,0 +1,87 @@
+[
+ {
+  "id": "hook",
+  "say": "Your first day on a railroad track crew. The tracks sit on a pile of rocks.",
+  "dur": 4.444
+ },
+ {
+  "id": "gus",
+  "say": "This is Gus. Thirty years on the tracks, and he waters his cactus every single day. His one rule: every tie gets its rocks.",
+  "dur": 8.126
+ },
+ {
+  "id": "job",
+  "say": "Your job: fix this curve by Monday. The rocks are sharp and dirty, and they chew up your boots.",
+  "dur": 5.851
+ },
+ {
+  "id": "instinct",
+  "say": "So why not swap them for smooth, round river pebbles? Cheaper, cleaner, nicer to walk on.",
+  "dur": 5.621
+ },
+ {
+  "id": "how",
+  "say": "Here's what the rocks do. Every train pushes the wooden ties down. The stones spread that weight into the ground, and hold each tie in place.",
+  "dur": 8.722
+ },
+ {
+  "id": "swap",
+  "say": "So while Gus waters his cactus, you dump in a load of round pebbles.",
+  "dur": 4.325
+ },
+ {
+  "id": "train",
+  "say": "The first heavy train rolls through the curve. The pebbles roll too, like marbles under a board. The ties start creeping sideways.",
+  "dur": 8.254
+ },
+ {
+  "id": "heat",
+  "say": "Then the weekend gets hot. Steel grows in the heat, but welded rail has nowhere to grow. So it pushes sideways, hard.",
+  "dur": 7.79
+ },
+ {
+  "id": "kink",
+  "say": "Nothing grips the ties, so the track snaps into a kink. On straight track, a buckle can throw the rails one to two feet out of line.",
+  "dur": 8.582
+ },
+ {
+  "id": "count",
+  "say": "In the U.S., buckled track causes about thirty eight derailments a year.",
+  "dur": 4.686
+ },
+ {
+  "id": "back",
+  "say": "Monday morning, Gus is back. He doesn't yell. He just points at his cactus.",
+  "dur": 4.276
+ },
+ {
+  "id": "pot",
+  "say": "He pours in a cup of water. It runs straight through the gravel and out the bottom. No puddle. No mud.",
+  "dur": 6.145
+ },
+ {
+  "id": "drain",
+  "say": "That's job number two. Rain drains through the gaps, so the ground under the track never turns to mud.",
+  "dur": 6.311
+ },
+ {
+  "id": "sharp",
+  "say": "And the sharp edges? They catch on each other and lock into one stiff mass. Railroads want broken, angular stone. Round pebbles just roll.",
+  "dur": 9.293
+ },
+ {
+  "id": "shoulder",
+  "say": "That's why rocks pile up past the ends of the ties too. That shoulder pushes back when hot rails try to shove the track sideways.",
+  "dur": 7.868
+ },
+ {
+  "id": "contrast",
+  "say": "You don't hold a railroad with something smooth. You hold it with something sharp.",
+  "dur": 4.37
+ },
+ {
+  "id": "end",
+  "say": "The cactus is fine, by the way. Would you have swapped the rocks?",
+  "dur": 3.63
+ }
+]

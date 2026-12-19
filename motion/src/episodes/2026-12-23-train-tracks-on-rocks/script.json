@@ -1,0 +1,19 @@
+[
+ {"id": "hook", "say": "Your first day on a railroad track crew. The tracks sit on a pile of rocks.", "sfx": [{"file": "crunch.wav", "at": 2.4, "gain": 0.5}]},
+ {"id": "gus", "say": "This is Gus. Thirty years on the tracks, and he waters his cactus every single day. His one rule: every tie gets its rocks.", "sfx": [{"file": "pour.wav", "at": 3.0, "gain": 0.4}]},
+ {"id": "job", "say": "Your job: fix this curve by Monday. The rocks are sharp and dirty, and they chew up your boots.", "sfx": [{"file": "crunch.wav", "at": 3.6, "gain": 0.5}]},
+ {"id": "instinct", "say": "So why not swap them for smooth, round river pebbles? Cheaper, cleaner, nicer to walk on.", "sfx": []},
+ {"id": "how", "say": "Here's what the rocks do. Every train pushes the wooden ties down. The stones spread that weight into the ground, and hold each tie in place.", "sfx": [{"file": "thud.wav", "at": 2.6, "gain": 0.6}]},
+ {"id": "swap", "say": "So while Gus waters his cactus, you dump in a load of round pebbles.", "sfx": [{"file": "rattle.wav", "at": 1.6, "gain": 0.6}]},
+ {"id": "train", "say": "The first heavy train rolls through the curve. The pebbles roll too, like marbles under a board. The ties start creeping sideways.", "sfx": [{"file": "train.wav", "at": 0.0, "gain": 0.5}, {"file": "rattle.wav", "at": 3.8, "gain": 0.4}]},
+ {"id": "heat", "say": "Then the weekend gets hot. Steel grows in the heat, but welded rail has nowhere to grow. So it pushes sideways, hard.", "sfx": [{"file": "creak.wav", "at": 4.0, "gain": 0.6}], "drop": true},
+ {"id": "kink", "say": "Nothing grips the ties, so the track snaps into a kink. On straight track, a buckle can throw the rails one to two feet out of line.", "sfx": [{"file": "bang.wav", "at": 1.6, "gain": 0.7}]},
+ {"id": "count", "say": "In the U.S., buckled track causes about thirty eight derailments a year.", "sfx": [{"file": "alarm.wav", "at": 0.4, "gain": 0.4}]},
+ {"id": "back", "say": "Monday morning, Gus is back. He doesn't yell. He just points at his cactus.", "sfx": []},
+ {"id": "pot", "say": "He pours in a cup of water. It runs straight through the gravel and out the bottom. No puddle. No mud.", "sfx": [{"file": "pour.wav", "at": 0.8, "gain": 0.6}, {"file": "drip.wav", "at": 3.0, "gain": 0.6}]},
+ {"id": "drain", "say": "That's job number two. Rain drains through the gaps, so the ground under the track never turns to mud.", "sfx": [{"file": "drip.wav", "at": 1.5, "gain": 0.5}], "ding": true},
+ {"id": "sharp", "say": "And the sharp edges? They catch on each other and lock into one stiff mass. Railroads want broken, angular stone. Round pebbles just roll.", "sfx": [{"file": "click.wav", "at": 1.8, "gain": 0.6}], "ding": true},
+ {"id": "shoulder", "say": "That's why rocks pile up past the ends of the ties too. That shoulder pushes back when hot rails try to shove the track sideways.", "sfx": [{"file": "thud.wav", "at": 4.0, "gain": 0.5}]},
+ {"id": "contrast", "say": "You don't hold a railroad with something smooth. You hold it with something sharp.", "sfx": []},
+ {"id": "end", "say": "The cactus is fine, by the way. Would you have swapped the rocks?", "sfx": [{"file": "pop.wav", "at": 3.2, "gain": 0.5}]}
+]
