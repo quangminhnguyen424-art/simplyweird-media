@@ -1601,7 +1601,9 @@
     "https://www.railengineer.co.uk/sustainabilitys-rocky-road/",
     "https://en.wikipedia.org/wiki/Sub-ballast"
    ],
-   "status": "ready"
+   "status": "scheduled",
+   "scheduled_for": "2026-12-23T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5184487399903837412"
   },
   {
    "file": "videos/2026-12-20-weird-things-explained-vol4.mp4",
@@ -1609,8 +1611,10 @@
    "episode": "2026-12-20-weird-things-explained-vol4",
    "chapter": 0,
    "title": "Every Weird Thing You Never Understood, Explained (Vol. 4)",
-   "status": "ready",
-   "compilation": true
+   "status": "scheduled",
+   "compilation": true,
+   "scheduled_for": "2026-12-20T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-367038681727414659"
   }
  ]
 }
