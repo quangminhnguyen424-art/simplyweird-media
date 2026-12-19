@@ -1,0 +1,12 @@
+[
+ {"id": "hook", "say": "What happens if you stay awake for eleven days?", "sfx": [{"file": "tick.wav", "at": 0.2, "gain": 0.5}]},
+ {"id": "drunk", "say": "After twenty four hours, your brain is as slow as someone over the drunk driving limit.", "sfx": [{"file": "buzz.wav", "at": 3.4, "gain": 0.4}]},
+ {"id": "randy", "say": "In nineteen sixty three, a seventeen year old named Randy Gardner tried it. For a high school science fair.", "sfx": [{"file": "pop.wav", "at": 3.6, "gain": 0.6}]},
+ {"id": "day3", "say": "By day three, he felt sick. And he kept forgetting things.", "sfx": [{"file": "squish.wav", "at": 1.4, "gain": 0.5}]},
+ {"id": "dark", "say": "Then came the mood swings. The paranoia. And things that weren't really there.", "sfx": [{"file": "rumble.wav", "at": 0.2, "gain": 0.6}, {"file": "sting.wav", "at": 3.4, "gain": 0.6}], "drop": true},
+ {"id": "pinball", "say": "Strangely, on day ten, he beat a Stanford sleep scientist at pinball.", "sfx": [{"file": "zap.wav", "at": 2.4, "gain": 0.5}, {"file": "boing.wav", "at": 3.4, "gain": 0.5}]},
+ {"id": "math", "say": "But on day eleven, they asked him to count down from one hundred by sevens. He got to sixty five, and stopped. He had forgotten what he was doing.", "sfx": [{"file": "beep.wav", "at": 5.2, "gain": 0.4}], "ding": true},
+ {"id": "sleep", "say": "After two hundred sixty four hours, he finally went to sleep. For fourteen hours and forty six minutes.", "sfx": [{"file": "thud.wav", "at": 2.6, "gain": 0.6}]},
+ {"id": "later", "say": "Decades later, he said he had serious insomnia. And he blamed the experiment.", "sfx": [{"file": "tick.wav", "at": 0.3, "gain": 0.4}]},
+ {"id": "end", "say": "Guinness stopped accepting this record in nineteen ninety seven. It's too dangerous. So go to bed.", "sfx": [{"file": "stamp.wav", "at": 2.4, "gain": 0.7}, {"file": "whoosh.wav", "at": 4.6, "gain": 0.5}]}
+]
