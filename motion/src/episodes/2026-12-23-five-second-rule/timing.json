@@ -1,0 +1,57 @@
+[
+ {
+  "id": "hook",
+  "say": "The five second rule? Bacteria don't even need one second.",
+  "dur": 3.663
+ },
+ {
+  "id": "drop",
+  "say": "You drop a gummy bear. You grab it in four seconds. Safe, right?",
+  "dur": 3.718
+ },
+ {
+  "id": "lab",
+  "say": "In twenty sixteen, scientists at Rutgers University tested it. They coated floors with a harmless cousin of salmonella, and let them dry.",
+  "dur": 9.473
+ },
+ {
+  "id": "setup",
+  "say": "Four foods: watermelon, bread, buttered bread, and gummy candy. Four floors: steel, tile, wood, and carpet.",
+  "dur": 7.002
+ },
+ {
+  "id": "times",
+  "say": "Contact times: under one second, five seconds, thirty seconds, and five minutes. Every combo, twenty times.",
+  "dur": 7.184
+ },
+ {
+  "id": "count",
+  "say": "That's two thousand, five hundred and sixty drops.",
+  "dur": 2.967
+ },
+ {
+  "id": "instant",
+  "say": "Result: bacteria jumped onto the food in under one second. In the lead scientist's words, bacteria can contaminate instantaneously.",
+  "dur": 8.727
+ },
+ {
+  "id": "longer",
+  "say": "Leaving it longer did add more. So time matters, a little.",
+  "dur": 3.485
+ },
+ {
+  "id": "wet",
+  "say": "But the food mattered more. Bacteria travel with moisture. Juicy watermelon picked up the most. Dry gummy candy, the least.",
+  "dur": 7.939
+ },
+ {
+  "id": "carpet",
+  "say": "And the weirdest part? Carpet passed on the fewest germs. Tile and steel passed on the most.",
+  "dur": 5.736
+ },
+ {
+  "id": "end",
+  "say": "So the real rule isn't five seconds. It's how wet is it, and where did it land? Would you still eat it?",
+  "dur": 5.81
+ }
+]

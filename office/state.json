@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:46:02Z",
+ "updated": "2026-12-19T03:31:16Z",
  "day": 8,
  "started": "2026-12-11",
  "medians": {
@@ -19,7 +19,7 @@
    "score": 82,
    "real": null,
    "test": 82,
-   "videos": 5,
+   "videos": 6,
    "status": "giữ ghế",
    "lessons": [
     "Ngày 17/12 đã chia đủ ba kiểu (Things Explained: dây điện, Zack D Films: hắt hơi, cũ: trời lạnh) nhưng queue.json không có trường `style`: ghi `style` ngay khi chốt kiểu, không thì bảng xếp hạng kiểu không đếm được.",
@@ -121,7 +121,7 @@
    "score": 90,
    "real": null,
    "test": 90,
-   "videos": 9,
+   "videos": 10,
    "status": "mới",
    "lessons": [
     "Video dây điện 17/12 khoá công thức H = wS²/8D (nửa độ võng thì lực kéo gấp đôi, theo USDA RUS) trước khi vẽ cảnh: video kiểu Things Explained cần một công thức vật lý có nguồn trước khi dựng.",
@@ -328,7 +328,7 @@
    "score": 69,
    "real": 48,
    "test": 89,
-   "videos": 9,
+   "videos": 10,
    "status": "giữ ghế",
    "lessons": [
     "Ngày 17/12 11 ảnh Higgsfield (16,5 credits) không tải về được vì host cloudfront bị chặn: tải thử một ảnh rẻ trước khi đặt cả bộ; hai video sau đó vẽ hoàn toàn bằng code, 0 credits.",
@@ -442,7 +442,7 @@
    "score": 89,
    "real": null,
    "test": 89,
-   "videos": 8,
+   "videos": 9,
    "status": "giữ ghế",
    "lessons": [
     "Video tàu chở khí có khoảng 18 tiếng trong 2 phút, tiếng tích tắc của đồng hồ nhanh dần theo độ nguy hiểm; cảnh đời thường (bếp nấu súp) để tiếng động của chính nó dẫn dắt.",
@@ -573,7 +573,7 @@
    "score": 66,
    "real": 44,
    "test": 87,
-   "videos": 19,
+   "videos": 20,
    "status": "giữ ghế",
    "lessons": [
     "Cả 3 video 17/12 đều phải sửa chữ đè (cảnh mở, thẻ 2023 thiếu vòng đỏ): kiểm chữ đè trên ảnh tĩnh trước khi đo âm lượng.",
@@ -709,36 +709,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-13T22:43:00-08:00",
-   "thread": "Họp tối 13/12",
-   "frm": "research",
-   "text": "ideas.md chỉ còn đúng 1 ý chưa dùng (ốp điện thoại), mà 2 trong 3 video hôm nay đã là chuyện điện thoại. Mai trước khi chọn đề tài mình thêm ý mới loại 'tự thử ở nhà', mỗi ý kèm ít nhất một nguồn; đề tài bài thử tối nay (đá tan trong nước muối hay nước ngọt) mới là bản nháp, chưa có nguồn nào được kiểm."
-  },
-  {
-   "t": "2026-12-13T22:44:00-08:00",
-   "thread": "Họp tối 13/12",
-   "frm": "community",
-   "text": "8/8 video TikTok có số liệu vẫn 0 bình luận, kể cả 6 video đăng 11-12/12. Video đầu ngày mai mình đổi cách: bình luận ghim cho chọn A hoặc B, và ghi trước ngưỡng 48 giờ là từ 5 bình luận mới tính là đạt."
-  },
-  {
-   "t": "2026-12-13T22:45:00-08:00",
-   "thread": "Họp tối 13/12",
-   "frm": "showrunner",
-   "text": "Ưu tiên duy nhất cho ngày mai: video đầu tiên là một câu hỏi khoa học tự thử ở nhà, không phải chuyện điện thoại, và mở bằng lời khẳng định gây cãi trong tối đa 12 chữ, vì kiểu mở này được 2.316 đến 5.127 view Facebook còn kiểu mở bằng cơ chế chỉ 211 và 348. Mốc phải vượt sau 48 giờ: 245 view Facebook và thời gian xem trung bình trên 7 giây; không đạt thì video khoa học kế tiếp đổi kiểu mở. Chỗ trống trong nhóm ưu tiên Duc, Mai, Remy và Noor."
-  },
-  {
-   "t": "2026-12-14T11:05:00-08:00",
-   "thread": "Video 2026-12-18-ice-melts-slower-salt-water",
-   "frm": "trend",
-   "text": "Hai lượt tìm (YouTube, TikTok) chỉ ra trang lớp học MIT BLOSSOMS, NSTA, không video nào có số view đọc được, nên ghi 'dùng lại' mẫu @oumar_iphone (hơn 5 triệu view theo Legit.ng) cộng video nước nóng của mình (4.790 view Facebook): vật đã nằm trong nước ở khung 0, một cuộc đua cho người xem đoán, rồi lộ kết quả."
-  },
-  {
-   "t": "2026-12-14T11:08:00-08:00",
-   "thread": "Video 2026-12-18-ice-melts-slower-salt-water",
-   "frm": "hook",
-   "text": "3 câu mở: A 'This ice cube melts slower in salt water. Way slower.', B 'Salt melts ice, right? Not in this glass.', C 'Bet this ice cube loses to plain water.' Chọn A vì người xem sẽ cãi (muối làm tan băng mà), đo giọng thật 3,56 giây; bỏ B vì là câu hỏi dựng chuyện, trái luật 2R."
-  },
   {
    "t": "2026-12-14T11:14:00-08:00",
    "thread": "Video 2026-12-18-ice-melts-slower-salt-water",
@@ -1428,6 +1398,36 @@
    "thread": "Video 2026-12-23-swallow-your-gum",
    "frm": "qa",
    "text": "Bắt lỗi: bộ lọc làm mờ SVG khiến vài khung bị lặp thành ô. Đã bỏ bộ lọc, render lại, kiểm bảng 2 khung/giây: sạch. Video hắt hơi (hẹn 21/12) cũng dính lỗi này, đã sửa và thay file. 58,2 giây, -14,3 LUFS, đỉnh -1,3 dB."
+  },
+  {
+   "t": "2026-12-19T03:31:16Z",
+   "thread": "Video 2026-12-23-five-second-rule",
+   "frm": "showrunner",
+   "text": "Lượt 19:23: Simply Weird classic. \"Luật 5 giây có thật không?\", 70,5 giây, Huh dẫn, kết bằng câu hỏi bình chọn."
+  },
+  {
+   "t": "2026-12-19T03:31:16Z",
+   "thread": "Video 2026-12-23-five-second-rule",
+   "frm": "factcheck",
+   "text": "Nguồn: Rutgers 2016 (Applied and Environmental Microbiology): 2.560 lần thả, vi khuẩn bám trong dưới 1 giây, dưa hấu nhiều nhất, kẹo dẻo ít nhất, thảm ít nhất, gạch và thép nhiều nhất. Không ghi phần trăm lên hình vì không cần."
+  },
+  {
+   "t": "2026-12-19T03:31:16Z",
+   "thread": "Video 2026-12-23-five-second-rule",
+   "frm": "illus",
+   "text": "Vẽ phẳng bằng code: 4 món ăn, 4 loại sàn, vi khuẩn hoạt hình, đồng hồ, bộ đếm. Higgsfield vẫn bị chặn, 0 credit."
+  },
+  {
+   "t": "2026-12-19T03:31:16Z",
+   "thread": "Video 2026-12-23-five-second-rule",
+   "frm": "sfx",
+   "text": "10 tiếng động (rơi, tích tắc, xịt, zap, tõm...), tắt nhạc ở chữ \"instantaneously\", chuông ở số 2.560."
+  },
+  {
+   "t": "2026-12-19T03:31:16Z",
+   "thread": "Video 2026-12-23-five-second-rule",
+   "frm": "qa",
+   "text": "70,5 giây, -14,3 LUFS, đỉnh -1,4 dB. Đã sửa Huh che chữ ở cảnh thảm, phóng to kẹo dẻo. Bảng 2 khung/giây sạch, không lỗi lặp ô."
   }
  ],
  "tryouts": [
