@@ -1,0 +1,13 @@
+[
+ {"id": "hook", "say": "The five second rule? Bacteria don't even need one second.", "sfx": [{"file": "drop.wav", "at": 0.2, "gain": 0.6}]},
+ {"id": "drop", "say": "You drop a gummy bear. You grab it in four seconds. Safe, right?", "sfx": [{"file": "boing.wav", "at": 1.0, "gain": 0.5}, {"file": "tick.wav", "at": 2.2, "gain": 0.4}]},
+ {"id": "lab", "say": "In twenty sixteen, scientists at Rutgers University tested it. They coated floors with a harmless cousin of salmonella, and let them dry.", "sfx": [{"file": "spray.wav", "at": 4.2, "gain": 0.5}]},
+ {"id": "setup", "say": "Four foods: watermelon, bread, buttered bread, and gummy candy. Four floors: steel, tile, wood, and carpet.", "sfx": [{"file": "pop.wav", "at": 0.6, "gain": 0.4}, {"file": "pop.wav", "at": 4.0, "gain": 0.4}]},
+ {"id": "times", "say": "Contact times: under one second, five seconds, thirty seconds, and five minutes. Every combo, twenty times.", "sfx": [{"file": "tick.wav", "at": 0.5, "gain": 0.4}]},
+ {"id": "count", "say": "That's two thousand, five hundred and sixty drops.", "sfx": [{"file": "pops.wav", "at": 0.3, "gain": 0.5}], "ding": true},
+ {"id": "instant", "say": "Result: bacteria jumped onto the food in under one second. In the lead scientist's words, bacteria can contaminate instantaneously.", "sfx": [{"file": "zap.wav", "at": 1.6, "gain": 0.6}], "drop": true},
+ {"id": "longer", "say": "Leaving it longer did add more. So time matters, a little.", "sfx": []},
+ {"id": "wet", "say": "But the food mattered more. Bacteria travel with moisture. Juicy watermelon picked up the most. Dry gummy candy, the least.", "sfx": [{"file": "splash.wav", "at": 3.6, "gain": 0.5}]},
+ {"id": "carpet", "say": "And the weirdest part? Carpet passed on the fewest germs. Tile and steel passed on the most.", "sfx": [{"file": "boing.wav", "at": 0.6, "gain": 0.5}]},
+ {"id": "end", "say": "So the real rule isn't five seconds. It's how wet is it, and where did it land? Would you still eat it?", "sfx": [{"file": "pop.wav", "at": 5.0, "gain": 0.5}]}
+]

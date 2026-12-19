@@ -1561,6 +1561,18 @@
    "status": "scheduled",
    "scheduled_for": "2026-12-22T12:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=3004420539554873766"
+  },
+  {
+   "file": "videos/2026-12-23-five-second-rule.mp4",
+   "kind": "short",
+   "episode": "2026-12-23-five-second-rule",
+   "chapter": 0,
+   "title": "Is the five-second rule real?",
+   "sources": [
+    "https://www.rutgers.edu/news/rutgers-researchers-debunk-five-second-rule-eating-food-floor-isnt-safe",
+    "https://www.smithsonianmag.com/smart-news/what-does-science-say-about-fivesecond-rule-its-complicated-180960434/"
+   ],
+   "status": "ready"
   }
  ]
 }
