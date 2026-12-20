@@ -1709,9 +1709,11 @@
     "https://en.wikipedia.org/wiki/Eddy_current_brake",
     "https://science.howstuffworks.com/engineering/structural/roller-coaster.htm"
    ],
-   "status": "ready",
+   "status": "scheduled",
    "style": "build_up",
-   "note": "48h proof push, tests 'If you build X' build-up format, 75 s"
+   "note": "48h proof push, tests 'If you build X' build-up format, 75 s",
+   "scheduled_for": "2026-12-21T20:07",
+   "metricool_id": 477670453
   }
  ]
 }
