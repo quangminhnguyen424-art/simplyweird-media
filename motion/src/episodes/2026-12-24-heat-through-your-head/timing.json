@@ -1,0 +1,62 @@
+[
+ {
+  "id": "hook",
+  "say": "You lose half your body heat through your head? Nope. Not even close.",
+  "dur": 4.251
+ },
+ {
+  "id": "manual",
+  "say": "For years, a US Army survival manual said forty to forty five percent of your heat escapes through your head.",
+  "dur": 7.402
+ },
+ {
+  "id": "origin",
+  "say": "The idea likely came from cold weather tests in the nineteen fifties. People were bundled up in arctic survival suits. Only their heads were left out.",
+  "dur": 9.478
+ },
+ {
+  "id": "obvious",
+  "say": "Of course the heat poured out of the head. It was the only part not covered!",
+  "dur": 4.414
+ },
+ {
+  "id": "area",
+  "say": "Your head is only about seven percent of your skin.",
+  "dur": 2.703
+ },
+ {
+  "id": "rule",
+  "say": "And your body loses heat roughly in proportion to how much skin is exposed.",
+  "dur": 4.669
+ },
+ {
+  "id": "bmj",
+  "say": "So in two thousand eight, two doctors from Indiana University wrote in the British Medical Journal: an uncovered head loses about seven to ten percent. Not half.",
+  "dur": 10.815
+ },
+ {
+  "id": "pants",
+  "say": "If the myth were true, they joked, you'd be just as cold without pants as without a hat.",
+  "dur": 5.085
+ },
+ {
+  "id": "but",
+  "say": "But here's the weird part. In a two thousand six study, people lay in cool water, seventeen degrees Celsius.",
+  "dur": 7.039
+ },
+ {
+  "id": "dunk",
+  "say": "When they also dunked their heads, total heat loss went up only about ten percent.",
+  "dur": 4.724
+ },
+ {
+  "id": "core",
+  "say": "But their core temperature dropped forty two percent faster.",
+  "dur": 3.32
+ },
+ {
+  "id": "end",
+  "say": "So your head isn't a heat chimney. But in cold water, keep it out. And wear the hat anyway. Your ears will thank you.",
+  "dur": 7.001
+ }
+]

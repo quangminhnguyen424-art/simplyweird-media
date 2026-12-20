@@ -1631,6 +1631,22 @@
    "style": "zack",
    "scheduled_for": "2026-12-23T12:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2087338924074681383"
+  },
+  {
+   "file": "videos/2026-12-24-heat-through-your-head.mp4",
+   "kind": "short",
+   "episode": "2026-12-24-heat-through-your-head",
+   "chapter": 0,
+   "title": "Do you lose most of your heat through your head?",
+   "sources": [
+    "https://www.livescience.com/34411-body-heat-loss-head.html",
+    "https://www.grough.co.uk/magazine/2008/12/19/hats-heads-and-heat-medics-debunk-decades-old-myth",
+    "https://pubmed.ncbi.nlm.nih.gov/16614357/"
+   ],
+   "status": "scheduled",
+   "style": "classic",
+   "scheduled_for": "2026-12-23T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7207584971053577593"
   }
  ]
 }
