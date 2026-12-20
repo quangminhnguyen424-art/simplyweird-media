@@ -1,0 +1,12 @@
+[
+ {"id": "hook", "say": "What happens if you get struck by lightning?", "sfx": [{"file": "thunder.wav", "at": 0.1, "gain": 0.6}]},
+ {"id": "tree", "say": "You're standing under a tree in a storm. Bad idea.", "sfx": [{"file": "rain.wav", "at": 0.0, "gain": 0.4}]},
+ {"id": "side", "say": "Lightning hits the tree, and part of it jumps to you. That's called a side flash.", "sfx": [{"file": "zap.wav", "at": 1.0, "gain": 0.7}, {"file": "thunder.wav", "at": 1.2, "gain": 0.6}]},
+ {"id": "volts", "say": "Millions of volts go through you, in a fraction of a second.", "sfx": [{"file": "buzz.wav", "at": 0.3, "gain": 0.5}]},
+ {"id": "heart", "say": "The biggest danger is your heart. The shock can throw off its rhythm. That's what kills most victims.", "sfx": [{"file": "beep.wav", "at": 1.6, "gain": 0.4}, {"file": "flatline.wav", "at": 3.4, "gain": 0.4}], "drop": true},
+ {"id": "ears", "say": "The blast can burst your eardrums. Your clothes can catch fire.", "sfx": [{"file": "ring.wav", "at": 0.6, "gain": 0.4}, {"file": "fire.wav", "at": 2.6, "gain": 0.5}]},
+ {"id": "fern", "say": "Then a red pattern can bloom on your skin, like a fern. It's called a Lichtenberg figure. In one case, it was gone in two days.", "sfx": [{"file": "crackle.wav", "at": 0.8, "gain": 0.4}]},
+ {"id": "survive", "say": "The weird part? About nine out of ten people survive.", "sfx": [{"file": "ding.wav", "at": 2.2, "gain": 0.5}], "ding": true},
+ {"id": "after", "say": "But many live with nerve pain, memory loss, and trouble focusing.", "sfx": [{"file": "thud.wav", "at": 1.0, "gain": 0.5}]},
+ {"id": "end", "say": "So when thunder roars, go indoors. Not under the tree.", "sfx": [{"file": "door.wav", "at": 2.0, "gain": 0.6}]}
+]
