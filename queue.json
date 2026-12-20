@@ -1585,7 +1585,7 @@
     "https://www.smithsonianmag.com/smart-news/what-does-science-say-about-fivesecond-rule-its-complicated-180960434/"
    ],
    "status": "scheduled",
-   "scheduled_for": "2026-12-22T17:07:00-08:00",
+   "scheduled_for": "2026-12-20T14:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8062491231834425908",
    "style": "classic"
   },
@@ -1645,7 +1645,7 @@
    ],
    "status": "scheduled",
    "style": "classic",
-   "scheduled_for": "2026-12-23T17:07:00-08:00",
+   "scheduled_for": "2026-12-21T10:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7207584971053577593"
   },
   {
@@ -1663,6 +1663,21 @@
    "style": "things_explained",
    "scheduled_for": "2026-12-24T08:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6072277734012991009"
+  },
+  {
+   "file": "videos/2026-12-20-spiders-in-your-sleep.mp4",
+   "kind": "short",
+   "episode": "2026-12-20-spiders-in-your-sleep",
+   "chapter": 0,
+   "title": "Do you swallow spiders in your sleep? 🕷️",
+   "sources": [
+    "https://www.scientificamerican.com/article/fact-or-fiction-people-swallow-8-spiders-a-year-while-sleeping/",
+    "https://www.burkemuseum.org/collections-and-research/biology/arachnology-and-entomology/spider-myths/myth-you-swallow-spiders",
+    "https://www.iflscience.com/why-does-everyone-think-we-swallow-spiders-in-our-sleep-all-the-time-77572"
+   ],
+   "status": "ready",
+   "style": "classic",
+   "note": "48h proof push, short cut 54 s"
   }
  ]
 }

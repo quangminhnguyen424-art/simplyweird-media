@@ -1,0 +1,9 @@
+[
+ {"id": "hook", "say": "You don't swallow eight spiders a year in your sleep.", "sfx": []},
+ {"id": "quake", "say": "To a spider, a sleeping human is a giant, hot, rumbling mountain. Breathing, heartbeat, snoring: every one of them screams danger."},
+ {"id": "rock", "say": "Spiders feel the world through vibrations. One spider expert says they treat us like a big rock. Nothing to eat here."},
+ {"id": "cave", "say": "And your open mouth? A hot, damp cave with a hurricane blowing in and out. No spider wants in."},
+ {"id": "wake", "say": "If one did crawl across your face, you'd almost certainly wake up long before it reached your lips."},
+ {"id": "troll", "say": "Now the weird part. Nobody ever found the article that supposedly started this myth. Its author, Lisa Birgit Holst, spells out: this is a big troll.", "drop": true},
+ {"id": "cta", "say": "So how many spiders do you swallow a year? Probably zero. Follow for more."}
+]

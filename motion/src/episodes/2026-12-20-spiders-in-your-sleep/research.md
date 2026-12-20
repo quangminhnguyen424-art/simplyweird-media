@@ -1,0 +1,6 @@
+# Do you swallow 8 spiders a year in your sleep?
+Format: classic myth-bust (2R), short cut target 40-50 s.
+- Scientific American, "Do People Really Swallow 8 Spiders a Year While They Sleep?" https://www.scientificamerican.com/article/fact-or-fiction-people-swallow-8-spiders-a-year-while-sleeping/ : sleeping people make vibrations (breathing, heartbeat, snoring) that warn spiders; Rod Crawford (Burke Museum): "Vibrations are a big slice of spiders' sensory universe"; Bill Shear: spiders "regard us much like they'd regard a big rock"; beds offer no prey; most people would wake if a spider crawled on the face.
+- Burke Museum spider myths: https://www.burkemuseum.org/collections-and-research/biology/arachnology-and-entomology/spider-myths/myth-you-swallow-spiders
+- IFLScience: origin unknown; the "1993 Lisa Birgit Holst" attribution is itself a myth, and the name is an anagram of "This is a big troll" (checked: same 15 letters). https://www.iflscience.com/why-does-everyone-think-we-swallow-spiders-in-our-sleep-all-the-time-77572 ; Matt Wilkinson (Cambridge): you'd know long before it bit you.
+Hook: states the debunk in 10 words. Twist: the myth's origin story is a fake too. Loop ending back to the number.
