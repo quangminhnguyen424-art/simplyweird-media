@@ -1647,6 +1647,22 @@
    "style": "classic",
    "scheduled_for": "2026-12-23T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7207584971053577593"
+  },
+  {
+   "file": "videos/2026-12-25-hydrants-stay-empty.mp4",
+   "kind": "short",
+   "episode": "2026-12-25-hydrants-stay-empty",
+   "chapter": 0,
+   "title": "Why are fire hydrants empty inside?",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Fire_hydrant",
+    "https://gizmodo.com/why-fire-hydrants-don-t-freeze-and-burst-during-winter-1619974872",
+    "https://www.usgs.gov/water-science-school/science/water-density"
+   ],
+   "status": "scheduled",
+   "style": "things_explained",
+   "scheduled_for": "2026-12-24T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6072277734012991009"
   }
  ]
 }

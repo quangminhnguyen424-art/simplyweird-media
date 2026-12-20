@@ -1,0 +1,19 @@
+[
+ {"id": "hook", "say": "First day on the city water crew. You fix fire hydrants.", "sfx": [{"file": "clank.wav", "at": 2.2, "gain": 0.5}]},
+ {"id": "gus", "say": "This is Gus. Every night he hangs his garden hose in loops, so every last drop drains out. Nobody knows why.", "sfx": [{"file": "drip.wav", "at": 3.4, "gain": 0.5}]},
+ {"id": "job", "say": "Winter is coming, and this hydrant needs work. You open it up. The barrel is empty. Bone dry.", "sfx": [{"file": "creak.wav", "at": 2.6, "gain": 0.5}]},
+ {"id": "instinct", "say": "Weird. Shouldn't a fire hydrant be full of water, ready to go?", "sfx": []},
+ {"id": "swap", "say": "So you swap in a warm climate hydrant, the kind that stays full of water all the time, with its valves up top.", "sfx": [{"file": "clank.wav", "at": 1.4, "gain": 0.5}, {"file": "pour.wav", "at": 3.6, "gain": 0.5}]},
+ {"id": "night", "say": "That night, it drops way below freezing. And water grows about nine percent when it turns to ice.", "sfx": [{"file": "wind.wav", "at": 0.0, "gain": 0.5}, {"file": "crackle.wav", "at": 3.8, "gain": 0.5}], "drop": true},
+ {"id": "burst", "say": "The ice has nowhere to go. It pushes on the iron from the inside, until the barrel cracks.", "sfx": [{"file": "creak.wav", "at": 1.6, "gain": 0.6}, {"file": "bang.wav", "at": 4.2, "gain": 0.7}]},
+ {"id": "fire", "say": "Next morning, there's a fire down the street. The fire crew hooks up to your hydrant. Nothing comes out. It's frozen solid.", "sfx": [{"file": "siren.wav", "at": 0.2, "gain": 0.4}, {"file": "thud.wav", "at": 5.4, "gain": 0.5}]},
+ {"id": "back", "say": "Gus walks over. He doesn't yell. He just points at his garden hose.", "sfx": []},
+ {"id": "hose", "say": "No water left inside means nothing to freeze.", "sfx": [{"file": "drip.wav", "at": 0.6, "gain": 0.5}], "ding": true},
+ {"id": "deep", "say": "That's how hydrants in cold places work. The main valve sits deep underground, below the frost line, where the ground doesn't freeze.", "sfx": [{"file": "dig.wav", "at": 0.8, "gain": 0.5}]},
+ {"id": "rod", "say": "A long rod runs from the nut on top down to that valve. Turn the nut, and water rushes up the barrel.", "sfx": [{"file": "ratchet.wav", "at": 2.4, "gain": 0.5}, {"file": "whoosh.wav", "at": 4.0, "gain": 0.6}]},
+ {"id": "drain", "say": "Close it, and a small drain valve opens at the bottom. The water drains out of the barrel, so the part above ground stays empty.", "sfx": [{"file": "drip.wav", "at": 2.4, "gain": 0.6}]},
+ {"id": "crash", "say": "Bonus: if a car knocks one over, the valve is still shut, deep underground. Many are even built with bolts that are meant to snap.", "sfx": [{"file": "bang.wav", "at": 1.4, "gain": 0.6}]},
+ {"id": "warm", "say": "In warm places, hydrants stay full. So when a car hits one there, you can get a geyser, like this one in Florida.", "sfx": [{"file": "splash.wav", "at": 4.0, "gain": 0.6}]},
+ {"id": "nut", "say": "And that odd five sided nut on top? A normal wrench won't turn it. Fire crews carry a special one.", "sfx": [{"file": "ratchet.wav", "at": 3.6, "gain": 0.5}]},
+ {"id": "end", "say": "Gus hands you his hose. You hang it in loops. Every last drop.", "sfx": [{"file": "drip.wav", "at": 3.2, "gain": 0.5}, {"file": "pop.wav", "at": 4.0, "gain": 0.5}]}
+]

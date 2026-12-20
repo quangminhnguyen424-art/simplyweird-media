@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:48:00-08:00",
+ "updated": "2026-12-20T10:36:00-08:00",
  "day": 10,
  "started": "2026-12-11",
  "medians": {
@@ -75,7 +75,7 @@
    "score": 86,
    "real": null,
    "test": 86,
-   "videos": 3,
+   "videos": 4,
    "status": "mới",
    "lessons": [
     "Mẫu 15/12 do chủ kênh gửi (Things Explained, máy bay 747 chở tiêm kích): khi YouTube bị chặn thì dùng phân tích video của Higgsfield cho link YouTube và ghi rõ số giây là ước lượng của công cụ.",
@@ -86,7 +86,8 @@
    "credits": [
     "2026-12-23-train-tracks-on-rocks",
     "2026-12-24-eleven-days-awake",
-    "2026-12-24-heat-through-your-head"
+    "2026-12-24-heat-through-your-head",
+    "2026-12-25-hydrants-stay-empty"
    ]
   },
   {
@@ -129,7 +130,7 @@
    "score": 70,
    "real": 50,
    "test": 90,
-   "videos": 13,
+   "videos": 14,
    "status": "mới",
    "lessons": [
     "Video thức 11 ngày bỏ chuyện \"biển báo thành người\" vì không có nguồn chính và gán chuyện mất ngủ cho lời kể của chính người đó: chỗ nào nguồn chỉ là lời kể thì lời đọc phải nói rõ ai kể.",
@@ -152,7 +153,8 @@
     "2026-12-23-five-second-rule",
     "2026-12-23-train-tracks-on-rocks",
     "2026-12-24-eleven-days-awake",
-    "2026-12-24-heat-through-your-head"
+    "2026-12-24-heat-through-your-head",
+    "2026-12-25-hydrants-stay-empty"
    ]
   },
   {
@@ -166,7 +168,7 @@
    "score": 69,
    "real": 47,
    "test": 90,
-   "videos": 8,
+   "videos": 9,
    "status": "mới",
    "lessons": [
     "Câu mở có thể là bức tranh vô lý nói như sự thật ('This 747 has ten fighter jets in its belly'), câu 2 chứng minh là thật rồi mới hỏi 'vậy sao chưa ai thấy?'.",
@@ -185,7 +187,8 @@
     "2026-12-20-sidewalk-lines-planned-cracks",
     "2026-12-23-train-tracks-on-rocks",
     "2026-12-24-eleven-days-awake",
-    "2026-12-24-heat-through-your-head"
+    "2026-12-24-heat-through-your-head",
+    "2026-12-25-hydrants-stay-empty"
    ]
   },
   {
@@ -287,7 +290,7 @@
    "score": 82,
    "real": null,
    "test": 82,
-   "videos": 2,
+   "videos": 3,
    "status": "giữ ghế",
    "lessons": [
     "Mẫu tàu chở khí (16/12): giữ một đồng hồ căng thẳng trên màn hình suốt video (kim áp suất có vạch đỏ), kim lên mỗi lần thất bại và hạ xuống ở đáp án.",
@@ -301,7 +304,8 @@
    "brief_vi": "Phân cảnh quanh một vật chính đổi trạng thái qua từng cảnh, kèm một bảng tỉ số nhỏ luôn ở cùng một góc để người xem theo được tiến độ.",
    "credits": [
     "2026-12-19-knuckle-cracking-myth",
-    "2026-12-20-sidewalk-lines-planned-cracks"
+    "2026-12-20-sidewalk-lines-planned-cracks",
+    "2026-12-25-hydrants-stay-empty"
    ]
   },
   {
@@ -315,7 +319,7 @@
    "score": 64,
    "real": 42,
    "test": 86,
-   "videos": 16,
+   "videos": 17,
    "status": "giữ ghế",
    "lessons": [
     "Sau lỗi lặp ô do SVG blur ở video kẹo cao su, 3 video 19/12 bỏ hẳn blur và cắt cảnh 1,5-3 giây; soát bảng 2 khung/giây đều sạch: giữ quy tắc không dùng blur.",
@@ -341,7 +345,8 @@
     "2026-12-20-sidewalk-lines-planned-cracks",
     "2026-12-23-train-tracks-on-rocks",
     "2026-12-24-eleven-days-awake",
-    "2026-12-24-heat-through-your-head"
+    "2026-12-24-heat-through-your-head",
+    "2026-12-25-hydrants-stay-empty"
    ]
   },
   {
@@ -474,7 +479,7 @@
    "score": 69,
    "real": 49,
    "test": 89,
-   "videos": 9,
+   "videos": 10,
    "status": "giữ ghế",
    "lessons": [
     "Video tàu chở khí có khoảng 18 tiếng trong 2 phút, tiếng tích tắc của đồng hồ nhanh dần theo độ nguy hiểm; cảnh đời thường (bếp nấu súp) để tiếng động của chính nó dẫn dắt.",
@@ -494,7 +499,8 @@
     "2026-12-22-hold-in-a-sneeze",
     "2026-12-22-hairy-new-tires",
     "2026-12-23-swallow-your-gum",
-    "2026-12-23-five-second-rule"
+    "2026-12-23-five-second-rule",
+    "2026-12-25-hydrants-stay-empty"
    ]
   },
   {
@@ -611,7 +617,7 @@
    "score": 64,
    "real": 42,
    "test": 86,
-   "videos": 23,
+   "videos": 24,
    "status": "giữ ghế",
    "lessons": [
     "Video đường ray phải giảm độ cong của ray về đúng 1-2 ft theo nguồn và hạ chậu xương rồng xuống đất: cảnh nào có số đo trong nguồn thì soát tỉ lệ trên hình với số đó.",
@@ -644,7 +650,8 @@
     "2026-12-23-five-second-rule",
     "2026-12-23-train-tracks-on-rocks",
     "2026-12-24-eleven-days-awake",
-    "2026-12-24-heat-through-your-head"
+    "2026-12-24-heat-through-your-head",
+    "2026-12-25-hydrants-stay-empty"
    ]
   },
   {
@@ -685,13 +692,15 @@
    "score": 86,
    "real": null,
    "test": 86,
-   "videos": 0,
+   "videos": 1,
    "status": "mới",
    "lessons": [
     "Gắn cờ lỗi phân phối khi một bài dưới 1/4 median nền tảng ở T+24 h, trước khi ai đánh giá nội dung."
    ],
    "brief_vi": "Coi mỗi nền tảng là một kênh riêng: kiểm phân phối từng nền tảng 24 giờ sau khi đăng, bài nào dưới 1/4 trung vị của nền tảng đó thì gắn cờ lỗi phân phối trước khi ai đánh giá nội dung, và dời khung giờ theo số chứ không theo thói quen.",
-   "credits": []
+   "credits": [
+    "2026-12-25-hydrants-stay-empty"
+   ]
   },
   {
    "id": "analyst",
@@ -748,54 +757,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-15T14:36:00-08:00",
-   "thread": "Video 2026-12-19-all-the-gold-cube",
-   "frm": "type",
-   "text": "Ghi rõ nguồn giá dưới số tiền ('at ~$3,700/oz, Dec 2026') vì giá vàng đổi mỗi ngày; nói 'about three thousand' cho phần mỗi người (tính ra $3.250)."
-  },
-  {
-   "t": "2026-12-15T14:47:00-08:00",
-   "thread": "Video 2026-12-19-all-the-gold-cube",
-   "frm": "qa",
-   "text": "Bản render 67,9 giây, -15,3 LUFS chuẩn hoá về -14,3, đỉnh -1,3 dB; kết A/B khác video trước (vòng lặp); số 224.200 t, 22,6 m, 4,6 bể kiểm lại khớp: đạt."
-  },
-  {
-   "t": "2026-12-15T19:30:00-08:00",
-   "thread": "Video 2026-12-19-sugar-hyper-myth",
-   "frm": "trend",
-   "text": "Chủ kênh đặt mục tiêu 10k view mỗi video. Chọn chuyện hoang đường 'đường làm trẻ quậy' vì nhóm chuyện hoang đường là nhóm từng bùng nổ trên Facebook (pin 5.107, chế độ máy bay 4.902)."
-  },
-  {
-   "t": "2026-12-15T19:40:00-08:00",
-   "thread": "Video 2026-12-19-sugar-hyper-myth",
-   "frm": "research",
-   "text": "Ba nguồn gốc: NEJM 1994 mù đôi 39 chỉ số không khác; JAMA 1995 gộp 16 báo cáo; nghiên cứu 1994 35 bé trai đều uống nước không đường, mẹ được bảo là có đường thì chấm con 'quậy' hơn."
-  },
-  {
-   "t": "2026-12-15T19:55:00-08:00",
-   "thread": "Video 2026-12-19-sugar-hyper-myth",
-   "frm": "sfx",
-   "text": "Theo RUNBOOK 2S: 8 tiếng động (bóng nổ, soda, trẻ con, thìa, phong bì, đóng dấu, rót, máy ảnh) + nhạc ngắt ở câu kết quả. Phải tự tổng hợp vì mạng chặn Epidemic."
-  },
-  {
-   "t": "2026-12-15T20:20:00-08:00",
-   "thread": "Video 2026-12-19-sugar-hyper-myth",
-   "frm": "motion",
-   "text": "Ảnh tĩnh bắt 1 lỗi: chữ '???' và tên chế độ ăn đè nhau lúc chuyển; xếp chồng lại thành 1 ô cố định. Thêm thanh đo 'hyper' tụt dần theo bằng chứng."
-  },
-  {
-   "t": "2026-12-15T20:45:00-08:00",
-   "thread": "Video 2026-12-19-sugar-hyper-myth",
-   "frm": "qa",
-   "text": "Render 69,2 giây, chuẩn hoá -14,3 LUFS; câu mở 3,5 giây nói thẳng kết luận; kết vòng lặp khác video trước (câu hỏi A/B): đạt."
-  },
-  {
-   "t": "2026-12-15T22:37:00-08:00",
-   "thread": "Họp tối 15/12",
-   "frm": "analyst",
-   "text": "Số ngày 14/12 (Facebook view / giây xem / TikTok): đồ vật có tính năng bí mật 348 / 14 / 109, incognito 202 / 6 / 87, năm nhuận 192 / 14 / 124, khoá kéo 10 / 3 / 83, thẻ không pin 0 / 0 / 92. Chỉ 1/5 video vượt trung vị Facebook 245, cả 5 dưới trung vị TikTok 137; bài ngày 15/12 chưa có số liệu. Mục tiêu 10.000 view của anh Minh: video tốt nhất kênh hiện là 5.147, chưa video nào đạt."
-  },
   {
    "t": "2026-12-15T22:38:00-08:00",
    "thread": "Họp tối 15/12",
@@ -1467,6 +1428,54 @@
    "thread": "Họp tối 19/12",
    "frm": "showrunner",
    "text": "Ưu tiên duy nhất cho ngày mai: tìm vì sao TikTok có 5 bài gần 0 view; Ugo kiểm từng bài TikTok mới sau 2 giờ, và commit video nào cũng phải có credits của cả kíp. Chia lượt vẫn 1-1-1 cho tới khi mỗi kiểu có 2 video đủ 48 giờ."
+  },
+  {
+   "t": "2026-12-20T10:36:00-08:00",
+   "thread": "Video 2026-12-25-hydrants-stay-empty",
+   "frm": "trend",
+   "text": "Lượt 10:23 kiểu Things Explained: vì sao trụ cứu hỏa rỗng bên trong. Đồ vật ai cũng thấy ngoài phố, mùa đông nên có lý do để xem ngay."
+  },
+  {
+   "t": "2026-12-20T10:36:00-08:00",
+   "thread": "Video 2026-12-25-hydrants-stay-empty",
+   "frm": "hook",
+   "text": "Câu mở 3,5 giây, dưới mốc 4 giây họp tối qua đặt: \"First day on the city water crew. You fix fire hydrants.\""
+  },
+  {
+   "t": "2026-12-20T10:36:00-08:00",
+   "thread": "Video 2026-12-25-hydrants-stay-empty",
+   "frm": "story",
+   "text": "Mảng miếng của Gus lần này là treo ống tưới cuộn vòng mỗi tối cho ráo nước; cuối video chính mảng miếng đó giải thích vì sao trụ phải rỗng."
+  },
+  {
+   "t": "2026-12-20T10:36:00-08:00",
+   "thread": "Video 2026-12-25-hydrants-stay-empty",
+   "frm": "factcheck",
+   "text": "Mình phản đối câu nước chảy \"ngược về ống chính\" lấy từ Gizmodo vì Wikipedia mô tả khác, nên kịch bản chỉ nói nước thoát khỏi thân trụ. Bỏ năm của vụ ở Florida vì trang AOL không ghi rõ năm."
+  },
+  {
+   "t": "2026-12-20T10:36:00-08:00",
+   "thread": "Video 2026-12-25-hydrants-stay-empty",
+   "frm": "motion",
+   "text": "Toàn bộ vẽ bằng code: mặt cắt trụ có đường đóng băng, cần dài, van chính, van xả, ô tô tông và cột nước. Host Higgsfield vẫn bị chặn nên 0 credits."
+  },
+  {
+   "t": "2026-12-20T10:36:00-08:00",
+   "thread": "Video 2026-12-25-hydrants-stay-empty",
+   "frm": "sfx",
+   "text": "14 tiếng động: có thêm còi hú tự tạo; tiếng đào tạm dùng tiếng sỏi lạo xạo."
+  },
+  {
+   "t": "2026-12-20T10:36:00-08:00",
+   "thread": "Video 2026-12-25-hydrants-stay-empty",
+   "frm": "publish",
+   "text": "Hẹn 08:07 PT 24/12. Sau khi đăng 2 giờ mình sẽ mở link TikTok công khai để kiểm tra lỗi 0 view như họp tối qua dặn."
+  },
+  {
+   "t": "2026-12-20T10:36:00-08:00",
+   "thread": "Video 2026-12-25-hydrants-stay-empty",
+   "frm": "qa",
+   "text": "Sheet 2 khung/giây sạch. Đã sửa nhãn MAIN VALVE bị cắt ở mép phải. Âm -14,2 LUFS, đỉnh -1,4 dB."
   }
  ],
  "tryouts": [

@@ -1,0 +1,87 @@
+[
+ {
+  "id": "hook",
+  "say": "First day on the city water crew. You fix fire hydrants.",
+  "dur": 3.468
+ },
+ {
+  "id": "gus",
+  "say": "This is Gus. Every night he hangs his garden hose in loops, so every last drop drains out. Nobody knows why.",
+  "dur": 7.556
+ },
+ {
+  "id": "job",
+  "say": "Winter is coming, and this hydrant needs work. You open it up. The barrel is empty. Bone dry.",
+  "dur": 5.916
+ },
+ {
+  "id": "instinct",
+  "say": "Weird. Shouldn't a fire hydrant be full of water, ready to go?",
+  "dur": 3.523
+ },
+ {
+  "id": "swap",
+  "say": "So you swap in a warm climate hydrant, the kind that stays full of water all the time, with its valves up top.",
+  "dur": 7.167
+ },
+ {
+  "id": "night",
+  "say": "That night, it drops way below freezing. And water grows about nine percent when it turns to ice.",
+  "dur": 5.894
+ },
+ {
+  "id": "burst",
+  "say": "The ice has nowhere to go. It pushes on the iron from the inside, until the barrel cracks.",
+  "dur": 5.845
+ },
+ {
+  "id": "fire",
+  "say": "Next morning, there's a fire down the street. The fire crew hooks up to your hydrant. Nothing comes out. It's frozen solid.",
+  "dur": 7.415
+ },
+ {
+  "id": "back",
+  "say": "Gus walks over. He doesn't yell. He just points at his garden hose.",
+  "dur": 4.162
+ },
+ {
+  "id": "hose",
+  "say": "No water left inside means nothing to freeze.",
+  "dur": 3.166
+ },
+ {
+  "id": "deep",
+  "say": "That's how hydrants in cold places work. The main valve sits deep underground, below the frost line, where the ground doesn't freeze.",
+  "dur": 8.491
+ },
+ {
+  "id": "rod",
+  "say": "A long rod runs from the nut on top down to that valve. Turn the nut, and water rushes up the barrel.",
+  "dur": 6.364
+ },
+ {
+  "id": "drain",
+  "say": "Close it, and a small drain valve opens at the bottom. The water drains out of the barrel, so the part above ground stays empty.",
+  "dur": 8.08
+ },
+ {
+  "id": "crash",
+  "say": "Bonus: if a car knocks one over, the valve is still shut, deep underground. Many are even built with bolts that are meant to snap.",
+  "dur": 8.23
+ },
+ {
+  "id": "warm",
+  "say": "In warm places, hydrants stay full. So when a car hits one there, you can get a geyser, like this one in Florida.",
+  "dur": 7.024
+ },
+ {
+  "id": "nut",
+  "say": "And that odd five sided nut on top? A normal wrench won't turn it. Fire crews carry a special one.",
+  "dur": 6.464
+ },
+ {
+  "id": "end",
+  "say": "Gus hands you his hose. You hang it in loops. Every last drop.",
+  "dur": 3.99
+ }
+]
