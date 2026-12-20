@@ -1,0 +1,9 @@
+[
+ {"id": "hook", "say": "Shaving does not make your hair grow back thicker."},
+ {"id": "pencil", "say": "A hair tapers like a pencil. The razor chops off the thin tip and leaves a flat, blunt end. That's why stubble feels rough."},
+ {"id": "dark", "say": "New stubble also looks darker, because the sun hasn't had time to bleach it yet."},
+ {"id": "test", "say": "Scientists tested this in nineteen twenty-eight. Same razors, same soap, same water. Shaving didn't speed up beard growth at all.", "drop": true},
+ {"id": "legs", "say": "In nineteen seventy, five men shaved only one leg for months. Thickness, roughness, speed: no difference between the legs."},
+ {"id": "root", "say": "Your hair is built deep under the skin, in the root. The razor never even touches it."},
+ {"id": "cta", "say": "So your stubble is lying to you. Same hair, blunter tip. Follow for more."}
+]

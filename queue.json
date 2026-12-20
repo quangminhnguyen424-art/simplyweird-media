@@ -1675,9 +1675,25 @@
     "https://www.burkemuseum.org/collections-and-research/biology/arachnology-and-entomology/spider-myths/myth-you-swallow-spiders",
     "https://www.iflscience.com/why-does-everyone-think-we-swallow-spiders-in-our-sleep-all-the-time-77572"
    ],
+   "status": "scheduled",
+   "style": "classic",
+   "note": "48h proof push, short cut 54 s",
+   "scheduled_for": "2026-12-20T20:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-2802277178139981516"
+  },
+  {
+   "file": "videos/2026-12-21-shaving-thicker-hair.mp4",
+   "kind": "short",
+   "episode": "2026-12-21-shaving-thicker-hair",
+   "chapter": 0,
+   "title": "Does shaving make hair grow back thicker? 🪒",
+   "sources": [
+    "https://www.scientificamerican.com/article/fact-or-fiction-if-you-shave-or-wax-your-hair-will-come-back-thicker/",
+    "https://sites.utexas.edu/think-twice/does-shaving-make-hair-grow-back-thicker-and-darker/"
+   ],
    "status": "ready",
    "style": "classic",
-   "note": "48h proof push, short cut 54 s"
+   "note": "48h proof push, short cut 47 s"
   }
  ]
 }
