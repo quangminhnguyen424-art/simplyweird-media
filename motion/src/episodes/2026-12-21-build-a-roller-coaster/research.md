@@ -1,0 +1,8 @@
+# If you build a roller coaster, don't forget... (build-up format test)
+Format test from the Dec 20 scout report (/mnt/project-files/research/scout/2026-12-20-trinh-sat-100k.md): "If you build X, don't forget Y" chains (@TimeTalkk, @codebruhh).
+- Wheels: modern steel coaster trains use road (running) wheels on top, side-friction (guide) wheels, and up-stop wheels under the rail so the train can't lift off on airtime hills. Source: HowStuffWorks "How Roller Coasters Work"; Wikipedia "Roller coaster elements" / "Roller coaster wheel assembly".
+- Lift hill: coaster cars have no engine; a chain lift pulls the train up, then gravity powers the ride. Anti-rollback "dogs" on the cars drop into a toothed rack beside the chain, making the clack-clack sound and stopping a rollback if the chain fails. Source: HowStuffWorks; Wikipedia "Lift hill" (anti-rollback device).
+- Lap bars/restraints lock in ratcheting steps. Wikipedia "Lap bar".
+- Loops: Flip Flap Railway, Coney Island, 1895, had a near-circular loop; riders suffered neck/whiplash injuries from the high g-forces. Modern loops use a clothoid (teardrop) shape, first on Revolution (Six Flags Magic Mountain, 1976, Werner Stengel). Source: Wikipedia "Flip Flap Railway", "Vertical loop".
+- Magnetic (eddy-current) brakes: copper/aluminum fins on the train pass between permanent magnets; eddy currents slow the train without contact. Source: Wikipedia "Magnetic brake"/"Eddy current brake".
+- Block system: track split into blocks, only one train per block, brakes hold a train until the block ahead is clear. Source: Wikipedia "Roller coaster elements" (block brakes).

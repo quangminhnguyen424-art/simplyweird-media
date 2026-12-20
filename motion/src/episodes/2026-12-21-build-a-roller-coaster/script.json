@@ -1,0 +1,12 @@
+[
+ {"id": "hook", "say": "If you build a roller coaster, don't forget the wheels under the track."},
+ {"id": "car", "say": "You start with a car on a rail. But over the top of a hill, the car wants to lift right off the track."},
+ {"id": "upstop", "say": "So you add a third set of wheels that grab the rail from underneath. Those are upstop wheels. Now you can't fly off."},
+ {"id": "lift", "say": "But a coaster has no engine. So a chain drags you up a giant hill. That's the lift hill. Gravity does the rest."},
+ {"id": "ratchet", "say": "But what if the chain snaps? So you add a metal latch that drops into teeth all the way up. That clack clack clack? It's stopping you from rolling back."},
+ {"id": "bars", "say": "But over the top, you float out of your seat. So you add a lap bar that locks one click at a time."},
+ {"id": "loop", "say": "Want a loop? Don't make it a circle. In eighteen ninety-five, a perfectly round loop gave riders whiplash. So modern loops are stretched into a teardrop.", "drop": true},
+ {"id": "brakes", "say": "But now you're coming in way too fast. So you bolt metal fins under the car and pass them between magnets. They slow you down without even touching."},
+ {"id": "blocks", "say": "But another train is still in the station. So you split the track into blocks. Only one train is ever allowed in a block."},
+ {"id": "cta", "say": "Remember those wheels under the track? They're why you're still on it. And that's how you build a..."}
+]

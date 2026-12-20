@@ -1691,9 +1691,27 @@
     "https://www.scientificamerican.com/article/fact-or-fiction-if-you-shave-or-wax-your-hair-will-come-back-thicker/",
     "https://sites.utexas.edu/think-twice/does-shaving-make-hair-grow-back-thicker-and-darker/"
    ],
-   "status": "ready",
+   "status": "scheduled",
    "style": "classic",
-   "note": "48h proof push, short cut 47 s"
+   "note": "48h proof push, short cut 47 s",
+   "scheduled_for": "2026-12-21T14:07",
+   "metricool_id": 477429655
+  },
+  {
+   "file": "videos/2026-12-21-build-a-roller-coaster.mp4",
+   "kind": "short",
+   "episode": "2026-12-21-build-a-roller-coaster",
+   "chapter": 0,
+   "title": "If you build a roller coaster, don't forget THESE 🎢",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Flip_Flap_Railway",
+    "https://en.wikipedia.org/wiki/Vertical_loop",
+    "https://en.wikipedia.org/wiki/Eddy_current_brake",
+    "https://science.howstuffworks.com/engineering/structural/roller-coaster.htm"
+   ],
+   "status": "ready",
+   "style": "build_up",
+   "note": "48h proof push, tests 'If you build X' build-up format, 75 s"
   }
  ]
 }
