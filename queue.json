@@ -1659,8 +1659,10 @@
     "https://gizmodo.com/why-fire-hydrants-don-t-freeze-and-burst-during-winter-1619974872",
     "https://www.usgs.gov/water-science-school/science/water-density"
    ],
-   "status": "ready",
-   "style": "things_explained"
+   "status": "scheduled",
+   "style": "things_explained",
+   "scheduled_for": "2026-12-24T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6072277734012991009"
   }
  ]
 }
