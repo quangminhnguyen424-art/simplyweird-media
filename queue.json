@@ -1643,8 +1643,10 @@
     "https://www.grough.co.uk/magazine/2008/12/19/hats-heads-and-heat-medics-debunk-decades-old-myth",
     "https://pubmed.ncbi.nlm.nih.gov/16614357/"
    ],
-   "status": "ready",
-   "style": "classic"
+   "status": "scheduled",
+   "style": "classic",
+   "scheduled_for": "2026-12-23T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7207584971053577593"
   }
  ]
 }
