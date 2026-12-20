@@ -1675,8 +1675,10 @@
     "https://www.weather.gov/safety/lightning-odds",
     "https://www.livescience.com/health/what-happens-if-you-get-struck-by-lightning-and-survive"
    ],
-   "status": "ready",
-   "style": "zack"
+   "status": "scheduled",
+   "style": "zack",
+   "scheduled_for": "2026-12-24T12:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=9052238867644566983"
   }
  ]
 }
