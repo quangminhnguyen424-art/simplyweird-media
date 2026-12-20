@@ -1663,6 +1663,20 @@
    "style": "things_explained",
    "scheduled_for": "2026-12-24T08:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6072277734012991009"
+  },
+  {
+   "file": "videos/2026-12-25-struck-by-lightning.mp4",
+   "kind": "short",
+   "episode": "2026-12-25-struck-by-lightning",
+   "chapter": 0,
+   "title": "What happens if you get struck by lightning?",
+   "sources": [
+    "https://www.weather.gov/safety/lightning-struck",
+    "https://www.weather.gov/safety/lightning-odds",
+    "https://www.livescience.com/health/what-happens-if-you-get-struck-by-lightning-and-survive"
+   ],
+   "status": "ready",
+   "style": "zack"
   }
  ]
 }

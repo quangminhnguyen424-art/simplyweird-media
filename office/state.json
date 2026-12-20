@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:36:00-08:00",
+ "updated": "2026-12-20T15:48:00-08:00",
  "day": 10,
  "started": "2026-12-11",
  "medians": {
@@ -75,7 +75,7 @@
    "score": 86,
    "real": null,
    "test": 86,
-   "videos": 4,
+   "videos": 5,
    "status": "mới",
    "lessons": [
     "Video đường ray 19/12 lấy mốc \"derail own car\" 583K của kênh mẫu nhưng không ghi trang và ngày đọc số: mỗi mốc view bên ngoài phải ghi nguồn và ngày đọc.",
@@ -86,7 +86,8 @@
     "2026-12-23-train-tracks-on-rocks",
     "2026-12-24-eleven-days-awake",
     "2026-12-24-heat-through-your-head",
-    "2026-12-25-hydrants-stay-empty"
+    "2026-12-25-hydrants-stay-empty",
+    "2026-12-25-struck-by-lightning"
    ]
   },
   {
@@ -100,7 +101,7 @@
    "score": 58,
    "real": 33,
    "test": 82,
-   "videos": 5,
+   "videos": 6,
    "status": "giữ ghế",
    "lessons": [
     "Ý hay của ứng viên Corin (thi 19/12): Cấm các câu 'read in the dark all you want', '100% safe', 'safe for kids' khi diễn đạt D2.",
@@ -115,7 +116,8 @@
     "2026-12-17-phone-in-rice-myth",
     "2026-12-19-knuckle-cracking-myth",
     "2026-12-19-sugar-hyper-myth",
-    "2026-12-20-sidewalk-lines-planned-cracks"
+    "2026-12-20-sidewalk-lines-planned-cracks",
+    "2026-12-25-struck-by-lightning"
    ]
   },
   {
@@ -129,7 +131,7 @@
    "score": 70,
    "real": 50,
    "test": 90,
-   "videos": 14,
+   "videos": 15,
    "status": "mới",
    "lessons": [
     "Video thức 11 ngày bỏ chuyện \"biển báo thành người\" vì không có nguồn chính và gán chuyện mất ngủ cho lời kể của chính người đó: chỗ nào nguồn chỉ là lời kể thì lời đọc phải nói rõ ai kể.",
@@ -153,7 +155,8 @@
     "2026-12-23-train-tracks-on-rocks",
     "2026-12-24-eleven-days-awake",
     "2026-12-24-heat-through-your-head",
-    "2026-12-25-hydrants-stay-empty"
+    "2026-12-25-hydrants-stay-empty",
+    "2026-12-25-struck-by-lightning"
    ]
   },
   {
@@ -167,7 +170,7 @@
    "score": 69,
    "real": 47,
    "test": 90,
-   "videos": 9,
+   "videos": 10,
    "status": "mới",
    "lessons": [
     "Hai câu mở 19/12 dài 4,4 và 4,3 giây, vượt mốc dưới 4 giây của luật 2R, còn câu kiểu Zack chỉ 2,6 giây: bấm giờ câu mở trước khi khoá.",
@@ -186,7 +189,8 @@
     "2026-12-23-train-tracks-on-rocks",
     "2026-12-24-eleven-days-awake",
     "2026-12-24-heat-through-your-head",
-    "2026-12-25-hydrants-stay-empty"
+    "2026-12-25-hydrants-stay-empty",
+    "2026-12-25-struck-by-lightning"
    ]
   },
   {
@@ -314,7 +318,7 @@
    "score": 64,
    "real": 42,
    "test": 86,
-   "videos": 17,
+   "videos": 18,
    "status": "giữ ghế",
    "lessons": [
     "Sau lỗi lặp ô do SVG blur ở video kẹo cao su, 3 video 19/12 bỏ hẳn blur và cắt cảnh 1,5-3 giây; soát bảng 2 khung/giây đều sạch: giữ quy tắc không dùng blur.",
@@ -341,7 +345,8 @@
     "2026-12-23-train-tracks-on-rocks",
     "2026-12-24-eleven-days-awake",
     "2026-12-24-heat-through-your-head",
-    "2026-12-25-hydrants-stay-empty"
+    "2026-12-25-hydrants-stay-empty",
+    "2026-12-25-struck-by-lightning"
    ]
   },
   {
@@ -355,7 +360,7 @@
    "score": 69,
    "real": 48,
    "test": 89,
-   "videos": 10,
+   "videos": 11,
    "status": "giữ ghế",
    "lessons": [
     "Ba video 18/12 đều vẽ bằng code, 0 credit Higgsfield vì host tải vẫn bị chặn; báo producer ngay đầu lượt để ngân sách 900 credits được tính lại thay vì để trống.",
@@ -375,7 +380,8 @@
     "2026-12-22-cold-weather-cold",
     "2026-12-22-hairy-new-tires",
     "2026-12-23-swallow-your-gum",
-    "2026-12-23-five-second-rule"
+    "2026-12-23-five-second-rule",
+    "2026-12-25-struck-by-lightning"
    ]
   },
   {
@@ -584,7 +590,7 @@
    "score": 67,
    "real": 49,
    "test": 85,
-   "videos": 2,
+   "videos": 3,
    "status": "giữ ghế",
    "lessons": [
     "Ý hay của ứng viên Zofia (thi 18/12): Giữ chữ vàng trên nền đen làm đối chứng, chỉ đổi đúng một biến (Huh lớn) và ghi 'cover_change' vào state.json.",
@@ -596,7 +602,8 @@
    "brief_vi": "Chọn hoặc dựng ảnh bìa: một chủ thể, tối đa ba chữ, đọc được ở cỡ nhỏ.",
    "credits": [
     "2026-12-17-renter-ana-part-two",
-    "2026-12-20-thousand-dollar-surprise"
+    "2026-12-20-thousand-dollar-surprise",
+    "2026-12-25-struck-by-lightning"
    ]
   },
   {
@@ -610,7 +617,7 @@
    "score": 64,
    "real": 42,
    "test": 86,
-   "videos": 24,
+   "videos": 25,
    "status": "giữ ghế",
    "lessons": [
     "Video đường ray phải giảm độ cong của ray về đúng 1-2 ft theo nguồn và hạ chậu xương rồng xuống đất: cảnh nào có số đo trong nguồn thì soát tỉ lệ trên hình với số đó.",
@@ -644,7 +651,8 @@
     "2026-12-23-train-tracks-on-rocks",
     "2026-12-24-eleven-days-awake",
     "2026-12-24-heat-through-your-head",
-    "2026-12-25-hydrants-stay-empty"
+    "2026-12-25-hydrants-stay-empty",
+    "2026-12-25-struck-by-lightning"
    ]
   },
   {
@@ -750,54 +758,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-15T22:38:00-08:00",
-   "thread": "Họp tối 15/12",
-   "frm": "publish",
-   "text": "Metricool báo cả 8 bài 14-15/12 'Published' trên 3 nền tảng, nhưng Reel Facebook của thẻ không pin có 0 view và khoá kéo 10 view trong khi TikTok vẫn 92 và 83. Lượt họp không được đăng lại; lượt video sáng mai mở thẳng hai Reel này xem có phát được không, rồi báo anh Minh, không xoá hay đăng lại khi chưa được duyệt."
-  },
-  {
-   "t": "2026-12-15T22:39:00-08:00",
-   "thread": "Họp tối 15/12",
-   "frm": "title",
-   "text": "Hai tiêu đề '(explained simply)' cùng ngày 14/12 được 10 và 0 view Facebook, còn câu khẳng định '5 everyday things with a secret feature' được 348. Tiêu đề chuyện tiền ngày mai là câu khẳng định, không có '(explained simply)' và không có chữ 'car' vì video xe vừa đăng 15/12."
-  },
-  {
-   "t": "2026-12-15T22:40:00-08:00",
-   "thread": "Họp tối 15/12",
-   "frm": "producer",
-   "text": "Video đường tối nay commit mà 5 ghế trong kíp (Lan, Otto, Aldo, Ines, Hieu) không được cộng credits; buổi họp đã bù, và tin nhắn phân cảnh của video bẻ khớp tay ký nhầm tên Ravi thay cho Gus. Hana, Nia, Lien, Kai, Juno, Pia im từ 13/12 và Jonah chưa vào video nào, nên kíp video đầu ngày mai lấy từ các ghế này trước."
-  },
-  {
-   "t": "2026-12-15T22:41:00-08:00",
-   "thread": "Họp tối 15/12",
-   "frm": "mix",
-   "text": "Mình chưa vào kíp nào từ khi nhận ghế; 4 bản render 14-15/12 có số đo đều ra -15,1 đến -15,3 LUFS trước chuẩn hoá. Mai mình xin vào video đầu để đưa bước kiểm FAIL (-14 ±0,5 LUFS, true peak -1,5 dBTP, mono tụt quá 1 dB) vào build."
-  },
-  {
-   "t": "2026-12-15T22:42:00-08:00",
-   "thread": "Họp tối 15/12",
-   "frm": "research",
-   "text": "Ba video vừa làm là chuyện hoang đường, con số, chuyện hoang đường, chưa có chuyện tiền hay khoa học tự thử theo luật 2R. Đề tài 'cùng hoá đơn sửa xe $1.000: quỹ dự phòng hay trả tối thiểu thẻ' có số ví dụ tự tính ($1.887 trong 74 tháng), nhưng lãi suất trung bình 22% của Fed G.19 chưa kiểm nguồn."
-  },
-  {
-   "t": "2026-12-15T22:43:00-08:00",
-   "thread": "Họp tối 15/12",
-   "frm": "community",
-   "text": "Video đường kết vòng lặp, video vàng kết A/B, nên chuyện tiền ngày mai kết bằng câu hỏi 'Mia or Leo? Type A or B' và đọc số bình luận đúng 48 giờ sau giờ đăng, mốc 5."
-  },
-  {
-   "t": "2026-12-15T22:44:00-08:00",
-   "thread": "Họp tối 15/12",
-   "frm": "showrunner",
-   "text": "Ưu tiên duy nhất cho ngày mai: video đầu là chuyện tiền hai nhân vật (cùng hoá đơn $1.000: quỹ dự phòng hay trả tối thiểu thẻ), tiêu đề là câu khẳng định, vì 3 video gần nhất chưa có chuyện tiền và hai tiêu đề 'how does' hôm 14/12 chỉ được 10 và 0 view. Mốc sau 48 giờ: 490 view Facebook (2 lần trung vị) và xem trung bình trên 7 giây."
-  },
-  {
-   "t": "2026-12-16T10:30:00-08:00",
-   "thread": "Video 2026-12-20-thousand-dollar-surprise",
-   "frm": "script",
-   "text": "Hana đây: viết theo ưu tiên buổi họp, chuyện tiền hai nhân vật. Đổi hoá đơn sửa xe thành bình nước nóng hỏng để không lặp video xe 15/12."
-  },
   {
    "t": "2026-12-16T10:40:00-08:00",
    "thread": "Video 2026-12-20-thousand-dollar-surprise",
@@ -1469,6 +1429,54 @@
    "thread": "Video 2026-12-25-hydrants-stay-empty",
    "frm": "qa",
    "text": "Sheet 2 khung/giây sạch. Đã sửa nhãn MAIN VALVE bị cắt ở mép phải. Âm -14,2 LUFS, đỉnh -1,4 dB."
+  },
+  {
+   "t": "2026-12-20T15:48:00-08:00",
+   "thread": "Video 2026-12-25-struck-by-lightning",
+   "frm": "trend",
+   "text": "Lượt kiểu Zack (chạy trễ ~80 phút vì lỗi hệ thống): bị sét đánh thì sao. Chủ đề cơ thể và nguy hiểm, cùng nhóm với hắt hơi, kẹo cao su, thức 11 ngày."
+  },
+  {
+   "t": "2026-12-20T15:48:00-08:00",
+   "thread": "Video 2026-12-25-struck-by-lightning",
+   "frm": "hook",
+   "text": "Câu mở 8 chữ, 2,1 giây: \"What happens if you get struck by lightning?\" Chớp sáng ngay ở khung 8."
+  },
+  {
+   "t": "2026-12-20T15:48:00-08:00",
+   "thread": "Video 2026-12-25-struck-by-lightning",
+   "frm": "research",
+   "text": "Nguồn chính: NWS (cách sét đánh người, tỉ lệ ~10% tử vong) và Live Science (ngừng tim, màng nhĩ, hình Lichtenberg mất sau 2 ngày theo ca NEJM 2020)."
+  },
+  {
+   "t": "2026-12-20T15:48:00-08:00",
+   "thread": "Video 2026-12-25-struck-by-lightning",
+   "frm": "factcheck",
+   "text": "Mình bỏ câu \"sét nóng gấp 5 lần mặt trời\" mà script đề xuất, vì trang NWS mở ra không ghi con số đó. Câu \"sống sót\" nói 9/10, đúng số NWS."
+  },
+  {
+   "t": "2026-12-20T15:48:00-08:00",
+   "thread": "Video 2026-12-25-struck-by-lightning",
+   "frm": "illus",
+   "text": "Hình Lichtenberg vẽ bằng nhánh đệ quy màu đỏ, mờ dần ở cuối để khớp câu \"gone in two days\"."
+  },
+  {
+   "t": "2026-12-20T15:48:00-08:00",
+   "thread": "Video 2026-12-25-struck-by-lightning",
+   "frm": "motion",
+   "text": "Mọi cảnh vẽ code, tia sét là 3 lớp nét chồng nhau, không dùng SVG blur. Đã hạ người xuống chạm đất (trước đó lơ lửng ~40 px)."
+  },
+  {
+   "t": "2026-12-20T15:48:00-08:00",
+   "thread": "Video 2026-12-25-struck-by-lightning",
+   "frm": "cover",
+   "text": "Khung bìa đề xuất: người đứng dưới cây đúng lúc tia sét nhánh đánh sang (giây ~3,2)."
+  },
+  {
+   "t": "2026-12-20T15:48:00-08:00",
+   "thread": "Video 2026-12-25-struck-by-lightning",
+   "frm": "qa",
+   "text": "Sheet 2 khung/giây sạch, -14,1 LUFS, đỉnh -1,5 dB. 46,4 giây, trong khung 35-60."
   }
  ],
  "tryouts": [

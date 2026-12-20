@@ -1,0 +1,52 @@
+[
+ {
+  "id": "hook",
+  "say": "What happens if you get struck by lightning?",
+  "dur": 2.143
+ },
+ {
+  "id": "tree",
+  "say": "You're standing under a tree in a storm. Bad idea.",
+  "dur": 3.01
+ },
+ {
+  "id": "side",
+  "say": "Lightning hits the tree, and part of it jumps to you. That's called a side flash.",
+  "dur": 4.547
+ },
+ {
+  "id": "volts",
+  "say": "Millions of volts go through you, in a fraction of a second.",
+  "dur": 3.307
+ },
+ {
+  "id": "heart",
+  "say": "The biggest danger is your heart. The shock can throw off its rhythm. That's what kills most victims.",
+  "dur": 6.168
+ },
+ {
+  "id": "ears",
+  "say": "The blast can burst your eardrums. Your clothes can catch fire.",
+  "dur": 3.739
+ },
+ {
+  "id": "fern",
+  "say": "Then a red pattern can bloom on your skin, like a fern. It's called a Lichtenberg figure. In one case, it was gone in two days.",
+  "dur": 8.066
+ },
+ {
+  "id": "survive",
+  "say": "The weird part? About nine out of ten people survive.",
+  "dur": 3.464
+ },
+ {
+  "id": "after",
+  "say": "But many live with nerve pain, memory loss, and trouble focusing.",
+  "dur": 4.026
+ },
+ {
+  "id": "end",
+  "say": "So when thunder roars, go indoors. Not under the tree.",
+  "dur": 3.459
+ }
+]
