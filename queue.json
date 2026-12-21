@@ -1694,6 +1694,22 @@
    "style": "classic",
    "scheduled_for": "2026-12-24T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7651354102500574714"
+  },
+  {
+   "file": "videos/2026-12-26-trucks-turn-right.mp4",
+   "kind": "short",
+   "episode": "2026-12-26-trucks-turn-right",
+   "chapter": 0,
+   "title": "Why do delivery trucks avoid left turns?",
+   "sources": [
+    "https://www.mentalfloss.com/transportation/cars-trucks/why-dont-ups-drivers-turn-left",
+    "https://qz.com/895691/ups-drivers-dont-turn-left-and-it-saves-them-10-million-gallons-of-gas-a-year",
+    "https://crashstats.nhtsa.dot.gov/Api/Public/Publication/811366"
+   ],
+   "status": "scheduled",
+   "style": "things_explained",
+   "scheduled_for": "2026-12-22T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8979485756424502753"
   }
  ]
 }

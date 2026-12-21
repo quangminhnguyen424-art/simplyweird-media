@@ -7,6 +7,7 @@ Reset date: not shown by the balance tool (plan "plus"); check show_plans_and_cr
 |---|---|---|---|---|
 | 2026-11-27 | demo: car engine cinematic, spark plug, wheels backwards | 3 clips | seedance_2_5 5s 720p 9:16 | 105 |
 | 2026-12-17 | power lines droop (Things Explained) | 11 stills | nano_banana_2_1 9:16 | 16.5 (not usable: cloudfront download blocked in this session; video drawn in code) |
+| 2026-12-21 | scout analysis | 3 video analyses (deep): VR headset, e-bike ladder, towed backward | video_analysis | ~4.5 (est.) |
 
 **November 2026 used: 105 / 800**
 

@@ -1,0 +1,240 @@
+[
+ {
+  "id": "hook",
+  "say": "First day at the delivery depot. You plan the truck routes.",
+  "sfx": [
+   {
+    "file": "rumble.wav",
+    "at": 0.2,
+    "gain": 0.4
+   }
+  ]
+ },
+ {
+  "id": "gus",
+  "say": "This is Gus. He never turns left. The coffee machine is on his left, so he turns right. Three times. Nobody knows why.",
+  "sfx": [
+   {
+    "file": "pop.wav",
+    "at": 3.6,
+    "gain": 0.4
+   },
+   {
+    "file": "pop.wav",
+    "at": 4.3,
+    "gain": 0.4
+   },
+   {
+    "file": "pop.wav",
+    "at": 5.0,
+    "gain": 0.4
+   }
+  ]
+ },
+ {
+  "id": "job",
+  "say": "Your truck has twenty stops today. The boss says: back by five, or we lose this customer.",
+  "sfx": [
+   {
+    "file": "slam.wav",
+    "at": 3.2,
+    "gain": 0.5
+   }
+  ]
+ },
+ {
+  "id": "plan",
+  "say": "Easy. You draw the shortest line on the map. Left, right, left, left.",
+  "sfx": [
+   {
+    "file": "pencil.wav",
+    "at": 1.6,
+    "gain": 0.5
+   }
+  ]
+ },
+ {
+  "id": "wait",
+  "say": "First left turn. You have to cross the oncoming lane, so you wait for a gap. And wait. The engine idles, burning fuel, going nowhere.",
+  "sfx": [
+   {
+    "file": "car.wav",
+    "at": 2.4,
+    "gain": 0.4
+   },
+   {
+    "file": "car.wav",
+    "at": 4.2,
+    "gain": 0.4
+   },
+   {
+    "file": "tick.wav",
+    "at": 6.0,
+    "gain": 0.4
+   }
+  ]
+ },
+ {
+  "id": "late",
+  "say": "Twenty stops, a dozen left turns, minutes lost at each one. You roll in after six. Strike one.",
+  "sfx": [
+   {
+    "file": "thud.wav",
+    "at": 5.6,
+    "gain": 0.6
+   }
+  ],
+  "drop": true
+ },
+ {
+  "id": "side",
+  "say": "Day two. You cut through side streets to skip the busy lights. Even more left turns.",
+  "sfx": [
+   {
+    "file": "whoosh.wav",
+    "at": 1.2,
+    "gain": 0.4
+   }
+  ]
+ },
+ {
+  "id": "near",
+  "say": "Then a car you didn't see. You slam the brakes. Just a scratch. Strike two.",
+  "sfx": [
+   {
+    "file": "horn.wav",
+    "at": 1.0,
+    "gain": 0.5
+   },
+   {
+    "file": "screech.wav",
+    "at": 1.9,
+    "gain": 0.5
+   },
+   {
+    "file": "thud.wav",
+    "at": 3.6,
+    "gain": 0.5
+   }
+  ]
+ },
+ {
+  "id": "stats",
+  "say": "In a big US government crash study, about twenty two percent of crashes happened while a driver was turning left. Turning right? About one percent.",
+  "sfx": [
+   {
+    "file": "beep.wav",
+    "at": 5.2,
+    "gain": 0.4
+   }
+  ]
+ },
+ {
+  "id": "back",
+  "say": "Gus walks over. He doesn't yell. He just turns right. Three times. And now he's facing left.",
+  "sfx": [
+   {
+    "file": "pop.wav",
+    "at": 2.8,
+    "gain": 0.4
+   },
+   {
+    "file": "pop.wav",
+    "at": 3.5,
+    "gain": 0.4
+   },
+   {
+    "file": "pop.wav",
+    "at": 4.2,
+    "gain": 0.4
+   }
+  ]
+ },
+ {
+  "id": "eureka",
+  "say": "Three rights make a left. And you never wait against oncoming traffic.",
+  "sfx": [],
+  "ding": true
+ },
+ {
+  "id": "ups",
+  "say": "That's what UPS does. Its route software plans mostly right turns. Drivers turn left only about ten percent of the time.",
+  "sfx": [
+   {
+    "file": "beep.wav",
+    "at": 1.6,
+    "gain": 0.4
+   }
+  ]
+ },
+ {
+  "id": "longer",
+  "say": "The route can even get a little longer. But you spend way less time sitting still, waiting to turn.",
+  "sfx": [
+   {
+    "file": "whoosh.wav",
+    "at": 2.0,
+    "gain": 0.4
+   }
+  ]
+ },
+ {
+  "id": "numbers",
+  "say": "UPS says this kind of routing saves about ten million gallons of fuel a year, and lets it run eleven hundred fewer trucks.",
+  "sfx": [
+   {
+    "file": "coin.wav",
+    "at": 3.4,
+    "gain": 0.5
+   },
+   {
+    "file": "coin.wav",
+    "at": 5.4,
+    "gain": 0.5
+   }
+  ]
+ },
+ {
+  "id": "flip",
+  "say": "One catch. In countries that drive on the left, like the UK, it flips. There, the right turn is the one that crosses traffic.",
+  "sfx": [
+   {
+    "file": "whoosh.wav",
+    "at": 2.6,
+    "gain": 0.4
+   }
+  ]
+ },
+ {
+  "id": "day3",
+  "say": "Day three. You plan it with right turns. Back at four thirty. Customer saved.",
+  "sfx": [
+   {
+    "file": "ring.wav",
+    "at": 3.4,
+    "gain": 0.4
+   }
+  ]
+ },
+ {
+  "id": "end",
+  "say": "Gus hands you a coffee. You walk back to your desk. Right. Right. Right.",
+  "sfx": [
+   {
+    "file": "pop.wav",
+    "at": 2.2,
+    "gain": 0.4
+   },
+   {
+    "file": "pop.wav",
+    "at": 2.8,
+    "gain": 0.4
+   },
+   {
+    "file": "pop.wav",
+    "at": 3.3,
+    "gain": 0.4
+   }
+  ]
+ }
+]
