@@ -1,0 +1,12 @@
+[
+ {"id": "hook", "say": "What happens if you grab a chunk of dry ice?", "sfx": [{"file": "hiss.wav", "at": 0.2, "gain": 0.5}]},
+ {"id": "cold", "say": "You pick it up with your bare hand. It's minus seventy eight degrees Celsius. About sixty degrees colder than your freezer.", "sfx": [{"file": "crackle.wav", "at": 1.0, "gain": 0.4}]},
+ {"id": "tap", "say": "A quick tap? Your skin just turns red.", "sfx": [{"file": "tick.wav", "at": 0.8, "gain": 0.5}]},
+ {"id": "hold", "say": "But you hold on. The top layer of your skin freezes almost instantly.", "sfx": [{"file": "crack.wav", "at": 2.4, "gain": 0.5}], "drop": true},
+ {"id": "cells", "say": "The cells freeze. Your blood vessels squeeze tight, and blood flow drops.", "sfx": [{"file": "groan.wav", "at": 1.4, "gain": 0.4}]},
+ {"id": "burn", "say": "Now it looks like a burn. Red, then waxy, then blisters. And the worst of it can show up a day later.", "sfx": [{"file": "sizzle.wav", "at": 0.6, "gain": 0.4}, {"file": "pop.wav", "at": 3.6, "gain": 0.5}]},
+ {"id": "gas", "say": "Meanwhile, it isn't melting. It turns straight into gas. One pound makes about two hundred fifty liters.", "sfx": [{"file": "steam.wav", "at": 0.8, "gain": 0.5}]},
+ {"id": "bottle", "say": "Seal it in a bottle, and that gas has nowhere to go. The bottle can explode.", "sfx": [{"file": "hiss.wav", "at": 1.0, "gain": 0.4}, {"file": "bang.wav", "at": 3.9, "gain": 0.7}]},
+ {"id": "car", "say": "Leave a box of it in a closed car, and the gas pushes out the air you breathe. Dizzy. Headache. You can pass out.", "sfx": [{"file": "slam.wav", "at": 0.6, "gain": 0.5}, {"file": "thud.wav", "at": 6.0, "gain": 0.5}]},
+ {"id": "end", "say": "That's why the pros use thick gloves and tongs. Not their hands.", "sfx": [{"file": "ding.wav", "at": 2.6, "gain": 0.5}], "ding": true}
+]
