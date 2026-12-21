@@ -1710,6 +1710,21 @@
    "style": "things_explained",
    "scheduled_for": "2026-12-22T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8979485756424502753"
+  },
+  {
+   "file": "videos/2026-12-26-hold-dry-ice.mp4",
+   "kind": "short",
+   "episode": "2026-12-26-hold-dry-ice",
+   "chapter": 0,
+   "title": "What happens if you grab dry ice?",
+   "sources": [
+    "https://science.howstuffworks.com/touched-dry-ice.htm",
+    "https://health.clevelandclinic.org/dry-ice-burn",
+    "https://ibc.utah.edu/library/working-safely-with-dry-ice.php",
+    "https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely"
+   ],
+   "status": "ready",
+   "style": "zack"
   }
  ]
 }

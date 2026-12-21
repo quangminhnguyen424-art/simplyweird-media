@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:55:00-08:00",
+ "updated": "2026-12-21T14:55:00-08:00",
  "day": 11,
  "started": "2026-12-11",
  "medians": {
@@ -75,7 +75,7 @@
    "score": 86,
    "real": null,
    "test": 86,
-   "videos": 7,
+   "videos": 8,
    "status": "mới",
    "lessons": [
     "Video cạo râu 20/12 đặt mốc là trung vị Facebook 245 view; theo đúng brief, mốc nên là video cũ gần nhất cùng nhóm, ở đây bẻ khớp tay 198 / 209 view.",
@@ -90,7 +90,8 @@
     "2026-12-25-hydrants-stay-empty",
     "2026-12-25-struck-by-lightning",
     "2026-12-25-shaving-thicker-myth",
-    "2026-12-26-trucks-turn-right"
+    "2026-12-26-trucks-turn-right",
+    "2026-12-26-hold-dry-ice"
    ]
   },
   {
@@ -104,7 +105,7 @@
    "score": 64,
    "real": 42,
    "test": 86,
-   "videos": 7,
+   "videos": 8,
    "status": "giữ ghế",
    "lessons": [
     "Video sét dùng NWS cho tỉ lệ khoảng 10% tử vong và ca NEJM 2020 cho vết Lichtenberg mất sau 2 ngày: dữ kiện y học lấy từ cơ quan nhà nước hoặc báo cáo ca bệnh có tên.",
@@ -121,7 +122,8 @@
     "2026-12-19-sugar-hyper-myth",
     "2026-12-20-sidewalk-lines-planned-cracks",
     "2026-12-25-struck-by-lightning",
-    "2026-12-26-trucks-turn-right"
+    "2026-12-26-trucks-turn-right",
+    "2026-12-26-hold-dry-ice"
    ]
   },
   {
@@ -135,7 +137,7 @@
    "score": 71,
    "real": 52,
    "test": 90,
-   "videos": 17,
+   "videos": 18,
    "status": "mới",
    "lessons": [
     "Ba video 20/12 đều bỏ chi tiết mà trang nguồn không ghi (nước chảy về ống chính, \"nóng gấp 5 lần mặt trời\", năm vụ ở Florida): trang mở ra không có số thì bỏ khỏi kịch bản ngay.",
@@ -162,7 +164,8 @@
     "2026-12-25-hydrants-stay-empty",
     "2026-12-25-struck-by-lightning",
     "2026-12-25-shaving-thicker-myth",
-    "2026-12-26-trucks-turn-right"
+    "2026-12-26-trucks-turn-right",
+    "2026-12-26-hold-dry-ice"
    ]
   },
   {
@@ -176,7 +179,7 @@
    "score": 70,
    "real": 49,
    "test": 90,
-   "videos": 12,
+   "videos": 13,
    "status": "mới",
    "lessons": [
     "Câu mở 20/12 dài 2,1 giây (sét) và 3,6 giây (cạo râu), đều dưới mốc 4 giây sau khi họp 19/12 nhắc: giữ việc bấm giờ trước khi khoá.",
@@ -198,7 +201,8 @@
     "2026-12-25-hydrants-stay-empty",
     "2026-12-25-struck-by-lightning",
     "2026-12-25-shaving-thicker-myth",
-    "2026-12-26-trucks-turn-right"
+    "2026-12-26-trucks-turn-right",
+    "2026-12-26-hold-dry-ice"
    ]
   },
   {
@@ -327,7 +331,7 @@
    "score": 63,
    "real": 44,
    "test": 82,
-   "videos": 20,
+   "videos": 21,
    "status": "giữ ghế",
    "lessons": [
     "Hai video 20/12 phải hạ nhân vật đang lơ lửng (người ~40 px, Huh ~60 px) xuống chạm đất: mỗi ảnh tĩnh soát vật có chạm mặt đỡ không.",
@@ -357,7 +361,8 @@
     "2026-12-25-hydrants-stay-empty",
     "2026-12-25-struck-by-lightning",
     "2026-12-25-shaving-thicker-myth",
-    "2026-12-26-trucks-turn-right"
+    "2026-12-26-trucks-turn-right",
+    "2026-12-26-hold-dry-ice"
    ]
   },
   {
@@ -371,7 +376,7 @@
    "score": 68,
    "real": 47,
    "test": 89,
-   "videos": 11,
+   "videos": 12,
    "status": "giữ ghế",
    "lessons": [
     "Vết Lichtenberg vẽ bằng nhánh đệ quy mờ dần để khớp câu \"gone in two days\": hình minh hoạ phải khớp mốc thời gian trong lời đọc.",
@@ -392,7 +397,8 @@
     "2026-12-22-hairy-new-tires",
     "2026-12-23-swallow-your-gum",
     "2026-12-23-five-second-rule",
-    "2026-12-25-struck-by-lightning"
+    "2026-12-25-struck-by-lightning",
+    "2026-12-26-hold-dry-ice"
    ]
   },
   {
@@ -604,7 +610,7 @@
    "score": 67,
    "real": 49,
    "test": 85,
-   "videos": 3,
+   "videos": 4,
    "status": "giữ ghế",
    "lessons": [
     "Bìa video sét lấy khung giây ~3,2 lúc tia sét nhánh đánh sang: ghi giây của khung bìa để đối chiếu sau 48 giờ.",
@@ -617,7 +623,8 @@
    "credits": [
     "2026-12-17-renter-ana-part-two",
     "2026-12-20-thousand-dollar-surprise",
-    "2026-12-25-struck-by-lightning"
+    "2026-12-25-struck-by-lightning",
+    "2026-12-26-hold-dry-ice"
    ]
   },
   {
@@ -631,7 +638,7 @@
    "score": 62,
    "real": 44,
    "test": 80,
-   "videos": 27,
+   "videos": 28,
    "status": "giữ ghế",
    "lessons": [
     "Video trụ cứu hoả có nhãn MAIN VALVE bị cắt ở mép phải: soát mọi nhãn cách mép trái và phải ít nhất 40 px.",
@@ -668,7 +675,8 @@
     "2026-12-25-hydrants-stay-empty",
     "2026-12-25-struck-by-lightning",
     "2026-12-25-shaving-thicker-myth",
-    "2026-12-26-trucks-turn-right"
+    "2026-12-26-trucks-turn-right",
+    "2026-12-26-hold-dry-ice"
    ]
   },
   {
@@ -776,54 +784,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-16T22:43:00-08:00",
-   "thread": "Họp tối 16/12",
-   "frm": "producer",
-   "text": "Ba video hôm nay lại được commit có tăng số video nhưng không ghi credits (tính cả video đường là 4 video trong 2 ngày); buổi họp đã ghi bù. Mai credits của mỗi ghế được ghi ngay khi ghế xong việc, và qa không cho đạt nếu kíp thiếu credits."
-  },
-  {
-   "t": "2026-12-16T22:44:00-08:00",
-   "thread": "Họp tối 16/12",
-   "frm": "trend",
-   "text": "Video kính là video điện thoại thứ 3 trong 6 video gần nhất (gạo, chống nước, kính). Mai mình không chọn đề tài điện thoại."
-  },
-  {
-   "t": "2026-12-16T22:45:00-08:00",
-   "thread": "Họp tối 16/12",
-   "frm": "research",
-   "text": "Đề tài thử tối nay (viên đá trên kim loại hay nhựa) gần trùng video đá trong nước muối đăng 18/12, nên không dùng. Video tự thử ngày mai phải là vật khác, và video tự thử gần nhất có số (kẹo bạc hà) chỉ giữ người xem 3 giây trên Facebook."
-  },
-  {
-   "t": "2026-12-16T22:46:00-08:00",
-   "thread": "Họp tối 16/12",
-   "frm": "community",
-   "text": "Ba video gần nhất kết bằng câu hỏi A/B, vòng lặp, câu hỏi; video đầu ngày mai kết bằng vòng lặp hoặc gợi video liên quan, không phải câu hỏi."
-  },
-  {
-   "t": "2026-12-16T22:47:00-08:00",
-   "thread": "Họp tối 16/12",
-   "frm": "showrunner",
-   "text": "Ưu tiên duy nhất cho ngày mai: video đầu là một câu hỏi khoa học tự thử ở nhà, không phải viên đá và không phải điện thoại, với kết quả phép thử hiện ngay trong 3 giây đầu, vì video tự thử kẹo bạc hà chỉ giữ người xem 3 giây. Mốc sau 48 giờ: 490 view Facebook và xem trung bình trên 7 giây."
-  },
-  {
-   "t": "2026-12-17T18:38:02Z",
-   "thread": "Video 2026-12-21-power-lines-droop",
-   "frm": "illus",
-   "text": "Picture plan: Higgsfield toy stills for 11 story beats, code for the math, sag diagrams and ending. 11 stills, about 16 credits."
-  },
-  {
-   "t": "2026-12-17T18:38:02Z",
-   "thread": "Video 2026-12-21-power-lines-droop",
-   "frm": "factcheck",
-   "text": "Physics locked: H = wS²/8D, half the sag doubles the pull (USDA RUS). Summer sag from heat + current and the 2003 tree contact are FERC wording. Wire must clear the tree until the blackout beat."
-  },
-  {
-   "t": "2026-12-17T18:38:02Z",
-   "thread": "Video 2026-12-21-power-lines-droop",
-   "frm": "vfx",
-   "text": "Download of the Higgsfield stills blocked here (cloudfront 403). Rebuilt every scene in code with our toy rookie and Gus cut-outs; wire is a real parabola."
-  },
   {
    "t": "2026-12-17T18:38:02Z",
    "thread": "Video 2026-12-21-power-lines-droop",
@@ -1495,6 +1455,54 @@
    "thread": "Video 2026-12-26-trucks-turn-right",
    "frm": "qa",
    "text": "Sheet 2 khung/giây sạch, -14,1 LUFS, đỉnh -1,4 dB. 110 giây, trong khung 90-130. Bản đồ Mỹ đi bên phải, bản đồ Anh lật đúng chiều."
+  },
+  {
+   "t": "2026-12-21T14:27:00-08:00",
+   "thread": "Video 2026-12-26-hold-dry-ice",
+   "frm": "trend",
+   "text": "Lượt Zack: cầm đá khô thì sao. Cùng nhóm \"cơ thể và nguy hiểm\" với hắt hơi, sét đánh; đá khô dễ gặp dịp lễ (đá khô giữ lạnh hàng gửi)."
+  },
+  {
+   "t": "2026-12-21T14:30:00-08:00",
+   "thread": "Video 2026-12-26-hold-dry-ice",
+   "frm": "hook",
+   "text": "Câu mở 9 chữ, 2,5 giây: \"What happens if you grab a chunk of dry ice?\" Khói đá khô rơi ngay khung đầu."
+  },
+  {
+   "t": "2026-12-21T14:33:00-08:00",
+   "thread": "Video 2026-12-26-hold-dry-ice",
+   "frm": "research",
+   "text": "Nguồn: HowStuffWorks, Cleveland Clinic, Đại học Utah, FDA (tủ đông -18 °C). Mỗi câu đều có dòng nguồn trong research.md."
+  },
+  {
+   "t": "2026-12-21T14:36:00-08:00",
+   "thread": "Video 2026-12-26-hold-dry-ice",
+   "frm": "factcheck",
+   "text": "Bỏ ý \"chạm nhanh không sao nhờ lớp khí\" (hiệu ứng Leidenfrost): ba trang nguồn không nói vậy. Chỉ giữ câu \"chạm nhanh thì da đỏ\"."
+  },
+  {
+   "t": "2026-12-21T14:40:00-08:00",
+   "thread": "Video 2026-12-26-hold-dry-ice",
+   "frm": "illus",
+   "text": "Khói đá khô vẽ rơi xuống vì CO2 nặng hơn không khí; khí trong xe dâng từ sàn lên."
+  },
+  {
+   "t": "2026-12-21T14:46:00-08:00",
+   "thread": "Video 2026-12-26-hold-dry-ice",
+   "frm": "motion",
+   "text": "Sửa illus: cánh tay bị cụt lơ lửng giữa khung và ngón tay chạm đá không có bàn tay. Kéo dài tay ra mép khung; kẹp gắp giờ kẹp hai bên khối đá."
+  },
+  {
+   "t": "2026-12-21T14:50:00-08:00",
+   "thread": "Video 2026-12-26-hold-dry-ice",
+   "frm": "cover",
+   "text": "Khung bìa đề xuất: bàn tay phồng rộp với chữ \"+1 DAY\" (giây ~23)."
+  },
+  {
+   "t": "2026-12-21T14:55:00-08:00",
+   "thread": "Video 2026-12-26-hold-dry-ice",
+   "frm": "qa",
+   "text": "Sheet 2 khung/giây sạch, -14,2 LUFS, đỉnh -1,4 dB. 54,2 giây, trong khung 35-60."
   }
  ],
  "tryouts": [
