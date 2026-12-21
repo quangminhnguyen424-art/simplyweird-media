@@ -1,0 +1,67 @@
+[
+ {
+  "id": "hook",
+  "say": "Shave it, and it grows back thicker? Nope. That's an illusion.",
+  "dur": 3.635
+ },
+ {
+  "id": "follicle",
+  "say": "Your hair grows from a follicle, a tiny root hidden under your skin.",
+  "dur": 4.101
+ },
+ {
+  "id": "razor",
+  "say": "A razor never touches it. It only cuts the hair at the surface.",
+  "dur": 3.88
+ },
+ {
+  "id": "genes",
+  "say": "How thick a hair grows is decided down there, by your genes and your hormones. Not by a blade.",
+  "dur": 6.309
+ },
+ {
+  "id": "taper",
+  "say": "So why does stubble feel so rough? Because every hair tapers to a thin, soft point.",
+  "dur": 5.01
+ },
+ {
+  "id": "blunt",
+  "say": "Shave it, and you chop that fine tip off. What grows back is the blunt middle, sticking straight up.",
+  "dur": 5.882
+ },
+ {
+  "id": "dark",
+  "say": "It feels coarse. It can even look a bit darker, because the new part hasn't been lightened by the sun yet.",
+  "dur": 5.974
+ },
+ {
+  "id": "test28",
+  "say": "Scientists tested this back in nineteen twenty eight. Men shaved their faces, and the hairs were collected and measured.",
+  "dur": 7.043
+ },
+ {
+  "id": "result28",
+  "say": "No faster growth.",
+  "dur": 1.204
+ },
+ {
+  "id": "legs",
+  "say": "In nineteen seventy, five young men shaved one leg every week for months, and left the other leg alone.",
+  "dur": 6.319
+ },
+ {
+  "id": "result70",
+  "say": "Width, coarseness, growth rate. No real difference.",
+  "dur": 3.077
+ },
+ {
+  "id": "wax",
+  "say": "Waxing is different. It rips hair out by the root, and years of it can actually weaken some follicles.",
+  "dur": 6.147
+ },
+ {
+  "id": "end",
+  "say": "So shave, or don't. The same hair grows back. It just lost its pointy tip.",
+  "dur": 5.352
+ }
+]

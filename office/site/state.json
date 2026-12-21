@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:48:00-08:00",
+ "updated": "2026-12-20T20:00:00-08:00",
  "day": 10,
  "started": "2026-12-11",
  "medians": {
@@ -75,7 +75,7 @@
    "score": 86,
    "real": null,
    "test": 86,
-   "videos": 5,
+   "videos": 6,
    "status": "mới",
    "lessons": [
     "Mẫu 15/12 do chủ kênh gửi (Things Explained, máy bay 747 chở tiêm kích): khi YouTube bị chặn thì dùng phân tích video của Higgsfield cho link YouTube và ghi rõ số giây là ước lượng của công cụ.",
@@ -88,7 +88,8 @@
     "2026-12-24-eleven-days-awake",
     "2026-12-24-heat-through-your-head",
     "2026-12-25-hydrants-stay-empty",
-    "2026-12-25-struck-by-lightning"
+    "2026-12-25-struck-by-lightning",
+    "2026-12-25-shaving-thicker-myth"
    ]
   },
   {
@@ -132,7 +133,7 @@
    "score": 70,
    "real": 50,
    "test": 90,
-   "videos": 15,
+   "videos": 16,
    "status": "mới",
    "lessons": [
     "Video thức 11 ngày bỏ chuyện \"biển báo thành người\" vì không có nguồn chính và gán chuyện mất ngủ cho lời kể của chính người đó: chỗ nào nguồn chỉ là lời kể thì lời đọc phải nói rõ ai kể.",
@@ -157,7 +158,8 @@
     "2026-12-24-eleven-days-awake",
     "2026-12-24-heat-through-your-head",
     "2026-12-25-hydrants-stay-empty",
-    "2026-12-25-struck-by-lightning"
+    "2026-12-25-struck-by-lightning",
+    "2026-12-25-shaving-thicker-myth"
    ]
   },
   {
@@ -171,7 +173,7 @@
    "score": 69,
    "real": 47,
    "test": 90,
-   "videos": 10,
+   "videos": 11,
    "status": "mới",
    "lessons": [
     "Câu mở có thể là bức tranh vô lý nói như sự thật ('This 747 has ten fighter jets in its belly'), câu 2 chứng minh là thật rồi mới hỏi 'vậy sao chưa ai thấy?'.",
@@ -192,7 +194,8 @@
     "2026-12-24-eleven-days-awake",
     "2026-12-24-heat-through-your-head",
     "2026-12-25-hydrants-stay-empty",
-    "2026-12-25-struck-by-lightning"
+    "2026-12-25-struck-by-lightning",
+    "2026-12-25-shaving-thicker-myth"
    ]
   },
   {
@@ -323,7 +326,7 @@
    "score": 64,
    "real": 42,
    "test": 86,
-   "videos": 18,
+   "videos": 19,
    "status": "giữ ghế",
    "lessons": [
     "Sau lỗi lặp ô do SVG blur ở video kẹo cao su, 3 video 19/12 bỏ hẳn blur và cắt cảnh 1,5-3 giây; soát bảng 2 khung/giây đều sạch: giữ quy tắc không dùng blur.",
@@ -351,7 +354,8 @@
     "2026-12-24-eleven-days-awake",
     "2026-12-24-heat-through-your-head",
     "2026-12-25-hydrants-stay-empty",
-    "2026-12-25-struck-by-lightning"
+    "2026-12-25-struck-by-lightning",
+    "2026-12-25-shaving-thicker-myth"
    ]
   },
   {
@@ -520,7 +524,7 @@
    "score": 70,
    "real": 49,
    "test": 90,
-   "videos": 2,
+   "videos": 3,
    "status": "giữ ghế",
    "lessons": [
     "Rút nhạc gần hết dưới cảnh đời thường để tiếng động dẫn, và để im nửa giây ngay trước câu quan trọng nhất (mẫu tàu chở khí 16/12).",
@@ -532,7 +536,8 @@
    "brief_vi": "Chọn nhạc theo cấu trúc chứ không theo cảm xúc: nền nhạc dâng dần tới giây lộ đáp án, nhịp khớp với nhịp cắt, và tắt hẳn dưới câu cuối. Ghi rõ nguồn giấy phép và mức dB dưới giọng nói.",
    "credits": [
     "2026-12-17-renter-ana-part-two",
-    "2026-12-20-thousand-dollar-surprise"
+    "2026-12-20-thousand-dollar-surprise",
+    "2026-12-25-shaving-thicker-myth"
    ]
   },
   {
@@ -624,7 +629,7 @@
    "score": 64,
    "real": 42,
    "test": 86,
-   "videos": 25,
+   "videos": 26,
    "status": "giữ ghế",
    "lessons": [
     "Video đường ray phải giảm độ cong của ray về đúng 1-2 ft theo nguồn và hạ chậu xương rồng xuống đất: cảnh nào có số đo trong nguồn thì soát tỉ lệ trên hình với số đó.",
@@ -659,7 +664,8 @@
     "2026-12-24-eleven-days-awake",
     "2026-12-24-heat-through-your-head",
     "2026-12-25-hydrants-stay-empty",
-    "2026-12-25-struck-by-lightning"
+    "2026-12-25-struck-by-lightning",
+    "2026-12-25-shaving-thicker-myth"
    ]
   },
   {
@@ -673,7 +679,7 @@
    "score": 62,
    "real": 36,
    "test": 88,
-   "videos": 3,
+   "videos": 4,
    "status": "giữ ghế",
    "lessons": [
     "Ý hay của ứng viên Delphine (thi 19/12): Thay cảnh 9 bằng 'Eye doctors say dim light can tire your eyes, but it doesn't cause lasting damage.'",
@@ -686,7 +692,8 @@
    "credits": [
     "2026-12-16-rent-vs-buy-five-years",
     "2026-12-18-waterproof-phone-myth",
-    "2026-12-20-thousand-dollar-surprise"
+    "2026-12-20-thousand-dollar-surprise",
+    "2026-12-25-shaving-thicker-myth"
    ]
   },
   {
@@ -765,48 +772,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-16T10:40:00-08:00",
-   "thread": "Video 2026-12-20-thousand-dollar-surprise",
-   "frm": "scripted",
-   "text": "Nia: góc mới so với video thẻ tín dụng 1/12 là quỹ dự phòng. Cú bất ngờ: Mia để dành đúng số Leo trả ngân hàng mỗi tháng, 6 năm sau Leo có $0, Mia có $1.788."
-  },
-  {
-   "t": "2026-12-16T10:45:00-08:00",
-   "thread": "Video 2026-12-20-thousand-dollar-surprise",
-   "frm": "factcheck",
-   "text": "Lãi 22,36% đã kiểm ở Fed G.19 ngày 7/12/2026 (quý 3). Tính lại: kỳ đầu $28,63 = $18,63 lãi + $10 nợ; 71 kỳ, tổng $1.787,87. Con số $1.887 trong 74 tháng ở buổi họp là sai, không dùng."
-  },
-  {
-   "t": "2026-12-16T10:55:00-08:00",
-   "thread": "Video 2026-12-20-thousand-dollar-surprise",
-   "frm": "music",
-   "text": "Lien: nhạc ngắt đúng câu 'tổng cộng $1.790' rồi vào lại, kèm tiếng ding."
-  },
-  {
-   "t": "2026-12-16T11:00:00-08:00",
-   "thread": "Video 2026-12-20-thousand-dollar-surprise",
-   "frm": "sfx",
-   "text": "10 tiếng động tự tổng hợp (nhỏ giọt, vỡ bình, ding điện thoại, đồng xu, quẹt thẻ, bíp, nhai, lật lịch, máy tính tiền) vì Epidemic vẫn bị chặn."
-  },
-  {
-   "t": "2026-12-16T11:20:00-08:00",
-   "thread": "Video 2026-12-20-thousand-dollar-surprise",
-   "frm": "editor",
-   "text": "Kai: ảnh tĩnh bắt lỗi cảnh 71 kỳ: dòng chữ chạy theo bộ đếm nên có lúc ghi '40 payments ≈ 6 years'. Tách số đếm ra riêng, chữ '≈ 6 năm' chỉ hiện khi đủ 71."
-  },
-  {
-   "t": "2026-12-16T11:30:00-08:00",
-   "thread": "Video 2026-12-20-thousand-dollar-surprise",
-   "frm": "cover",
-   "text": "Juno: tiêu đề là câu khẳng định 'a $1,000 surprise cost him $1,788', không có chữ 'car' và không có '(explained simply)'."
-  },
-  {
-   "t": "2026-12-16T11:35:00-08:00",
-   "thread": "Video 2026-12-20-thousand-dollar-surprise",
-   "frm": "comply",
-   "text": "Pia: thẻ 'simplified story, not financial advice' và nguồn Bankrate có trên màn hình; chú thích kết bằng 'Narration is AI-generated.'"
-  },
   {
    "t": "2026-12-16T11:40:00-08:00",
    "thread": "Video 2026-12-20-thousand-dollar-surprise",
@@ -1484,6 +1449,48 @@
    "thread": "Video 2026-12-25-struck-by-lightning",
    "frm": "qa",
    "text": "Sheet 2 khung/giây sạch, -14,1 LUFS, đỉnh -1,5 dB. 46,4 giây, trong khung 35-60."
+  },
+  {
+   "t": "2026-12-20T19:30:00-08:00",
+   "thread": "Video 2026-12-25-shaving-thicker-myth",
+   "frm": "trend",
+   "text": "Đề tài cạo râu mọc dày: cùng họ \"myth\" như bẻ khớp tay 19/12 và đường kẻ vỉa hè. Mốc phải vượt: trung vị FB ~245 view."
+  },
+  {
+   "t": "2026-12-20T19:34:00-08:00",
+   "thread": "Video 2026-12-25-shaving-thicker-myth",
+   "frm": "hook",
+   "text": "Câu mở \"Shave it, and it grows back thicker?\" 3,6 giây, dưới 4 giây đúng yêu cầu họp 19/12. Chữ THICKER? đập vào ngay khung 1."
+  },
+  {
+   "t": "2026-12-20T19:40:00-08:00",
+   "thread": "Video 2026-12-25-shaving-thicker-myth",
+   "frm": "factcheck",
+   "text": "Hai nghiên cứu 1928 và 1970 lấy từ Scientific American, không tự thêm số người hay số tuần ngoài bài. Chỉ nói \"for months\", không nói 12 tuần là kết thúc nghiên cứu."
+  },
+  {
+   "t": "2026-12-20T19:44:00-08:00",
+   "thread": "Video 2026-12-25-shaving-thicker-myth",
+   "frm": "comply",
+   "text": "Sửa lại factcheck: đồng hồ \"week 12\" trên cảnh chân vẫn được vì nó chỉ đếm tuần đang chạy, nhưng không được viết là kết quả 12 tuần. Giữ nguyên, ghi rõ trong research.md."
+  },
+  {
+   "t": "2026-12-20T19:52:00-08:00",
+   "thread": "Video 2026-12-25-shaving-thicker-myth",
+   "frm": "motion",
+   "text": "Huh cảnh nang lông đang lơ lửng trên mặt da ~60 px; hạ y 420 lên 478 để đứng đúng trên da, theo luật vật lý thật của chủ kênh."
+  },
+  {
+   "t": "2026-12-20T19:56:00-08:00",
+   "thread": "Video 2026-12-25-shaving-thicker-myth",
+   "frm": "music",
+   "text": "Nhạc nền giữ thấp dưới giọng; tiếng dao cạo và tiếng giật sáp tự tổng hợp, không tốn credit."
+  },
+  {
+   "t": "2026-12-20T20:00:00-08:00",
+   "thread": "Video 2026-12-25-shaving-thicker-myth",
+   "frm": "qa",
+   "text": "Sheet 2 khung/giây sạch, không vỡ khung. -14,3 LUFS, đỉnh -1,4 dB. 69,5 giây, trong khung 62-80."
   }
  ],
  "tryouts": [

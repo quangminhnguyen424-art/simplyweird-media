@@ -1679,6 +1679,21 @@
    "style": "zack",
    "scheduled_for": "2026-12-24T12:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=9052238867644566983"
+  },
+  {
+   "file": "videos/2026-12-25-shaving-thicker-myth.mp4",
+   "kind": "short",
+   "episode": "2026-12-25-shaving-thicker-myth",
+   "chapter": 0,
+   "title": "Does shaving make hair grow back thicker?",
+   "sources": [
+    "https://www.scientificamerican.com/article/fact-or-fiction-if-you-shave-or-wax-your-hair-will-come-back-thicker/",
+    "https://sites.utexas.edu/think-twice/does-shaving-make-hair-grow-back-thicker-and-darker/"
+   ],
+   "status": "scheduled",
+   "style": "classic",
+   "scheduled_for": "2026-12-24T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7651354102500574714"
   }
  ]
 }
