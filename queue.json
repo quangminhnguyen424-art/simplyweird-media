@@ -1723,8 +1723,10 @@
     "https://ibc.utah.edu/library/working-safely-with-dry-ice.php",
     "https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely"
    ],
-   "status": "ready",
-   "style": "zack"
+   "status": "scheduled",
+   "style": "zack",
+   "scheduled_for": "2026-12-23T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-2061155753271669104"
   }
  ]
 }
