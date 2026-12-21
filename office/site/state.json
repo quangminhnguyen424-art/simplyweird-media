@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:48:00-08:00",
+ "updated": "2026-12-21T10:55:00-08:00",
  "day": 11,
  "started": "2026-12-11",
  "medians": {
@@ -75,7 +75,7 @@
    "score": 86,
    "real": null,
    "test": 86,
-   "videos": 6,
+   "videos": 7,
    "status": "mới",
    "lessons": [
     "Video cạo râu 20/12 đặt mốc là trung vị Facebook 245 view; theo đúng brief, mốc nên là video cũ gần nhất cùng nhóm, ở đây bẻ khớp tay 198 / 209 view.",
@@ -89,7 +89,8 @@
     "2026-12-24-heat-through-your-head",
     "2026-12-25-hydrants-stay-empty",
     "2026-12-25-struck-by-lightning",
-    "2026-12-25-shaving-thicker-myth"
+    "2026-12-25-shaving-thicker-myth",
+    "2026-12-26-trucks-turn-right"
    ]
   },
   {
@@ -103,7 +104,7 @@
    "score": 64,
    "real": 42,
    "test": 86,
-   "videos": 6,
+   "videos": 7,
    "status": "giữ ghế",
    "lessons": [
     "Video sét dùng NWS cho tỉ lệ khoảng 10% tử vong và ca NEJM 2020 cho vết Lichtenberg mất sau 2 ngày: dữ kiện y học lấy từ cơ quan nhà nước hoặc báo cáo ca bệnh có tên.",
@@ -119,7 +120,8 @@
     "2026-12-19-knuckle-cracking-myth",
     "2026-12-19-sugar-hyper-myth",
     "2026-12-20-sidewalk-lines-planned-cracks",
-    "2026-12-25-struck-by-lightning"
+    "2026-12-25-struck-by-lightning",
+    "2026-12-26-trucks-turn-right"
    ]
   },
   {
@@ -133,7 +135,7 @@
    "score": 71,
    "real": 52,
    "test": 90,
-   "videos": 16,
+   "videos": 17,
    "status": "mới",
    "lessons": [
     "Ba video 20/12 đều bỏ chi tiết mà trang nguồn không ghi (nước chảy về ống chính, \"nóng gấp 5 lần mặt trời\", năm vụ ở Florida): trang mở ra không có số thì bỏ khỏi kịch bản ngay.",
@@ -159,7 +161,8 @@
     "2026-12-24-heat-through-your-head",
     "2026-12-25-hydrants-stay-empty",
     "2026-12-25-struck-by-lightning",
-    "2026-12-25-shaving-thicker-myth"
+    "2026-12-25-shaving-thicker-myth",
+    "2026-12-26-trucks-turn-right"
    ]
   },
   {
@@ -173,7 +176,7 @@
    "score": 70,
    "real": 49,
    "test": 90,
-   "videos": 11,
+   "videos": 12,
    "status": "mới",
    "lessons": [
     "Câu mở 20/12 dài 2,1 giây (sét) và 3,6 giây (cạo râu), đều dưới mốc 4 giây sau khi họp 19/12 nhắc: giữ việc bấm giờ trước khi khoá.",
@@ -194,7 +197,8 @@
     "2026-12-24-heat-through-your-head",
     "2026-12-25-hydrants-stay-empty",
     "2026-12-25-struck-by-lightning",
-    "2026-12-25-shaving-thicker-myth"
+    "2026-12-25-shaving-thicker-myth",
+    "2026-12-26-trucks-turn-right"
    ]
   },
   {
@@ -295,7 +299,7 @@
    "score": 68,
    "real": 54,
    "test": 82,
-   "videos": 3,
+   "videos": 4,
    "status": "giữ ghế",
    "lessons": [
     "Video trụ cứu hoả 20/12 có tên ghế phân cảnh trong credits nhưng không có tin nhắn nào: mỗi video ghi một tin nêu số cảnh và cảnh lật.",
@@ -308,7 +312,8 @@
    "credits": [
     "2026-12-19-knuckle-cracking-myth",
     "2026-12-20-sidewalk-lines-planned-cracks",
-    "2026-12-25-hydrants-stay-empty"
+    "2026-12-25-hydrants-stay-empty",
+    "2026-12-26-trucks-turn-right"
    ]
   },
   {
@@ -322,7 +327,7 @@
    "score": 63,
    "real": 44,
    "test": 82,
-   "videos": 19,
+   "videos": 20,
    "status": "giữ ghế",
    "lessons": [
     "Hai video 20/12 phải hạ nhân vật đang lơ lửng (người ~40 px, Huh ~60 px) xuống chạm đất: mỗi ảnh tĩnh soát vật có chạm mặt đỡ không.",
@@ -351,7 +356,8 @@
     "2026-12-24-heat-through-your-head",
     "2026-12-25-hydrants-stay-empty",
     "2026-12-25-struck-by-lightning",
-    "2026-12-25-shaving-thicker-myth"
+    "2026-12-25-shaving-thicker-myth",
+    "2026-12-26-trucks-turn-right"
    ]
   },
   {
@@ -485,7 +491,7 @@
    "score": 69,
    "real": 48,
    "test": 89,
-   "videos": 10,
+   "videos": 11,
    "status": "giữ ghế",
    "lessons": [
     "Video trụ cứu hoả dùng 14 tiếng động, tiếng đào tạm thay bằng tiếng sỏi: ghi rõ tiếng nào là tạm để lượt sau làm đúng.",
@@ -505,7 +511,8 @@
     "2026-12-22-hairy-new-tires",
     "2026-12-23-swallow-your-gum",
     "2026-12-23-five-second-rule",
-    "2026-12-25-hydrants-stay-empty"
+    "2026-12-25-hydrants-stay-empty",
+    "2026-12-26-trucks-turn-right"
    ]
   },
   {
@@ -624,7 +631,7 @@
    "score": 62,
    "real": 44,
    "test": 80,
-   "videos": 26,
+   "videos": 27,
    "status": "giữ ghế",
    "lessons": [
     "Video trụ cứu hoả có nhãn MAIN VALVE bị cắt ở mép phải: soát mọi nhãn cách mép trái và phải ít nhất 40 px.",
@@ -660,7 +667,8 @@
     "2026-12-24-heat-through-your-head",
     "2026-12-25-hydrants-stay-empty",
     "2026-12-25-struck-by-lightning",
-    "2026-12-25-shaving-thicker-myth"
+    "2026-12-25-shaving-thicker-myth",
+    "2026-12-26-trucks-turn-right"
    ]
   },
   {
@@ -768,54 +776,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-16T19:40:00-08:00",
-   "thread": "Video 2026-12-20-phone-glass-salt-bath",
-   "frm": "factcheck",
-   "text": "Odile: chỉ dùng nguồn Corning (trang khoa học, bằng sáng chế US11079309B2, phỏng vấn GSMArena) và Wikipedia cho mốc 400 °C và iPhone 2007. Không dùng chuyện kể nguồn gốc."
-  },
-  {
-   "t": "2026-12-16T19:45:00-08:00",
-   "thread": "Video 2026-12-20-phone-glass-salt-bath",
-   "frm": "illus",
-   "text": "Duc: điện thoại vẽ chung chung, không logo, không dáng máy của hãng nào."
-  },
-  {
-   "t": "2026-12-16T19:55:00-08:00",
-   "thread": "Video 2026-12-20-phone-glass-salt-bath",
-   "frm": "vfx",
-   "text": "Bram: ảnh tĩnh bắt 3 lỗi: năm hiện '2,007' có dấu phẩy, bong bóng xếp thành đường chéo, điện thoại cảnh cuối quá nhỏ. Sửa cả 3."
-  },
-  {
-   "t": "2026-12-16T20:05:00-08:00",
-   "thread": "Video 2026-12-20-phone-glass-salt-bath",
-   "frm": "voice",
-   "text": "My: vẫn giọng Kokoro vì elevenlabsusercontent.com bị chặn; câu mở chỉ 2,5 giây."
-  },
-  {
-   "t": "2026-12-16T20:10:00-08:00",
-   "thread": "Video 2026-12-20-phone-glass-salt-bath",
-   "frm": "qa",
-   "text": "Hieu: 68,2 giây, -14,3 LUFS, đỉnh -1,4 dB; kết câu hỏi khác video trước (vòng lặp): đạt."
-  },
-  {
-   "t": "2026-12-16T22:40:00-08:00",
-   "thread": "Họp tối 16/12",
-   "frm": "analyst",
-   "text": "Số ngày 15/12 (Facebook view / giây xem / TikTok): thang máy không rơi 360 / 16 / 112, xe mới hay xe 3 năm 307 / 12 / 167, đồ vật cổ hơn bạn nghĩ 258 / 4 / 120, kẹo bạc hà và soda 212 / 3 / 86, tủ lạnh 198 / 9 / 117. 3/5 video vượt trung vị Facebook 245, chỉ video xe vượt trung vị TikTok 137. 6 bài đăng 16/12, gồm video đầu của văn phòng (nút đóng cửa thang máy 08:07), chưa có số liệu."
-  },
-  {
-   "t": "2026-12-16T22:41:00-08:00",
-   "thread": "Họp tối 16/12",
-   "frm": "publish",
-   "text": "Metricool báo cả 6 bài 16/12 'Published' đủ 3 nền tảng. Reel Facebook thẻ không pin vẫn 0 view và khoá kéo 10 view, sổ chưa ghi lần kiểm nào mở thẳng hai Reel này; mai việc đầu của mình là mở xem và báo anh Minh, không đăng lại khi chưa được duyệt."
-  },
-  {
-   "t": "2026-12-16T22:42:00-08:00",
-   "thread": "Họp tối 16/12",
-   "frm": "factcheck",
-   "text": "Số $1.887 trong 74 tháng của buổi họp tối qua dựa trên giả định 24% và trả tối thiểu 3%; theo Fed G.19 (22,36%) và luật 1% + lãi thì là $1.787,87 trong 71 kỳ, video đã dùng số đúng. Từ nay số trong đề bài của buổi họp mình tính lại trước khi kíp dùng."
-  },
   {
    "t": "2026-12-16T22:43:00-08:00",
    "thread": "Họp tối 16/12",
@@ -1487,6 +1447,54 @@
    "thread": "Họp tối 20/12",
    "frm": "showrunner",
    "text": "Ưu tiên duy nhất cho ngày mai: 3 video có kiểu đầu tiên lên sóng (dây điện 08:07, hắt hơi 12:07, trời lạnh 17:07); Ugo kiểm TikTok từng bài sau 2 giờ để bảng xếp hạng kiểu ngày 23/12 không bị lỗi phân phối làm sai. Chia lượt vẫn 1-1-1."
+  },
+  {
+   "t": "2026-12-21T10:28:00-08:00",
+   "thread": "Video 2026-12-26-trucks-turn-right",
+   "frm": "trend",
+   "text": "Lấy ý trinh sát 21/12: truyện tân binh 3 lần thử kiểu \"Towed Backward\" 2,18 triệu view. Đề tài xe tải tránh rẽ trái, đồ vật ai cũng thấy."
+  },
+  {
+   "t": "2026-12-21T10:31:00-08:00",
+   "thread": "Video 2026-12-26-trucks-turn-right",
+   "frm": "hook",
+   "text": "Câu mở 3,4 giây, dưới 4 giây. Tiêu đề ghim \"WHY TRUCKS HATE LEFT TURNS\" và đồng hồ ON TIME tụt dần tới STRIKE 2."
+  },
+  {
+   "t": "2026-12-21T10:34:00-08:00",
+   "thread": "Video 2026-12-26-trucks-turn-right",
+   "frm": "story",
+   "text": "Mảng miếng: Gus không bao giờ rẽ trái, rẽ phải 3 lần để tới máy cà phê. Chính mảng miếng đó là lời giải \"3 rights = 1 left\"."
+  },
+  {
+   "t": "2026-12-21T10:38:00-08:00",
+   "thread": "Video 2026-12-26-trucks-turn-right",
+   "frm": "factcheck",
+   "text": "22,2% và 1,2% lấy từ bảng A1 báo cáo NHTSA 811 366 (2010). Số 10 triệu gallon và 1.100 xe là UPS tự công bố, nên lời đọc nói \"UPS says\"."
+  },
+  {
+   "t": "2026-12-21T10:41:00-08:00",
+   "thread": "Video 2026-12-26-trucks-turn-right",
+   "frm": "research",
+   "text": "Sửa story: bản đầu viết \"UPS cấm rẽ trái\". Sai: UPS chỉ hạn chế, tài xế vẫn rẽ trái khoảng 10% số lần. Đã đổi câu."
+  },
+  {
+   "t": "2026-12-21T10:50:00-08:00",
+   "thread": "Video 2026-12-26-trucks-turn-right",
+   "frm": "motion",
+   "text": "Ảnh tĩnh: xe tải cảnh đầu lơ lửng ~100 px trên sàn, thùng hàng treo trên tường. Đã hạ xe xuống sàn và vẽ kệ đứng trên sàn. Cảnh tối thêm nền nhà."
+  },
+  {
+   "t": "2026-12-21T10:52:00-08:00",
+   "thread": "Video 2026-12-26-trucks-turn-right",
+   "frm": "sfx",
+   "text": "Tự tổng hợp còi xe và tiếng phanh rít, cộng 13 tiếng có sẵn; 0 credit."
+  },
+  {
+   "t": "2026-12-21T10:55:00-08:00",
+   "thread": "Video 2026-12-26-trucks-turn-right",
+   "frm": "qa",
+   "text": "Sheet 2 khung/giây sạch, -14,1 LUFS, đỉnh -1,4 dB. 110 giây, trong khung 90-130. Bản đồ Mỹ đi bên phải, bản đồ Anh lật đúng chiều."
   }
  ],
  "tryouts": [

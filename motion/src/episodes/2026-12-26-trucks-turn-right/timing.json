@@ -1,0 +1,87 @@
+[
+ {
+  "id": "hook",
+  "say": "First day at the delivery depot. You plan the truck routes.",
+  "dur": 3.403
+ },
+ {
+  "id": "gus",
+  "say": "This is Gus. He never turns left. The coffee machine is on his left, so he turns right. Three times. Nobody knows why.",
+  "dur": 7.627
+ },
+ {
+  "id": "job",
+  "say": "Your truck has twenty stops today. The boss says: back by five, or we lose this customer.",
+  "dur": 5.64
+ },
+ {
+  "id": "plan",
+  "say": "Easy. You draw the shortest line on the map. Left, right, left, left.",
+  "dur": 4.37
+ },
+ {
+  "id": "wait",
+  "say": "First left turn. You have to cross the oncoming lane, so you wait for a gap. And wait. The engine idles, burning fuel, going nowhere.",
+  "dur": 8.785
+ },
+ {
+  "id": "late",
+  "say": "Twenty stops, a dozen left turns, minutes lost at each one. You roll in after six. Strike one.",
+  "dur": 6.067
+ },
+ {
+  "id": "side",
+  "say": "Day two. You cut through side streets to skip the busy lights. Even more left turns.",
+  "dur": 5.299
+ },
+ {
+  "id": "near",
+  "say": "Then a car you didn't see. You slam the brakes. Just a scratch. Strike two.",
+  "dur": 4.249
+ },
+ {
+  "id": "stats",
+  "say": "In a big US government crash study, about twenty two percent of crashes happened while a driver was turning left. Turning right? About one percent.",
+  "dur": 9.204
+ },
+ {
+  "id": "back",
+  "say": "Gus walks over. He doesn't yell. He just turns right. Three times. And now he's facing left.",
+  "dur": 5.356
+ },
+ {
+  "id": "eureka",
+  "say": "Three rights make a left. And you never wait against oncoming traffic.",
+  "dur": 4.125
+ },
+ {
+  "id": "ups",
+  "say": "That's what UPS does. Its route software plans mostly right turns. Drivers turn left only about ten percent of the time.",
+  "dur": 8.413
+ },
+ {
+  "id": "longer",
+  "say": "The route can even get a little longer. But you spend way less time sitting still, waiting to turn.",
+  "dur": 5.723
+ },
+ {
+  "id": "numbers",
+  "say": "UPS says this kind of routing saves about ten million gallons of fuel a year, and lets it run eleven hundred fewer trucks.",
+  "dur": 8.376
+ },
+ {
+  "id": "flip",
+  "say": "One catch. In countries that drive on the left, like the UK, it flips. There, the right turn is the one that crosses traffic.",
+  "dur": 8.093
+ },
+ {
+  "id": "day3",
+  "say": "Day three. You plan it with right turns. Back at four thirty. Customer saved.",
+  "dur": 4.628
+ },
+ {
+  "id": "end",
+  "say": "Gus hands you a coffee. You walk back to your desk. Right. Right. Right.",
+  "dur": 3.742
+ }
+]
