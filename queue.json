@@ -1706,8 +1706,10 @@
     "https://qz.com/895691/ups-drivers-dont-turn-left-and-it-saves-them-10-million-gallons-of-gas-a-year",
     "https://crashstats.nhtsa.dot.gov/Api/Public/Publication/811366"
    ],
-   "status": "ready",
-   "style": "things_explained"
+   "status": "scheduled",
+   "style": "things_explained",
+   "scheduled_for": "2026-12-22T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8979485756424502753"
   }
  ]
 }
