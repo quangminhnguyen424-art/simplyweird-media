@@ -1690,8 +1690,10 @@
     "https://www.scientificamerican.com/article/fact-or-fiction-if-you-shave-or-wax-your-hair-will-come-back-thicker/",
     "https://sites.utexas.edu/think-twice/does-shaving-make-hair-grow-back-thicker-and-darker/"
    ],
-   "status": "ready",
-   "style": "classic"
+   "status": "scheduled",
+   "style": "classic",
+   "scheduled_for": "2026-12-24T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7651354102500574714"
   }
  ]
 }
