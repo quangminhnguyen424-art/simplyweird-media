@@ -1800,6 +1800,24 @@
    "style": "build-up",
    "scheduled_for": "2026-12-26T10:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2945670272284246422"
+  },
+  {
+   "file": "videos/2026-12-30-build-an-icebreaker.mp4",
+   "kind": "short",
+   "episode": "2026-12-30-build-an-icebreaker",
+   "chapter": 0,
+   "title": "If you build an icebreaker, don't forget to wiggle",
+   "sources": [
+    "https://www.canada.ca/en/coast-guard.html",
+    "https://divediscover.whoi.edu/archives/expedition11/hottopics/ice.html",
+    "https://www.coolantarctica.com",
+    "https://en.wikipedia.org/wiki/Double_acting_ship",
+    "https://en.wikipedia.org/wiki/USCGC_Polar_Star"
+   ],
+   "status": "scheduled",
+   "style": "build-up",
+   "scheduled_for": "2026-12-30T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2879641654773891360"
   }
  ]
 }
