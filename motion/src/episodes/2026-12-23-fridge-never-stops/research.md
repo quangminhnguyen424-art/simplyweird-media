@@ -36,3 +36,4 @@
 - Final mp4 checked with a 2 fps contact sheet (180 frames, every one viewed) and three full-size frames. 89.5 s, 1080x1920, 30 fps, -14.1 LUFS, peak -1.5 dBTP, no silence over 0.7 s.
 - Must-pass 5/5. Quality 10/12 (hook 2, first frame 2, pacing 2, motion 1, look 2, ending 1). Weakest: minus forty scene holds one picture for 4 s.
 - Fixed before render: frost ring too heavy on dark scenes, pickles cropped out of the puddle shot, digits running off the edge at absolute zero, 14 TONS label cut at the left edge. Sound judged by measurement only.
+- Dec 22, later: re-voiced with Liam (Eleven v4, direct ElevenLabs) and rendered again. 88.2 s, -14.5 LUFS, peak -1.5 dBTP, no silence over 0.7 s, 2 fps contact sheet viewed. Same score, 10/12.
