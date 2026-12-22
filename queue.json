@@ -1800,6 +1800,48 @@
     "https://ibhs.org/10-year-anniversary/a-brief-history-of-ibhs-sealed-roof-deck-research/",
     "https://hazards.colorado.edu/uploads/basicpage/QR37.pdf"
    ],
+   "status": "scheduled",
+   "style": "build-up",
+   "scheduled_for": "2026-12-27T10:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7715964496050304710"
+  },
+  {
+   "file": "videos/2026-12-27-build-a-garbage-truck.mp4",
+   "kind": "short",
+   "episode": "2026-12-27-build-a-garbage-truck",
+   "chapter": 0,
+   "title": "If you build a garbage truck, don't forget the battery",
+   "sources": [
+    "https://www.kdhe.ks.gov/DocumentCenter/View/5652/Volume-to-Weight-Conversion-Worksheet-PDF",
+    "https://www.wastedive.com/news/bls-fatality-rate-data-2024-waste-collection-/812626/",
+    "https://www.heil.com/news/stringfellow-rapid-rail-deal-chattanooga-pr/",
+    "https://council.vancouver.ca/000502/Tt1.htm",
+    "https://patents.justia.com/patent/7070382",
+    "https://patents.justia.com/patent/5785487",
+    "https://www.tampa.gov/news/2023-08/tampa-officials-reminding-residents-hazards-trashing-lithium-ion-batteries-125286",
+    "https://hcfl.gov/newsroom/2024/03/22/dangerous-garbage-fires-are-increasing-but-there-are-ways-to-prevent-them",
+    "https://www.esfi.org/how-to-dispose-rechargeable-devices/",
+    "https://www.epa.gov/recycle/used-lithium-ion-batteries"
+   ],
+   "status": "ready",
+   "style": "build-up"
+  },
+  {
+   "file": "videos/2026-12-28-build-an-ambulance.mp4",
+   "kind": "short",
+   "episode": "2026-12-28-build-an-ambulance",
+   "chapter": 0,
+   "title": "If you build an ambulance, don't forget the medic",
+   "sources": [
+    "https://www.nist.gov/node/1246526",
+    "https://en.wikipedia.org/wiki/Combination_car_(hearse)",
+    "https://heavyvehicleinspection.com/industries/government/ambulance-refurbishment-remounting-fleet-lifecycle",
+    "https://www.cdc.gov/niosh/ems/crash-testing/",
+    "https://patents.google.com/patent/US9358854",
+    "https://en.wikipedia.org/wiki/Rumbler_siren",
+    "https://en.wikipedia.org/wiki/Traffic_signal_preemption",
+    "https://www.dhs.gov/publication/ambulance-patient-guidebook"
+   ],
    "status": "ready",
    "style": "build-up"
   }
