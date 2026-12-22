@@ -1745,6 +1745,22 @@
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7651354102500574714"
   },
   {
+   "file": "videos/2026-12-27-escalator-brushes.mp4",
+   "kind": "short",
+   "episode": "2026-12-27-escalator-brushes",
+   "chapter": 0,
+   "title": "Why do escalators have brushes?",
+   "sources": [
+    "https://www.cpsc.gov/Newsroom/News-Releases/2008/Know-the-Steps-to-Safety-When-Using-EscalatorsSome-shoes-more-likely-than-others-to-pose-risk",
+    "https://dbs.lacity.gov/sites/default/files/efs/forms/pc17/existing-escalator-clearance-between-the-skirt-and-the-step-ib-p-ev2002-001.pdf",
+    "https://jalopnik.com/heres-what-those-brushes-on-escalator-sides-are-for-and-1848235830"
+   ],
+   "status": "scheduled",
+   "style": "things_explained",
+   "scheduled_for": "2026-12-25T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1534717098292429540"
+  },
+  {
    "file": "videos/2026-12-26-shuffle-never-existed.mp4",
    "kind": "short",
    "episode": "2026-12-26-shuffle-never-existed",
@@ -1758,8 +1774,10 @@
     "https://www.projecteuclid.org/euclid.aoap/1177005705",
     "https://math.hmc.edu/funfacts/seven-shuffles/"
    ],
-   "status": "ready",
-   "style": "classic"
+   "status": "scheduled",
+   "style": "classic",
+   "scheduled_for": "2026-12-26T14:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-2064006803764592299"
   },
   {
    "file": "videos/2026-12-27-birthday-twenty-three.mp4",
@@ -1772,8 +1790,10 @@
     "https://longreads.com/2014/06/16/why-so-many-teams-at-the-world-cup-have-players-who-share-a-birthday/",
     "https://www.thejournal.ie/article.php?id=1520495"
    ],
-   "status": "ready",
-   "style": "classic"
+   "status": "scheduled",
+   "style": "classic",
+   "scheduled_for": "2026-12-27T14:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7025904686535098611"
   },
   {
    "file": "videos/2026-12-28-veins-look-blue.mp4",
@@ -1789,8 +1809,10 @@
     "https://www.psy.ritsumei.ac.jp/akitaoka/veinillusion-explanation.html",
     "https://www.nationalgeographic.com/animals/article/animal-blood-comes-in-a-rainbow-of-colors"
    ],
-   "status": "ready",
-   "style": "classic"
+   "status": "scheduled",
+   "style": "classic",
+   "scheduled_for": "2026-12-28T14:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=4075837965384896194"
   }
  ]
 }
