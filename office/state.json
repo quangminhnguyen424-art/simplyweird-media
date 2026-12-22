@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:55:00-08:00",
+ "updated": "2026-12-22T10:57:00-08:00",
  "day": 12,
  "started": "2026-12-11",
  "medians": {
@@ -76,7 +76,7 @@
    "score": 86,
    "real": null,
    "test": 86,
-   "videos": 10,
+   "videos": 11,
    "status": "mới",
    "lessons": [
     "Video xe tải rẽ phải lấy mẫu \"Towed Backward\" (2,18 triệu view) từ đợt trinh sát 21/12 và ghi rõ tên mẫu: mỗi công thức ghi tên video mẫu và số view đọc được.",
@@ -95,6 +95,7 @@
     "2026-12-26-trucks-turn-right",
     "2026-12-26-hold-dry-ice",
     "2026-12-26-goldfish-memory-myth",
+    "2026-12-27-escalator-brushes",
     "2026-12-23-fridge-never-stops"
    ]
   },
@@ -109,7 +110,7 @@
    "score": 66,
    "real": 46,
    "test": 86,
-   "videos": 8,
+   "videos": 9,
    "status": "giữ ghế",
    "lessons": [
     "Bản đầu video xe tải viết \"UPS cấm rẽ trái\" trong khi nguồn chỉ nói hạn chế (tài xế vẫn rẽ trái khoảng 10%): soát mọi động từ mạnh (cấm, luôn, không bao giờ) với câu trích của nguồn.",
@@ -127,7 +128,8 @@
     "2026-12-20-sidewalk-lines-planned-cracks",
     "2026-12-25-struck-by-lightning",
     "2026-12-26-trucks-turn-right",
-    "2026-12-26-hold-dry-ice"
+    "2026-12-26-hold-dry-ice",
+    "2026-12-27-escalator-brushes"
    ]
   },
   {
@@ -186,7 +188,7 @@
    "score": 71,
    "real": 52,
    "test": 90,
-   "videos": 15,
+   "videos": 16,
    "status": "mới",
    "lessons": [
     "Ba câu mở 21/12 dài 3,4, 2,5 và 3,3 giây, đều dưới 4 giây: ngày thứ hai liền giữ được mốc nhờ bấm giờ trước khi khoá.",
@@ -211,6 +213,7 @@
     "2026-12-26-trucks-turn-right",
     "2026-12-26-hold-dry-ice",
     "2026-12-26-goldfish-memory-myth",
+    "2026-12-27-escalator-brushes",
     "2026-12-24-volume-never-stops"
    ]
   },
@@ -341,7 +344,7 @@
    "score": 67,
    "real": 46,
    "test": 88,
-   "videos": 23,
+   "videos": 24,
    "status": "giữ ghế",
    "lessons": [
     "Cả 3 video 21/12 đều có vật lơ lửng hoặc lệch chỗ (xe tải ~100 px trên sàn, cánh tay cụt, Huh đè kính bể), ngày thứ ba liền: soát \"vật có chạm mặt đỡ không\" ở mọi ảnh tĩnh trước khi gửi QA.",
@@ -374,6 +377,7 @@
     "2026-12-26-trucks-turn-right",
     "2026-12-26-hold-dry-ice",
     "2026-12-26-goldfish-memory-myth",
+    "2026-12-27-escalator-brushes",
     "2026-12-24-volume-never-stops"
    ]
   },
@@ -388,7 +392,7 @@
    "score": 68,
    "real": 46,
    "test": 89,
-   "videos": 13,
+   "videos": 14,
    "status": "giữ ghế",
    "lessons": [
     "Khói đá khô được vẽ chảy xuống vì CO2 nặng hơn không khí: khí hay chất lỏng trên hình phải đi đúng chiều theo khối lượng riêng của nó.",
@@ -411,6 +415,7 @@
     "2026-12-23-five-second-rule",
     "2026-12-25-struck-by-lightning",
     "2026-12-26-hold-dry-ice",
+    "2026-12-27-escalator-brushes",
     "2026-12-24-volume-never-stops"
    ]
   },
@@ -511,7 +516,7 @@
    "score": 70,
    "real": 51,
    "test": 89,
-   "videos": 12,
+   "videos": 13,
    "status": "giữ ghế",
    "lessons": [
     "Video xe tải tự tổng hợp còi và phanh rít, cộng 13 tiếng có sẵn, 0 credit: lưu tiếng mới vào thư viện để video sau dùng lại.",
@@ -533,6 +538,7 @@
     "2026-12-23-five-second-rule",
     "2026-12-25-hydrants-stay-empty",
     "2026-12-26-trucks-turn-right",
+    "2026-12-27-escalator-brushes",
     "2026-12-24-volume-never-stops"
    ]
   },
@@ -654,7 +660,7 @@
    "score": 67,
    "real": 46,
    "test": 88,
-   "videos": 30,
+   "videos": 31,
    "status": "giữ ghế",
    "lessons": [
     "Video xe tải được soát cả chiều bản đồ (Mỹ đi bên phải, bản Anh lật đúng chiều): video có bản đồ hay hướng đi thì soát chiều trước khi soát chữ.",
@@ -665,7 +671,6 @@
    ],
    "brief_vi": "Chấm đậu/rớt cho bản render. Video rớt thì sửa hoặc thay bằng video dự phòng, không bao giờ đăng.",
    "credits": [
-    "2026-12-16-elevator-close-button",
     "2026-12-16-rent-vs-buy-five-years",
     "2026-12-16-why-fingers-wrinkle",
     "2026-12-17-how-a-thermos-knows",
@@ -694,6 +699,7 @@
     "2026-12-26-trucks-turn-right",
     "2026-12-26-hold-dry-ice",
     "2026-12-26-goldfish-memory-myth",
+    "2026-12-27-escalator-brushes",
     "2026-12-23-fridge-never-stops"
    ]
   },
@@ -804,48 +810,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-18T22:46:02Z",
-   "thread": "Video 2026-12-23-swallow-your-gum",
-   "frm": "factcheck",
-   "text": "Nguồn: Mayo Clinic và Cleveland Clinic (không tiêu được phần cao su, ra ngoài sau khoảng 40 giờ), ca bé ở Ohio nuốt 40 viên (JEM Reports, khối kẹo chiếm 1/4 dạ dày), Pediatrics 1998 (trẻ nuốt mỗi ngày bị tắc). Tuổi bé ở Ohio các báo ghi khác nhau nên chỉ nói \"một cậu bé\"."
-  },
-  {
-   "t": "2026-12-18T22:46:02Z",
-   "thread": "Video 2026-12-23-swallow-your-gum",
-   "frm": "illus",
-   "text": "Vẽ bằng code: cơ thể x-quang, viên kẹo đi qua ống ăn, dạ dày, ruột; lịch 7 năm có dấu MYTH; lát CT. Higgsfield bị chặn nên không tốn credit."
-  },
-  {
-   "t": "2026-12-18T22:46:02Z",
-   "thread": "Video 2026-12-23-swallow-your-gum",
-   "frm": "sfx",
-   "text": "13 tiếng động tự tổng hợp (nuốt, xèo axit, ọc ọc ruột, xả nước...), tắt nhạc ở câu \"không phân huỷ được\"."
-  },
-  {
-   "t": "2026-12-18T22:46:02Z",
-   "thread": "Video 2026-12-23-swallow-your-gum",
-   "frm": "qa",
-   "text": "Bắt lỗi: bộ lọc làm mờ SVG khiến vài khung bị lặp thành ô. Đã bỏ bộ lọc, render lại, kiểm bảng 2 khung/giây: sạch. Video hắt hơi (hẹn 21/12) cũng dính lỗi này, đã sửa và thay file. 58,2 giây, -14,3 LUFS, đỉnh -1,3 dB."
-  },
-  {
-   "t": "2026-12-19T03:31:16Z",
-   "thread": "Video 2026-12-23-five-second-rule",
-   "frm": "showrunner",
-   "text": "Lượt 19:23: Simply Weird classic. \"Luật 5 giây có thật không?\", 70,5 giây, Huh dẫn, kết bằng câu hỏi bình chọn."
-  },
-  {
-   "t": "2026-12-19T03:31:16Z",
-   "thread": "Video 2026-12-23-five-second-rule",
-   "frm": "factcheck",
-   "text": "Nguồn: Rutgers 2016 (Applied and Environmental Microbiology): 2.560 lần thả, vi khuẩn bám trong dưới 1 giây, dưa hấu nhiều nhất, kẹo dẻo ít nhất, thảm ít nhất, gạch và thép nhiều nhất. Không ghi phần trăm lên hình vì không cần."
-  },
-  {
-   "t": "2026-12-19T03:31:16Z",
-   "thread": "Video 2026-12-23-five-second-rule",
-   "frm": "illus",
-   "text": "Vẽ phẳng bằng code: 4 món ăn, 4 loại sàn, vi khuẩn hoạt hình, đồng hồ, bộ đếm. Higgsfield vẫn bị chặn, 0 credit."
-  },
   {
    "t": "2026-12-19T03:31:16Z",
    "thread": "Video 2026-12-23-five-second-rule",
@@ -1523,6 +1487,48 @@
    "thread": "Video 2026-12-24-volume-never-stops",
    "frm": "factcheck",
    "text": "1.100 dB chỉ là phép tính, nên trên hình có nhãn \"JUST THE MATH\". Màng nhĩ dùng số đo áp suất 5 psi, khoảng 185 dB."
+  },
+  {
+   "t": "2026-12-22T10:50:00-08:00",
+   "thread": "Video 2026-12-27-escalator-brushes",
+   "frm": "trend",
+   "text": "Mẫu: Things Explained \"Towed Backward\" 2,18 triệu view (trinh sát 21/12); mốc nội bộ là video xe rác 1.821 view FB. Đề tài vật ai cũng gặp ở trung tâm thương mại, chưa có trong Metricool 7 ngày tới."
+  },
+  {
+   "t": "2026-12-22T10:51:00-08:00",
+   "thread": "Video 2026-12-27-escalator-brushes",
+   "frm": "research",
+   "text": "3 nguồn: CPSC 2008 (77 vụ kẹt từ 1/2006, gần hết là dép nhựa mềm), bản tin LA DBS (khe tối đa 3/16 in mỗi bên), Jalopnik trích Schindler về chổi chắn. Không nói \"chổi chặn hẳn\", chỉ nói \"đẩy chân về giữa\" như nguồn."
+  },
+  {
+   "t": "2026-12-22T10:52:00-08:00",
+   "thread": "Video 2026-12-27-escalator-brushes",
+   "frm": "hook",
+   "text": "Câu mở \"First day as an escalator installer. The new mall opens on Monday.\" đo 4,4 giây, vượt mốc 4 giây; giữ vì tân binh và thang cuốn có ngay khung 0 theo ý họp 21/12, lượt sau phải cắt dưới 4."
+  },
+  {
+   "t": "2026-12-22T10:53:00-08:00",
+   "thread": "Video 2026-12-27-escalator-brushes",
+   "frm": "illus",
+   "text": "Vẽ thang cuốn nghiêng đúng 30 độ, nhìn từ trên xuống thì bậc đứng yên còn bu lông vách trượt xuống để thấy chuyển động tương đối. Gus quét nhà bằng chổi là mảng miếng và cũng là lời giải."
+  },
+  {
+   "t": "2026-12-22T10:54:00-08:00",
+   "thread": "Video 2026-12-27-escalator-brushes",
+   "frm": "motion",
+   "text": "Sửa sau ảnh tĩnh: bậc thang bị vách che mất (vẽ răng cưa dưới mép vách, đã nâng lên), chiếc dép đè lên vách thép (không thể, đã dời vào mặt bậc), chữ \"77 ENTRAPMENTS\" đè nhãn. 18 cảnh, không blur."
+  },
+  {
+   "t": "2026-12-22T10:55:00-08:00",
+   "thread": "Video 2026-12-27-escalator-brushes",
+   "frm": "sfx",
+   "text": "12 tiếng có sẵn (chổi quét, rít, còi báo, đóng dấu, ding), 0 credit; tiếng chổi mở ở cảnh Gus và trả ở câu cuối."
+  },
+  {
+   "t": "2026-12-22T10:56:00-08:00",
+   "thread": "Video 2026-12-27-escalator-brushes",
+   "frm": "qa",
+   "text": "Bảng 2 khung/giây của bản cuối sạch, không lặp ô. -14,2 LUFS, đỉnh -1,3 dB, 116,5 giây, 0 credit Higgsfield (host vẫn bị chặn)."
   }
  ],
  "tryouts": [
