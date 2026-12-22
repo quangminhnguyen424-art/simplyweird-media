@@ -92,7 +92,7 @@ const scenes: Record<string, LScene> = {
     over: ({seg}) => <><Chip text="KRAKATOA, 1883" at={cue(seg, 'Krakatoa')} until={cue(seg, 'From')} y={600} size={70} bg={HOT} color="#fff" rot={-3} /><Chip text="← 100 MILES →" at={cue(seg, 'hundred')} y={1010} size={70} bg={YEL} /></>,
   },
   eardrum: {
-    shots: [{src: P('ear.jpg'), z: [1.15, 1.3], x: 50, y: 52, shake: 5}, {src: P('ear.jpg'), on: 'start', z: [2.2, 2.7], x: 60, y: 55, shake: 9}, {src: P('hook.mp4'), on: 'The good', from: 1.2, rate: 0.9, z: [1.3, 1.4], x: 25, y: 66}],
+    shots: [{src: P('ear.jpg'), z: [1.15, 1.3], x: 50, y: 52, shake: 5}, {src: P('ear.jpg'), on: 'start', z: [2.2, 2.7], x: 60, y: 55, shake: 9}, {src: P('hook.mp4'), on: 'The good', from: 0.7, rate: 0.8, z: [1.3, 1.4], x: 25, y: 66}],
     over: ({seg}) => { const f = useCurrentFrame(), g = cue(seg, 'The good'); return <><Chip text="EARDRUMS BURST" at={cue(seg, 'burst')} until={g} y={600} size={74} bg={RED} color="#fff" rot={-3} />{f > g ? null : <Rings x={150} y={1050} n={3} speed={16} />}<Chip text="WHAT?" at={cue(seg, "can't")} x={330} y={790} size={96} rot={-7} /></>; },
   },
   limit: {

@@ -22,21 +22,21 @@
     "off": 0,
     "gain": 0.7,
     "on": "stopped",
-    "at": 1.59
+    "at": 1.78
    },
    {
     "file": "click.mp3",
     "off": 0,
     "gain": 0.7,
     "on": "going",
-    "at": 1.93
+    "at": 2.17
    },
    {
     "file": "click.mp3",
     "off": 0,
     "gain": 0.7,
     "on": "up",
-    "at": 2.21
+    "at": 2.45
    }
   ]
  },
@@ -49,21 +49,21 @@
     "off": 0,
     "gain": 0.8,
     "on": "every",
-    "at": 2.71
+    "at": 2.61
    },
    {
     "file": "click.mp3",
     "off": 0,
     "gain": 0.8,
     "on": "ten",
-    "at": 2.96
+    "at": 2.91
    },
    {
     "file": "click.mp3",
     "off": 0,
     "gain": 0.8,
     "on": "clicks",
-    "at": 3.28
+    "at": 3.23
    }
   ]
  },
@@ -89,7 +89,7 @@
     "off": -0.15,
     "gain": 1,
     "on": "Yours",
-    "at": 5.11
+    "at": 5.35
    }
   ]
  },
@@ -103,7 +103,7 @@
     "gain": 0.55,
     "len": 3,
     "on": "stops",
-    "at": 1.5
+    "at": 1.45
    }
   ]
  },
@@ -124,7 +124,7 @@
     "off": 0.2,
     "gain": 0.8,
     "on": "seconds",
-    "at": 5.78
+    "at": 5.6
    }
   ]
  },
@@ -137,7 +137,7 @@
     "off": 0,
     "gain": 1,
     "on": "shatter",
-    "at": 1.89,
+    "at": 1.99,
     "from": 0.35,
     "len": 1.8
    }
@@ -172,7 +172,7 @@
     "off": 0,
     "gain": 0.9,
     "on": "burst",
-    "at": 2.41
+    "at": 2.37
    },
    {
     "file": "tone.mp3",
@@ -180,7 +180,7 @@
     "gain": 0.12,
     "len": 2,
     "on": "hear",
-    "at": 4.45
+    "at": 4.55
    }
   ]
  },
@@ -194,7 +194,7 @@
     "gain": 0.5,
     "len": 1.5,
     "on": "breaks",
-    "at": 3.03
+    "at": 3.29
    }
   ],
   "drop": true
@@ -208,21 +208,21 @@
     "off": 0,
     "gain": 1,
     "on": "click",
-    "at": 0.35
+    "at": 0.39
    },
    {
     "file": "boom.mp3",
     "off": 0,
     "gain": 1,
     "on": "shock",
-    "at": 3.35
+    "at": 3.14
    },
    {
     "file": "glass.mp3",
     "off": 0.1,
     "gain": 0.5,
     "on": "shock",
-    "at": 3.45,
+    "at": 3.24,
     "from": 0.35,
     "len": 1.8
    }
@@ -258,21 +258,21 @@
     "off": 0,
     "gain": 0.9,
     "on": "few",
-    "at": 6.49
+    "at": 6.21
    },
    {
     "file": "click.mp3",
     "off": 0,
     "gain": 0.9,
     "on": "clicks",
-    "at": 6.71
+    "at": 6.57
    },
    {
     "file": "click.mp3",
     "off": 0,
     "gain": 0.9,
     "on": "down",
-    "at": 7.0
+    "at": 6.87
    }
   ]
  }

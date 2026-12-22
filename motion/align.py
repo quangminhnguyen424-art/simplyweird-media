@@ -1,6 +1,7 @@
 """Per-word times for ladder episodes (src/ladder.tsx).
 
   python3 motion/align.py SLUG            # after the voice wavs are in out/motion/SLUG/
+                                          # SCENE.words.json next to a wav ([{"w","s","e"}], seconds in that wav) is used as is
   python3 motion/align.py SLUG --draft    # no voice yet: fake silent wavs of plausible length, for stills
 
 Finds the pauses in each scene's wav, matches them to the sentence and comma breaks of `say`, spreads the words of each
@@ -98,7 +99,9 @@ if __name__ == "__main__":
             a, sr = np.zeros(int(24000 * (0.25 + 0.33 * len(s["say"].split()))), np.float32), 24000
             words = align(s["say"], a + 1, sr)
         else:
-            a, sr = sf.read(f, dtype="float32"); words = forced(s["say"], a, sr); how = "forced"
+            a, sr = sf.read(f, dtype="float32"); known = f"{w}/{s['id']}.words.json"
+            if os.path.exists(known): words, how = json.load(open(known)), "given"
+            else: words, how = forced(s["say"], a, sr), "forced"
             if words is None: words, how = align(s["say"], a, sr), "pauses"
             print(" ", s["id"], how)
         out.append({"id": s["id"], "say": s["say"], "dur": round(len(a) / sr, 3), "words": words})

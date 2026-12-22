@@ -67,6 +67,8 @@ Models: `motion/src/episodes/2026-12-23-fridge-never-stops` and `2026-12-24-volu
 3. Voice wavs into `out/motion/<slug>/`, then `python3 motion/align.py <slug>` (needs `pip install pocketsphinx`): writes timing.json with a time for every word and turns `"on": "phrase"` sound cues into seconds. `--draft` works without a voice.
 4. `Scenes.tsx` exports `segs`, `scenes`, `title` and `Comp` (`LadderEpisode` from `src/ladder.tsx`): shots, chips and effects start on spoken phrases with `cue(seg, 'phrase')`; the live number is the episode's own `Hud`.
 5. `python3 motion/build.py render <slug>`; after a sound-only change use `mix`. Re-encode to about 6 Mbit/s for `videos/` (GitHub refuses files over 100 MB).
+- Word times: ElevenLabs returns `words` with each take. Save them (minus the trimmed start, divided by the atempo) as `out/motion/SLUG/<scene>.words.json` and align.py uses them; better than the pause guess on names like Krakatoa.
+- After any voice change, look at every clip shot again: a longer line runs the clip into its warped seconds. Liam mixes about 1 LU quieter than Mark, so re-check for -14 LUFS.
 
 ## 2O. The virtual office (owner rule, Dec 11, 2026: a 25-agent editing team that talks while it works)
 

@@ -34,3 +34,5 @@
 - Final mp4 checked with a 2 fps contact sheet (164 frames, every one viewed). 82.0 s, 1080x1920, 30 fps, -14.2 LUFS, peak -1.5 dBTP, no silence over 0.7 s.
 - Must-pass 5/5. Quality 10/12 (hook 2, first frame 1, pacing 2, motion 2, look 2, ending 1). Weakest: the windows are whole again in the eardrum joke right after they shattered.
 - Fixed before render: labels covering the power counter, gap at the right edge of the air scene, phone warping at the end of the hook clip. Sound judged by measurement only.
+
+- Dec 22, later: re-voiced with Liam (Eleven v4, direct ElevenLabs). The longer pauses made the phone clip run into its warped part in the eardrum joke and cut the EARDRUMS BURST label short; fixed with an earlier clip start and the exact word times ElevenLabs returns. 82.0 s, -14.2 LUFS, peak -1.6 dBTP, no silence over 0.7 s, 2 fps contact sheet viewed. Same score, 10/12.
