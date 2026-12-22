@@ -107,3 +107,6 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [ ] Your pan is on fire. Now what? crisis story with Gus: water -> fireball, carrying it -> flames blow back, flour -> burns too, eureka = the lid planted in scene 1 (slide on, heat off, leave until cool); must follow official NFPA advice (format: Things Explained garbage-truck fire 1.03M, read Dec 21; facts to verify) (scout 2026-12-22)
 - [ ] If you build a robot vacuum, don't forget the cliff sensor: build-up, vacuum taped to a toy car -> bumper switch -> stairs/infrared -> side brush -> laser map -> wheel slip correction -> self-docking; callback: a black rug looks like a cliff (format: TimeTalkk build-ups, VR 486K, read Dec 21; facts to verify) (scout 2026-12-22)
 - [ ] If you build a tent, don't forget the second roof: sheet on a rope -> pegs -> bent poles -> waterproof cloth -> your breath rains inside -> breathable inner + rainfly -> raised-edge floor -> pad -> mesh -> guy lines (format: howitisbuiltyt shelter 502K, 62 s, 9 rounds, figure from Nov 30; facts to verify) (scout 2026-12-22)
+- [x] Has your card shuffle ever existed before? 52! (2026-12-26-shuffle-never-existed)
+- [x] Why do 23 people share a birthday? (2026-12-27-birthday-twenty-three)
+- [x] Why do your veins look blue? (2026-12-28-veins-look-blue)
