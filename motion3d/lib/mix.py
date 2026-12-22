@@ -139,7 +139,7 @@ music = f"{slug}/{music}" if os.path.exists(SD + music + ".mp3") else music
 def put(buf, x, t, g):
     i = int(t * SR); j = max(0, -i); i = max(0, i); x = x[j:][:max(0, len(buf) - i)]; buf[i:i + len(x)] += x * g
 def rms_env(x, w=.05):
-    n = int(w * SR); return np.sqrt(np.convolve(x ** 2, np.ones(n) / n, "same") + 1e-12)
+    n = int(w * SR); c = np.cumsum(np.pad(x ** 2, (n // 2 + 1, n - n // 2))); return np.sqrt(np.maximum(0, c[n:n + len(x)] - c[:len(x)]) / n + 1e-12)  # running sum: seconds instead of minutes
 
 fxb, cache = np.zeros(N), {}
 for c in C["cues"]:

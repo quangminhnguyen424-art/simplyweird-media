@@ -1,9 +1,10 @@
 // The camper who lives in every wrong version of the tent. Front = +z, ground = y 0, about 2.3 high.
-import {THREE, mesh, group, box, cyl, ball, ringGeo, lathe, clamp, toon} from '../../lib/core.js';
-const SKIN = 0xf2b98a, DARK = 0x23213a, HAT = 0xe2574c, COAT = 0x3f8fe0, CREAM = 0xf4f1ea;
+import {THREE, mesh, group, box, cyl, ball, ringGeo, lathe, clamp, toon} from './core.js';
+const SKIN = 0xf2b98a, DARK = 0x23213a, HAT0 = 0xe2574c, COAT0 = 0x3f8fe0, CREAM = 0xf4f1ea;
 
 /** Head with face controls. gaze(x,y), mood(-1..1), open(0..1) mouth, blink(0..1), chill(0..1) */
-export const makeHead = (parent) => {
+export const makeHead = (parent, look = {}) => {
+  const HAT = look.hat || HAT0;
   const g = group(parent), skin = new THREE.MeshToonMaterial({color: SKIN, gradientMap: toon(1).gradientMap});
   mesh(ball(0.56, 36, 24), SKIN, {parent: g, s: [1, 0.95, 0.95], mat: skin});
   for (const x of [-0.55, 0.55]) mesh(ball(0.13, 14, 10), SKIN, {parent: g, p: [x, -0.05, 0], mat: skin});
@@ -23,13 +24,14 @@ export const makeHead = (parent) => {
   api.gaze(); api.mood(); api.blink(); return api;
 };
 /** Standing camper. arms(l, r): angle in radians, 0 = down, PI = straight up; fwd swings them forward. */
-export const makeCamper = (parent) => {
+export const makeCamper = (parent, look = {}) => {
+  const COAT = look.coat || COAT0;
   const root = group(parent), body = group(root);
   mesh(lathe([[0, 0.55], [0.42, 0.55], [0.5, 0.7], [0.48, 1.05], [0.36, 1.4], [0.18, 1.5], [0, 1.5]], 32), COAT, {parent: body});
   mesh(cyl(0.505, 0.505, 0.1, 32), 0xffd23f, {parent: body, p: [0, 0.76, 0], line: 0});
   const legs = [-0.22, 0.22].map((x) => { const l = group(root, {p: [x, 0.62, 0]}); mesh(cyl(0.17, 0.16, 0.5, 18), 0x4a4668, {parent: l, p: [0, -0.25, 0]}); mesh(box(0.34, 0.24, 0.52, 0.11), 0x8a5a3a, {parent: l, p: [0, -0.5, 0.08]}); return l; });
   const arms = [-1, 1].map((s) => { const a = group(body, {p: [s * 0.36, 1.3, 0]}); a.rotation.order = 'YXZ'; mesh(cyl(0.12, 0.13, 0.72, 16), COAT, {parent: a, p: [0, -0.36, 0]}); mesh(ball(0.12, 14, 10), COAT, {parent: a, line: 3}); const h = mesh(ball(0.15, 18, 12), 0xffd23f, {parent: a, p: [0, -0.76, 0]}); return {a, h, s}; });
-  const head = makeHead(body); head.g.position.set(0, 1.92, 0);
+  const head = makeHead(body, look); head.g.position.set(0, 1.92, 0);
   return {root, body, legs, head, hands: arms.map((x) => x.h),
     arms: (l = 0.15, r = 0.15, fl = 0, fr = 0) => arms.forEach((x, i) => x.a.rotation.set(-(i ? fr : fl), 0, x.s * (i ? r : l))),
     walk: (ph, k = 0.6) => legs.forEach((l, i) => (l.rotation.x = Math.sin(ph + i * Math.PI) * k)), stand: () => legs.forEach((l) => l.rotation.set(0, 0, 0))};
