@@ -1743,6 +1743,41 @@
    "style": "classic",
    "scheduled_for": "2026-12-24T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7651354102500574714"
+  },
+  {
+   "file": "videos/2026-12-28-pan-on-fire.mp4",
+   "kind": "short",
+   "episode": "2026-12-28-pan-on-fire",
+   "chapter": 0,
+   "title": "Your pan is on fire. Now what?",
+   "sources": [
+    "https://www.nfpa.org/education-and-research/home-fire-safety/cooking",
+    "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/",
+    "https://lafd.org/cooking-safety",
+    "https://www.byui.edu/risk-management/fire-safety/kitchen/oil-fires"
+   ],
+   "status": "scheduled",
+   "style": "things_explained",
+   "scheduled_for": "2026-12-28T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-135867796511833646"
+  },
+  {
+   "file": "videos/2026-12-29-car-sliding-on-ice.mp4",
+   "kind": "short",
+   "episode": "2026-12-29-car-sliding-on-ice",
+   "chapter": 0,
+   "title": "Your car is sliding on ice. Now what?",
+   "sources": [
+    "NHTSA winter driving tips (archived PDF, webarchive.library.unt.edu)",
+    "Ohio Department of Public Safety HSY 7756",
+    "UK Highway Code rule 230",
+    "SAE 960959, SAE 2010-01-0054",
+    "HyperPhysics: Friction and Automobile Tires"
+   ],
+   "status": "scheduled",
+   "style": "things_explained",
+   "scheduled_for": "2026-12-29T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7883856091234090125"
   }
  ]
 }
