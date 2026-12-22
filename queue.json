@@ -1823,8 +1823,10 @@
     "https://www.esfi.org/how-to-dispose-rechargeable-devices/",
     "https://www.epa.gov/recycle/used-lithium-ion-batteries"
    ],
-   "status": "ready",
-   "style": "build-up"
+   "status": "scheduled",
+   "style": "build-up",
+   "scheduled_for": "2026-12-27T20:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8467746798512943233"
   },
   {
    "file": "videos/2026-12-28-build-an-ambulance.mp4",
