@@ -64,7 +64,7 @@ export const build = (st, words) => {
 
   /* ---------- helpers ---------- */
   // per-shot zoom-out: portrait frames are narrow and the truck is long
-  const ZOOM = {hook: 1.48, loop: 1.48, bump: 1.5, soup: 1.22, sock: 1.12, shovel: 1.12, question: 1.12, archi: 1.42, bumper: 1.18, jug: 1.25, sugar: 1.35, realjob: 1.1, sets: 1.2, sink: 1.5, lever: 1.4, jackhammer: 1.3, leftover: 1.45, cantstop: 1.5, stuck: 1.5, rock: 1.45, bridge: 1.5, booster: 1.42}, mv0 = st.move.bind(st); let Z = 1;
+  const ZOOM = {hook: 1.54, loop: 1.54, bump: 1.5, soup: 1.22, sock: 1.12, shovel: 1.12, question: 1.12, archi: 1.42, bumper: 1.18, jug: 1.25, sugar: 1.35, realjob: 1.1, sets: 1.2, sink: 1.5, lever: 1.4, jackhammer: 1.3, leftover: 1.45, cantstop: 1.5, stuck: 1.5, rock: 1.45, bridge: 1.5, booster: 1.42}, mv0 = st.move.bind(st); let Z = 1;
   st.move = (a, b, k0, shake, t) => mv0({...a, fov: (a.fov || 36) * Z}, {...b, fov: (b.fov || a.fov || 36) * Z}, k0, shake, t);
   const shots = [], sfx = [], hum = [];
   const shot = (name, start, run) => shots.push({name, at: start, run});
@@ -85,7 +85,7 @@ export const build = (st, words) => {
   const hookCam = [{p: [9.6, 6.4, 15.5], q: [0.15, 1.75, 0], fov: 30}, {p: [7.6, 5.0, 15], q: [0.2, 1.7, 0], fov: 29}];
   const hook = (t) => { k.parts(0); put(job, 0, 0, 0); const n = ease(t, 0.12, 1.15); loadUp(n); const q = squash(t, 0.32, 0.12) + squash(t, 0.8, 0.08); k.body.scale.set(1 + q * 0.3, 1 - q, 1 + q * 0.3); k.body.position.y = -0.05 * n; stream(fall.job, [-0.65, 8.6, 0], 1.4 + n * 0.8, t + 5, (b) => b < 5 + 0.75, [0, 0], 1.3, 1.6); };
   shot('hook', 0, (t) => {
-    hook(t); const h = L(0, 'concrete', 2), go = Math.max(0, t - L(0, 'and')); { const x = 0.45 * smooth(clamp(go / 2.2)); k.root.position.x = x; k.roll(x); } k.body.rotation.z = 0.02 * Math.exp(-4 * Math.max(0, t - h)) * Math.sin(30 * Math.max(0, t - h));
+    hook(t); const h = L(0, 'concrete', 2), go = Math.max(0, t - L(0, 'and')); { const x = 0.2 * smooth(clamp(go / 2.2)); k.root.position.x = x; k.roll(x); } k.body.rotation.z = 0.02 * Math.exp(-4 * Math.max(0, t - h)) * Math.sin(30 * Math.max(0, t - h));
     st.move(...hookCam, smooth(prog(t, 0, L(1))), 0.05 * Math.exp(-2 * t), t); end(job);
     O.text('IF YOU BUILD A', 540, 250, 78); O.text('CONCRETE TRUCK', 540, 366, 118, {scale: 1 + 0.05 * Math.sin(t * 6) * Math.exp(-t * 2), color: '#FFD23F'}); badge("don't forget reverse", 540, 480, 66, 0.9, t);
   });
