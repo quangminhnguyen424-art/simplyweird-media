@@ -1800,6 +1800,42 @@
    "style": "build-up",
    "scheduled_for": "2026-12-26T10:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2945670272284246422"
+  },
+  {
+   "file": "videos/2026-12-29-build-an-electric-scooter.mp4",
+   "kind": "short",
+   "episode": "2026-12-29-build-an-electric-scooter",
+   "chapter": 0,
+   "title": "If you build an electric scooter, don't forget the second brake",
+   "sources": [
+    "https://www.imperial.ac.uk/news/233378",
+    "https://www.manualslib.com/manual/2215473",
+    "https://lexmea.de/gesetz/ekfv/4",
+    "https://www.nbcnews.com/news/rcna197687",
+    "https://far-mat42.github.io/custom-escooter/Battery-and-BMS.html"
+   ],
+   "status": "scheduled",
+   "style": "build-up",
+   "scheduled_for": "2026-12-29T14:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7997635222345986151"
+  },
+  {
+   "file": "videos/2026-12-30-build-a-game-controller.mp4",
+   "kind": "short",
+   "episode": "2026-12-30-build-a-game-controller",
+   "chapter": 0,
+   "title": "If you build a game controller, don't forget the dead zone",
+   "sources": [
+    "https://www.ifixit.com/Wiki/Hall-Effect_Joysticks",
+    "https://www.ifixit.com/News/60702",
+    "https://www.allaboutcircuits.com/technical-articles/switch-bounce-how-to-deal-with-it",
+    "https://patents.justia.com/patent/6585595",
+    "https://www.dexerto.com/tech/what-is-the-hall-effect-and-why-does-it-matter-2436200"
+   ],
+   "status": "scheduled",
+   "style": "build-up",
+   "scheduled_for": "2026-12-30T14:07:00-08:00",
+   "planner": ""
   }
  ]
 }

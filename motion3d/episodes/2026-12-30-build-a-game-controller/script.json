@@ -1,0 +1,18 @@
+[
+{"say":"Connect one button to a tiny chip that talks to your console. Press it, your character jumps, and you have a game controller."},
+{"say":"But metal contacts bounce. You press once, and the chip sees five presses. Not one jump. Five! So the chip waits a few thousandths of a second for the bouncing to stop. That's debouncing."},
+{"say":"But you want to walk, not just jump. So you add four buttons under a plastic cross. That's the D-pad."},
+{"say":"But the cable. Someone trips on it, and the console flies off the shelf. So you swap the wire for a radio and a battery. Now it's wireless."},
+{"say":"But your hands feel nothing. Crash a car, and the controller just sits there. So you spin two little motors with lopsided weights. A big weight for the deep shake, a small one for the buzz. That's rumble."},
+{"say":"But a button can't tell how hard you're pushing. Sprint or stand still, never tiptoe. So you add a little lever that measures how far you tilt it. That's the analog stick."},
+{"say":"Inside, two tiny wipers slide along carbon tracks, and the changing voltage tells the chip where the stick is, like a ruler."},
+{"say":"But the spring doesn't always bring it back to the exact middle. It rests a hair to one side, and your character slowly walks off a cliff, like a car that pulls left when you let go of the wheel."},
+{"say":"So how do you stop a character from moving, without fixing the stick?"},
+{"say":"You tell the chip to treat anything close to the center as zero. That's the dead zone."},
+{"say":"But every push scrapes those carbon tracks. Over time, wear and dirt push the reading outside the dead zone, and your character moves without you. That's stick drift."},
+{"say":"So you throw out the track. A magnet moves with the stick, and a sensor reads it without touching, so there's no track to wear out. That's a Hall effect sensor."},
+{"say":"One console controller did exactly that back in nineteen ninety-six. Carbon tracks stayed common for decades anyway. They cost less."},
+{"say":"A chip that waits. A stick that ignores you a little. A magnet that never touches."},
+{"say":"And it still gets blamed every time you lose."},
+{"say":"And it all starts when you..."}
+]
