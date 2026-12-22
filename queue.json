@@ -1759,6 +1759,47 @@
    "style": "things_explained",
    "scheduled_for": "2026-12-25T08:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1534717098292429540"
+  },
+  {
+   "file": "videos/2026-12-25-build-a-robot-vacuum.mp4",
+   "kind": "short",
+   "episode": "2026-12-25-build-a-robot-vacuum",
+   "chapter": 0,
+   "title": "If you build a robot vacuum, don't forget the dog",
+   "sources": [
+    "https://www.techradar.com/home/robot-vacuums/how-do-robot-vacuums-navigate",
+    "https://www.eufy.com/uk/blogs/robovac/how-does-a-robot-vacuum-cleaner-work",
+    "https://www.mi.com/global/support/article/KA-07748/",
+    "https://www.tp-link.com/mx/support/faq/3464",
+    "https://patents.justia.com/patent/20200031226",
+    "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8255081",
+    "https://homesupport.irobot.com/articles/en_US/Knowledge/10224",
+    "https://www.syfy.com/syfy-wire/robot-vacuum-ai-avoids-dog-poop",
+    "https://www.apartmenttherapy.com/roomba-dog-poop-36981089"
+   ],
+   "status": "scheduled",
+   "style": "build-up",
+   "scheduled_for": "2026-12-25T10:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=6414657333674919094"
+  },
+  {
+   "file": "videos/2026-12-26-build-a-tent.mp4",
+   "kind": "short",
+   "episode": "2026-12-26-build-a-tent",
+   "chapter": 0,
+   "title": "If you build a tent, don't forget that you leak",
+   "sources": [
+    "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Fluid_Physiology_(Brandis)/03%3A_Water_Balance/3.02%3A_Insensible_Water_Loss",
+    "https://sectionhiker.com",
+    "https://www.rei.com/learn/expert-advice/sleeping-pads.htm",
+    "https://www.outdoorlife.com/gear/what-is-r-value/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5451829",
+    "https://www.rei.com/learn/expert-advice/tent-set-up"
+   ],
+   "status": "scheduled",
+   "style": "build-up",
+   "scheduled_for": "2026-12-26T10:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2945670272284246422"
   }
  ]
 }
