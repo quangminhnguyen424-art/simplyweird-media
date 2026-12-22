@@ -15,8 +15,12 @@
 - In a sink the Coriolis push is about ten million times weaker than gravity: https://theconversation.com/does-the-direction-water-rotates-down-the-drain-depend-on-which-hemisphere-youre-in-debunking-the-coriolis-effect-in-your-sink-208761
 - Toilet swirl is set by the jets under the rim: https://van.physics.illinois.edu/ask/listing/2187 and https://www.scientificamerican.com/article/can-somebody-finally-sett/
 
+## Script check by GPT Astra 6.3
+- Taken: "Blame the spinning planet." instead of a filler line; ending changed, because a day of waiting would not turn an ordinary toilet; the scientist's growing beard.
+- Not taken: a statement opening (the question matches what people search for).
+
 ## Picture plan
 All drawn in code (spin directions must be exactly right). 0 Higgsfield image credits.
 
 ## Sound plan
-Flush, wind gust on the hurricanes, tank filling, clock during the waits, plug pop, gurgle when it turns, last flush on "flush"; music stops when the plug is pulled. Epidemic Sound through Higgsfield.
+Flush, wind gust on the hurricanes, tank filling, clock during the waits, plug pop, gurgle when it turns, last flush on "toilet"; music stops when the plug is pulled. Epidemic Sound through Higgsfield.

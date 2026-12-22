@@ -9,6 +9,7 @@ Usage (from repo root):
   python3 motion/build.py tts      SLUG      # Kokoro narration -> out/motion/SLUG/*.wav + timing.json
   python3 motion/build.py register           # rewrite src/registry.ts from episode folders
   python3 motion/build.py stills   SLUG      # one PNG per scene (mid-scene) into out/motion/SLUG/stills
+  python3 motion/build.py mix      SLUG      # sound only: remix onto the last silent render
   python3 motion/build.py render   SLUG      # silent render + narration/SFX/music mix -> out/SLUG.mp4
   python3 motion/build.py all      SLUG      # tts + register + render
 Needs: npm install inside motion/ once per fresh session; Chrome at /usr/bin/google-chrome (or set CHROME).
@@ -85,11 +86,27 @@ def load_mono(path, sr):
     return np.frombuffer(raw, dtype=np.float32).copy()
 
 
-def render(slug):
+def duck_fx(fx, tl, n, sr, under_db=9):
+    """All real effects on one track, held under_db below the narrator while a word is being spoken,
+    at full level in the gaps. Returned as a single extra_fx item at the same loudness mix_audio would give."""
+    v = np.zeros(n, dtype=np.float32); f = np.zeros(n, dtype=np.float32)
+    for (_, t0, _, a, _) in tl:
+        i = int(t0 * sr); a = a[:max(0, n - i)]; v[i:i + len(a)] += a
+    for at, clip, gain in fx:
+        i = int(at * sr); c = clip[:max(0, n - i)] * (gain / max(1e-6, np.abs(clip).max())); f[i:i + len(c)] += c
+    k = max(1, int(0.12 * sr)); box = np.ones(k) / k
+    rms = lambda x: np.sqrt(np.maximum(np.convolve(x.astype(np.float64) ** 2, box, "same"), 0))
+    rv, rf = rms(v), rms(f * 0.5)  # mix_audio plays effects at 0.5
+    want = np.where(rv > 0.02, np.minimum(1, rv * 10 ** (-under_db / 20) / np.maximum(rf, 1e-6)), 1.0)
+    h = max(1, int(0.03 * sr)); g = np.convolve(np.pad(want, h, mode="edge"), np.ones(2 * h + 1) / (2 * h + 1), "valid")
+    f = (f * g).astype(np.float32); return [(0.0, f, float(np.abs(f).max()))]
+
+
+def render(slug, picture=True):
     from make import mix_audio
     segs, lens, starts, total = layout(slug)
     w = work(slug); silent = os.path.join(w, "silent.mp4")
-    remotion("render", "src/index.ts", comp_id(slug), silent, "--concurrency=2", "--log=error")
+    if picture: remotion("render", "src/index.ts", comp_id(slug), silent, "--concurrency=2", "--log=error")
     tl = []; fx = []; drops = []
     # optional per-scene sound from script.json (see RUNBOOK 2S):
     #   "ding": true                      ding on the reveal (engine mix_audio "num")
@@ -114,6 +131,7 @@ def render(slug):
     music = None
     for name in ("music.wav", "music.mp3"):
         if os.path.exists(os.path.join(w, name)): music = load_mono(os.path.join(w, name), tl[0][4]); break
+    if fx: fx = duck_fx(fx, tl, int(total / FPS * tl[0][4]), tl[0][4])
     wav = mix_audio(w, tl, total / FPS, "mix", seed=sum(map(ord, slug)), extra_fx=fx, drops=drops, music=music)
     out = os.path.join(ROOT, "out", slug + ".mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", silent, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out], check=True)
@@ -126,4 +144,5 @@ if __name__ == "__main__":
     elif cmd == "register": register()
     elif cmd == "stills": stills(slug)
     elif cmd == "render": render(slug)
+    elif cmd == "mix": render(slug, picture=False)
     elif cmd == "all": tts(slug); register(); render(slug)

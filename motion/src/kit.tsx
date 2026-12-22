@@ -65,7 +65,7 @@ const SyncedCaptions: React.FC<{words: string[]; times: number[][]; top: number;
     <div style={{position: 'absolute', left: 50, right: 50, top, textAlign: 'center', fontFamily: 'B8', fontSize: 88, lineHeight: 1.08, color: '#fff', transform: `scale(${0.86 + 0.14 * p})`}}>
       {card.map((i) => {
         const cur = t >= times[i][0] - 0.02 && (i === card[card.length - 1] || t < times[i + 1][0] - 0.02);
-        return <span key={i} style={{display: 'inline-block', margin: '0 11px', color: cur ? YEL : '#fff', transform: `scale(${cur ? 1.07 : 1})`, textShadow: OUTLINE(4)}}>{words[i]}</span>;
+        return <span key={i} style={{display: 'inline-block', margin: '0 15px', color: cur ? YEL : '#fff', transform: `scale(${cur ? 1.07 : 1})`, textShadow: OUTLINE(4)}}>{words[i]}</span>;
       })}
     </div>
   );

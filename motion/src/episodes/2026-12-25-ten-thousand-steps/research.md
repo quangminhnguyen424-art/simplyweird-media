@@ -15,6 +15,10 @@
 - Ding and others, Lancet Public Health 2025, 57 studies, about 7,000 steps a day: https://pubmed.ncbi.nlm.nih.gov/40713949/ and https://www.sydney.edu.au/news-opinion/news/2025/07/24/rethink-the-10000-a-day-step-goal-study-suggests.html
 - The screen says "a link, not proof of cause", because the 2019 study only observed people.
 
+## Script check by GPT Astra 6.3
+- Taken: "who lived longer", the walking character told as the best guess, "gains leveled off", "came with most of the benefit".
+- Not taken: its opening line (ours is shorter and states the verdict).
+
 ## Picture plan
 All drawn in code. 0 Higgsfield image credits.
 

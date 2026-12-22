@@ -152,6 +152,15 @@ const Jets: React.FC = () => {
 const Tank: React.FC<{r: number; children?: React.ReactNode}> = ({r, children}) => (
   <g><circle r={r + 44} fill="#5D6B80" stroke={INK} strokeWidth={10} /><circle r={r + 22} fill="#8FA0B8" />{Array.from({length: 12}, (_, i) => <circle key={i} cx={Math.cos(i * 0.5236) * (r + 32)} cy={Math.sin(i * 0.5236) * (r + 32)} r={7} fill={INK} />)}{children}<circle r={r} fill="none" stroke={INK} strokeWidth={8} /></g>
 );
+/** Shapiro stand-in: lab coat and glasses; beard 0..1 grows while he waits. */
+const Scientist: React.FC<{x: number; y: number; glum?: boolean; beard?: number; s?: number}> = ({x, y, glum, beard = 0, s = 1.05}) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`} stroke={INK} strokeWidth={8} strokeLinejoin="round">
+          <path d="M -105 60 L -86 -70 Q 0 -120 86 -70 L 105 60 Z" fill="#fff" /><path d="M -26 -92 L 0 -20 L 26 -92 Z" fill="#8FB8E8" /><path d="M 0 -78 L 12 -20 L 0 -2 L -12 -20 Z" fill={RED} strokeWidth={5} />
+          <ellipse cx={0} cy={-185} rx={80} ry={92} fill="#F3BF95" /><path d="M -82 -190 Q -96 -290 0 -286 Q 96 -290 82 -190 Q 60 -240 0 -238 Q -60 -240 -82 -190 Z" fill="#7B7F8C" />
+          <circle cx={-32} cy={-182} r={25} fill="#ffffffaa" /><circle cx={32} cy={-182} r={25} fill="#ffffffaa" /><line x1={-7} x2={7} y1={-182} y2={-182} /><circle cx={-28} cy={-180} r={8} fill={INK} stroke="none" /><circle cx={36} cy={-180} r={8} fill={INK} stroke="none" /><path d={glum ? 'M -20 -128 H 24' : 'M -24 -134 Q 4 -108 30 -134'} fill="none" strokeLinecap="round" />
+          {beard > 0.02 && <path d={`M -70 -150 Q -40 -128 0 -128 Q 40 -128 70 -150 Q 74 ${-90 + 170 * beard} 0 ${-88 + 300 * beard} Q -74 ${-90 + 170 * beard} -70 -150 Z`} fill="#A9ADB8" />}
+  </g>
+);
 const TankScene: React.FC = () => {
   const f = useCurrentFrame(); const yr = cue('tank', 'nineteen'), fill = cue('tank', 'filled'), cov = cue('tank', 'covered'), w = cue('tank', 'waited'); const end = timing.find((t) => t.id === 'tank')!.dur * 30;
   const h = lin(f, w, end, 0, 24); const lvl = lerp(f, fill, cov, 0, 1); const lid = lerp(f, cov - 4, cov + 10, 0, 1); const night = h > 6 && h < 18;
@@ -161,12 +170,7 @@ const TankScene: React.FC = () => {
       <S>
         <g><rect x={95} y={360} width={260} height={270} rx={14} fill={night ? '#0B1236' : '#8FD3FF'} stroke={INK} strokeWidth={10} />{night ? <circle cx={250} cy={460} r={42} fill="#F4F1D0" /> : <circle cx={190} cy={460} r={48} fill={YEL} />}<line x1={225} x2={225} y1={360} y2={630} stroke={INK} strokeWidth={8} /></g>
         <g transform="translate(800 495)"><circle r={135} fill={CREAM} stroke={INK} strokeWidth={11} />{Array.from({length: 12}, (_, i) => <line key={i} x1={0} x2={0} y1={-118} y2={-98} stroke={INK} strokeWidth={8} transform={`rotate(${i * 30})`} />)}<line x1={0} y1={0} x2={0} y2={-62} stroke={INK} strokeWidth={13} strokeLinecap="round" transform={`rotate(${h * 30})`} /><line x1={0} y1={0} x2={0} y2={-94} stroke={RED} strokeWidth={8} strokeLinecap="round" transform={`rotate(${h * 360})`} /></g>
-        {/* the scientist: lab coat, glasses, standing behind the tank until the clock starts */}
-        <g transform={`translate(${600 + 700 * lerp(f, w - 4, w + 10, 0, 1)} ${880 + Math.sin(f / 7) * 5}) scale(1.05)`} stroke={INK} strokeWidth={8} strokeLinejoin="round">
-          <path d="M -105 60 L -86 -70 Q 0 -120 86 -70 L 105 60 Z" fill="#fff" /><path d="M -26 -92 L 0 -20 L 26 -92 Z" fill="#8FB8E8" /><path d="M 0 -78 L 12 -20 L 0 -2 L -12 -20 Z" fill={RED} strokeWidth={5} />
-          <ellipse cx={0} cy={-185} rx={80} ry={92} fill="#F3BF95" /><path d="M -82 -190 Q -96 -290 0 -286 Q 96 -290 82 -190 Q 60 -240 0 -238 Q -60 -240 -82 -190 Z" fill="#7B7F8C" />
-          <circle cx={-32} cy={-182} r={25} fill="#ffffffaa" /><circle cx={32} cy={-182} r={25} fill="#ffffffaa" /><line x1={-7} x2={7} y1={-182} y2={-182} /><circle cx={-28} cy={-180} r={8} fill={INK} stroke="none" /><circle cx={36} cy={-180} r={8} fill={INK} stroke="none" /><path d={f < yr ? 'M -20 -128 H 24' : 'M -24 -134 Q 4 -108 30 -134'} fill="none" strokeLinecap="round" />
-        </g>
+        <Scientist x={600 + 700 * lerp(f, w - 4, w + 10, 0, 1)} y={880 + Math.sin(f / 7) * 5} glum={f < yr} />
         {/* six-foot tank from a low side angle */}
         <path d="M 130 950 V 1120 A 410 105 0 0 0 950 1120 V 950" fill="#70829B" stroke={INK} strokeWidth={10} /><ellipse cx={540} cy={950} rx={410} ry={105} fill="#41526A" stroke={INK} strokeWidth={10} />
         <ellipse cx={540} cy={1000 - 34 * lvl} rx={380 + 8 * lvl} ry={84 + 6 * lvl} fill="#3FA9EA" opacity={Math.min(1, lvl * 4)} />
@@ -215,14 +219,17 @@ const Sydney: React.FC = () => {
 };
 
 const End: React.FC = () => {
-  const f = useCurrentFrame(); const yes = cue('end', 'yes'), wait = cue('end', 'wait'), fl = cue('end', 'flush'); const left = lin(f, wait, fl + 4, 24, 0); const go = f > fl ? (f - fl) / 9 : 0;
+  const f = useCurrentFrame(); const yes = cue('end', 'yes'), wait = cue('end', 'wait'), fl = cue('end', 'toilet'); const w = f >= wait - 8; const go = f > fl + 8 ? (f - fl - 8) / 9 : 0;
+  const hr = Math.round(lin(f, wait - 6, fl + 26, 1, 999)); const g = lerp(f, wait - 8, wait + 4, 0, 1);
   return (
-    <Stage top="#19B5C9" bottom="#0B3F6B" light="#D8FFFF" rays>
-      {f < wait - 6 ? <Head y={165} size={140} color={YEL} at={yes}>TECHNICALLY</Head> : <Head y={165} size={140} at={wait - 6}><span style={{color: YEL}}>{String(Math.floor(left)).padStart(2, '0')}:{String(Math.floor((left % 1) * 60)).padStart(2, '0')}</span></Head>}
-      {f >= wait - 6 && <Tag x={540} y={340} at={wait - 4} size={54} color="#fff">until you may flush</Tag>}
-      <S><g transform="translate(420 965) scale(1.18)"><Toilet><Swirl r={158} dir={1} turn={1 + go} amp={f < wait - 6 ? 0.9 : f > fl ? 1 : 0.02} n={f < wait - 6 || f > fl ? 34 : 0} /></Toilet></g></S>
-      <Huh mood={f > fl ? 'laughing' : f > wait ? 'thinking' : 'curious'} x={890} y={940} h={360} at={4} />
-      <Pill text="please don't try this at work" x={540} y={1385} at={fl - 8} bg={PINK} size={50} />
+    <Stage top="#19B5C9" bottom="#0B3F6B" light="#D8FFFF" rays floor={1240}>
+      {!w ? <Head y={165} size={140} color={YEL} at={yes}>TECHNICALLY</Head> : <Head y={165} size={130} at={wait - 8}>hour <span style={{color: YEL}}>{hr}</span></Head>}
+      <S>
+        <Scientist x={-200 + 460 * g} y={1180} beard={lin(f, wait, fl + 24, 0, 1)} glum={w} s={1.25} />
+        <g transform={`translate(${440 + 270 * g} ${965 - 10 * g}) scale(${1.18 - 0.16 * g})`}><Toilet><Swirl r={158} dir={1} turn={1 + go} amp={!w ? 0.9 : go ? 1 : 0.02} n={!w || go ? 34 : 0} /></Toilet></g>
+      </S>
+      {!w && <Huh mood="curious" x={890} y={940} h={360} at={4} />}
+      <Pill text="your toilet doesn't care" x={715} y={1375} at={fl} bg={PINK} size={48} />
     </Stage>
   );
 };
