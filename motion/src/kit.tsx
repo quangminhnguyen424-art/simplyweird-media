@@ -16,7 +16,7 @@ export const clamp = {extrapolateLeft: 'clamp' as const, extrapolateRight: 'clam
 export const ease = Easing.bezier(0.22, 1, 0.36, 1);
 export const OUTLINE = (w = 3) => `0 ${w * 2 + 1}px 0 ${INK}, ${w}px ${w}px 0 ${INK}, -${w}px ${w}px 0 ${INK}, ${w}px -${w}px 0 ${INK}, -${w}px -${w}px 0 ${INK}`;
 
-export type Seg = {id: string; say: string; dur: number};
+export type Seg = {id: string; say: string; dur: number; words?: number[][]};
 export const layout = (segs: Seg[]) => {
   const lens = segs.map((s) => Math.round((s.dur + PAD) * FPS));
   const starts = lens.map((_, i) => lens.slice(0, i).reduce((a, b) => a + b, 0) + LEAD);
@@ -49,10 +49,33 @@ export const Background: React.FC<{hue: string}> = ({hue}) => {
   );
 };
 
+/** Captions on real word times (timing.json "words"): 1 to 4 words per card, a new card after punctuation, spoken word yellow. */
+const SyncedCaptions: React.FC<{words: string[]; times: number[][]; top: number; t: number}> = ({words, times, top, t}) => {
+  const cards: number[][] = [];
+  words.forEach((w, i) => {
+    const c = cards[cards.length - 1];
+    const len = c ? c.reduce((a, k) => a + words[k].length + 1, 0) : 0;
+    if (!c || c.length >= 4 || len + w.length > 21 || /[.,?!:]$/.test(words[i - 1])) cards.push([i]); else c.push(i);
+  });
+  let n = 0;
+  cards.forEach((c, k) => { if (t >= times[c[0]][0] - 0.04) n = k; });
+  const card = cards[n];
+  const p = spring({frame: Math.round((t - times[card[0]][0] + 0.04) * FPS), fps: FPS, config: {damping: 14, stiffness: 240}});
+  return (
+    <div style={{position: 'absolute', left: 50, right: 50, top, textAlign: 'center', fontFamily: 'B8', fontSize: 88, lineHeight: 1.08, color: '#fff', transform: `scale(${0.86 + 0.14 * p})`}}>
+      {card.map((i) => {
+        const cur = t >= times[i][0] - 0.02 && (i === card[card.length - 1] || t < times[i + 1][0] - 0.02);
+        return <span key={i} style={{display: 'inline-block', margin: '0 11px', color: cur ? YEL : '#fff', transform: `scale(${cur ? 1.07 : 1})`, textShadow: OUTLINE(4)}}>{words[i]}</span>;
+      })}
+    </div>
+  );
+};
+
 /** Kinetic subtitles: 5 words at a time, words pop in as spoken, current word yellow. */
-export const Captions: React.FC<{text: string; dur: number; top?: number}> = ({text, dur, top = 1480}) => {
+export const Captions: React.FC<{text: string; dur: number; top?: number; at?: number[][]}> = ({text, dur, top = 1480, at: given}) => {
   const f = useCurrentFrame();
   const words = text.split(' ');
+  if (given && given.length === words.length) return <SyncedCaptions words={words} times={given} top={top} t={f / FPS} />;
   const total = words.reduce((a, w) => a + w.length + 1, 0);
   const t = f / FPS;
   let acc = 0;
@@ -216,7 +239,7 @@ export const Episode: React.FC<{segs: Seg[]; scenes: SceneMap; title: string}> =
           <Sequence key={s.id} from={first ? 0 : starts[i]} durationInFrames={first ? lens[i] + starts[i] : lens[i]}>
             <Background hue={sc.hue} />
             <Transition len={first ? lens[i] + starts[i] : lens[i]} noIn={first}><sc.C /></Transition>
-            <Sequence from={first ? starts[i] : 0}><Captions text={s.say} dur={s.dur} /></Sequence>
+            <Sequence from={first ? starts[i] : 0}><Captions text={s.say} dur={s.dur} at={s.words} /></Sequence>
           </Sequence>
         );
       })}
