@@ -1792,6 +1792,39 @@
    "style": "build_up",
    "scheduled_for": "2026-12-24T10:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=433813805443597215"
+  },
+  {
+   "file": "videos/2026-12-28-build-a-tower-crane.mp4",
+   "kind": "short",
+   "episode": "2026-12-28-build-a-tower-crane",
+   "chapter": 0,
+   "title": "If you build a tower crane, don't forget to let go",
+   "sources": [
+    "https://science.howstuffworks.com/transport/engines-equipment/tower-crane.htm",
+    "https://www.hse.gov.uk/safetybulletins/tower-crane-slew-brakes.htm",
+    "https://www.bigge.com/crane-charts/liebherr-280-ec-h/load-chart-specs/"
+   ],
+   "status": "scheduled",
+   "style": "build_up",
+   "scheduled_for": "2026-12-28T10:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=6008667100769832619"
+  },
+  {
+   "file": "videos/2026-12-29-build-a-haul-truck.mp4",
+   "kind": "short",
+   "episode": "2026-12-29-build-a-haul-truck",
+   "chapter": 0,
+   "title": "If you build a mining truck, don't forget the toaster",
+   "sources": [
+    "https://www.komatsu.com/en/products/trucks/electric-drive-mining-trucks/980e-5/",
+    "https://www.constructionequipment.com/michelin-4",
+    "https://patents.justia.com/patent/8847524",
+    "https://www.freightwaves.com/news/moving-behemoths"
+   ],
+   "status": "scheduled",
+   "style": "build_up",
+   "scheduled_for": "2026-12-29T10:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=4935573832383679652"
   }
  ]
 }
