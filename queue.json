@@ -1775,6 +1775,23 @@
    "style": "build_up",
    "scheduled_for": "2026-12-23T10:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5205231679240122432"
+  },
+  {
+   "file": "videos/2026-12-24-build-a-concrete-truck.mp4",
+   "kind": "short",
+   "episode": "2026-12-24-build-a-concrete-truck",
+   "chapter": 0,
+   "title": "If you build a concrete truck, don't forget reverse",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Concrete_mixer",
+    "https://en.wikipedia.org/wiki/Archimedes%27_screw",
+    "https://ops.fhwa.dot.gov/freight/publications/brdg_frm_wghts",
+    "https://stacks.cdc.gov/view/cdc/174903"
+   ],
+   "status": "scheduled",
+   "style": "build_up",
+   "scheduled_for": "2026-12-24T10:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=433813805443597215"
   }
  ]
 }
