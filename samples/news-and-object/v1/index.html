@@ -1,0 +1,4 @@
+<meta charset=utf8><style>@font-face{font-family:Anton;src:url(../node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2)}@font-face{font-family:'Barlow Condensed';src:url(../node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-700-normal.woff2)}body{margin:0;background:#000}</style><canvas id=k width=1080 height=1920></canvas>
+<script src=data.js></script><script src=chars.js></script><script src=news.js></script><script>
+C=k.getContext('2d');window.ready=Promise.all([document.fonts.load('40px Anton'),document.fonts.load("40px 'Barlow Condensed'")]).then(()=>{draw(0)});
+window.frame=(t,q=.93)=>{draw(t);return k.toDataURL('image/jpeg',q).slice(23)}</script>
