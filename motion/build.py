@@ -64,7 +64,7 @@ def layout(slug):
     segs = json.load(open(os.path.join(epdir(slug), "timing.json")))
     lens = [round((s["dur"] + PAD) * FPS) for s in segs]
     starts = [LEAD + sum(lens[:i]) for i in range(len(lens))]
-    return segs, lens, starts, starts[-1] + lens[-1] + TAIL
+    return segs, lens, starts, starts[-1] + lens[-1] + segs[-1].get("tail", TAIL)
 
 
 def remotion(*args):
@@ -104,7 +104,12 @@ def render(slug):
         t0 = st / FPS
         tl.append((b, t0, t0 + len(a) / sr, a, sr))
         for x in e.get("sfx", []):
-            fx.append((t0 + float(x.get("at", 0)), load_mono(os.path.join(w, "sfx", x["file"]), sr), float(x.get("gain", 0.7))))
+            at = float(x.get("at", 0))
+            if "cue" in x:  # "cue": spoken word ("nth" occurrence) from timing.json "words"; "at" is then an offset
+                norm = lambda w: "".join(c for c in w.lower() if c.isalnum())
+                hits = [i for i, w in enumerate(s["say"].split()) if norm(w) == norm(x["cue"])]
+                at += s["words"][hits[x.get("nth", 0)]][0]
+            fx.append((t0 + at, load_mono(os.path.join(w, "sfx", x["file"]), sr), float(x.get("gain", 0.7))))
         if e.get("drop"): drops.append((t0 - 0.1, t0 + len(a) / sr))
     music = None
     for name in ("music.wav", "music.mp3"):
