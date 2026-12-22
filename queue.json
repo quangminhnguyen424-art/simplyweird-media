@@ -1745,6 +1745,22 @@
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7651354102500574714"
   },
   {
+   "file": "videos/2026-12-27-escalator-brushes.mp4",
+   "kind": "short",
+   "episode": "2026-12-27-escalator-brushes",
+   "chapter": 0,
+   "title": "Why do escalators have brushes?",
+   "sources": [
+    "https://www.cpsc.gov/Newsroom/News-Releases/2008/Know-the-Steps-to-Safety-When-Using-EscalatorsSome-shoes-more-likely-than-others-to-pose-risk",
+    "https://dbs.lacity.gov/sites/default/files/efs/forms/pc17/existing-escalator-clearance-between-the-skirt-and-the-step-ib-p-ev2002-001.pdf",
+    "https://jalopnik.com/heres-what-those-brushes-on-escalator-sides-are-for-and-1848235830"
+   ],
+   "status": "scheduled",
+   "style": "things_explained",
+   "scheduled_for": "2026-12-25T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1534717098292429540"
+  },
+  {
    "file": "videos/2026-12-28-pan-on-fire.mp4",
    "kind": "short",
    "episode": "2026-12-28-pan-on-fire",
