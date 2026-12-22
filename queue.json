@@ -1759,6 +1759,24 @@
    "style": "things_explained",
    "scheduled_for": "2026-12-25T08:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1534717098292429540"
+  },
+  {
+   "file": "videos/2026-12-31-build-an-excavator.mp4",
+   "kind": "short",
+   "episode": "2026-12-31-build-an-excavator",
+   "chapter": 0,
+   "title": "If you build an excavator, don't forget the swivel",
+   "sources": [
+    "https://www.barloworld-equipment.com/media/inliqs05/cat-320gc.pdf",
+    "https://manualmachine.com/cat/320hydraulicexcavator/17917554-user-manual",
+    "https://en.wikipedia.org/wiki/Ground_pressure",
+    "https://www.fridayparts.com/blog/excavator-swivel-joints-everything-you-need-to-know",
+    "https://call811.com/Start-Here/Excavators",
+    "https://ngridsafety.com/?p=705",
+    "https://811beforeyoudig.com/for-professionals/"
+   ],
+   "status": "ready",
+   "style": "build-up"
   }
  ]
 }
