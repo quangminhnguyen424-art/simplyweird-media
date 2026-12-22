@@ -18,7 +18,7 @@ const open = async () => {
 };
 const grab = async (p, t) => Buffer.from((await p.evaluate((x) => window.frame(x), t)).split(',')[1], 'base64');
 const [b0, p0] = await open(); const dur = await p0.evaluate('duration');
-if (mode === 'cues') { fs.writeFileSync(path.join(out, 'cues.json'), JSON.stringify({duration: dur, cues: await p0.evaluate('cues'), shots: await p0.evaluate('shots')}, null, 1)); console.log('duration', dur); }
+if (mode === 'cues') { fs.writeFileSync(path.join(out, 'cues.json'), JSON.stringify({duration: dur, cues: await p0.evaluate('cues'), hum: await p0.evaluate('hum'), shots: await p0.evaluate('shots')}, null, 1)); console.log('duration', dur); }
 else if (mode === 'stills' || mode === 'shots') {
   let ts = arg ? arg.split(',').map(Number) : [];
   if (mode === 'shots') { const s = await p0.evaluate('shots'); ts = s.map(([, a], i) => a + ((s[i + 1]?.[1] ?? dur) - a) * (Number(arg) || 0.6)); console.log(s.map(([n, a]) => `${n}@${a.toFixed(2)}`).join(' ')); fs.readdirSync(path.join(out, 'stills')).forEach((f) => fs.unlinkSync(path.join(out, 'stills', f))); }

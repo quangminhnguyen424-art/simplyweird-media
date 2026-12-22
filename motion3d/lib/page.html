@@ -9,7 +9,7 @@ const ep=await import(`/motion3d/episodes/${slug}/scene.js`);
 const st=new Stage(document.getElementById('c'));
 const film=ep.build(st,words);
 window.duration=film.duration; window.shots=film.shots.map(s=>[s.name,s.at]);
-window.cues=film.sfx||[];
+window.cues=film.sfx||[]; window.hum=film.hum||[];
 window.frame=(t,q=.93)=>{film.frame(t);return st.out.toDataURL('image/jpeg',q)};
 window.ready=true;
 </script>
