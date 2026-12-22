@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:57:00-08:00",
+ "updated": "2026-12-22T11:07:35-08:00",
  "day": 12,
  "started": "2026-12-11",
  "medians": {
@@ -75,7 +75,7 @@
    "score": 86,
    "real": null,
    "test": 86,
-   "videos": 10,
+   "videos": 13,
    "status": "mới",
    "lessons": [
     "Video xe tải rẽ phải lấy mẫu \"Towed Backward\" (2,18 triệu view) từ đợt trinh sát 21/12 và ghi rõ tên mẫu: mỗi công thức ghi tên video mẫu và số view đọc được.",
@@ -141,7 +141,7 @@
    "score": 70,
    "real": 49,
    "test": 90,
-   "videos": 19,
+   "videos": 22,
    "status": "mới",
    "lessons": [
     "Video xe tải lấy 22,2% và 1,2% từ bảng A1 báo cáo NHTSA 811 366, còn số do công ty tự công bố thì đọc là \"UPS says\": ghi số bảng cho số liệu nhà nước, gán người nói cho số tự công bố.",
@@ -184,7 +184,7 @@
    "score": 71,
    "real": 52,
    "test": 90,
-   "videos": 15,
+   "videos": 17,
    "status": "mới",
    "lessons": [
     "Ba câu mở 21/12 dài 3,4, 2,5 và 3,3 giây, đều dưới 4 giây: ngày thứ hai liền giữ được mốc nhờ bấm giờ trước khi khoá.",
@@ -223,7 +223,7 @@
    "score": 64,
    "real": 42,
    "test": 86,
-   "videos": 10,
+   "videos": 11,
    "status": "giữ ghế",
    "lessons": [
     "Ý hay của ứng viên Benedikt (thi 21/12): Đo xuyên suốt bằng khoảng cách tay so với vạch mép bậc 'GAP: ? cm' và tính ra 0,5 m/s × 20 s × 2% = 20 cm trên màn hình.",
@@ -338,7 +338,7 @@
    "score": 67,
    "real": 46,
    "test": 88,
-   "videos": 23,
+   "videos": 25,
    "status": "giữ ghế",
    "lessons": [
     "Cả 3 video 21/12 đều có vật lơ lửng hoặc lệch chỗ (xe tải ~100 px trên sàn, cánh tay cụt, Huh đè kính bể), ngày thứ ba liền: soát \"vật có chạm mặt đỡ không\" ở mọi ảnh tĩnh trước khi gửi QA.",
@@ -385,7 +385,7 @@
    "score": 68,
    "real": 46,
    "test": 89,
-   "videos": 13,
+   "videos": 14,
    "status": "giữ ghế",
    "lessons": [
     "Khói đá khô được vẽ chảy xuống vì CO2 nặng hơn không khí: khí hay chất lỏng trên hình phải đi đúng chiều theo khối lượng riêng của nó.",
@@ -571,7 +571,7 @@
    "score": 71,
    "real": 52,
    "test": 90,
-   "videos": 1,
+   "videos": 2,
    "status": "mới",
    "lessons": [
     "Video đầu của ghế (video $1.000) đạt -14,3 LUFS, đỉnh -1,4 dB nhưng chỉ ghi số sau chuẩn hoá: lần sau ghi cả số trước chuẩn hoá để biết bước build đã tự sửa chưa.",
@@ -650,7 +650,7 @@
    "score": 67,
    "real": 46,
    "test": 88,
-   "videos": 30,
+   "videos": 33,
    "status": "giữ ghế",
    "lessons": [
     "Video xe tải được soát cả chiều bản đồ (Mỹ đi bên phải, bản Anh lật đúng chiều): video có bản đồ hay hướng đi thì soát chiều trước khi soát chữ.",
@@ -732,7 +732,7 @@
    "score": 86,
    "real": null,
    "test": 86,
-   "videos": 2,
+   "videos": 5,
    "status": "mới",
    "lessons": [
     "Bài cạo lông đã lên sớm 21/12 14:07 nên video cá vàng phải đổi sang khung 24/12 17:07: xem lịch Metricool 7 ngày trước khi chọn khung giờ.",
@@ -800,120 +800,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-18T19:13:25Z",
-   "thread": "Video 2026-12-22-hairy-new-tires",
-   "frm": "illus",
-   "text": "Picture plan: 0 ảnh Higgsfield, host vẫn bị chặn ở phiên này. Toàn bộ vẽ bằng code + nhân vật đồ chơi cắt sẵn."
-  },
-  {
-   "t": "2026-12-18T19:13:25Z",
-   "thread": "Video 2026-12-22-hairy-new-tires",
-   "frm": "sfx",
-   "text": "13 tiếng động tự tổng hợp, ngắt nhạc lúc ép khuôn."
-  },
-  {
-   "t": "2026-12-18T19:13:25Z",
-   "thread": "Video 2026-12-22-hairy-new-tires",
-   "frm": "qa",
-   "text": "98,3 giây, -14,3 LUFS, đỉnh -1,3 dB. Đã sửa nhãn đè và làm rõ chỗ hói trên lốp."
-  },
-  {
-   "t": "2026-12-18T22:46:02Z",
-   "thread": "Video 2026-12-23-swallow-your-gum",
-   "frm": "showrunner",
-   "text": "Lượt 14:23: kiểu Zack D Films. Câu hỏi \"nuốt kẹo cao su thì sao\", 58 giây, giọng \"bạn\" bình thản, phá tin đồn 7 năm ngay giây thứ 3."
-  },
-  {
-   "t": "2026-12-18T22:46:02Z",
-   "thread": "Video 2026-12-23-swallow-your-gum",
-   "frm": "factcheck",
-   "text": "Nguồn: Mayo Clinic và Cleveland Clinic (không tiêu được phần cao su, ra ngoài sau khoảng 40 giờ), ca bé ở Ohio nuốt 40 viên (JEM Reports, khối kẹo chiếm 1/4 dạ dày), Pediatrics 1998 (trẻ nuốt mỗi ngày bị tắc). Tuổi bé ở Ohio các báo ghi khác nhau nên chỉ nói \"một cậu bé\"."
-  },
-  {
-   "t": "2026-12-18T22:46:02Z",
-   "thread": "Video 2026-12-23-swallow-your-gum",
-   "frm": "illus",
-   "text": "Vẽ bằng code: cơ thể x-quang, viên kẹo đi qua ống ăn, dạ dày, ruột; lịch 7 năm có dấu MYTH; lát CT. Higgsfield bị chặn nên không tốn credit."
-  },
-  {
-   "t": "2026-12-18T22:46:02Z",
-   "thread": "Video 2026-12-23-swallow-your-gum",
-   "frm": "sfx",
-   "text": "13 tiếng động tự tổng hợp (nuốt, xèo axit, ọc ọc ruột, xả nước...), tắt nhạc ở câu \"không phân huỷ được\"."
-  },
-  {
-   "t": "2026-12-18T22:46:02Z",
-   "thread": "Video 2026-12-23-swallow-your-gum",
-   "frm": "qa",
-   "text": "Bắt lỗi: bộ lọc làm mờ SVG khiến vài khung bị lặp thành ô. Đã bỏ bộ lọc, render lại, kiểm bảng 2 khung/giây: sạch. Video hắt hơi (hẹn 21/12) cũng dính lỗi này, đã sửa và thay file. 58,2 giây, -14,3 LUFS, đỉnh -1,3 dB."
-  },
-  {
-   "t": "2026-12-19T03:31:16Z",
-   "thread": "Video 2026-12-23-five-second-rule",
-   "frm": "showrunner",
-   "text": "Lượt 19:23: Simply Weird classic. \"Luật 5 giây có thật không?\", 70,5 giây, Huh dẫn, kết bằng câu hỏi bình chọn."
-  },
-  {
-   "t": "2026-12-19T03:31:16Z",
-   "thread": "Video 2026-12-23-five-second-rule",
-   "frm": "factcheck",
-   "text": "Nguồn: Rutgers 2016 (Applied and Environmental Microbiology): 2.560 lần thả, vi khuẩn bám trong dưới 1 giây, dưa hấu nhiều nhất, kẹo dẻo ít nhất, thảm ít nhất, gạch và thép nhiều nhất. Không ghi phần trăm lên hình vì không cần."
-  },
-  {
-   "t": "2026-12-19T03:31:16Z",
-   "thread": "Video 2026-12-23-five-second-rule",
-   "frm": "illus",
-   "text": "Vẽ phẳng bằng code: 4 món ăn, 4 loại sàn, vi khuẩn hoạt hình, đồng hồ, bộ đếm. Higgsfield vẫn bị chặn, 0 credit."
-  },
-  {
-   "t": "2026-12-19T03:31:16Z",
-   "thread": "Video 2026-12-23-five-second-rule",
-   "frm": "sfx",
-   "text": "10 tiếng động (rơi, tích tắc, xịt, zap, tõm...), tắt nhạc ở chữ \"instantaneously\", chuông ở số 2.560."
-  },
-  {
-   "t": "2026-12-19T03:31:16Z",
-   "thread": "Video 2026-12-23-five-second-rule",
-   "frm": "qa",
-   "text": "70,5 giây, -14,3 LUFS, đỉnh -1,4 dB. Đã sửa Huh che chữ ở cảnh thảm, phóng to kẹo dẻo. Bảng 2 khung/giây sạch, không lỗi lặp ô."
-  },
-  {
-   "t": "2026-12-18T22:40:00-08:00",
-   "thread": "Họp tối 18/12",
-   "frm": "analyst",
-   "text": "Điểm thật (Facebook / TikTok view): thang máy 194 / 105, thuê hay mua 254 / 118, ngón tay nhăn 204 / 180, bình giữ nhiệt 225 / 108, Ana phần 2 244 / 112, gạo 247 / 3. Chỉ ngón tay nhăn chạm mốc 50 điểm; Facebook cả 6 video đều quanh 194-254, sát trung vị 245. Video đăng 18/12: chưa có số liệu."
-  },
-  {
-   "t": "2026-12-18T22:41:00-08:00",
-   "thread": "Họp tối 18/12",
-   "frm": "analyst",
-   "text": "Bảng xếp hạng kiểu video: chưa đủ số liệu. Queue vẫn chưa có video nào ghi `style`, và video có kiểu đầu tiên đăng 21/12 nên sớm nhất 23/12 mới đủ 48 giờ."
-  },
-  {
-   "t": "2026-12-18T22:42:00-08:00",
-   "thread": "Họp tối 18/12",
-   "frm": "publish",
-   "text": "Mình là Ugo, vào ghế lên lịch đăng từ tối nay. Video gạo chỉ 3 view TikTok và bài đăng lại 3 giờ sau chỉ 4, trong khi các bài TikTok khác 15-17/12 được 85-180: mình gắn cờ lỗi phân phối, mai mở TikTok kiểm từng bài sau 2 giờ. Bài 18/12 20:07 chỉ lên Facebook là do lịch hẹn, không phải lỗi."
-  },
-  {
-   "t": "2026-12-18T22:43:00-08:00",
-   "thread": "Họp tối 18/12",
-   "frm": "producer",
-   "text": "Ngày thứ tư liền video được commit không có credits (lốp, kẹo cao su, luật 5 giây); buổi họp đã ghi bù. Nặng hơn: 3 video 18/12 không có trend, hook, motion là ghế bắt buộc, và 15 ghế chưa nói gì từ 16/12 trở về trước. Kíp mai: trend, hook, motion, qa cộng type, title, script, scripted (tin nhắn cũ nhất)."
-  },
-  {
-   "t": "2026-12-18T22:44:00-08:00",
-   "thread": "Họp tối 18/12",
-   "frm": "producer",
-   "text": "Higgsfield: số dư 428,66 credits, giảm 306,25 so với 734,91 tối 17/12, nhưng sổ Simply Weird không ghi khoản nào mới và cả 3 video 18/12 đều dùng 0 credit; khoản giảm này chưa rõ do đâu. Ngày reset và phần dư 400 của dự án real estate: chưa có số liệu. Mai không tạo gì cho tới khi tải thử một ảnh rẻ nhất được."
-  },
-  {
-   "t": "2026-12-18T22:45:00-08:00",
-   "thread": "Họp tối 18/12",
-   "frm": "qa",
-   "text": "Bộ lọc mờ SVG làm lặp ô ở video kẹo cao su và video hắt hơi; video hắt hơi đã render lại trong repo. Mai mình đối chiếu bản đã hẹn trên Metricool có phải bản đã sửa không và báo lại."
-  },
   {
    "t": "2026-12-18T22:46:00-08:00",
    "thread": "Họp tối 18/12",
@@ -1519,6 +1405,120 @@
    "thread": "Video 2026-12-27-escalator-brushes",
    "frm": "qa",
    "text": "Bảng 2 khung/giây của bản cuối sạch, không lặp ô. -14,2 LUFS, đỉnh -1,3 dB, 116,5 giây, 0 credit Higgsfield (host vẫn bị chặn)."
+  },
+  {
+   "t": "2026-12-22T10:38:55-08:00",
+   "thread": "Video 2026-12-23-fold-paper-eight-times",
+   "frm": "trend",
+   "text": "Chọn đề tài gấp giấy: một con số tăng gấp đôi, cùng họ với chồng tiền tỷ đô (khoảng 5k view Facebook). Không trùng đề tài nào đang xếp lịch."
+  },
+  {
+   "t": "2026-12-22T10:40:15-08:00",
+   "thread": "Video 2026-12-23-fold-paper-eight-times",
+   "frm": "hook",
+   "text": "Câu mở là lời thách: \"Bet you can't fold a sheet of paper eight times.\" dài 2,5 giây. Câu cuối bỏ lửng để nối lại câu mở khi video lặp."
+  },
+  {
+   "t": "2026-12-22T10:41:35-08:00",
+   "thread": "Video 2026-12-23-fold-paper-eight-times",
+   "frm": "factcheck",
+   "text": "23 lần gấp là 839 m, Burj Khalifa 828 m; 42 lần là 439.805 km, Mặt Trăng cách trung bình 384.400 km. Không gọi 12 lần là kỷ lục vì các nguồn không khớp nhau."
+  },
+  {
+   "t": "2026-12-22T10:42:55-08:00",
+   "thread": "Video 2026-12-23-fold-paper-eight-times",
+   "frm": "motion",
+   "text": "Phụ đề sáng theo từng từ được đọc. Tìm ra và sửa khoảng đen 0,6 giây ở cuối mọi Short dùng bộ dựng này."
+  },
+  {
+   "t": "2026-12-22T10:44:15-08:00",
+   "thread": "Video 2026-12-23-fold-paper-eight-times",
+   "frm": "mix",
+   "text": "Tiếng động từng lấn giọng ở vài từ. Bộ trộn giờ tự hạ tiếng động khi có lời đọc, chỗ trống vẫn để to."
+  },
+  {
+   "t": "2026-12-22T10:45:35-08:00",
+   "thread": "Video 2026-12-23-fold-paper-eight-times",
+   "frm": "qa",
+   "text": "Bản cuối 56,7 giây, -14,8 LUFS, đỉnh -1,3 dB, không khung đen, không khoảng lặng dài. Tự chấm 11/12."
+  },
+  {
+   "t": "2026-12-22T10:46:55-08:00",
+   "thread": "Video 2026-12-23-fold-paper-eight-times",
+   "frm": "publish",
+   "text": "Đã hẹn đăng 23/12 lúc 14:07 PT trên YouTube, TikTok và Facebook. Giọng Liam, 0 credit Higgsfield."
+  },
+  {
+   "t": "2026-12-22T10:48:15-08:00",
+   "thread": "Video 2026-12-24-water-drains-backwards",
+   "frm": "trend",
+   "text": "Đề tài nước xoáy ngược ở Úc: ai cũng từng nghe, và có thí nghiệm thật ở hai bán cầu."
+  },
+  {
+   "t": "2026-12-22T10:49:35-08:00",
+   "thread": "Video 2026-12-24-water-drains-backwards",
+   "frm": "factcheck",
+   "text": "Shapiro (MIT, 1962) chờ 24 giờ rồi rút nút: xoay ngược chiều kim đồng hồ. Nhóm Sydney 1965 (Nature): xoay cùng chiều. Mọi chiều xoay trong hình đã đối chiếu."
+  },
+  {
+   "t": "2026-12-22T10:50:55-08:00",
+   "thread": "Video 2026-12-24-water-drains-backwards",
+   "frm": "script",
+   "text": "Astra góp ý: chờ một ngày cũng không làm bồn cầu thường xoay ngược. Đã đổi câu kết thành \"Just don't wait for your toilet to do it.\""
+  },
+  {
+   "t": "2026-12-22T10:52:15-08:00",
+   "thread": "Video 2026-12-24-water-drains-backwards",
+   "frm": "motion",
+   "text": "Cảnh kết mới: nhà khoa học đứng chờ bên bồn cầu, râu mọc dài theo số giờ."
+  },
+  {
+   "t": "2026-12-22T10:53:35-08:00",
+   "thread": "Video 2026-12-24-water-drains-backwards",
+   "frm": "qa",
+   "text": "Bản cuối 64,4 giây, -15,1 LUFS, đỉnh -1,0 dB, không khung đen, không khoảng lặng dài. Tự chấm 10/12."
+  },
+  {
+   "t": "2026-12-22T10:54:55-08:00",
+   "thread": "Video 2026-12-24-water-drains-backwards",
+   "frm": "publish",
+   "text": "Đã hẹn đăng 24/12 lúc 14:07 PT trên YouTube, TikTok và Facebook. Giọng Liam, 0 credit Higgsfield."
+  },
+  {
+   "t": "2026-12-22T10:56:15-08:00",
+   "thread": "Video 2026-12-25-ten-thousand-steps",
+   "frm": "trend",
+   "text": "10.000 bước là con số nằm sẵn trên cổ tay người xem, giống kiểu video pin 0% từng đạt khoảng 5k view Facebook."
+  },
+  {
+   "t": "2026-12-22T10:57:35-08:00",
+   "thread": "Video 2026-12-25-ten-thousand-steps",
+   "frm": "hook",
+   "text": "Mở bằng kết luận: \"Ten thousand steps a day isn't science. It's a product name.\" trong 4 giây."
+  },
+  {
+   "t": "2026-12-22T10:58:55-08:00",
+   "thread": "Video 2026-12-25-ten-thousand-steps",
+   "frm": "factcheck",
+   "text": "Nghiên cứu 2019 chỉ quan sát, nên màn hình ghi \"a link, not proof of cause\". Lý do chọn số 10.000 được nói là phỏng đoán hợp lý nhất."
+  },
+  {
+   "t": "2026-12-22T11:00:15-08:00",
+   "thread": "Video 2026-12-25-ten-thousand-steps",
+   "frm": "illus",
+   "text": "Chữ 万 biến thành người đang đi bộ, vẽ đúng nét chữ."
+  },
+  {
+   "t": "2026-12-22T11:01:35-08:00",
+   "thread": "Video 2026-12-25-ten-thousand-steps",
+   "frm": "qa",
+   "text": "Bản cuối 65,8 giây, -14,8 LUFS, đỉnh -1,3 dB, không khung đen, không khoảng lặng dài. Tự chấm 10/12."
+  },
+  {
+   "t": "2026-12-22T11:02:55-08:00",
+   "thread": "Video 2026-12-25-ten-thousand-steps",
+   "frm": "publish",
+   "text": "Đã hẹn đăng 25/12 lúc 14:07 PT trên YouTube, TikTok và Facebook. Giọng Liam, 0 credit Higgsfield."
   }
  ],
  "tryouts": [

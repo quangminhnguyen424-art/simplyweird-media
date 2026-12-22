@@ -145,12 +145,12 @@ const Result: React.FC = () => {
 /** Sketch curve: risk falls with steps, levels at ~7,500. x in thousands of steps. */
 const cx = (k: number) => 150 + (k - 2) * 92, cy = (k: number) => 1130 - 440 * Math.max(0, (7.5 - Math.min(k, 7.5)) / 5.5) ** 1.9;
 const Flat: React.FC = () => {
-  const f = useCurrentFrame(); const s = cue('flat', 'seventy'), fl = cue('flat', 'flat'); const end = timing.find((t) => t.id === 'flat')!.dur * 30;
+  const f = useCurrentFrame(); const s = cue('flat', 'seventy'), fl = cue('flat', 'leveled'); const end = timing.find((t) => t.id === 'flat')!.dur * 30;
   const k = f < s + 12 ? lin(f, 4, s + 12, 2, 7.5) : lin(f, s + 12, end - 4, 7.5, 11); const pts = Array.from({length: 60}, (_, i) => 2 + (i / 59) * (k - 2)).map((v) => `${cx(v)} ${cy(v)}`);
   const sl = Math.atan2(cy(k + 0.05) - cy(k), cx(k + 0.05) - cx(k)) * 57.3;
   return (
     <Stage top="#7A3FD1" bottom="#2A0F5C" light="#FFC9F2">
-      <Head y={160} size={f < fl - 4 ? 96 : 150} color={f < fl - 4 ? '#fff' : YEL}>{f < fl - 4 ? 'more steps, less risk' : 'FLAT'}</Head>
+      <Head y={160} size={f < fl - 4 ? 96 : 125} color={f < fl - 4 ? '#fff' : YEL}>{f < fl - 4 ? 'more steps, less risk' : 'LEVELED OFF'}</Head>
       <S>
         <path d={`M ${pts.join(' L ')} L ${cx(k)} 1230 L 150 1230 Z`} fill="#ffffff22" />
         <g stroke="#fff" strokeWidth={8} strokeLinecap="round"><path d="M 150 560 V 1230 H 1010" fill="none" /></g>

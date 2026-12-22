@@ -34,7 +34,8 @@ def split(slug, take, words_file):
     ep, work = paths(slug); script = json.load(open(os.path.join(ep, "script.json")))
     raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", take, "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout
     a = np.frombuffer(raw, dtype=np.float32)
-    heard = [w for w in json.load(open(words_file)) if norm(w["text"])]
+    heard = json.load(open(words_file)); heard = heard["words"] if isinstance(heard, dict) else heard
+    heard = [w for w in heard if norm(w["text"]) and not w["text"].startswith("[")]  # skip [playful] style tags
     want = [(si, w) for si, s in enumerate(script) for w in s["say"].split()]
     A, B = [norm(w) for _, w in want], [norm(w["text"]) for w in heard]
     times = [None] * len(want); bad = []
