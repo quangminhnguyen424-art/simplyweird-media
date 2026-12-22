@@ -19,4 +19,5 @@
 - Never flour: https://www.redcross.org/local/nevada/about-us/news-and-events/press-releases/firepreventionweek2023nv.html (the popular "two sticks of dynamite" line is NOT used: no fire agency source)
 - Smoke is the warning, turn the burner off: https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/cooking/
 - If it does not go out, or you are not comfortable covering it: everyone out, close the door, call 9-1-1 from outside: NFPA cooking page and https://www.nfpa.org/-/media/project/storefront/catalog/files/home-fire-safety/emac/educationalmessagesdeskreference.pdf
-- Shown but not said: the lid is metal, the hand on it wears an oven mitt.
+- Shown but not said: the hand on the lid wears an oven mitt.
+- GPT Astra 6.3 reviewed the script on Dec 22. Taken: the water is hit by "all that heat" (not only the bottom), flames "can" bend back, say the lid is metal, turn the burner off only "if you can reach it safely", "can come right back", leave also when "you're not sure".

@@ -127,7 +127,7 @@ export const build = (st, words) => {
   });
   fx(L(3, 'grab'), 'whoosh2', 0.5); fx(L(3, 'water') + 0.05, 'splash', 0.5); fx(wb, 'wrong', 0.6);
   // the cut-open pan
-  const bub = {sink: L(3, 'sinks') - 0.15, hit: L(3, 'hits'), boom: L(3, 'explodes') - 0.02};
+  const bub = {sink: L(3, 'sinks') - 0.15, hit: L(3, 'hit'), boom: L(3, 'explodes') - 0.02};
   shot('cross', wh, (t) => {
     cLid.visible = cSmoke.visible = false; airD.forEach((m) => (m.visible = false)); cut.visible = true; const x = t - bub.boom, b = clamp(x / 0.7);
     heat.forEach((m, i) => m.scale.setScalar(1 + 0.12 * Math.sin(t * 9 + i)));
@@ -177,7 +177,7 @@ export const build = (st, words) => {
   });
   fx(L(6, 'in'), 'poof', 0.6); fx(L(6, 'burns'), 'wrong', 0.5);
   shot('cloud', L(6, 'and') - 0.05, (t) => {
-    const x = t - bn, k = outCubic(clamp(x / 0.25)), fade2 = clamp(1 - (x - 0.7) * 1.2, 0.35, 1); groom(t, x > 0.3 ? {wide: 1.15, lid: 0, look: [-0.8, 0.3]} : {}); panic(t, x > 0 ? {wide: 1.45, look: [0.4, 0.3], bend: -0.18} : {}); Y.soot.forEach((m) => (m.visible = x > 0.25));
+    const x = t - bn, k = outCubic(clamp(x / 0.25)), fade2 = clamp(1 - (x - 1.0) * 1.1, 0.35, 1); groom(t, x > 0.3 ? {wide: 1.15, lid: 0, look: [-0.8, 0.3]} : {}); panic(t, x > 0 ? {wide: 1.45, look: [0.4, 0.3], bend: -0.18} : {}); Y.soot.forEach((m) => (m.visible = x > 0.25));
     dust.visible = x < 0.12; dust.userData.set(t * 0.5 + 9, {p: [0, 1.9, 0.5], rate: 0.45, h: 3.0, r: 0.5, spread: 2.1, grow: 1.1}); burn(t * 1.2, x < 0 ? 1.4 : (1.5 + 3.1 * k) * fade2, {w: x < 0 ? 0.55 : 0.6 + 1.35 * k * fade2}); boomB.visible = x > 0; boomB.userData.set(x, {p: [0, 2.8, 0.6], v: 5, up: 6, g: 5, r: 0.17, life: 1.2});
     st.move({p: [0, 4.4, 14], q: [0, 3.2, 0], fov: 33}, {p: [0, 4.2, 16], q: [0, 3.5, 0], fov: 33}, outCubic(prog(t, bn, 0.5)), kick(t, bn, 0.2), t); end(kit); if (x > 0 && x < 0.12) { O.c.fillStyle = `rgba(255,240,190,${0.75 * (1 - x / 0.12)})`; O.c.fillRect(0, 0, W, H); } badge('ALL AT ONCE', 540, 1180, 120, L(6, 'all') - 0.05, t, {color: '#ffb02e'});
   });
@@ -214,7 +214,7 @@ export const build = (st, words) => {
   const l1 = L(10, "don't") - 0.05, l2 = L(10, 'slide') - 0.05, l3 = L(10, 'then') - 0.05;
   shot('thelid', L(10) - 0.05, (t) => {
     const c = O.c; [you, gus, cmb, pan].forEach((x) => (x.visible = false)); const q = clamp(spring(t, L(10) - 0.02, 2, 7), 0, 1.15); holdLid([0, 3.2, 1.2], [1.1, 0.35 * Math.sin(t * 2.6), 0]); lid.scale.setScalar(PS * 1.7 * q + 0.001); st.look([0, 3.6, 10], [0, 3.1, 0], 32); end(kit);
-    c.save(); c.globalCompositeOperation = 'multiply'; c.fillStyle = 'rgba(70,50,130,.55)'; c.fillRect(0, 0, W, H); c.restore(); c.save(); c.translate(540, 900); c.rotate(t * 0.5); c.fillStyle = 'rgba(255,214,63,.5)'; for (let i = 0; i < 12; i++) { c.rotate(Math.PI / 6); c.beginPath(); c.moveTo(0, 0); c.lineTo(-90, -1300); c.lineTo(90, -1300); c.fill(); } c.restore(); lidOnly(); badge('THE LID', 540, 400, 190, L(10, 'lid') - 0.1, t, {color: YEL});
+    c.save(); c.globalCompositeOperation = 'multiply'; c.fillStyle = 'rgba(70,50,130,.55)'; c.fillRect(0, 0, W, H); c.restore(); c.save(); c.translate(540, 900); c.rotate(t * 0.5); c.fillStyle = 'rgba(255,214,63,.5)'; for (let i = 0; i < 12; i++) { c.rotate(Math.PI / 6); c.beginPath(); c.moveTo(0, 0); c.lineTo(-90, -1300); c.lineTo(90, -1300); c.fill(); } c.restore(); lidOnly(); badge('THE LID', 540, 400, 190, L(10, 'lid') - 0.1, t < L(10, 'metal') - 0.1 ? t : 0, {color: YEL}); badge('METAL LID', 540, 400, 170, L(10, 'metal') - 0.1, t >= L(10, 'metal') - 0.1 ? t : 0, {color: YEL});
   });
   // draws the lid again, alone, over the painted rays
   const lidOnly = () => { const bg = kit.background, vis = kit.children.map((x) => x.visible); kit.children.forEach((x) => { x.visible = x === lid || x.isLight || !!x.isObject3D && x.type.includes('Light'); }); kit.background = null; const a = st.r.getClearAlpha(); st.r.setClearAlpha(0); st.r.render(kit, st.cam); O.c.drawImage(st.r.domElement, 0, 0); st.r.setClearAlpha(a); kit.background = bg; kit.children.forEach((x, i) => (x.visible = vis[i])); };
@@ -274,7 +274,7 @@ export const build = (st, words) => {
   /* 14. get out */
   const g1 = L(14, 'forget') - 0.05, g2 = L(14, 'everybody') - 0.05, g3 = L(14, 'close') - 0.05, g4 = L(14, 'call') - 0.05;
   shot('spread', L(14) - 0.05, (t) => {
-    panic(t, {look: [0.4, 0.4]}); lid.visible = cmb.visible = false; gus.position.set(GX, 0, -1.0); G.pose({wide: 1.3, lid: 0, look: [-0.8, 0.2], turn: -0.3, brow: 1, tilt: 0.5}); G.arms[0].userData.swing(-0.3, 1.9); G.arms[1].userData.swing(-0.3, 1.9); burn(t, 2 + 1.6 * prog(t, L(14), 2), {w: 0.6 + 0.35 * prog(t, L(14, 'or'), 1)}); st.move({p: [0, 4.4, 14], q: [0, 3.2, 0], fov: 33}, {p: [0, 4.2, 12.6], q: [0, 3.3, 0], fov: 33}, prog(t, L(14), 2), 0.02, t); end(kit); badge('NO LID?', 540, 280, 120, L(14, 'lid') - 0.2, t < L(14, 'or') ? t : 0, {color: YEL}); badge('SPREADING?', 540, 280, 130, L(14, 'spreading') - 0.15, t < g1 ? t : 0, {color: RED}); badge('FORGET THE PAN', 540, 280, 116, g1, t, {color: '#fff'});
+    panic(t, {look: [0.4, 0.4]}); lid.visible = cmb.visible = false; gus.position.set(GX, 0, -1.0); G.pose({wide: 1.3, lid: 0, look: [-0.8, 0.2], turn: -0.3, brow: 1, tilt: 0.5}); G.arms[0].userData.swing(-0.3, 1.9); G.arms[1].userData.swing(-0.3, 1.9); burn(t, 2 + 1.6 * prog(t, L(14), 2), {w: 0.6 + 0.35 * prog(t, L(14, 'or'), 1)}); st.move({p: [0, 4.4, 14], q: [0, 3.2, 0], fov: 33}, {p: [0, 4.2, 12.6], q: [0, 3.3, 0], fov: 33}, prog(t, L(14), 2), 0.02, t); end(kit); badge('NO LID?', 540, 280, 120, L(14, 'lid') - 0.2, t < L(14, 'or') ? t : 0, {color: YEL}); badge('SPREADING?', 540, 280, 130, L(14, 'spreading') - 0.15, t < L(14, 'or', 2) ? t : 0, {color: RED}); badge('NOT SURE?', 540, 280, 130, L(14, 'not') - 0.15, t < g1 && t >= L(14, 'or', 2) ? t : 0, {color: YEL}); badge('FORGET THE PAN', 540, 280, 104, g1, t, {color: '#fff'});
   });
   fx(L(14, 'spreading') - 0.05, 'fireball', 0.7); fx(g1 + 0.05, 'thump', 0.6);
   const yard = (t) => { const r = (a, d) => prog(t, a, d); st.sunAt(out, 0, 1, 0); oSm.userData.set(t, {p: [3, 3.6, -2.7], rate: 0.45, h: 5, r: 0.55, spread: 0.6, drift: [1.5, 0]}); const shut = smooth(r(L(14, 'close'), 0.45)); door.rotation.y = -1.9 * (1 - shut);

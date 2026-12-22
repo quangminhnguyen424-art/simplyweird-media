@@ -73,6 +73,18 @@ def beeps():   # three phone keys
 def doorshut():   # wooden door: low body, latch a moment later
     t = T(.5); a = sweep(120 * np.exp(-7 * t) + 55) * np.exp(-11 * t) + band(noise(.5), 80, 900) * np.exp(-16 * t) * .8
     n = band(noise(.04), 1500, 6000) * np.exp(-T(.04) * 130) * .5; i = int(.07 * SR); a[i:i + len(n)] += n; return a
+def popS(): t = T(.12); return sweep(380 + 5200 * t) * np.exp(-t * 34)
+def wrongS(): t = T(.42); return fade(norm(np.sign(sweep(np.where(t < .16, 196., 147.))) * .5 + sweep(np.where(t < .16, 196., 147.))) * np.where(t < .16, np.minimum(1, (.16 - t) * 60), np.minimum(1, (.42 - t) * 8)), .004, .03)
+def dingS(): t = T(1.1); return sum(g * np.sin(2 * np.pi * f * t) * np.exp(-d * t) for f, g, d in ((1318, 1, 5), (1976, .6, 6), (2637, .35, 8), (3951, .15, 11)))
+def whooshS():
+    t = T(.7); e = np.exp(-((t - .3) / .13) ** 2); return norm(band(noise(.7), 250, 1400) * (1 - t / .7) + band(noise(.7), 900, 4200) * (t / .7)) * e
+def sloshS(): return fade(rate(slosh(), 1.25)[:int(.8 * SR)], .02, .25)
+def clunkS(): t = T(.4); return sweep(210 * np.exp(-9 * t) + 70) * np.exp(-14 * t) + band(noise(.4), 900, 4000) * np.exp(-45 * t) * .8
+def creak():   # steering wheel under load: stick-slip rubber
+    t = T(.75); f = 140 + 90 * np.sin(2 * np.pi * 1.1 * t) + 25 * np.sin(2 * np.pi * 9 * t); return norm(band(np.sign(sweep(f)), 300, 1800)) * np.sin(np.pi * t / .75) ** .6
+def absbuzz():   # pump cycles, about 14 a second
+    t = T(1.5); ph = (t * 14) % 1; return norm(band(noise(1.5), 60, 700) * np.exp(-ph * 5) + .7 * np.sin(2 * np.pi * 72 * t) * np.exp(-ph * 6)) * np.minimum(1, t * 12) * np.minimum(1, (1.5 - t) * 5)
+def softpress(): t = T(.3); return (sweep(90 * np.exp(-5 * t) + 50) + band(noise(.3), 100, 500) * .3) * np.exp(-12 * t)
 def rec(name, a=0, d=None, i=.004, o=.05): return lambda: fade(cut(name, a, d), i, o)
 
 # name -> (maker, seconds from file start to the hit)
@@ -86,6 +98,8 @@ LIB = {
  'shutter': (shutter, 0), 'click': (lambda: cut('click', 2.9, .3), .06), 'lowbat': (lambda: cut('lowbat'), .04), 'thump': (thump, 0),
  'crunch': (lambda: fade(cut('crunch', 3.2, 1.5), .01, .5), .1), 'blink': (blink, 0), 'sonar': (lambda: cut('sonar', 0, 2), 0), 'brake': (brake, 0),
  'rewind': (lambda: cut('rewind', .1, 1.1), .05), 'slosh': (slosh, 0), 'gravel': (gravel, 0), 'rumble': (rumble, 0), 'horn': (horn, 0),
+ 'popS': (popS, 0), 'wrongS': (wrongS, 0), 'dingS': (dingS, 0), 'whooshS': (whooshS, .28), 'sloshS': (sloshS, 0), 'clunkS': (clunkS, 0), 'creak': (creak, 0), 'absbuzz': (absbuzz, 0), 'softpress': (softpress, 0),
+ 'iceskid': (rec('iceskid', 10.2, 2.4, .12, .9), .1), 'wheelspin': (rec('wheelspin', 14.6, 2.6, .05, .7), .1), 'snowhit': (rec('snowhit', .3, 1.2), .12), 'splatsoup': (rec('splatsoup', 0, .5), .05), 'slurp': (rec('slurp', .1), .5), 'rewind3': (rec('rewind3', .1, 1.0, o=.3), .05),
  'phonekeys': (beeps, 0), 'doorshut': (doorshut, 0),
  **{n: (rec(n), lead) for n, lead in {'fireball': .3, 'bigburst': .2, 'scrape': .15, 'lidclose': .01, 'sizzle': .2, 'comb': .05, 'ding2': 0, 'pop2': .05, 'wrong': 0, 'poof': .04, 'whoosh2': .5, 'knob': .18}.items()}, 'rewind2': (rec('rewind2', 0, 1.3, o=.3), 0), 'siren': (rec('siren', 0, 3.5, .3, 1.2), 0),
  'hiss': (hiss, 0), 'splash': (splash, 0), 'chisel': (chisel, 0), 'drop': (drop, 0),
