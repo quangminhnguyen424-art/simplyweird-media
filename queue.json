@@ -1771,7 +1771,7 @@
    "kind": "short",
    "episode": "2026-12-26-build-a-tent",
    "chapter": 0,
-   "title": "If you build a tent, don't forget that you leak",
+   "title": "If you build a tent, don't forget: you leak",
    "sources": [
     "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Fluid_Physiology_(Brandis)/03%3A_Water_Balance/3.02%3A_Insensible_Water_Loss",
     "https://sectionhiker.com",
@@ -1784,6 +1784,24 @@
    "style": "build-up",
    "scheduled_for": "2026-12-26T10:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2945670272284246422"
+  },
+  {
+   "file": "videos/2026-12-27-build-a-hurricane-house.mp4",
+   "kind": "short",
+   "episode": "2026-12-27-build-a-hurricane-house",
+   "chapter": 0,
+   "title": "If you build a house, don't forget the garage",
+   "sources": [
+    "https://www.finehomebuilding.com/membership/pdf/12177/021074036.pdf",
+    "https://basc.pnnl.gov/resource-guides/hip-roof-vs-gable-roof",
+    "https://www.frontiersin.org/articles/10.3389/fbuil.2019.00014",
+    "https://ibhs.org/wp-content/uploads/6-Garage-Door-Failure-Modes.pdf",
+    "https://pella.com/performance/impact-resistance",
+    "https://ibhs.org/10-year-anniversary/a-brief-history-of-ibhs-sealed-roof-deck-research/",
+    "https://hazards.colorado.edu/uploads/basicpage/QR37.pdf"
+   ],
+   "status": "ready",
+   "style": "build-up"
   }
  ]
 }

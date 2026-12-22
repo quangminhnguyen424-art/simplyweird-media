@@ -105,6 +105,12 @@ def inflate():
     for k in range(3): t = T(.36); n = band(noise(.36), 900 + 250 * k, 6500) * np.sin(np.pi * t / .36) ** .7; i = int(k * .43 * SR); a[i:i + len(n)] += n
     return a
 def popout(): t = T(.5); return norm(sweep(180 * np.exp(-9 * t) + 70) * np.exp(-6 * t) + .6 * band(noise(.5), 700, 6000) * np.exp(-22 * t))
+def ring():   # an old phone bell
+    t = T(1.0); return norm(sum(np.sin(2 * np.pi * f * t) for f in (1180, 1480, 2360)) * (.55 + .45 * np.sign(np.sin(2 * np.pi * 22 * t)))) * np.minimum(1, t * 60) * np.minimum(1, (1.0 - t) * 8)
+def drip():   # three water drops
+    a = np.zeros(int(1.0 * SR))
+    for k, f in enumerate((620, 760, 560)): t = T(.16); n = sweep(f + 5200 * t) * np.exp(-t * 24); i = int(k * .3 * SR); a[i:i + len(n)] += n
+    return a
 def trickle():
     a = np.zeros(int(1.2 * SR))
     for k in range(16): t = T(.07); n = sweep(700 + 900 * rng.random() + 5000 * t) * np.sin(np.pi * t / .07) * (.4 + .6 * rng.random()); i = int(rng.random() * 1.1 * SR); a[i:i + len(n)] += n[:len(a) - i]
@@ -117,7 +123,7 @@ def rattle():
 def tear(): t = T(.6); return norm(band(noise(.6), 700, 7000) * (.35 + .65 * (np.sin(2 * np.pi * (60 + 50 * t) * t) > 0))) * np.minimum(1, t * 30) * np.minimum(1, (.6 - t) * 9)
 def crack(): t = T(.5); return norm(band(noise(.5), 1500, 9000) * np.exp(-26 * t) + .5 * sum(np.sin(2 * np.pi * f * t) * np.exp(-t * 16) for f in (2100, 3300, 4700)))
 def creak(): t = T(.9); return norm(band(np.sign(np.sin(2 * np.pi * np.cumsum(38 + 30 * np.sin(2 * np.pi * 1.1 * t)) / SR)), 260, 1900)) * np.sin(np.pi * t / .9)
-_new = ('cricket', 'twang', 'thunder', 'bendup', 'shiver', 'suck', 'inflate', 'popout', 'trickle', 'pour', 'rattle', 'tear', 'crack', 'creak')
+_new = ('ring', 'drip', 'cricket', 'twang', 'thunder', 'bendup', 'shiver', 'suck', 'inflate', 'popout', 'trickle', 'pour', 'rattle', 'tear', 'crack', 'creak')
 for _n in _new: LIB[_n] = (globals()[_n], 0)
 for _n, _f in (('pop', pop), ('plop', plop), ('click', click), ('snap', snap), ('beep', beep), ('buzz', buzz), ('lowbat', lowbat), ('slide', slide), ('spinout', spinout), ('gulp', gulp)):
     if _n not in LIB or not os.path.exists(f"sfx/{_n}.mp3"): LIB[_n] = (_f, 0)
