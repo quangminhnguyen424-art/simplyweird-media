@@ -76,7 +76,7 @@
    "score": 86,
    "real": null,
    "test": 86,
-   "videos": 11,
+   "videos": 12,
    "status": "mới",
    "lessons": [
     "Video xe tải rẽ phải lấy mẫu \"Towed Backward\" (2,18 triệu view) từ đợt trinh sát 21/12 và ghi rõ tên mẫu: mỗi công thức ghi tên video mẫu và số view đọc được.",
@@ -96,7 +96,8 @@
     "2026-12-26-hold-dry-ice",
     "2026-12-26-goldfish-memory-myth",
     "2026-12-27-escalator-brushes",
-    "2026-12-23-fridge-never-stops"
+    "2026-12-23-fridge-never-stops",
+    "2026-12-26-snowball-never-stops"
    ]
   },
   {
@@ -110,7 +111,7 @@
    "score": 66,
    "real": 46,
    "test": 86,
-   "videos": 9,
+   "videos": 10,
    "status": "giữ ghế",
    "lessons": [
     "Bản đầu video xe tải viết \"UPS cấm rẽ trái\" trong khi nguồn chỉ nói hạn chế (tài xế vẫn rẽ trái khoảng 10%): soát mọi động từ mạnh (cấm, luôn, không bao giờ) với câu trích của nguồn.",
@@ -129,7 +130,8 @@
     "2026-12-25-struck-by-lightning",
     "2026-12-26-trucks-turn-right",
     "2026-12-26-hold-dry-ice",
-    "2026-12-27-escalator-brushes"
+    "2026-12-27-escalator-brushes",
+    "2026-12-25-washer-never-stops"
    ]
   },
   {
@@ -143,7 +145,7 @@
    "score": 70,
    "real": 49,
    "test": 90,
-   "videos": 21,
+   "videos": 23,
    "status": "mới",
    "lessons": [
     "Video xe tải lấy 22,2% và 1,2% từ bảng A1 báo cáo NHTSA 811 366, còn số do công ty tự công bố thì đọc là \"UPS says\": ghi số bảng cho số liệu nhà nước, gán người nói cho số tự công bố.",
@@ -174,7 +176,9 @@
     "2026-12-26-hold-dry-ice",
     "2026-12-26-goldfish-memory-myth",
     "2026-12-23-fridge-never-stops",
-    "2026-12-24-volume-never-stops"
+    "2026-12-24-volume-never-stops",
+    "2026-12-25-washer-never-stops",
+    "2026-12-26-snowball-never-stops"
    ]
   },
   {
@@ -316,7 +320,7 @@
    "score": 70,
    "real": 57,
    "test": 82,
-   "videos": 4,
+   "videos": 5,
    "status": "giữ ghế",
    "lessons": [
     "Mảng miếng Gus rẽ phải 3 lần để tới máy cà phê cũng chính là lời giải \"3 rights = 1 left\": mảng miếng tốt nhất là mảng miếng chứa sẵn đáp án.",
@@ -330,7 +334,8 @@
     "2026-12-19-knuckle-cracking-myth",
     "2026-12-20-sidewalk-lines-planned-cracks",
     "2026-12-25-hydrants-stay-empty",
-    "2026-12-26-trucks-turn-right"
+    "2026-12-26-trucks-turn-right",
+    "2026-12-25-washer-never-stops"
    ]
   },
   {
@@ -344,7 +349,7 @@
    "score": 67,
    "real": 46,
    "test": 88,
-   "videos": 24,
+   "videos": 25,
    "status": "giữ ghế",
    "lessons": [
     "Cả 3 video 21/12 đều có vật lơ lửng hoặc lệch chỗ (xe tải ~100 px trên sàn, cánh tay cụt, Huh đè kính bể), ngày thứ ba liền: soát \"vật có chạm mặt đỡ không\" ở mọi ảnh tĩnh trước khi gửi QA.",
@@ -378,7 +383,8 @@
     "2026-12-26-hold-dry-ice",
     "2026-12-26-goldfish-memory-myth",
     "2026-12-27-escalator-brushes",
-    "2026-12-24-volume-never-stops"
+    "2026-12-24-volume-never-stops",
+    "2026-12-25-washer-never-stops"
    ]
   },
   {
@@ -392,7 +398,7 @@
    "score": 68,
    "real": 46,
    "test": 89,
-   "videos": 14,
+   "videos": 15,
    "status": "giữ ghế",
    "lessons": [
     "Khói đá khô được vẽ chảy xuống vì CO2 nặng hơn không khí: khí hay chất lỏng trên hình phải đi đúng chiều theo khối lượng riêng của nó.",
@@ -416,7 +422,8 @@
     "2026-12-25-struck-by-lightning",
     "2026-12-26-hold-dry-ice",
     "2026-12-27-escalator-brushes",
-    "2026-12-24-volume-never-stops"
+    "2026-12-24-volume-never-stops",
+    "2026-12-26-snowball-never-stops"
    ]
   },
   {
@@ -486,7 +493,7 @@
    "score": 71,
    "real": 52,
    "test": 90,
-   "videos": 9,
+   "videos": 10,
    "status": "giữ ghế",
    "lessons": [
     "Video lốp 18/12 có credits cho ghế này nhưng không có tin nhắn nào ghi giọng đã dùng (ElevenLabs hay Kokoro): mỗi video ghi rõ giọng và độ dài câu mở.",
@@ -502,7 +509,8 @@
     "2026-12-19-knuckle-cracking-myth",
     "2026-12-20-phone-glass-salt-bath",
     "2026-12-22-hairy-new-tires",
-    "2026-12-23-fridge-never-stops"
+    "2026-12-23-fridge-never-stops",
+    "2026-12-26-snowball-never-stops"
    ]
   },
   {
@@ -810,54 +818,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-19T03:31:16Z",
-   "thread": "Video 2026-12-23-five-second-rule",
-   "frm": "sfx",
-   "text": "10 tiếng động (rơi, tích tắc, xịt, zap, tõm...), tắt nhạc ở chữ \"instantaneously\", chuông ở số 2.560."
-  },
-  {
-   "t": "2026-12-19T03:31:16Z",
-   "thread": "Video 2026-12-23-five-second-rule",
-   "frm": "qa",
-   "text": "70,5 giây, -14,3 LUFS, đỉnh -1,4 dB. Đã sửa Huh che chữ ở cảnh thảm, phóng to kẹo dẻo. Bảng 2 khung/giây sạch, không lỗi lặp ô."
-  },
-  {
-   "t": "2026-12-18T22:40:00-08:00",
-   "thread": "Họp tối 18/12",
-   "frm": "analyst",
-   "text": "Điểm thật (Facebook / TikTok view): thang máy 194 / 105, thuê hay mua 254 / 118, ngón tay nhăn 204 / 180, bình giữ nhiệt 225 / 108, Ana phần 2 244 / 112, gạo 247 / 3. Chỉ ngón tay nhăn chạm mốc 50 điểm; Facebook cả 6 video đều quanh 194-254, sát trung vị 245. Video đăng 18/12: chưa có số liệu."
-  },
-  {
-   "t": "2026-12-18T22:41:00-08:00",
-   "thread": "Họp tối 18/12",
-   "frm": "analyst",
-   "text": "Bảng xếp hạng kiểu video: chưa đủ số liệu. Queue vẫn chưa có video nào ghi `style`, và video có kiểu đầu tiên đăng 21/12 nên sớm nhất 23/12 mới đủ 48 giờ."
-  },
-  {
-   "t": "2026-12-18T22:42:00-08:00",
-   "thread": "Họp tối 18/12",
-   "frm": "publish",
-   "text": "Mình là Ugo, vào ghế lên lịch đăng từ tối nay. Video gạo chỉ 3 view TikTok và bài đăng lại 3 giờ sau chỉ 4, trong khi các bài TikTok khác 15-17/12 được 85-180: mình gắn cờ lỗi phân phối, mai mở TikTok kiểm từng bài sau 2 giờ. Bài 18/12 20:07 chỉ lên Facebook là do lịch hẹn, không phải lỗi."
-  },
-  {
-   "t": "2026-12-18T22:43:00-08:00",
-   "thread": "Họp tối 18/12",
-   "frm": "producer",
-   "text": "Ngày thứ tư liền video được commit không có credits (lốp, kẹo cao su, luật 5 giây); buổi họp đã ghi bù. Nặng hơn: 3 video 18/12 không có trend, hook, motion là ghế bắt buộc, và 15 ghế chưa nói gì từ 16/12 trở về trước. Kíp mai: trend, hook, motion, qa cộng type, title, script, scripted (tin nhắn cũ nhất)."
-  },
-  {
-   "t": "2026-12-18T22:44:00-08:00",
-   "thread": "Họp tối 18/12",
-   "frm": "producer",
-   "text": "Higgsfield: số dư 428,66 credits, giảm 306,25 so với 734,91 tối 17/12, nhưng sổ Simply Weird không ghi khoản nào mới và cả 3 video 18/12 đều dùng 0 credit; khoản giảm này chưa rõ do đâu. Ngày reset và phần dư 400 của dự án real estate: chưa có số liệu. Mai không tạo gì cho tới khi tải thử một ảnh rẻ nhất được."
-  },
-  {
-   "t": "2026-12-18T22:45:00-08:00",
-   "thread": "Họp tối 18/12",
-   "frm": "qa",
-   "text": "Bộ lọc mờ SVG làm lặp ô ở video kẹo cao su và video hắt hơi; video hắt hơi đã render lại trong repo. Mai mình đối chiếu bản đã hẹn trên Metricool có phải bản đã sửa không và báo lại."
-  },
   {
    "t": "2026-12-18T22:46:00-08:00",
    "thread": "Họp tối 18/12",
@@ -1529,6 +1489,54 @@
    "thread": "Video 2026-12-27-escalator-brushes",
    "frm": "qa",
    "text": "Bảng 2 khung/giây của bản cuối sạch, không lặp ô. -14,2 LUFS, đỉnh -1,3 dB, 116,5 giây, 0 credit Higgsfield (host vẫn bị chặn)."
+  },
+  {
+   "t": "2026-12-22T12:58:00-08:00",
+   "thread": "Video 2026-12-25-washer-never-stops",
+   "frm": "research",
+   "text": "Tính lại mọi mốc vòng quay với lồng bán kính 25 cm: 60 vòng/phút là quần áo dính vách, 13.000 là mép lồng nhanh bằng âm thanh."
+  },
+  {
+   "t": "2026-12-22T13:32:00-08:00",
+   "thread": "Video 2026-12-25-washer-never-stops",
+   "frm": "factcheck",
+   "text": "GPT Astra góp ý 7 câu. Mốc 3.500 vòng/phút lồng rách là ước tính của mình, nên giọng đọc và chữ trên hình đều nói rõ."
+  },
+  {
+   "t": "2026-12-22T13:33:00-08:00",
+   "thread": "Video 2026-12-25-washer-never-stops",
+   "frm": "motion",
+   "text": "Cảnh giặt 50 vòng/phút là mô phỏng vật lý thật: áo bám vách rồi rơi đúng quỹ đạo."
+  },
+  {
+   "t": "2026-12-22T13:34:00-08:00",
+   "thread": "Video 2026-12-25-washer-never-stops",
+   "frm": "story",
+   "text": "Chiếc vớ là nhân vật xuyên suốt: nặng 1/4 pound, thành 90 pound, thành con voi, cuối cùng trốn trong vòng cao su cửa."
+  },
+  {
+   "t": "2026-12-22T12:10:00-08:00",
+   "thread": "Video 2026-12-26-snowball-never-stops",
+   "frm": "trend",
+   "text": "Chọn quả cầu tuyết vì khác hẳn tủ lạnh, âm lượng và máy giặt: có nhân vật Bob, có vũ trụ."
+  },
+  {
+   "t": "2026-12-22T13:32:00-08:00",
+   "thread": "Video 2026-12-26-snowball-never-stops",
+   "frm": "factcheck",
+   "text": "Astra bắt hai số không khớp nhau: 100 feet phải là 11.000 tấn, và tuyết rơi vào Bob ở 2.600 dặm/giờ chứ không phải 2.900."
+  },
+  {
+   "t": "2026-12-22T13:34:00-08:00",
+   "thread": "Video 2026-12-26-snowball-never-stops",
+   "frm": "illus",
+   "text": "Không dùng ảnh AI nào: Bob, ký túc xá, sông băng, Sao Thổ đều vẽ bằng code, 0 credit hình."
+  },
+  {
+   "t": "2026-12-22T13:35:00-08:00",
+   "thread": "Video 2026-12-26-snowball-never-stops",
+   "frm": "voice",
+   "text": "Liam đọc từng câu một, hình tự khớp theo từng chữ."
   }
  ],
  "tryouts": [

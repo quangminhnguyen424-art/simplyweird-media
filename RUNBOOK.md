@@ -69,6 +69,8 @@ Models: `motion/src/episodes/2026-12-23-fridge-never-stops` and `2026-12-24-volu
 5. `python3 motion/build.py render <slug>`; after a sound-only change use `mix`. Re-encode to about 6 Mbit/s for `videos/` (GitHub refuses files over 100 MB).
 - Word times: ElevenLabs returns `words` with each take. Save them (minus the trimmed start, divided by the atempo) as `out/motion/SLUG/<scene>.words.json` and align.py uses them; better than the pause guess on names like Krakatoa.
 - After any voice change, look at every clip shot again: a longer line runs the clip into its warped seconds. Liam mixes about 1 LU quieter than Mark, so re-check for -14 LUFS.
+- Code-only variant (0 Higgsfield credits for pictures): `motion3d/episodes/2026-12-25-washer-never-stops` and `2026-12-26-snowball-never-stops`. Everything is keyed to script lines with `L(line, 'word')`, so a new voice re-times it. Order: `python3 lib/fake_words.py SLUG`, `node render.mjs SLUG shots 0.6`, 6 fps draft, then one Liam take per script line, `python3 lib/join_voice.py SLUG DIR status.json`, `lib/words.py`, `cues`, full render, `lib/mix.py SLUG OUT voice.wav ladder`. Sound names starting `x_` land their loudest moment on the cue, `up_` start on it, `dn_` play the `up_` file backwards.
+- Run the script past GPT Astra before recording: on the snowball it caught two numbers that did not follow from each other (density changed between steps).
 
 ## 2O. The virtual office (owner rule, Dec 11, 2026: a 25-agent editing team that talks while it works)
 
