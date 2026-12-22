@@ -65,6 +65,16 @@ def chisel():
     return a
 def drop(): t = T(.4); return sweep(900 * np.exp(-5 * t) + 90) * np.exp(-3 * t)
 
+def beeps():   # three phone keys
+    a = np.zeros(int(.5 * SR))
+    for k, (lo, hi) in enumerate(((852, 1477), (697, 1209), (697, 1209))):
+        t = T(.11); n = fade(np.sin(2 * np.pi * lo * t) + np.sin(2 * np.pi * hi * t), .005, .01); i = int(k * .16 * SR); a[i:i + len(n)] += n * .4
+    return a
+def doorshut():   # wooden door: low body, latch a moment later
+    t = T(.5); a = sweep(120 * np.exp(-7 * t) + 55) * np.exp(-11 * t) + band(noise(.5), 80, 900) * np.exp(-16 * t) * .8
+    n = band(noise(.04), 1500, 6000) * np.exp(-T(.04) * 130) * .5; i = int(.07 * SR); a[i:i + len(n)] += n; return a
+def rec(name, a=0, d=None, i=.004, o=.05): return lambda: fade(cut(name, a, d), i, o)
+
 # name -> (maker, seconds from file start to the hit)
 LIB = {
  'snap': (lambda: cut('snap', 1.24, .5), .08), 'clunk': (lambda: cut('clunk'), .24), 'pop': (lambda: cut('pop'), .05),
@@ -76,6 +86,8 @@ LIB = {
  'shutter': (shutter, 0), 'click': (lambda: cut('click', 2.9, .3), .06), 'lowbat': (lambda: cut('lowbat'), .04), 'thump': (thump, 0),
  'crunch': (lambda: fade(cut('crunch', 3.2, 1.5), .01, .5), .1), 'blink': (blink, 0), 'sonar': (lambda: cut('sonar', 0, 2), 0), 'brake': (brake, 0),
  'rewind': (lambda: cut('rewind', .1, 1.1), .05), 'slosh': (slosh, 0), 'gravel': (gravel, 0), 'rumble': (rumble, 0), 'horn': (horn, 0),
+ 'phonekeys': (beeps, 0), 'doorshut': (doorshut, 0),
+ **{n: (rec(n), lead) for n, lead in {'fireball': .3, 'bigburst': .2, 'scrape': .15, 'lidclose': .01, 'sizzle': .2, 'comb': .05, 'ding2': 0, 'pop2': .05, 'wrong': 0, 'poof': .04, 'whoosh2': .5, 'knob': .18}.items()}, 'rewind2': (rec('rewind2', 0, 1.3, o=.3), 0), 'siren': (rec('siren', 0, 3.5, .3, 1.2), 0),
  'hiss': (hiss, 0), 'splash': (splash, 0), 'chisel': (chisel, 0), 'drop': (drop, 0),
 }
 def put(buf, x, t, g):
