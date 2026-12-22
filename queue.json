@@ -1825,6 +1825,24 @@
    "style": "build_up",
    "scheduled_for": "2026-12-29T10:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=4935573832383679652"
+  },
+  {
+   "file": "videos/2026-12-30-build-a-snowplow.mp4",
+   "kind": "short",
+   "episode": "2026-12-30-build-a-snowplow",
+   "chapter": 0,
+   "title": "If you build a snowplow, don't forget the beet juice",
+   "sources": [
+    "https://portal.ct.gov/-/media/dot/documents/dmaintenance/anatomyofaplowtruck.pdf",
+    "https://patents.google.com/patent/US5437113",
+    "https://publications.iowa.gov/26302/1/TN_Oct-Dec_2016.pdf",
+    "https://aashtojournal.transportation.org/?p=6588",
+    "https://ops.fhwa.dot.gov/weather/resources/publications/tech_briefs/cs027.htm"
+   ],
+   "status": "scheduled",
+   "style": "build_up",
+   "scheduled_for": "2026-12-30T10:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3903267809386478904"
   }
  ]
 }
