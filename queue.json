@@ -1755,8 +1755,10 @@
     "https://dbs.lacity.gov/sites/default/files/efs/forms/pc17/existing-escalator-clearance-between-the-skirt-and-the-step-ib-p-ev2002-001.pdf",
     "https://jalopnik.com/heres-what-those-brushes-on-escalator-sides-are-for-and-1848235830"
    ],
-   "status": "ready",
-   "style": "things_explained"
+   "status": "scheduled",
+   "style": "things_explained",
+   "scheduled_for": "2026-12-25T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1534717098292429540"
   }
  ]
 }
