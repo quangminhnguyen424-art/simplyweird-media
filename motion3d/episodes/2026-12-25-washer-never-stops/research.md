@@ -16,3 +16,5 @@ Real life
 - Front loaders carry a concrete block of about 25 kg so they do not walk: https://www.foxnews.com/tech/washing-machines-can-be-30-percent-lighter-thanks-to-new-innovation
 - 2016 recall, about 2.8 million top loaders, top can detach, 733 reports, 9 injuries: https://www.npr.org/sections/thetwo-way/2016/11/04/500685316/samsung-recalls-top-load-washers-over-disloding-lids (brand not named in the video)
 - Ultracentrifuge: https://physbio.sitehost.iu.edu/equip/Tabletop-ultracentrifuge.html
+
+GPT Astra 6.3 critique (Dec 22 2026, 35 credits) applied: softened absolutes, clearer estimates, top loaders named, wait for the stop before spreading laundry.
