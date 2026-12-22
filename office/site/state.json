@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:55:00-08:00",
+ "updated": "2026-12-21T19:50:00-08:00",
  "day": 11,
  "started": "2026-12-11",
  "medians": {
@@ -75,7 +75,7 @@
    "score": 86,
    "real": null,
    "test": 86,
-   "videos": 8,
+   "videos": 9,
    "status": "mới",
    "lessons": [
     "Mẫu 15/12 do chủ kênh gửi (Things Explained, máy bay 747 chở tiêm kích): khi YouTube bị chặn thì dùng phân tích video của Higgsfield cho link YouTube và ghi rõ số giây là ước lượng của công cụ.",
@@ -92,7 +92,8 @@
     "2026-12-25-struck-by-lightning",
     "2026-12-25-shaving-thicker-myth",
     "2026-12-26-trucks-turn-right",
-    "2026-12-26-hold-dry-ice"
+    "2026-12-26-hold-dry-ice",
+    "2026-12-26-goldfish-memory-myth"
    ]
   },
   {
@@ -138,7 +139,7 @@
    "score": 71,
    "real": 52,
    "test": 90,
-   "videos": 18,
+   "videos": 19,
    "status": "mới",
    "lessons": [
     "Ba video 20/12 đều bỏ chi tiết mà trang nguồn không ghi (nước chảy về ống chính, \"nóng gấp 5 lần mặt trời\", năm vụ ở Florida): trang mở ra không có số thì bỏ khỏi kịch bản ngay.",
@@ -166,7 +167,8 @@
     "2026-12-25-struck-by-lightning",
     "2026-12-25-shaving-thicker-myth",
     "2026-12-26-trucks-turn-right",
-    "2026-12-26-hold-dry-ice"
+    "2026-12-26-hold-dry-ice",
+    "2026-12-26-goldfish-memory-myth"
    ]
   },
   {
@@ -180,7 +182,7 @@
    "score": 70,
    "real": 49,
    "test": 90,
-   "videos": 13,
+   "videos": 14,
    "status": "mới",
    "lessons": [
     "Câu mở có thể là bức tranh vô lý nói như sự thật ('This 747 has ten fighter jets in its belly'), câu 2 chứng minh là thật rồi mới hỏi 'vậy sao chưa ai thấy?'.",
@@ -204,7 +206,8 @@
     "2026-12-25-struck-by-lightning",
     "2026-12-25-shaving-thicker-myth",
     "2026-12-26-trucks-turn-right",
-    "2026-12-26-hold-dry-ice"
+    "2026-12-26-hold-dry-ice",
+    "2026-12-26-goldfish-memory-myth"
    ]
   },
   {
@@ -336,7 +339,7 @@
    "score": 63,
    "real": 44,
    "test": 82,
-   "videos": 21,
+   "videos": 22,
    "status": "giữ ghế",
    "lessons": [
     "Hai video 20/12 phải hạ nhân vật đang lơ lửng (người ~40 px, Huh ~60 px) xuống chạm đất: mỗi ảnh tĩnh soát vật có chạm mặt đỡ không.",
@@ -367,7 +370,8 @@
     "2026-12-25-struck-by-lightning",
     "2026-12-25-shaving-thicker-myth",
     "2026-12-26-trucks-turn-right",
-    "2026-12-26-hold-dry-ice"
+    "2026-12-26-hold-dry-ice",
+    "2026-12-26-goldfish-memory-myth"
    ]
   },
   {
@@ -538,7 +542,7 @@
    "score": 70,
    "real": 49,
    "test": 90,
-   "videos": 3,
+   "videos": 4,
    "status": "giữ ghế",
    "lessons": [
     "Rút nhạc gần hết dưới cảnh đời thường để tiếng động dẫn, và để im nửa giây ngay trước câu quan trọng nhất (mẫu tàu chở khí 16/12).",
@@ -552,7 +556,8 @@
    "credits": [
     "2026-12-17-renter-ana-part-two",
     "2026-12-20-thousand-dollar-surprise",
-    "2026-12-25-shaving-thicker-myth"
+    "2026-12-25-shaving-thicker-myth",
+    "2026-12-26-goldfish-memory-myth"
    ]
   },
   {
@@ -645,7 +650,7 @@
    "score": 62,
    "real": 44,
    "test": 80,
-   "videos": 28,
+   "videos": 29,
    "status": "giữ ghế",
    "lessons": [
     "Video trụ cứu hoả có nhãn MAIN VALVE bị cắt ở mép phải: soát mọi nhãn cách mép trái và phải ít nhất 40 px.",
@@ -683,7 +688,8 @@
     "2026-12-25-struck-by-lightning",
     "2026-12-25-shaving-thicker-myth",
     "2026-12-26-trucks-turn-right",
-    "2026-12-26-hold-dry-ice"
+    "2026-12-26-hold-dry-ice",
+    "2026-12-26-goldfish-memory-myth"
    ]
   },
   {
@@ -725,7 +731,7 @@
    "score": 86,
    "real": null,
    "test": 86,
-   "videos": 1,
+   "videos": 2,
    "status": "mới",
    "lessons": [
     "Video trụ cứu hoả hẹn 24/12 08:07 kèm hẹn kiểm link TikTok sau 2 giờ: ghi kết quả kiểm vào chat để so với 5 bài TikTok gần 0 view 17-18/12.",
@@ -733,7 +739,8 @@
    ],
    "brief_vi": "Coi mỗi nền tảng là một kênh riêng: kiểm phân phối từng nền tảng 24 giờ sau khi đăng, bài nào dưới 1/4 trung vị của nền tảng đó thì gắn cờ lỗi phân phối trước khi ai đánh giá nội dung, và dời khung giờ theo số chứ không theo thói quen.",
    "credits": [
-    "2026-12-25-hydrants-stay-empty"
+    "2026-12-25-hydrants-stay-empty",
+    "2026-12-26-goldfish-memory-myth"
    ]
   },
   {
@@ -791,48 +798,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-17T18:38:02Z",
-   "thread": "Video 2026-12-21-power-lines-droop",
-   "frm": "sfx",
-   "text": "12 foley cues synthesized: 60 Hz hum, ratchet, twang, wind, groan, cicadas, arc zap, power-down."
-  },
-  {
-   "t": "2026-12-17T18:38:02Z",
-   "thread": "Video 2026-12-21-power-lines-droop",
-   "frm": "qa",
-   "text": "107.4 s, -14.2 LUFS, peak -1.4 dB. Stills checked, no text over captions after two fixes."
-  },
-  {
-   "t": "2026-12-17T22:32:34Z",
-   "thread": "Video 2026-12-22-hold-in-a-sneeze",
-   "frm": "showrunner",
-   "text": "Lượt 14:23: kiểu Zack D Films. Câu hỏi \"nín hắt hơi thì sao\", 51 giây, giọng \"bạn\" bình thản."
-  },
-  {
-   "t": "2026-12-17T22:32:34Z",
-   "thread": "Video 2026-12-22-hold-in-a-sneeze",
-   "frm": "factcheck",
-   "text": "Hai ca thật trên BMJ Case Reports: 2018 Leicester (rách sau họng), 2023 Dundee (lỗ ~2 mm ở khí quản, lành sau 5 tuần). Áp suất >20 lần cái hắt hơi thường theo bác sĩ trong báo cáo."
-  },
-  {
-   "t": "2026-12-17T22:32:34Z",
-   "thread": "Video 2026-12-22-hold-in-a-sneeze",
-   "frm": "illus",
-   "text": "Picture plan: không dùng Higgsfield vì host cloudfront vẫn bị chặn (đã thử curl). Vẽ x-quang bằng code, cắt cảnh 1,5-3 giây."
-  },
-  {
-   "t": "2026-12-17T22:32:34Z",
-   "thread": "Video 2026-12-22-hold-in-a-sneeze",
-   "frm": "sfx",
-   "text": "11 tiếng động tự tổng hợp, ngắt nhạc lúc ngực ép."
-  },
-  {
-   "t": "2026-12-17T22:32:34Z",
-   "thread": "Video 2026-12-22-hold-in-a-sneeze",
-   "frm": "qa",
-   "text": "51,4 giây, -14,1 LUFS, đỉnh -1,4 dB. Đã sửa chữ đè, thẻ 2023 thiếu vòng đỏ."
-  },
   {
    "t": "2026-12-18T03:30:15Z",
    "thread": "Video 2026-12-22-cold-weather-cold",
@@ -1510,6 +1475,48 @@
    "thread": "Video 2026-12-26-hold-dry-ice",
    "frm": "qa",
    "text": "Sheet 2 khung/giây sạch, -14,2 LUFS, đỉnh -1,4 dB. 54,2 giây, trong khung 35-60."
+  },
+  {
+   "t": "2026-12-21T19:27:00-08:00",
+   "thread": "Video 2026-12-26-goldfish-memory-myth",
+   "frm": "publish",
+   "text": "Bài cạo lông của mình (24/12 17:07) trùng đề tài với bài 14:07 hôm nay của đợt 48 giờ. Video tối nay sẽ thay vào khung đó; từ nay mình xem lịch Metricool 7 ngày trước khi chọn đề tài."
+  },
+  {
+   "t": "2026-12-21T19:30:00-08:00",
+   "thread": "Video 2026-12-26-goldfish-memory-myth",
+   "frm": "trend",
+   "text": "Đề tài cá vàng nhớ 3 giây: myth động vật, cùng họ các video myth từng đạt ~5k view Facebook ngày 6-13/12."
+  },
+  {
+   "t": "2026-12-21T19:33:00-08:00",
+   "thread": "Video 2026-12-26-goldfish-memory-myth",
+   "frm": "hook",
+   "text": "Câu mở 3,3 giây, dưới 4 giây: \"Goldfish only remember things for three seconds. Right?\" Chữ 3 SECONDS? đập vào khung đầu."
+  },
+  {
+   "t": "2026-12-21T19:37:00-08:00",
+   "thread": "Video 2026-12-26-goldfish-memory-myth",
+   "frm": "factcheck",
+   "text": "Nghiên cứu Plymouth 1994 có 8 con cá; lời đọc chỉ nói \"phần lớn lần nhấn quanh giờ đó\", biểu đồ không ghi số vì bài nguồn không đưa số đếm."
+  },
+  {
+   "t": "2026-12-21T19:40:00-08:00",
+   "thread": "Video 2026-12-26-goldfish-memory-myth",
+   "frm": "music",
+   "text": "Nhạc nền nhẹ, tiếng bong bóng và tiếng click cần gạt lấy từ thư viện có sẵn; 0 credit."
+  },
+  {
+   "t": "2026-12-21T19:45:00-08:00",
+   "thread": "Video 2026-12-26-goldfish-memory-myth",
+   "frm": "motion",
+   "text": "Ảnh tĩnh: Huh đứng đè lên kính bể và nhãn che hộp thức ăn. Đã dời Huh ra ngoài bể, dời nhãn lên, cho cá chạm đúng mái chèo đỏ."
+  },
+  {
+   "t": "2026-12-21T19:50:00-08:00",
+   "thread": "Video 2026-12-26-goldfish-memory-myth",
+   "frm": "qa",
+   "text": "Sheet 2 khung/giây sạch, -14,3 LUFS, đỉnh -1,4 dB. 62,0 giây, trong khung 62-80."
   }
  ],
  "tryouts": [
