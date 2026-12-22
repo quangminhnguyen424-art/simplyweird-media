@@ -1743,6 +1743,40 @@
    "style": "classic",
    "scheduled_for": "2026-12-24T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7651354102500574714"
+  },
+  {
+   "file": "videos/2026-12-25-train-wheels-steer.mp4",
+   "kind": "short",
+   "episode": "2026-12-25-train-wheels-steer",
+   "chapter": 0,
+   "title": "How do trains turn with no steering wheel?",
+   "sources": [
+    "https://www.scientificamerican.com/article/train-wheel-science/",
+    "https://en.wikipedia.org/wiki/Wheelset_(rail_transport)",
+    "https://www.bart.gov/node/31351",
+    "https://www.nbcbayarea.com/news/local/bart-to-roll-out-new-less-noisy-train-wheels/2006576/"
+   ],
+   "status": "scheduled",
+   "style": "things_explained",
+   "scheduled_for": "2026-12-26T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7615587937562611592"
+  },
+  {
+   "file": "videos/2026-12-26-bridge-gaps.mp4",
+   "kind": "short",
+   "episode": "2026-12-26-bridge-gaps",
+   "chapter": 0,
+   "title": "Why do bridges have gaps?",
+   "sources": [
+    "https://www.goldengate.org/exhibits/facts-and-figures-about-the-bridge/",
+    "http://hyperphysics.gsu.edu/hbase/thermo/jarlid.html",
+    "https://ksdot.gov/home/showpublisheddocument/2235/638717877015800000",
+    "https://patents.justia.com/patent/20180209104"
+   ],
+   "status": "scheduled",
+   "style": "things_explained",
+   "scheduled_for": "2026-12-27T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5292016417046509052"
   }
  ]
 }
