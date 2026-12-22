@@ -1690,10 +1690,11 @@
     "https://www.scientificamerican.com/article/fact-or-fiction-if-you-shave-or-wax-your-hair-will-come-back-thicker/",
     "https://sites.utexas.edu/think-twice/does-shaving-make-hair-grow-back-thicker-and-darker/"
    ],
-   "status": "scheduled",
+   "status": "replaced",
    "style": "classic",
    "scheduled_for": "2026-12-24T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7651354102500574714"
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7651354102500574714",
+   "note": "duplicate topic: another thread posted a shaving myth Dec 21 14:07; its Dec 24 17:07 slot now carries 2026-12-26-goldfish-memory-myth"
   },
   {
    "file": "videos/2026-12-26-trucks-turn-right.mp4",
@@ -1727,6 +1728,19 @@
    "style": "zack",
    "scheduled_for": "2026-12-23T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-2061155753271669104"
+  },
+  {
+   "file": "videos/2026-12-26-goldfish-memory-myth.mp4",
+   "kind": "short",
+   "episode": "2026-12-26-goldfish-memory-myth",
+   "chapter": 0,
+   "title": "Do goldfish really have a 3-second memory?",
+   "sources": [
+    "https://livescience.com/goldfish-memory.html",
+    "https://scienceblog.com/goldfish-memory-myth-months-levers-colours/"
+   ],
+   "status": "ready",
+   "style": "classic"
   }
  ]
 }

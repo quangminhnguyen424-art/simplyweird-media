@@ -1,0 +1,12 @@
+[
+ {"id": "hook", "say": "Goldfish only remember things for three seconds. Right?", "sfx": [{"file": "bubble.wav", "at": 0.3, "gain": 0.5}, {"file": "buzzer.wav", "at": 2.9, "gain": 0.4}]},
+ {"id": "myth", "say": "Some people say three seconds. Some say two. Some say ten. It's always short.", "sfx": [{"file": "tick.wav", "at": 1.2, "gain": 0.4}, {"file": "tick.wav", "at": 2.3, "gain": 0.4}, {"file": "tick.wav", "at": 3.3, "gain": 0.4}]},
+ {"id": "lever", "say": "In 1994, scientists at the University of Plymouth gave eight goldfish a lever. Press it, get food.", "sfx": [{"file": "click.wav", "at": 4.6, "gain": 0.5}, {"file": "pop.wav", "at": 5.2, "gain": 0.4}]},
+ {"id": "hour", "say": "Then the lever only worked for one hour a day. The fish figured it out, and did most of their pressing around that hour.", "sfx": [{"file": "click.wav", "at": 5.0, "gain": 0.4}, {"file": "click.wav", "at": 5.4, "gain": 0.4}]},
+ {"id": "schedule", "say": "A fish with a three second memory can't keep a schedule. These did.", "sfx": [{"file": "stamp.wav", "at": 3.6, "gain": 0.5}], "drop": true},
+ {"id": "smell", "say": "In another study, goldfish learned to tell two smells apart. They still remembered at least three months later.", "sfx": [{"file": "whoosh.wav", "at": 0.8, "gain": 0.4}, {"file": "ding.wav", "at": 5.0, "gain": 0.4}]},
+ {"id": "paddle", "say": "They learned that the red paddle means food, and the blue one means nothing. And they kept pushing red after the experiment ended.", "sfx": [{"file": "boing.wav", "at": 1.6, "gain": 0.4}, {"file": "click.wav", "at": 5.6, "gain": 0.4}]},
+ {"id": "side", "say": "Feed them on one side of the tank, and they swim there at dinner time, even when there's no food.", "sfx": [{"file": "bubbles.wav", "at": 1.0, "gain": 0.4}]},
+ {"id": "years", "say": "Their memories can last days, weeks, months, even years. And a well kept goldfish can live twenty years.", "sfx": [{"file": "ding.wav", "at": 4.0, "gain": 0.4}], "ding": true},
+ {"id": "end", "say": "So who has the three second memory? Probably whoever started the myth.", "sfx": [{"file": "boing.wav", "at": 3.4, "gain": 0.4}]}
+]

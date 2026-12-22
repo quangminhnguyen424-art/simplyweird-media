@@ -1,0 +1,52 @@
+[
+ {
+  "id": "hook",
+  "say": "Goldfish only remember things for three seconds. Right?",
+  "dur": 3.309
+ },
+ {
+  "id": "myth",
+  "say": "Some people say three seconds. Some say two. Some say ten. It's always short.",
+  "dur": 4.92
+ },
+ {
+  "id": "lever",
+  "say": "In 1994, scientists at the University of Plymouth gave eight goldfish a lever. Press it, get food.",
+  "dur": 7.44
+ },
+ {
+  "id": "hour",
+  "say": "Then the lever only worked for one hour a day. The fish figured it out, and did most of their pressing around that hour.",
+  "dur": 6.892
+ },
+ {
+  "id": "schedule",
+  "say": "A fish with a three second memory can't keep a schedule. These did.",
+  "dur": 3.988
+ },
+ {
+  "id": "smell",
+  "say": "In another study, goldfish learned to tell two smells apart. They still remembered at least three months later.",
+  "dur": 6.511
+ },
+ {
+  "id": "paddle",
+  "say": "They learned that the red paddle means food, and the blue one means nothing. And they kept pushing red after the experiment ended.",
+  "dur": 7.701
+ },
+ {
+  "id": "side",
+  "say": "Feed them on one side of the tank, and they swim there at dinner time, even when there's no food.",
+  "dur": 5.913
+ },
+ {
+  "id": "years",
+  "say": "Their memories can last days, weeks, months, even years. And a well kept goldfish can live twenty years.",
+  "dur": 6.818
+ },
+ {
+  "id": "end",
+  "say": "So who has the three second memory? Probably whoever started the myth.",
+  "dur": 4.018
+ }
+]
