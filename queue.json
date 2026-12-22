@@ -1775,8 +1775,10 @@
     "https://ngridsafety.com/?p=705",
     "https://811beforeyoudig.com/for-professionals/"
    ],
-   "status": "ready",
-   "style": "build-up"
+   "status": "scheduled",
+   "style": "build-up",
+   "scheduled_for": "2026-12-31T10:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-4367038870629494980"
   }
  ]
 }
