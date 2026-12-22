@@ -33,7 +33,7 @@
     "at": -0.05
    },
    {
-    "file": "grumble_a.mp3",
+    "file": "grumble_b.mp3",
     "gain": 0.6,
     "cue": "blames",
     "at": -0.05
@@ -178,7 +178,7 @@
  },
  {
   "id": "roll",
-  "say": "Same spin. But the fat side rolls farther. So the train steers itself. No squeal. The lip is just a backup.",
+  "say": "Same spin. But the fat side rolls farther. So the train steers itself. Far less squeal. The lip is just a backup.",
   "ding": true,
   "sfx": [
    {
@@ -201,7 +201,7 @@
  },
  {
   "id": "contrast",
-  "say": "A car turns its wheels. A train changes their size.",
+  "say": "A car turns its wheels. A train changes where they roll.",
   "sfx": [
    {
     "file": "car_a.mp3",

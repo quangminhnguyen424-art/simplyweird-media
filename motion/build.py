@@ -10,6 +10,7 @@ Usage (from repo root):
   python3 motion/build.py register           # rewrite src/registry.ts from episode folders
   python3 motion/build.py stills   SLUG      # one PNG per scene (mid-scene) into out/motion/SLUG/stills
   python3 motion/build.py render   SLUG      # silent render + narration/SFX/music mix -> out/SLUG.mp4
+  python3 motion/build.py mix      SLUG      # sound only, again, on the last silent render
   python3 motion/build.py all      SLUG      # tts + register + render
 Needs: npm install inside motion/ once per fresh session; Chrome at /usr/bin/google-chrome (or set CHROME).
 """
@@ -86,10 +87,28 @@ def load_mono(path, sr):
 
 
 def render(slug):
+    remotion("render", "src/index.ts", comp_id(slug), os.path.join(work(slug), "silent.mp4"), "--concurrency=2", "--log=error")
+    mix(slug)
+
+
+def under_voice(fx, tl, n):
+    """Effects dip to 30% while the narrator speaks (their first 0.12 s keeps 70% so the hit still lands)."""
+    sr = tl[0][4]; v = np.zeros(n, dtype=np.float32)
+    for (_, t0, _, a, _) in tl:
+        s = int(t0 * sr); v[s:s + len(a)] += a[: max(0, n - s)]
+    k = int(0.2 * sr); env = np.convolve((np.abs(v) > 0.03).astype(np.float32), np.ones(k) / k, "same")
+    g = 1 - 0.7 * np.clip(env * 6, 0, 1); out = []
+    for (at, clip, gain) in fx:
+        i0 = int(at * sr); c = clip[: max(0, n - i0)]; h = g[i0:i0 + len(c)].copy(); m = min(len(h), int(0.12 * sr)); h[:m] = np.maximum(h[:m], 0.7)
+        d = c * h; out.append((at, d, gain * float(np.abs(d).max()) / max(1e-6, float(np.abs(clip).max()))))  # mix_audio scales each clip to its peak
+    return out
+
+
+def mix(slug):
+    """Sound only, on the silent.mp4 of an earlier render."""
     from make import mix_audio
     segs, lens, starts, total = layout(slug)
     w = work(slug); silent = os.path.join(w, "silent.mp4")
-    remotion("render", "src/index.ts", comp_id(slug), silent, "--concurrency=2", "--log=error")
     tl = []; fx = []; drops = []
     # optional per-scene sound from script.json (see RUNBOOK 2S):
     #   "ding": true                      ding on the reveal (engine mix_audio "num")
@@ -114,6 +133,7 @@ def render(slug):
     music = None
     for name in ("music.wav", "music.mp3"):
         if os.path.exists(os.path.join(w, name)): music = load_mono(os.path.join(w, name), tl[0][4]); break
+    if all("words" in s for s in segs): fx = under_voice(fx, tl, int(total / FPS * tl[0][4]))
     wav = mix_audio(w, tl, total / FPS, "mix", seed=sum(map(ord, slug)), extra_fx=fx, drops=drops, music=music)
     out = os.path.join(ROOT, "out", slug + ".mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", silent, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out], check=True)
@@ -124,6 +144,7 @@ if __name__ == "__main__":
     cmd = sys.argv[1]; slug = sys.argv[2] if len(sys.argv) > 2 else None
     if cmd == "tts": tts(slug)
     elif cmd == "register": register()
+    elif cmd == "mix": mix(slug)
     elif cmd == "stills": stills(slug)
     elif cmd == "render": render(slug)
     elif cmd == "all": tts(slug); register(); render(slug)

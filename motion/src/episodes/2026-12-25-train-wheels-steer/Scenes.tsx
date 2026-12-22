@@ -43,7 +43,7 @@ export const scenes: SceneMap = {
   real: {hue: YEL, C: () => <All><Shot name="c-8" src={5.87} secs={D.real} /><Tag text="BART, San Francisco" x={540} y={480} at={at('real', 'san')} until={at('real', 'noise')} bg={INK} size={54} />
     <Big text="-73%" at={at('real', 'seventy')} y={520} size={250} rot={-4} /><Tag text="noise complaints" x={540} y={700} at={at('real', 'seventy') + 6} bg={TEAL} size={56} /></All>},
   contrast: {hue: YEL, C: () => { const c = when(segs[15], 'a train'); return <All><Shot name="t-car" src={2.3} secs={c} fit /><Tag text="CAR: turns its wheels" x={540} y={480} at={4} until={Math.round(c * FPS)} bg={RED} size={56} />
-    <Cut at={c}><Shot name="t-size" src={2.6} secs={D.contrast - c} fit /></Cut><Tag text="TRAIN: changes their size" x={540} y={480} at={Math.round(c * FPS) + 3} bg={TEAL} size={56} /></All>; }},
+    <Cut at={c}><Shot name="t-size" src={2.6} secs={D.contrast - c} fit /></Cut><Tag text="TRAIN: changes where they roll" x={540} y={480} at={Math.round(c * FPS) + 3} bg={TEAL} size={56} /></All>; }},
   end: {hue: PINK, C: () => <All><Shot name="c-9" src={5.87} secs={D.end} zoom={[1.13, 1.13]} origin="0% 60%" /></All>},
 };
 

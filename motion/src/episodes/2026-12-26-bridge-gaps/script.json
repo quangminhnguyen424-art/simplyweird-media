@@ -93,7 +93,7 @@
   "sfx": [
    {
     "file": "beam_a.mp3",
-    "gain": 0.8,
+    "gain": 0.5,
     "cue": "thicker",
     "at": -0.05
    },
@@ -158,7 +158,7 @@
   "sfx": [
    {
     "file": "beam_a.mp3",
-    "gain": 0.6,
+    "gain": 0.4,
     "cue": "bolt",
     "at": -0.05
    },
@@ -215,7 +215,7 @@
  },
  {
   "id": "real",
-  "say": "The Golden Gate's main span is four thousand two hundred feet long. Warm that much steel by fifty degrees, and it grows more than a foot.",
+  "say": "The Golden Gate's main span is four thousand two hundred feet long. Warm that much steel by fifty degrees Fahrenheit, and it grows more than a foot.",
   "sfx": [
    {
     "file": "wind_a.mp3",
@@ -250,7 +250,7 @@
  },
  {
   "id": "end",
-  "say": "The mayor hates the bump. And Gus? He doesn't even like pickles.",
+  "say": "The mayor forgave the bump. And Gus? He doesn't even like pickles.",
   "sfx": [
    {
     "file": "bump_b.mp3",
