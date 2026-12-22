@@ -1,0 +1,230 @@
+[
+ {
+  "id": "hook",
+  "say": "Nobody is steering this train. Nobody can.",
+  "sfx": [
+   {
+    "file": "clack_a.mp3",
+    "gain": 0.9,
+    "at": 0
+   }
+  ]
+ },
+ {
+  "id": "axle",
+  "say": "There's no steering wheel. And both wheels are locked to one solid axle, so they always spin together.",
+  "sfx": [
+   {
+    "file": "latch_a.mp3",
+    "gain": 0.9,
+    "cue": "locked",
+    "at": -0.05
+   }
+  ]
+ },
+ {
+  "id": "gus",
+  "say": "Your first day at the train yard. This is Gus. Every morning he drops his paper cup, it rolls away, and he blames the floor.",
+  "sfx": [
+   {
+    "file": "cup_a.mp3",
+    "gain": 0.9,
+    "cue": "drops",
+    "at": -0.05
+   },
+   {
+    "file": "grumble_a.mp3",
+    "gain": 0.6,
+    "cue": "blames",
+    "at": -0.05
+   }
+  ]
+ },
+ {
+  "id": "job",
+  "say": "His one rule: no squealing. The mayor rides at five o'clock.",
+  "sfx": [
+   {
+    "file": "whistle_a.mp3",
+    "gain": 0.35,
+    "cue": "mayor",
+    "at": -0.05
+   }
+  ]
+ },
+ {
+  "id": "flat",
+  "say": "Easy. You cut the wheels perfectly flat. On straight track? Smooth.",
+  "sfx": [
+   {
+    "file": "lathe_a.mp3",
+    "gain": 0.35,
+    "cue": "cut",
+    "at": -0.05
+   }
+  ]
+ },
+ {
+  "id": "rails",
+  "say": "Then, the first curve. The outside rail is longer. In one quarter turn, the outside wheel has over seven extra feet to cover.",
+  "ding": true,
+  "sfx": [
+   {
+    "file": "clack_b.mp3",
+    "gain": 0.6,
+    "at": 0
+   }
+  ]
+ },
+ {
+  "id": "squeal",
+  "say": "But it can't spin faster. It's locked to its partner. So steel drags on steel. Strike one.",
+  "sfx": [
+   {
+    "file": "squeal_a.mp3",
+    "gain": 0.6,
+    "cue": "steel",
+    "at": -0.05
+   },
+   {
+    "file": "groan_a.mp3",
+    "gain": 0.7,
+    "cue": "strike",
+    "at": -0.05
+   }
+  ]
+ },
+ {
+  "id": "flange",
+  "say": "Fine. Bigger lips on the wheels. Force it around the bend. Now the lip grinds the rail. Sparks. Even louder. Strike two.",
+  "sfx": [
+   {
+    "file": "latch_a.mp3",
+    "gain": 0.6,
+    "cue": "fine",
+    "at": -0.05
+   },
+   {
+    "file": "grind_a.mp3",
+    "gain": 0.8,
+    "cue": "grinds",
+    "at": -0.05
+   },
+   {
+    "file": "squeal_b.mp3",
+    "gain": 0.3,
+    "cue": "grinds",
+    "at": -0.05
+   }
+  ]
+ },
+ {
+  "id": "time",
+  "say": "Four forty. Flat wheels slide. Big lips grind. And Gus drops his cup. Again.",
+  "drop": true,
+  "sfx": [
+   {
+    "file": "tick_a.mp3",
+    "gain": 0.7,
+    "at": 0
+   },
+   {
+    "file": "cup_b.mp3",
+    "gain": 0.9,
+    "cue": "drops",
+    "at": -0.05
+   }
+  ]
+ },
+ {
+  "id": "cup",
+  "say": "But look. It doesn't roll straight. It rolls in a circle. Every single time.",
+  "sfx": [
+   {
+    "file": "cup_c.mp3",
+    "gain": 0.9,
+    "cue": "rolls",
+    "at": -0.05
+   }
+  ]
+ },
+ {
+  "id": "look",
+  "say": "The wide end goes farther than the narrow end. So the cup steers itself. You look at the cup. You look at your wheels.",
+  "ding": true
+ },
+ {
+  "id": "cone",
+  "say": "So you cut the wheels like that cup. Slightly cone-shaped. One in twenty. So small you'd never notice.",
+  "sfx": [
+   {
+    "file": "lathe_b.mp3",
+    "gain": 0.4,
+    "cue": "cut",
+    "at": -0.05
+   }
+  ]
+ },
+ {
+  "id": "steer",
+  "say": "Now, in the curve, the train drifts outward. The outside wheel rides on its fat part. The inside wheel, on its thin part.",
+  "sfx": [
+   {
+    "file": "clack_c.mp3",
+    "gain": 0.5,
+    "at": 0
+   }
+  ]
+ },
+ {
+  "id": "roll",
+  "say": "Same spin. But the fat side rolls farther. So the train steers itself. No squeal. The lip is just a backup.",
+  "ding": true,
+  "sfx": [
+   {
+    "file": "electric_a.mp3",
+    "gain": 0.7,
+    "at": 0
+   }
+  ]
+ },
+ {
+  "id": "real",
+  "say": "This is real. San Francisco's BART ran flat wheels for decades. They reshaped them into cones, and noise complaints dropped seventy three percent.",
+  "sfx": [
+   {
+    "file": "electric_b.mp3",
+    "gain": 0.6,
+    "at": 0
+   }
+  ]
+ },
+ {
+  "id": "contrast",
+  "say": "A car turns its wheels. A train changes their size.",
+  "sfx": [
+   {
+    "file": "car_a.mp3",
+    "gain": 0.7,
+    "at": 0
+   }
+  ]
+ },
+ {
+  "id": "end",
+  "say": "The mayor loved it. Gus is still blaming the floor.",
+  "sfx": [
+   {
+    "file": "cheer_a.mp3",
+    "gain": 0.6,
+    "at": 0
+   },
+   {
+    "file": "grumble_b.mp3",
+    "gain": 0.6,
+    "cue": "blaming",
+    "at": -0.05
+   }
+  ]
+ }
+]

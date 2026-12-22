@@ -1,0 +1,268 @@
+[
+ {
+  "id": "hook",
+  "say": "This bridge has a gap cut right through the road. On purpose.",
+  "sfx": [
+   {
+    "file": "wind_a.mp3",
+    "gain": 0.6,
+    "at": 0
+   }
+  ]
+ },
+ {
+  "id": "teeth",
+  "say": "Bump-bump. You've felt it a thousand times. Steel teeth, with nothing but air underneath.",
+  "sfx": [
+   {
+    "file": "bump_a.mp3",
+    "gain": 0.9,
+    "at": 0
+   }
+  ]
+ },
+ {
+  "id": "gus",
+  "say": "Your first day on the bridge crew. This is Gus. He's been fighting the same pickle jar since Monday. He's losing.",
+  "sfx": [
+   {
+    "file": "strain_a.mp3",
+    "gain": 0.6,
+    "cue": "fighting",
+    "at": -0.05
+   }
+  ]
+ },
+ {
+  "id": "job",
+  "say": "The mayor has one rule: no bumps. Ribbon cutting is Friday at noon.",
+  "sfx": [
+   {
+    "file": "horn_a.mp3",
+    "gain": 0.35,
+    "at": 0
+   }
+  ]
+ },
+ {
+  "id": "fill",
+  "say": "Easy. You fill the gap with concrete. Smooth as glass.",
+  "sfx": [
+   {
+    "file": "trowel_a.mp3",
+    "gain": 0.6,
+    "cue": "fill",
+    "at": -0.05
+   }
+  ]
+ },
+ {
+  "id": "grow",
+  "say": "Then the sun comes out. Steel and concrete grow when they heat up. Half a mile of bridge can grow over a foot from winter to summer.",
+  "ding": true,
+  "sfx": [
+   {
+    "file": "creak_a.mp3",
+    "gain": 0.6,
+    "cue": "grow",
+    "at": -0.05
+   }
+  ]
+ },
+ {
+  "id": "crush",
+  "say": "But you filled the gap. It has nowhere to go. So it shoves. The road cracks. Strike one.",
+  "sfx": [
+   {
+    "file": "creak_b.mp3",
+    "gain": 0.6,
+    "cue": "nowhere",
+    "at": -0.05
+   },
+   {
+    "file": "crack_a.mp3",
+    "gain": 0.9,
+    "cue": "cracks",
+    "at": -0.05
+   }
+  ]
+ },
+ {
+  "id": "strong",
+  "say": "Fine. Thicker, stronger steel. Bolt it down tight. But stronger steel still grows. Now it just pushes harder. Strike two.",
+  "sfx": [
+   {
+    "file": "beam_a.mp3",
+    "gain": 0.8,
+    "cue": "thicker",
+    "at": -0.05
+   },
+   {
+    "file": "ratchet_a.mp3",
+    "gain": 0.7,
+    "cue": "bolt",
+    "at": -0.05
+   },
+   {
+    "file": "creak_a.mp3",
+    "gain": 0.6,
+    "cue": "pushes",
+    "at": -0.05
+   },
+   {
+    "file": "crack_b.mp3",
+    "gain": 0.8,
+    "cue": "strike",
+    "at": -0.05
+   }
+  ]
+ },
+ {
+  "id": "time",
+  "say": "Friday, eleven forty. And Gus is still losing to a pickle.",
+  "drop": true,
+  "sfx": [
+   {
+    "file": "strain_b.mp3",
+    "gain": 0.6,
+    "cue": "gus",
+    "at": -0.05
+   }
+  ]
+ },
+ {
+  "id": "tap",
+  "say": "So he runs the lid under hot water. Pop.",
+  "sfx": [
+   {
+    "file": "tap_a.mp3",
+    "gain": 0.6,
+    "at": 0
+   },
+   {
+    "file": "lid_a.mp3",
+    "gain": 1,
+    "cue": "pop",
+    "at": -0.05
+   }
+  ]
+ },
+ {
+  "id": "look",
+  "say": "The glass barely changed. The metal lid grew. You look at the lid. You look at your bridge.",
+  "ding": true
+ },
+ {
+  "id": "comb",
+  "say": "So you stop fighting. Cut the gap back open. Bolt in two steel combs, with teeth that slide past each other.",
+  "sfx": [
+   {
+    "file": "beam_a.mp3",
+    "gain": 0.6,
+    "cue": "bolt",
+    "at": -0.05
+   },
+   {
+    "file": "ratchet_b.mp3",
+    "gain": 0.6,
+    "cue": "combs",
+    "at": -0.05
+   },
+   {
+    "file": "slide_a.mp3",
+    "gain": 0.7,
+    "cue": "slide",
+    "at": -0.05
+   }
+  ]
+ },
+ {
+  "id": "season",
+  "say": "Summer, the gap closes up. Winter, it opens wide. And your tires never drop in. There's always a tooth to roll on.",
+  "ding": true,
+  "sfx": [
+   {
+    "file": "slide_b.mp3",
+    "gain": 0.7,
+    "cue": "closes",
+    "at": -0.05
+   },
+   {
+    "file": "wind_a.mp3",
+    "gain": 0.6,
+    "cue": "winter",
+    "at": -0.05
+   },
+   {
+    "file": "bump_b.mp3",
+    "gain": 0.8,
+    "cue": "tires",
+    "at": -0.05
+   }
+  ]
+ },
+ {
+  "id": "bearing",
+  "say": "Underneath, one end isn't even bolted down. It just slides.",
+  "sfx": [
+   {
+    "file": "slide_c.mp3",
+    "gain": 0.8,
+    "cue": "slides",
+    "at": -0.05
+   }
+  ]
+ },
+ {
+  "id": "real",
+  "say": "The Golden Gate's main span is four thousand two hundred feet long. Warm that much steel by fifty degrees, and it grows more than a foot.",
+  "sfx": [
+   {
+    "file": "wind_a.mp3",
+    "gain": 0.4,
+    "at": 0
+   },
+   {
+    "file": "creak_b.mp3",
+    "gain": 0.4,
+    "cue": "grows",
+    "at": -0.05
+   }
+  ]
+ },
+ {
+  "id": "contrast",
+  "say": "You don't keep a bridge strong by holding it still. You give it room to move.",
+  "sfx": [
+   {
+    "file": "crack_a.mp3",
+    "gain": 0.5,
+    "cue": "holding",
+    "at": -0.05
+   },
+   {
+    "file": "slide_a.mp3",
+    "gain": 0.6,
+    "cue": "room",
+    "at": -0.05
+   }
+  ]
+ },
+ {
+  "id": "end",
+  "say": "The mayor hates the bump. And Gus? He doesn't even like pickles.",
+  "sfx": [
+   {
+    "file": "bump_b.mp3",
+    "gain": 0.7,
+    "at": 0
+   },
+   {
+    "file": "bite_a.mp3",
+    "gain": 0.7,
+    "cue": "even",
+    "at": -0.05
+   }
+  ]
+ }
+]

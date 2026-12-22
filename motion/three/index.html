@@ -1,0 +1,7 @@
+<!doctype html><body style="margin:0"><script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import {makeRenderer} from './kit.js';
+const q=new URLSearchParams(location.search); const r=makeRenderer(1080,1920);
+const m=await import('./'+q.get('m')+'.js'); const D=+q.get('d')||5; const S=m.scenes[q.get('s')](r,D);
+window.seek=(t,qv=.94)=>{S.at(t,D); r.render(S.scene,S.cam); return r.domElement.toDataURL('image/jpeg',qv).slice(23)}; window.ready=1;
+</script></body>

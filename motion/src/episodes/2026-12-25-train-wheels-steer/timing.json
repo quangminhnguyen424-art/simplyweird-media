@@ -1,0 +1,87 @@
+[
+ {
+  "id": "hook",
+  "say": "Nobody is steering this train. Nobody can.",
+  "dur": 2.817
+ },
+ {
+  "id": "axle",
+  "say": "There's no steering wheel. And both wheels are locked to one solid axle, so they always spin together.",
+  "dur": 6.498
+ },
+ {
+  "id": "gus",
+  "say": "Your first day at the train yard. This is Gus. Every morning he drops his paper cup, it rolls away, and he blames the floor.",
+  "dur": 7.967
+ },
+ {
+  "id": "job",
+  "say": "His one rule: no squealing. The mayor rides at five o'clock.",
+  "dur": 3.921
+ },
+ {
+  "id": "flat",
+  "say": "Easy. You cut the wheels perfectly flat. On straight track? Smooth.",
+  "dur": 4.47
+ },
+ {
+  "id": "rails",
+  "say": "Then, the first curve. The outside rail is longer. In one quarter turn, the outside wheel has over seven extra feet to cover.",
+  "dur": 8.029
+ },
+ {
+  "id": "squeal",
+  "say": "But it can't spin faster. It's locked to its partner. So steel drags on steel. Strike one.",
+  "dur": 6.001
+ },
+ {
+  "id": "flange",
+  "say": "Fine. Bigger lips on the wheels. Force it around the bend. Now the lip grinds the rail. Sparks. Even louder. Strike two.",
+  "dur": 8.202
+ },
+ {
+  "id": "time",
+  "say": "Four forty. Flat wheels slide. Big lips grind. And Gus drops his cup. Again.",
+  "dur": 5.263
+ },
+ {
+  "id": "cup",
+  "say": "But look. It doesn't roll straight. It rolls in a circle. Every single time.",
+  "dur": 5.143
+ },
+ {
+  "id": "look",
+  "say": "The wide end goes farther than the narrow end. So the cup steers itself. You look at the cup. You look at your wheels.",
+  "dur": 7.719
+ },
+ {
+  "id": "cone",
+  "say": "So you cut the wheels like that cup. Slightly cone-shaped. One in twenty. So small you'd never notice.",
+  "dur": 6.738
+ },
+ {
+  "id": "steer",
+  "say": "Now, in the curve, the train drifts outward. The outside wheel rides on its fat part. The inside wheel, on its thin part.",
+  "dur": 7.783
+ },
+ {
+  "id": "roll",
+  "say": "Same spin. But the fat side rolls farther. So the train steers itself. No squeal. The lip is just a backup.",
+  "dur": 7.164
+ },
+ {
+  "id": "real",
+  "say": "This is real. San Francisco's BART ran flat wheels for decades. They reshaped them into cones, and noise complaints dropped seventy three percent.",
+  "dur": 9.317
+ },
+ {
+  "id": "contrast",
+  "say": "A car turns its wheels. A train changes their size.",
+  "dur": 3.369
+ },
+ {
+  "id": "end",
+  "say": "The mayor loved it. Gus is still blaming the floor.",
+  "dur": 3.369
+ }
+]
