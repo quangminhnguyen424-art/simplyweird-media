@@ -2,11 +2,11 @@
  {"id": "hook", "say": "Bet you can't fold a sheet of paper eight times.", "sfx": [{"file": "fold1.mp3", "gain": 0.7, "at": 0.1}, {"file": "fold2.mp3", "gain": 0.6, "at": 0.9}, {"file": "thick.mp3", "gain": 0.7, "cue": "paper"}]},
  {"id": "double", "say": "Every fold doubles it. Two layers. Four. Eight. After fold seven, it's a hundred and twenty eight layers.", "sfx": [{"file": "fold2.mp3", "gain": 0.7, "cue": "two"}, {"file": "fold1.mp3", "gain": 0.7, "cue": "four"}, {"file": "fold2.mp3", "gain": 0.7, "cue": "eight"}, {"file": "thick.mp3", "gain": 0.7, "cue": "hundred"}]},
  {"id": "stuck", "say": "That's half an inch thick, with almost no paper left to bend. So people decided seven or eight folds was the limit.", "sfx": [{"file": "thick.mp3", "gain": 0.55, "cue": "almost"}]},
- {"id": "britney", "say": "Then in two thousand two, a California high schooler named Britney Gallivan did the math, and folded one twelve times.", "sfx": [{"file": "chalk.mp3", "gain": 0.45, "cue": "california"}]},
+ {"id": "britney", "say": "Then in two thousand two, a California high schooler named Britney Gallivan did the math, and folded one twelve times.", "sfx": [{"file": "chalk.mp3", "gain": 0.45, "at": 0.2}]},
  {"id": "trick", "say": "Her trick? One single strip of toilet paper, four thousand feet long.", "sfx": [{"file": "unroll.mp3", "gain": 0.7, "cue": "single"}]},
  {"id": "pretend", "say": "But here's where it gets weird. Pretend a normal sheet could just keep folding.", "drop": true, "sfx": [{"file": "grow.mp3", "gain": 0.55, "cue": "keep"}]},
  {"id": "ladder", "say": "Twenty three folds, and it's taller than the tallest building on Earth. Thirty folds, and you're in space.", "sfx": [{"file": "grow.mp3", "gain": 0.5, "cue": "taller", "at": -0.6}, {"file": "rocket.mp3", "gain": 0.6, "cue": "thirty"}]},
  {"id": "moon", "say": "Forty two folds, and your paper reaches past the Moon.", "sfx": [{"file": "shimmer.mp3", "gain": 0.5, "cue": "past"}]},
  {"id": "catch", "say": "The catch? By her formula, you'd need a strip more than a hundred thousand light years long. That's as wide as our whole galaxy.", "ding": true},
- {"id": "end", "say": "So grab a sheet, and tell me your number. Because, I still", "sfx": [{"file": "fold2.mp3", "gain": 0.7, "cue": "because"}]}
+ {"id": "end", "tail": 0, "say": "So grab a sheet, and tell me your number. Because, I still", "sfx": [{"file": "fold2.mp3", "gain": 0.7, "cue": "because"}]}
 ]

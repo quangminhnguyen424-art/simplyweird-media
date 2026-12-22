@@ -16,11 +16,11 @@ export const clamp = {extrapolateLeft: 'clamp' as const, extrapolateRight: 'clam
 export const ease = Easing.bezier(0.22, 1, 0.36, 1);
 export const OUTLINE = (w = 3) => `0 ${w * 2 + 1}px 0 ${INK}, ${w}px ${w}px 0 ${INK}, -${w}px ${w}px 0 ${INK}, ${w}px -${w}px 0 ${INK}, -${w}px -${w}px 0 ${INK}`;
 
-export type Seg = {id: string; say: string; dur: number; words?: number[][]};
+export type Seg = {id: string; say: string; dur: number; words?: number[][]; tail?: number}; // tail (last scene only): frames held after it, default TAIL; small for loop endings
 export const layout = (segs: Seg[]) => {
   const lens = segs.map((s) => Math.round((s.dur + PAD) * FPS));
   const starts = lens.map((_, i) => lens.slice(0, i).reduce((a, b) => a + b, 0) + LEAD);
-  const total = starts[starts.length - 1] + lens[lens.length - 1] + TAIL;
+  const total = starts[starts.length - 1] + lens[lens.length - 1] + (segs[segs.length - 1].tail ?? TAIL);
   return {lens, starts, total};
 };
 
@@ -191,10 +191,10 @@ export const SwapCards: React.FC<{before: string; after: string; label?: string;
 };
 
 /** Zoom-blur in, slight push, quick blur out. */
-export const Transition: React.FC<{len: number; children: React.ReactNode; noIn?: boolean}> = ({len, children, noIn}) => {
+export const Transition: React.FC<{len: number; children: React.ReactNode; noIn?: boolean; noOut?: boolean}> = ({len, children, noIn, noOut}) => {
   const f = useCurrentFrame();
   const inP = noIn ? 0 : interpolate(f, [0, 9], [1, 0], clamp);
-  const outP = interpolate(f, [len - 7, len], [0, 1], clamp);
+  const outP = noOut ? 0 : interpolate(f, [len - 7, len], [0, 1], clamp);
   const z = 1 + 0.35 * inP * inP + 0.03 * (f / len) + 0.25 * outP * outP;
   return <AbsoluteFill style={{transform: `scale(${z})`, filter: `blur(${12 * inP + 14 * outP}px)`, opacity: 1 - outP * 0.5}}>{children}</AbsoluteFill>;
 };
@@ -235,10 +235,13 @@ export const Episode: React.FC<{segs: Seg[]; scenes: SceneMap; title: string}> =
         // First scene starts at frame 0 (no empty lead-in, no blur-in): the subject is on screen from the first frame.
         // Its animation runs LEAD frames ahead of the voice; captions still follow the voice.
         const first = i === 0;
+        // Last scene stays up (sharp) to the final frame: no black tail, clean loop.
+        const last = i === segs.length - 1;
+        const len = (last ? total - starts[i] : lens[i]) + (first ? starts[i] : 0);
         return (
-          <Sequence key={s.id} from={first ? 0 : starts[i]} durationInFrames={first ? lens[i] + starts[i] : lens[i]}>
+          <Sequence key={s.id} from={first ? 0 : starts[i]} durationInFrames={len}>
             <Background hue={sc.hue} />
-            <Transition len={first ? lens[i] + starts[i] : lens[i]} noIn={first}><sc.C /></Transition>
+            <Transition len={len} noIn={first} noOut={last}><sc.C /></Transition>
             <Sequence from={first ? starts[i] : 0}><Captions text={s.say} dur={s.dur} at={s.words} /></Sequence>
           </Sequence>
         );

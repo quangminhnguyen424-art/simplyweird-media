@@ -64,9 +64,21 @@ const Double: React.FC = () => {
 const Stuck: React.FC = () => {
   const f = useCurrentFrame();
   const left = cue('stuck', 'almost'), limit = cue('stuck', 'limit');
+  const dec = cue('stuck', 'so');
   const push = Math.sin(f * 1.7) * lin(f, left, left + 12, 0, 6);
-  const cam: Cam = {yaw: 0.5, pitch: 0.42, zoom: 19, cx: 480 + push, cy: 1000};
+  const cam: Cam = {yaw: 0.5, pitch: 0.42, zoom: 19 * lerp(f, 0, 14, 0.75, 1), cx: 480 + push, cy: 1000};
   const [fw, fd] = footprint(7); const g0 = project([fw / 2, -fd / 2, 0], {...cam, cx: 480}), g1 = project([fw / 2, fd / 2, 0], {...cam, cx: 480}), g2 = project([fw / 2, fd / 2, 12.8], {...cam, cx: 480}); const rx = Math.max(g0[0], g1[0]) + 60;
+  if (f >= dec - 3) { // everybody gets stuck at the same place
+    const g = f - dec + 3;
+    return (
+      <Stage top="#FF8A3D" bottom="#8C2B12" light="#FFE9A8" rays floor={1130}>
+        <Head y={165} size={98} at={dec - 3}>everyone <span style={{color: YEL}}>got stuck</span></Head>
+        <S>{[[200, 760, 7], [540, 740, 8], [880, 770, 7], [330, 1110, 7], [760, 1140, 7]].map(([x, y, n], i) => { const k = sp(g, i * 4 - 4); return k > 0.02 ? <g key={i} transform={`translate(${x + Math.sin(f * 1.6 + i) * 4} ${y}) scale(${k})`}><FoldSheet p={n} cam={{yaw: 0.5 + i * 0.5 + f * 0.004, pitch: 0.45, zoom: 9.5, cx: 0, cy: 0}} /></g> : null; })}</S>
+        {[[200, 860, 7], [540, 845, 8], [880, 870, 7], [330, 1210, 7], [760, 1240, 7]].map(([x, y, n], i) => <Pill key={i} text={`${n} folds`} x={x} y={y} at={dec + 1 + i * 4} bg={n === 8 ? PINK : CREAM} color={n === 8 ? '#fff' : INK} size={40} />)}
+        <Stamp text="LIMIT: 7 OR 8" x={540} y={470} at={limit - 2} size={100} />
+      </Stage>
+    );
+  }
   return (
     <Stage top="#FF8A3D" bottom="#8C2B12" light="#FFE9A8" floor={960}>
       <Head y={170} size={120}>½ <span style={{color: YEL}}>inch thick</span></Head>
@@ -82,7 +94,6 @@ const Stuck: React.FC = () => {
       <Tag x={rx + 125} y={(g1[1] + g2[1]) / 2} at={10} size={60}>0.5 in</Tag>
       <Huh mood={f > left ? 'shocked' : 'thinking'} x={200} y={1090} h={300} at={left - 6} />
       <Pill text="nothing left to bend!" x={640} y={1310} at={left + 8} bg={INK} size={50} />
-      <Stamp text="LIMIT: 7 OR 8" x={540} y={620} at={limit - 2} size={100} />
     </Stage>
   );
 };
@@ -106,7 +117,7 @@ const Girl: React.FC<{x: number; y: number; arm: number; s?: number}> = ({x, y, 
 const Britney: React.FC = () => {
   const f = useCurrentFrame();
   const math = cue('britney', 'math'), tw = cue('britney', 'twelve');
-  const wr = lin(f, cue('britney', 'california'), math + 10, 0, 1);
+  const wr = lin(f, 6, math + 6, 0, 1);
   const shown = f < tw - 14 ? 8 : Math.min(12, 9 + Math.floor((f - tw + 14) / 6));
   return (
     <Stage top="#2458C9" bottom="#0B1C4E" light="#A8CBFF" floor={1290}>
@@ -164,7 +175,8 @@ const Pretend: React.FC = () => {
   return (
     <Stage top="#23123F" bottom="#0C0620" light="#C05CFF" rays floor={1180}>
       <S><ellipse cx={540} cy={1185} rx={240} ry={80} fill="#00000055" /><Box3 a={[-11, -13, 0]} b={[11, 13, h]} cam={cam} layers={22} /></S>
-      <Head y={190} size={130} color={PINK} at={w - 4}>GETS WEIRD</Head>
+      {g < 0.55 && <Head y={190} size={130} color={PINK} at={w - 4}>GETS WEIRD</Head>}
+      {f < w - 4 && <Head y={190} size={100}>but here's where…</Head>}
       <Pill text="pretend!" x={860} y={960} at={cue('pretend', 'pretend')} bg={TEAL} color={INK} size={54} />
       <Huh mood={g > 0.2 ? 'shocked' : 'curious'} x={210} y={1050} h={300} at={0} />
     </Stage>

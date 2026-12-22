@@ -157,14 +157,21 @@ const TankScene: React.FC = () => {
   const h = lin(f, w, end, 0, 24); const lvl = lerp(f, fill, cov, 0, 1); const lid = lerp(f, cov - 4, cov + 10, 0, 1); const night = h > 6 && h < 18;
   return (
     <Stage top="#3C5A78" bottom="#1A2A3D" light="#FFE6B0" floor={1200}>
-      <Head y={160} size={120} color={YEL} at={yr}>1962 · MIT</Head>
+      {f < yr ? <Head y={150} size={84}>one <span style={{color: YEL}}>stubborn</span> scientist</Head> : <Head y={160} size={120} color={YEL} at={yr}>1962 · MIT</Head>}
       <S>
         <g><rect x={95} y={360} width={260} height={270} rx={14} fill={night ? '#0B1236' : '#8FD3FF'} stroke={INK} strokeWidth={10} />{night ? <circle cx={250} cy={460} r={42} fill="#F4F1D0" /> : <circle cx={190} cy={460} r={48} fill={YEL} />}<line x1={225} x2={225} y1={360} y2={630} stroke={INK} strokeWidth={8} /></g>
         <g transform="translate(800 495)"><circle r={135} fill={CREAM} stroke={INK} strokeWidth={11} />{Array.from({length: 12}, (_, i) => <line key={i} x1={0} x2={0} y1={-118} y2={-98} stroke={INK} strokeWidth={8} transform={`rotate(${i * 30})`} />)}<line x1={0} y1={0} x2={0} y2={-62} stroke={INK} strokeWidth={13} strokeLinecap="round" transform={`rotate(${h * 30})`} /><line x1={0} y1={0} x2={0} y2={-94} stroke={RED} strokeWidth={8} strokeLinecap="round" transform={`rotate(${h * 360})`} /></g>
+        {/* the scientist: lab coat, glasses, standing behind the tank until the clock starts */}
+        <g transform={`translate(${600 + 700 * lerp(f, w - 4, w + 10, 0, 1)} ${880 + Math.sin(f / 7) * 5}) scale(1.05)`} stroke={INK} strokeWidth={8} strokeLinejoin="round">
+          <path d="M -105 60 L -86 -70 Q 0 -120 86 -70 L 105 60 Z" fill="#fff" /><path d="M -26 -92 L 0 -20 L 26 -92 Z" fill="#8FB8E8" /><path d="M 0 -78 L 12 -20 L 0 -2 L -12 -20 Z" fill={RED} strokeWidth={5} />
+          <ellipse cx={0} cy={-185} rx={80} ry={92} fill="#F3BF95" /><path d="M -82 -190 Q -96 -290 0 -286 Q 96 -290 82 -190 Q 60 -240 0 -238 Q -60 -240 -82 -190 Z" fill="#7B7F8C" />
+          <circle cx={-32} cy={-182} r={25} fill="#ffffffaa" /><circle cx={32} cy={-182} r={25} fill="#ffffffaa" /><line x1={-7} x2={7} y1={-182} y2={-182} /><circle cx={-28} cy={-180} r={8} fill={INK} stroke="none" /><circle cx={36} cy={-180} r={8} fill={INK} stroke="none" /><path d={f < yr ? 'M -20 -128 H 24' : 'M -24 -134 Q 4 -108 30 -134'} fill="none" strokeLinecap="round" />
+        </g>
         {/* six-foot tank from a low side angle */}
         <path d="M 130 950 V 1120 A 410 105 0 0 0 950 1120 V 950" fill="#70829B" stroke={INK} strokeWidth={10} /><ellipse cx={540} cy={950} rx={410} ry={105} fill="#41526A" stroke={INK} strokeWidth={10} />
         <ellipse cx={540} cy={1000 - 34 * lvl} rx={380 + 8 * lvl} ry={84 + 6 * lvl} fill="#3FA9EA" opacity={Math.min(1, lvl * 4)} />
-        {f > fill && f < cov && <path d="M 300 640 Q 400 640 405 965" fill="none" stroke="#7CCBF7" strokeWidth={30} strokeLinecap="round" />}
+        {f > fill && f < cov && <path d="M 405 800 V 965" fill="none" stroke="#7CCBF7" strokeWidth={34} strokeLinecap="round" />}
+        {f >= yr && f < cov + 8 && <g transform={`translate(0 ${-300 * (1 - lerp(f, yr, yr + 12, 0, 1)) - 300 * lerp(f, cov, cov + 8, 0, 1)})`} opacity={lerp(f, yr, yr + 6, 0, 1)}><path d="M -20 725 H 360 Q 405 725 405 780 V 800" fill="none" stroke={INK} strokeWidth={66} /><path d="M -20 725 H 360 Q 405 725 405 780 V 794" fill="none" stroke="#C5D0DE" strokeWidth={46} /></g>}
         {lid > 0 && <g transform={`translate(0 ${-330 * (1 - lid)})`} opacity={Math.min(1, lid * 3)}><ellipse cx={540} cy={944} rx={418} ry={108} fill="#E7F3FF" opacity={0.72} stroke={INK} strokeWidth={9} /><path d="M 330 905 Q 520 870 700 890" stroke="#fff" strokeWidth={12} fill="none" strokeLinecap="round" /></g>}
         <g stroke={YEL} strokeWidth={10} strokeLinecap="round" opacity={sp(f, fill)}><line x1={130} x2={950} y1={1290} y2={1290} /><line x1={130} x2={130} y1={1265} y2={1315} /><line x1={950} x2={950} y1={1265} y2={1315} /></g>
       </S>

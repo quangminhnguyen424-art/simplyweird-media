@@ -64,7 +64,7 @@ def layout(slug):
     segs = json.load(open(os.path.join(epdir(slug), "timing.json")))
     lens = [round((s["dur"] + PAD) * FPS) for s in segs]
     starts = [LEAD + sum(lens[:i]) for i in range(len(lens))]
-    return segs, lens, starts, starts[-1] + lens[-1] + TAIL
+    return segs, lens, starts, starts[-1] + lens[-1] + segs[-1].get("tail", TAIL)
 
 
 def remotion(*args):

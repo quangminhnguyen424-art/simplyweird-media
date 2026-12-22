@@ -19,12 +19,13 @@ def paths(slug):
 
 
 def estimate(slug, cps=15.0):
-    ep, _ = paths(slug); out = []
-    for s in json.load(open(os.path.join(ep, "script.json"))):
+    ep, _ = paths(slug); out = []; script = json.load(open(os.path.join(ep, "script.json")))
+    for s in script:
         words = s["say"].split(); t = 0.0; times = []
         for w in words:
             d = (len(w) + 1) / cps; times.append([round(t, 3), round(t + d, 3)]); t += d + (0.18 if w[-1] in ".?!," else 0)
         out.append({"id": s["id"], "say": s["say"], "dur": round(t, 3), "words": times})
+    if "tail" in script[-1]: out[-1]["tail"] = script[-1]["tail"]
     json.dump(out, open(os.path.join(ep, "timing.json"), "w"), indent=1)
     print("estimated", round(sum(s["dur"] + 0.35 for s in out) + 0.9, 1), "s")
 
@@ -59,6 +60,7 @@ def split(slug, take, words_file):
         c = a[int(t0 * SR):int(t1 * SR)].copy(); r = int(0.008 * SR); c[:r] *= np.linspace(0, 1, r); c[-r:] *= np.linspace(1, 0, r)
         sf.write(os.path.join(work, s["id"] + ".wav"), c, SR)
         out.append({"id": s["id"], "say": s["say"], "dur": round(len(c) / SR, 3), "words": [[round(max(0, x - t0), 3), round(y - t0, 3)] for x, y in w]})
+    if "tail" in script[-1]: out[-1]["tail"] = script[-1]["tail"]
     json.dump(out, open(os.path.join(ep, "timing.json"), "w"), indent=1)
     print("split ok,", round(sum(s["dur"] + 0.35 for s in out) + 0.9, 1), "s total")
 
@@ -66,8 +68,8 @@ def split(slug, take, words_file):
 def fallback(slug, voice="am_michael", speed=1.08, gap=0.2):
     from kokoro_onnx import Kokoro
     d = os.environ.get("KOKORO_DIR", "/home/claude/tts"); k = Kokoro(os.path.join(d, "kokoro-v1.0.onnx"), os.path.join(d, "voices-v1.0.bin"))
-    ep, work = paths(slug); out = []
-    for s in json.load(open(os.path.join(ep, "script.json"))):
+    ep, work = paths(slug); out = []; script = json.load(open(os.path.join(ep, "script.json")))
+    for s in script:
         parts, words, t = [], [], 0.0; cur = []
         for w in s["say"].split() + [None]:
             if w: cur.append(w)
@@ -79,6 +81,7 @@ def fallback(slug, voice="am_michael", speed=1.08, gap=0.2):
                 parts += [a, np.zeros(int(gap * sr), dtype=np.float32)]; t += d_ + gap; cur = []
         a = np.concatenate(parts[:-1]); sf.write(os.path.join(work, s["id"] + ".wav"), a, sr)
         out.append({"id": s["id"], "say": s["say"], "dur": round(len(a) / sr, 3), "words": words})
+    if "tail" in script[-1]: out[-1]["tail"] = script[-1]["tail"]
     json.dump(out, open(os.path.join(ep, "timing.json"), "w"), indent=1)
     print("fallback voice ok,", round(sum(s["dur"] + 0.35 for s in out) + 0.9, 1), "s total")
 
