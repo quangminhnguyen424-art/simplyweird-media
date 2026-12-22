@@ -5,6 +5,7 @@ import json, re, subprocess, sys
 from pocketsphinx import Decoder
 EXTRA = {  # words missing from the dictionary
  "admixture": "AE D M IH K S CH ER", "archimedes": "AA R K AH M IY D IY Z", "jackhammer": "JH AE K HH AE M ER", "gps": "JH IY P IY EH S", "rudder": "R AH D ER",
+ "slewing": "S L UW IH NG", "limiter": "L IH M IH T ER", "moldboard": "M OW L D B AO R D", "snowplow": "S N OW P L AW", "pre-wetting": "P R IY W EH T IH NG", "anti-icing": "AE N T IY AY S IH NG", "carbide": "K AA R B AY D", "resistor": "R IH Z IH S T ER", "toasters": "T OW S T ER Z",
  "drifting": "D R IH F T IH NG", "satellites": "S AE T AH L AY T S", "spinner": "S P IH N ER", "props": "P R AA P S",
 }
 def align(pcm, words):
