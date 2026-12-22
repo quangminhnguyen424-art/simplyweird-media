@@ -6,6 +6,7 @@ from pocketsphinx import Decoder
 EXTRA = {  # words missing from the dictionary
  "admixture": "AE D M IH K S CH ER", "archimedes": "AA R K AH M IY D IY Z", "jackhammer": "JH AE K HH AE M ER", "gps": "JH IY P IY EH S", "rudder": "R AH D ER",
   "lidar": "L AY D AA R", "springy": "S P R IH NG IY", "bedsheet": "B EH D SH IY T",  "drifting": "D R IH F T IH NG", "satellites": "S AE T AH L AY T S", "spinner": "S P IH N ER", "props": "P R AA P S",
+ "pneumatic": "N UW M AE T IH K", "regenerative": "R IY JH EH N ER AH T IH V", "cordless": "K AO R D L AH S", "handlebars": "HH AE N D AH L B AA R Z", "scooter": "S K UW T ER", "scooters": "S K UW T ER Z", "pothole": "P AA T HH OW L", "lithium": "L IH TH IY AH M", "mid": "M IH D",
 }
 def align(pcm, words):
     """pcm: 16 kHz mono s16 bytes. Returns [(start, end)] per word."""
