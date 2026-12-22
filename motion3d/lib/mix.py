@@ -78,6 +78,35 @@ LIB = {
  'rewind': (lambda: cut('rewind', .1, 1.1), .05), 'slosh': (slosh, 0), 'gravel': (gravel, 0), 'rumble': (rumble, 0), 'horn': (horn, 0),
  'hiss': (hiss, 0), 'splash': (splash, 0), 'chisel': (chisel, 0), 'drop': (drop, 0),
 }
+def pop(): t = T(.12); return sweep(420 + 900 * t / .12) * np.exp(-t * 32)
+def plop(): t = T(.22); return sweep(620 * np.exp(-16 * t) + 170 + 500 * t) * np.exp(-t * 17)
+def click(): return shutter()[:int(.07 * SR)]
+def snap(): return band(noise(.12), 900, 8000) * np.exp(-T(.12) * 60)
+def beep(): t = T(.18); return np.sin(2 * np.pi * 1250 * t) * np.minimum(1, t * 200) * np.minimum(1, (.18 - t) * 60)
+def buzz(): t = T(.5); return band(np.sign(np.sin(2 * np.pi * 118 * t)) + .5 * np.sign(np.sin(2 * np.pi * 121 * t)), 80, 2400) * np.minimum(1, t * 80) * np.minimum(1, (.5 - t) * 12)
+def lowbat(): a = np.concatenate([sweep(np.full(int(.16 * SR), f)) * np.minimum(1, T(.16) * 90) * np.minimum(1, (.16 - T(.16)) * 40) for f in (880, 698, 523)]); return a
+def slide(): t = T(.45); return sweep(260 + 900 * (t / .45) ** 1.4) * np.sin(np.pi * t / .45) ** .6 * .8
+def spinout(): t = T(1.0); return norm(band(noise(1.0), 1200, 4200) * .5 + sweep(1500 - 500 * t + 60 * np.sin(2 * np.pi * 23 * t)) * .5) * np.minimum(1, t * 20) * (1 - t) ** .7
+def gulp():
+    a = np.zeros(int(.5 * SR)); t = T(.17); b = sweep(240 - 700 * t + 90 * np.sin(2 * np.pi * 14 * t)) * np.sin(np.pi * t / .17); u = T(.2); c = sweep(150 + 900 * u) * np.exp(-u * 14)
+    a[:len(b)] += b; i = int(.2 * SR); a[i:i + len(c)] += c * .8; return a
+for _n, _f in (('pop', pop), ('plop', plop), ('click', click), ('snap', snap), ('beep', beep), ('buzz', buzz), ('lowbat', lowbat), ('slide', slide), ('spinout', spinout), ('gulp', gulp)):
+    if _n not in LIB or not os.path.exists(f"sfx/{_n}.mp3"): LIB[_n] = (_f, 0)
+
+# per-episode sounds: episodes/SLUG/sfx.json maps cue names to files in sfx/SLUG/ (downloaded fresh for every video)
+SD = f"sfx/{slug}/"; EP = f"episodes/{slug}/sfx.json"
+def spec(q):
+    x = load(SD + q["from"] + ".mp3"); a = int(q.get("a", 0) * SR); x = x[a:a + int(q["d"] * SR)] if "d" in q else x[a:]
+    if q.get("rev"): x = x[::-1]
+    if "glide" in q: r = np.linspace(*q["glide"], len(x)); i = np.cumsum(r); x = np.interp(i[i < len(x) - 1], np.arange(len(x)), x) * r[:int((i < len(x) - 1).sum())] ** .5
+    x = fade(norm(rate(x, q.get("rate", 1))), q.get("in", .003), q.get("out", .06))
+    if "at" in q: return x, q["at"]
+    e = np.sqrt(np.convolve(x ** 2, np.ones(480) / 480, "same")); return x, int(np.argmax(e > .45 * e.max())) / SR
+if os.path.exists(EP):
+    for _n, q in json.load(open(EP)).items():
+        if isinstance(q, dict) and os.path.exists(SD + q["from"] + ".mp3"): _x, _o = spec(q); LIB[_n] = ((lambda x=_x: x), _o)
+music = f"{slug}/{music}" if os.path.exists(SD + music + ".mp3") else music
+
 def put(buf, x, t, g):
     i = int(t * SR); j = max(0, -i); i = max(0, i); x = x[j:][:max(0, len(buf) - i)]; buf[i:i + len(x)] += x * g
 def rms_env(x, w=.05):
@@ -99,7 +128,7 @@ if os.path.exists(f"sfx/{music}.mp3"):
     bed[-int(.12 * SR):] *= np.linspace(1, 0, int(.12 * SR))
 hum = np.zeros(N)   # room tone of the object itself, from script-side ranges
 for h in C.get("hum", []):
-    x = load(f"sfx/{h['name']}.mp3") if os.path.exists(f"sfx/{h['name']}.mp3") else np.tile(rumble(), 8); x = x / np.sqrt(np.mean(x ** 2)) * .03
+    x = LIB[h["name"]][0]() if h["name"] in LIB else load(f"sfx/{h['name']}.mp3") if os.path.exists(f"sfx/{h['name']}.mp3") else np.tile(rumble(), 8); x = x / np.sqrt(np.mean(x ** 2)) * .03
     n = int((h["b"] - h["a"]) * SR); x = np.tile(x, n // len(x) + 1)[:n]; put(hum, fade(x, .15, .2), h["a"], h.get("gain", 1))
 
 if voice:
