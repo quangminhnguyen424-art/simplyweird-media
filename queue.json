@@ -1796,6 +1796,38 @@
    "style": "ladder",
    "scheduled_for": "2026-12-24T20:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6125860764774546870"
+  },
+  {
+   "file": "videos/2026-12-25-washer-never-stops.mp4",
+   "kind": "short",
+   "episode": "2026-12-25-washer-never-stops",
+   "chapter": 0,
+   "title": "What if your washing machine never stopped spinning faster?",
+   "sources": [
+    "https://physbio.sitehost.iu.edu/equip/Tabletop-ultracentrifuge.html",
+    "https://www.npr.org/sections/thetwo-way/2016/11/04/500685316/samsung-recalls-top-load-washers-over-disloding-lids",
+    "https://www.foxnews.com/tech/washing-machines-can-be-30-percent-lighter-thanks-to-new-innovation"
+   ],
+   "status": "scheduled",
+   "style": "ladder",
+   "scheduled_for": "2026-12-25T20:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-4998732483203952831"
+  },
+  {
+   "file": "videos/2026-12-26-snowball-never-stops.mp4",
+   "kind": "short",
+   "episode": "2026-12-26-snowball-never-stops",
+   "chapter": 0,
+   "title": "What if a snowball never stopped growing?",
+   "sources": [
+    "https://www.reed.edu/reed-magazine/articles/2014/big-snowball-crash.html",
+    "https://www.mtu.edu/news/stories/2013/september/story97310.html",
+    "https://en.wikipedia.org/wiki/Mimas"
+   ],
+   "status": "scheduled",
+   "style": "ladder",
+   "scheduled_for": "2026-12-26T20:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=3849293188750393979"
   }
  ]
 }
