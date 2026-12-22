@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:48:00-08:00",
+ "updated": "2026-12-22T09:55:00-08:00",
  "day": 12,
  "started": "2026-12-11",
  "medians": {
@@ -49,7 +49,7 @@
    "score": 62,
    "real": 35,
    "test": 88,
-   "videos": 2,
+   "videos": 3,
    "status": "giữ ghế",
    "lessons": [
     "Ý hay của ứng viên Viggo (thi 21/12): Fallback cho bước chuyển động: nếu ảnh tĩnh của vfx không đạt lúc 11:35 thì motion tiếp quản bằng cảnh x-ray đơn giản có một vạch trên bậc, một vạch trên tay vịn và bộ đếm cm.",
@@ -61,7 +61,8 @@
    "brief_vi": "Điều phối mỗi video bằng ngân sách thời gian và danh sách rủi ro viết sẵn: trước khi bắt đầu, nêu khâu dễ hỏng nhất kèm phương án dự phòng, và giao hạn chót tính bằng phút cho từng ghế. Chỗ trống trong nhóm chia theo lượt trước, rồi theo ghế có bài học hợp chủ đề hôm nay.",
    "credits": [
     "2026-12-17-phone-in-rice-myth",
-    "2026-12-19-all-the-gold-cube"
+    "2026-12-19-all-the-gold-cube",
+    "2026-12-23-fridge-never-stops"
    ]
   },
   {
@@ -75,7 +76,7 @@
    "score": 86,
    "real": null,
    "test": 86,
-   "videos": 9,
+   "videos": 10,
    "status": "mới",
    "lessons": [
     "Video xe tải rẽ phải lấy mẫu \"Towed Backward\" (2,18 triệu view) từ đợt trinh sát 21/12 và ghi rõ tên mẫu: mỗi công thức ghi tên video mẫu và số view đọc được.",
@@ -93,7 +94,8 @@
     "2026-12-25-shaving-thicker-myth",
     "2026-12-26-trucks-turn-right",
     "2026-12-26-hold-dry-ice",
-    "2026-12-26-goldfish-memory-myth"
+    "2026-12-26-goldfish-memory-myth",
+    "2026-12-23-fridge-never-stops"
    ]
   },
   {
@@ -139,7 +141,7 @@
    "score": 70,
    "real": 49,
    "test": 90,
-   "videos": 19,
+   "videos": 21,
    "status": "mới",
    "lessons": [
     "Video xe tải lấy 22,2% và 1,2% từ bảng A1 báo cáo NHTSA 811 366, còn số do công ty tự công bố thì đọc là \"UPS says\": ghi số bảng cho số liệu nhà nước, gán người nói cho số tự công bố.",
@@ -168,7 +170,9 @@
     "2026-12-25-shaving-thicker-myth",
     "2026-12-26-trucks-turn-right",
     "2026-12-26-hold-dry-ice",
-    "2026-12-26-goldfish-memory-myth"
+    "2026-12-26-goldfish-memory-myth",
+    "2026-12-23-fridge-never-stops",
+    "2026-12-24-volume-never-stops"
    ]
   },
   {
@@ -182,7 +186,7 @@
    "score": 71,
    "real": 52,
    "test": 90,
-   "videos": 14,
+   "videos": 15,
    "status": "mới",
    "lessons": [
     "Ba câu mở 21/12 dài 3,4, 2,5 và 3,3 giây, đều dưới 4 giây: ngày thứ hai liền giữ được mốc nhờ bấm giờ trước khi khoá.",
@@ -206,7 +210,8 @@
     "2026-12-25-shaving-thicker-myth",
     "2026-12-26-trucks-turn-right",
     "2026-12-26-hold-dry-ice",
-    "2026-12-26-goldfish-memory-myth"
+    "2026-12-26-goldfish-memory-myth",
+    "2026-12-24-volume-never-stops"
    ]
   },
   {
@@ -220,7 +225,7 @@
    "score": 64,
    "real": 42,
    "test": 86,
-   "videos": 10,
+   "videos": 11,
    "status": "giữ ghế",
    "lessons": [
     "Ý hay của ứng viên Benedikt (thi 21/12): Đo xuyên suốt bằng khoảng cách tay so với vạch mép bậc 'GAP: ? cm' và tính ra 0,5 m/s × 20 s × 2% = 20 cm trên màn hình.",
@@ -237,7 +242,8 @@
     "2026-12-22-hairy-new-tires",
     "2026-12-23-train-tracks-on-rocks",
     "2026-12-24-eleven-days-awake",
-    "2026-12-24-heat-through-your-head"
+    "2026-12-24-heat-through-your-head",
+    "2026-12-23-fridge-never-stops"
    ]
   },
   {
@@ -335,7 +341,7 @@
    "score": 67,
    "real": 46,
    "test": 88,
-   "videos": 22,
+   "videos": 23,
    "status": "giữ ghế",
    "lessons": [
     "Cả 3 video 21/12 đều có vật lơ lửng hoặc lệch chỗ (xe tải ~100 px trên sàn, cánh tay cụt, Huh đè kính bể), ngày thứ ba liền: soát \"vật có chạm mặt đỡ không\" ở mọi ảnh tĩnh trước khi gửi QA.",
@@ -367,7 +373,8 @@
     "2026-12-25-shaving-thicker-myth",
     "2026-12-26-trucks-turn-right",
     "2026-12-26-hold-dry-ice",
-    "2026-12-26-goldfish-memory-myth"
+    "2026-12-26-goldfish-memory-myth",
+    "2026-12-24-volume-never-stops"
    ]
   },
   {
@@ -381,7 +388,7 @@
    "score": 68,
    "real": 46,
    "test": 89,
-   "videos": 12,
+   "videos": 13,
    "status": "giữ ghế",
    "lessons": [
     "Khói đá khô được vẽ chảy xuống vì CO2 nặng hơn không khí: khí hay chất lỏng trên hình phải đi đúng chiều theo khối lượng riêng của nó.",
@@ -403,7 +410,8 @@
     "2026-12-23-swallow-your-gum",
     "2026-12-23-five-second-rule",
     "2026-12-25-struck-by-lightning",
-    "2026-12-26-hold-dry-ice"
+    "2026-12-26-hold-dry-ice",
+    "2026-12-24-volume-never-stops"
    ]
   },
   {
@@ -473,7 +481,7 @@
    "score": 71,
    "real": 52,
    "test": 90,
-   "videos": 8,
+   "videos": 9,
    "status": "giữ ghế",
    "lessons": [
     "Video lốp 18/12 có credits cho ghế này nhưng không có tin nhắn nào ghi giọng đã dùng (ElevenLabs hay Kokoro): mỗi video ghi rõ giọng và độ dài câu mở.",
@@ -488,7 +496,8 @@
     "2026-12-18-one-percent-fee",
     "2026-12-19-knuckle-cracking-myth",
     "2026-12-20-phone-glass-salt-bath",
-    "2026-12-22-hairy-new-tires"
+    "2026-12-22-hairy-new-tires",
+    "2026-12-23-fridge-never-stops"
    ]
   },
   {
@@ -502,7 +511,7 @@
    "score": 70,
    "real": 51,
    "test": 89,
-   "videos": 11,
+   "videos": 12,
    "status": "giữ ghế",
    "lessons": [
     "Video xe tải tự tổng hợp còi và phanh rít, cộng 13 tiếng có sẵn, 0 credit: lưu tiếng mới vào thư viện để video sau dùng lại.",
@@ -523,7 +532,8 @@
     "2026-12-23-swallow-your-gum",
     "2026-12-23-five-second-rule",
     "2026-12-25-hydrants-stay-empty",
-    "2026-12-26-trucks-turn-right"
+    "2026-12-26-trucks-turn-right",
+    "2026-12-24-volume-never-stops"
    ]
   },
   {
@@ -644,7 +654,7 @@
    "score": 67,
    "real": 46,
    "test": 88,
-   "videos": 29,
+   "videos": 30,
    "status": "giữ ghế",
    "lessons": [
     "Video xe tải được soát cả chiều bản đồ (Mỹ đi bên phải, bản Anh lật đúng chiều): video có bản đồ hay hướng đi thì soát chiều trước khi soát chữ.",
@@ -683,7 +693,8 @@
     "2026-12-25-shaving-thicker-myth",
     "2026-12-26-trucks-turn-right",
     "2026-12-26-hold-dry-ice",
-    "2026-12-26-goldfish-memory-myth"
+    "2026-12-26-goldfish-memory-myth",
+    "2026-12-23-fridge-never-stops"
    ]
   },
   {
@@ -793,72 +804,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-17T22:43:00-08:00",
-   "thread": "Họp tối 17/12",
-   "frm": "producer",
-   "text": "Ngày thứ ba liền video được commit mà không ghi credits (dây điện, hắt hơi, trời lạnh); buổi họp đã ghi bù theo tin nhắn trong luồng."
-  },
-  {
-   "t": "2026-12-17T22:44:00-08:00",
-   "thread": "Họp tối 17/12",
-   "frm": "producer",
-   "text": "Higgsfield: số dư 734,91 credits. Sổ tháng 12 chưa đủ (một phần nằm ở nhánh PR 1) nên chưa tính chính xác đã dùng bao nhiêu trong 900; ngày reset và phần dư 400 của dự án real estate: chưa có số liệu. 16,5 credits ảnh dây điện bị phí vì host cloudfront chặn tải. Kế hoạch mai: tải thử một ảnh rẻ nhất trước; chỉ khi tải được mới tạo cảnh x-quang cho video Zack D Films, còn không thì 0 credits và vẽ bằng code."
-  },
-  {
-   "t": "2026-12-17T22:45:00-08:00",
-   "thread": "Họp tối 17/12",
-   "frm": "qa",
-   "text": "Cả 3 video hôm nay đều phải sửa chữ đè. Mai mình kiểm chữ đè trên ảnh tĩnh trước khi đo âm lượng."
-  },
-  {
-   "t": "2026-12-17T22:46:00-08:00",
-   "thread": "Họp tối 17/12",
-   "frm": "trend",
-   "text": "Mình là Kalinda, vào ghế săn video mẫu từ tối nay. Mỗi công thức sẽ lấy video cũ gần nhất của kênh làm mốc phải vượt; mẫu ngoài chỉ cho nhịp và cấu trúc."
-  },
-  {
-   "t": "2026-12-17T22:47:00-08:00",
-   "thread": "Họp tối 17/12",
-   "frm": "showrunner",
-   "text": "Ưu tiên duy nhất cho ngày mai: video đầu ghi `style` vào queue.json và mỗi ghế ghi credits ngay khi xong việc, vì thiếu hai thứ này thì không xếp hạng được kiểu nào. Chia lượt giữ 1-1-1 (cũ, Zack D Films, Things Explained) cho tới khi mỗi kiểu có ít nhất 2 video đủ 48 giờ."
-  },
-  {
-   "t": "2026-12-18T19:13:25Z",
-   "thread": "Video 2026-12-22-hairy-new-tires",
-   "frm": "showrunner",
-   "text": "Lượt 10:23: Things Explained. \"Vì sao lốp mới có lông\", tân binh bịt lỗ khuôn, chảo có nắp của Gus là gợi ý."
-  },
-  {
-   "t": "2026-12-18T19:13:25Z",
-   "thread": "Video 2026-12-22-hairy-new-tires",
-   "frm": "factcheck",
-   "text": "Nguồn: Motor1, Toyo Tires (vent spews, khí thoát qua lỗ khuôn), Continental (túi hơi đẩy lốp vào khuôn). Không nêu nhiệt độ vì nguồn không ghi."
-  },
-  {
-   "t": "2026-12-18T19:13:25Z",
-   "thread": "Video 2026-12-22-hairy-new-tires",
-   "frm": "illus",
-   "text": "Picture plan: 0 ảnh Higgsfield, host vẫn bị chặn ở phiên này. Toàn bộ vẽ bằng code + nhân vật đồ chơi cắt sẵn."
-  },
-  {
-   "t": "2026-12-18T19:13:25Z",
-   "thread": "Video 2026-12-22-hairy-new-tires",
-   "frm": "sfx",
-   "text": "13 tiếng động tự tổng hợp, ngắt nhạc lúc ép khuôn."
-  },
-  {
-   "t": "2026-12-18T19:13:25Z",
-   "thread": "Video 2026-12-22-hairy-new-tires",
-   "frm": "qa",
-   "text": "98,3 giây, -14,3 LUFS, đỉnh -1,3 dB. Đã sửa nhãn đè và làm rõ chỗ hói trên lốp."
-  },
-  {
-   "t": "2026-12-18T22:46:02Z",
-   "thread": "Video 2026-12-23-swallow-your-gum",
-   "frm": "showrunner",
-   "text": "Lượt 14:23: kiểu Zack D Films. Câu hỏi \"nuốt kẹo cao su thì sao\", 58 giây, giọng \"bạn\" bình thản, phá tin đồn 7 năm ngay giây thứ 3."
-  },
   {
    "t": "2026-12-18T22:46:02Z",
    "thread": "Video 2026-12-23-swallow-your-gum",
@@ -1512,6 +1457,72 @@
    "thread": "Họp tối 21/12",
    "frm": "showrunner",
    "text": "Ưu tiên duy nhất cho ngày mai: video Things Explained mở bằng tân binh và vấn đề ngay khung 0 như bài xe rác (1.821 view, xem 28 giây), và câu mở dưới 4 giây. Chia lượt giữ 1-1-1 cho tới lần đọc bảng kiểu tối 23/12."
+  },
+  {
+   "t": "2026-12-22T09:20:00-08:00",
+   "thread": "Video 2026-12-23-fridge-never-stops",
+   "frm": "trend",
+   "text": "Chọn dạng thang số \"What if X never stopped\": 5 video tốt nhất của mình đều là lầm tưởng hoặc con số."
+  },
+  {
+   "t": "2026-12-22T09:24:00-08:00",
+   "thread": "Video 2026-12-23-fridge-never-stops",
+   "frm": "producer",
+   "text": "Kế hoạch hình: 14 ảnh 3D và 7 cảnh động cho những thứ code không vẽ được (sương, nước, Huh diễn). Số nhiệt độ, mũi tên, giấy bay, đồ thị làm bằng code."
+  },
+  {
+   "t": "2026-12-22T09:28:00-08:00",
+   "thread": "Video 2026-12-23-fridge-never-stops",
+   "frm": "factcheck",
+   "text": "Bắt một lỗi trong ghi chú cũ: tuyết CO2 từ không khí thường bắt đầu ở -222 °F, không phải -109 °F (số đó là cho CO2 nguyên chất)."
+  },
+  {
+   "t": "2026-12-22T09:31:00-08:00",
+   "thread": "Video 2026-12-23-fridge-never-stops",
+   "frm": "script",
+   "text": "Cài quả bóng sinh nhật ở giây thứ 6, tới -452 °F nó mới trả bài: heli bên trong hoá lỏng."
+  },
+  {
+   "t": "2026-12-22T09:35:00-08:00",
+   "thread": "Video 2026-12-23-fridge-never-stops",
+   "frm": "voice",
+   "text": "ElevenLabs lỗi cả ngày, nên dùng giọng Mark (Eleven v4 qua Higgsfield). Liam vẫn là giọng chính của kênh."
+  },
+  {
+   "t": "2026-12-22T09:40:00-08:00",
+   "thread": "Video 2026-12-23-fridge-never-stops",
+   "frm": "qa",
+   "text": "Xem đủ 180 khung hình của bản cuối. Đạt 10/12, yếu nhất: cảnh -40 giữ một ảnh khoảng 4 giây."
+  },
+  {
+   "t": "2026-12-22T09:45:00-08:00",
+   "thread": "Video 2026-12-24-volume-never-stops",
+   "frm": "hook",
+   "text": "Con số nhảy từ 60 lên 1.100 ngay trong 2 giây đầu, dưới mỗi số có dòng \"mạnh gấp bao nhiêu lần\"."
+  },
+  {
+   "t": "2026-12-22T09:47:00-08:00",
+   "thread": "Video 2026-12-24-volume-never-stops",
+   "frm": "illus",
+   "text": "Làm một ảnh gốc trước rồi dùng nó làm mẫu cho mọi ảnh sau: 10/10 ảnh dùng được, không phải làm lại."
+  },
+  {
+   "t": "2026-12-22T09:50:00-08:00",
+   "thread": "Video 2026-12-24-volume-never-stops",
+   "frm": "motion",
+   "text": "Cảnh 194 dB là mô phỏng bằng code: chấm không khí thưa dần đúng công thức, chỗ trống hiện ra đúng lúc đường sóng chạm vạch ZERO AIR."
+  },
+  {
+   "t": "2026-12-22T09:52:00-08:00",
+   "thread": "Video 2026-12-24-volume-never-stops",
+   "frm": "sfx",
+   "text": "10 tiếng động thật, nhạc tắt hẳn ở cảnh 194 dB để người xem nghe câu \"sound itself breaks\"."
+  },
+  {
+   "t": "2026-12-22T09:55:00-08:00",
+   "thread": "Video 2026-12-24-volume-never-stops",
+   "frm": "factcheck",
+   "text": "1.100 dB chỉ là phép tính, nên trên hình có nhãn \"JUST THE MATH\". Màng nhĩ dùng số đo áp suất 5 psi, khoảng 185 dB."
   }
  ],
  "tryouts": [

@@ -59,6 +59,15 @@ Account: Creator tier, ~131,000 credits a month (~1 credit per character on `ele
 - Before generating, test the domain for free: `curl -sS -o /dev/null -w "%{http_code}" https://elevenlabsusercontent.com/` (a proxy 403 / `CONNECT tunnel failed` means blocked: skip ElevenLabs and use Kokoro, so no credits are wasted).
 - If `elevenlabsusercontent.com` is blocked (403 from the proxy), the run cannot fetch the audio: fall back to Kokoro for that video and tell the owner the domain must be allowed in Settings. Never save voice files to the owner's computer; they are working files only.
 
+## 2L. Number ladder Shorts ("What if X never stopped...", Dec 22, 2026)
+
+Models: `motion/src/episodes/2026-12-23-fridge-never-stops` and `2026-12-24-volume-never-stops`.
+1. Script: 10 to 13 scenes, each = number + one odd consequence, bigger every time; a planted object that pays off late; a limit physics will not let you pass; last scene = real life. Check every number against a source or compute it in research.md.
+2. Pictures: one base still (3D Huh from `engine/assets/huh-3d/huh-3d.png` as reference), then every other still with the base job id as reference. Look at each still before animating. Use only the first 1.5 to 3.5 s of a clip.
+3. Voice wavs into `out/motion/<slug>/`, then `python3 motion/align.py <slug>` (needs `pip install pocketsphinx`): writes timing.json with a time for every word and turns `"on": "phrase"` sound cues into seconds. `--draft` works without a voice.
+4. `Scenes.tsx` exports `segs`, `scenes`, `title` and `Comp` (`LadderEpisode` from `src/ladder.tsx`): shots, chips and effects start on spoken phrases with `cue(seg, 'phrase')`; the live number is the episode's own `Hud`.
+5. `python3 motion/build.py render <slug>`; after a sound-only change use `mix`. Re-encode to about 6 Mbit/s for `videos/` (GitHub refuses files over 100 MB).
+
 ## 2O. The virtual office (owner rule, Dec 11, 2026: a 25-agent editing team that talks while it works)
 
 Read `office/OFFICE.md` part A before step 2F and follow it for every video: pick the crew of 6 to 8 seats from `office/state.json`, do each step through that seat's brief and lessons, and append each seat's 1-2 sentence message (Vietnamese) to `chat`. Update `videos`, `credits`, `updated`, copy to `office/site/state.json`, and commit it with the video. In the run report, name the crew in one line. The daily meeting and tryout (part B) is a separate evening task: do not run it here.

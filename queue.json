@@ -1758,6 +1758,24 @@
     "https://phys.org/news/2017-03-absolute-zero-mathematically-impossible.html",
     "https://van.physics.illinois.edu/ask/listing/1606"
    ],
+   "status": "scheduled",
+   "style": "ladder",
+   "scheduled_for": "2026-12-23T20:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-1442196870320406092"
+  },
+  {
+   "file": "videos/2026-12-24-volume-never-stops.mp4",
+   "kind": "short",
+   "episode": "2026-12-24-volume-never-stops",
+   "chapter": 0,
+   "title": "What if your phone's volume never stopped going up?",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5928569",
+    "https://www.chem.purdue.edu/chemsafety/Training/PPETrain/dblevels",
+    "https://response.restoration.noaa.gov/node/371",
+    "https://nautil.us/the-sound-so-loud-that-it-circled-the-earth-four-times-235130/",
+    "https://apps.dtic.mil/sti/pdfs/AD0653129.pdf"
+   ],
    "status": "ready",
    "style": "ladder"
   }
