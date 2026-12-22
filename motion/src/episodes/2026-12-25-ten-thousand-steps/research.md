@@ -10,7 +10,7 @@
 - Reused: verdict first, origin, test, practical answer. New: topic, drawings, words.
 
 ## Facts used
-- Yamasa's Manpo-kei, 1965, "10,000 steps meter"; the character for 10,000 looks like a person walking; a marketing number: https://www.health.harvard.edu/blog/10000-steps-a-day-or-fewer-2019071117305 and https://news.harvard.edu/gazette/story/2019/06/for-older-women-just-7500-steps-a-day-lowers-mortality
+- Yamasa's Manpo-kei, 1965, "10,000 steps meter"; the character for 10,000 looks like a person walking; a marketing number, not one taken from research ("It didn't come from a study"): https://www.health.harvard.edu/blog/10000-steps-a-day-or-fewer-2019071117305 and https://news.harvard.edu/gazette/story/2019/06/for-older-women-just-7500-steps-a-day-lowers-mortality
 - Lee and others, JAMA Internal Medicine 2019: 16,741 women, average age 72; about 4,400 against 2,700 steps a day = 41% lower death rate; levels off near 7,500; observational: https://jamanetwork.com/journals/jamainternalmedicine/article-abstract/2734709
 - Ding and others, Lancet Public Health 2025, 57 studies, about 7,000 steps a day: https://pubmed.ncbi.nlm.nih.gov/40713949/ and https://www.sydney.edu.au/news-opinion/news/2025/07/24/rethink-the-10000-a-day-step-goal-study-suggests.html
 - The screen says "a link, not proof of cause", because the 2019 study only observed people.

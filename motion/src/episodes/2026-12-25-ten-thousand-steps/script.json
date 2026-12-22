@@ -2,7 +2,7 @@
  {"id": "hook", "say": "Ten thousand steps a day isn't science. It's a product name.", "sfx": [{"file": "walk3.wav", "gain": 0.5, "at": 0}, {"file": "stamp.mp3", "gain": 0.8, "cue": "product"}]},
  {"id": "japan", "say": "Japan, nineteen sixty five. A clock company starts selling a step counter called Manpo-kei. That means ten thousand steps meter.", "sfx": [{"file": "ratchet2.wav", "gain": 0.55, "cue": "clock"}, {"file": "stamp.mp3", "gain": 0.7, "cue": "ten"}]},
  {"id": "why", "say": "Why ten thousand? It's a nice round number. And the Japanese character for it looks a bit like a person walking.", "sfx": [{"file": "stamp.mp3", "gain": 0.6, "cue": "round"}]},
- {"id": "stuck", "say": "Nobody had tested it. But the number stuck, and sixty years later it's still buzzing on your wrist.", "sfx": [{"file": "buzz1.wav", "gain": 0.55, "cue": "buzzing"}]},
+ {"id": "stuck", "say": "It didn't come from a study. But the number stuck, and sixty years later it's still buzzing on your wrist.", "sfx": [{"file": "buzz1.wav", "gain": 0.55, "cue": "buzzing"}]},
  {"id": "harvard", "say": "Then a Harvard scientist checked. Her team tracked nearly seventeen thousand older women with real step counters.", "sfx": [{"file": "walk3.wav", "gain": 0.45, "cue": "tracked"}, {"file": "ratchet2.wav", "gain": 0.45, "cue": "counters"}]},
  {"id": "result", "say": "Women who averaged forty four hundred steps had a forty one percent lower death rate than women at twenty seven hundred.", "drop": true, "ding": true},
  {"id": "flat", "say": "More steps looked even better, until about seventy five hundred. Then the line went flat.", "sfx": [{"file": "walk3.wav", "gain": 0.4, "at": 0}]},

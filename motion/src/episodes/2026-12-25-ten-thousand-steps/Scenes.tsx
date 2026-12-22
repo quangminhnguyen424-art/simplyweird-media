@@ -79,9 +79,11 @@ const Why: React.FC = () => {
   const strokes = ['M 260 660 H 820', 'M 480 660 Q 470 960 260 1130', 'M 470 840 H 720 Q 720 1010 680 1110 Q 660 1140 590 1090'];
   return (
     <Stage top="#2A2F6E" bottom="#12143A" light="#FFD9A0">
-      {f < ch - 6 ? <><div style={{position: 'absolute', top: 640, width: '100%', textAlign: 'center', ...label(250, YEL), transform: `scale(${sp(f, 2, 10)})`}}>10,000</div>
-        <Pill text="nice and round" x={540} y={1010} at={r} bg={PINK} size={64} />
-        <S>{[0, 1, 2, 3].map((i) => <circle key={i} cx={[430, 575, 712, 850][i]} cy={765} r={95} fill="none" stroke={PINK} strokeWidth={9} strokeDasharray="0.02 0.03" pathLength={1} opacity={i ? sp(f, r + i * 3) : 0} />)}</S></>
+      {f < ch - 6 ? <><Head y={165} size={120}>why <span style={{color: YEL}}>10,000?</span></Head>
+        {['9,847', '10,263'].map((t, i) => <div key={t} style={{position: 'absolute', top: 400 + i * 135, width: '100%', textAlign: 'center', ...label(105, '#9AA0D8'), transform: `scale(${sp(f, 10 + i * 8)})`}}>{t} <span style={{color: PINK, opacity: f > 18 + i * 8 ? 1 : 0}}>✗</span></div>)}
+        <div style={{position: 'absolute', top: 700, width: '100%', textAlign: 'center', ...label(250, YEL), transform: `scale(${sp(f, 26, 10)})`}}>10,000</div>
+        <Pill text="nice and round" x={540} y={1080} at={r} bg={PINK} size={64} />
+        <S>{[0, 1, 2, 3].map((i) => <circle key={i} cx={[430, 575, 712, 850][i]} cy={825} r={95} fill="none" stroke={PINK} strokeWidth={9} strokeDasharray="0.02 0.03" pathLength={1} opacity={i ? sp(f, r + i * 3) : 0} />)}</S></>
         : <><Head y={165} size={96} at={ch - 6}>万 = 10,000</Head>
           <S><rect x={170} y={470} width={740} height={800} rx={40} fill={CREAM} stroke={INK} strokeWidth={10} /><g stroke="#E3CFA2" strokeWidth={5} strokeDasharray="16 14"><line x1={540} x2={540} y1={480} y2={1260} /><line x1={180} x2={900} y1={870} y2={870} /></g>
             <g transform={`rotate(${step} 540 1130)`}>{strokes.map((d, i) => <path key={i} d={d} {...K} stroke={INK} strokeWidth={62} {...draw(ch - 2 + i * 9, ch + 8 + i * 9)} />)}
@@ -93,11 +95,11 @@ const Why: React.FC = () => {
 };
 
 const Stuck: React.FC = () => {
-  const f = useCurrentFrame(); const t = cue('stuck', 'tested'), st = cue('stuck', 'stuck'), yr = cue('stuck', 'sixty'), bz = cue('stuck', 'buzzing');
+  const f = useCurrentFrame(); const t = cue('stuck', 'study'), st = cue('stuck', 'stuck'), yr = cue('stuck', 'sixty'), bz = cue('stuck', 'buzzing');
   const y = Math.round(lin(f, st, yr + 22, 1965, 2025)); const k = lerp(f, st, st + 14, 0, 1); const bzz = f > bz ? Math.sin(f * 2.7) * 9 : 0;
   return (
     <Stage top="#12665F" bottom="#062B2E" light="#B8FFF3" floor={1290}>
-      {k < 0.5 ? <><Head y={165} size={120}>tests <span style={{color: YEL}}>before 1965</span></Head><div style={{position: 'absolute', top: 560, width: '100%', textAlign: 'center', ...label(430, PINK), transform: `scale(${sp(f, t - 6, 9)})`}}>0</div><Huh mood="shocked" x={540} y={1040} h={300} at={t} /></>
+      {k < 0.5 ? <><Head y={165} size={120}>from a <span style={{color: YEL}}>study?</span></Head><div style={{position: 'absolute', top: 580, width: '100%', textAlign: 'center', ...label(f < t - 6 ? 430 : 300, f < t - 6 ? YEL : PINK), transform: `scale(${f < t - 6 ? sp(f, 3, 9) : sp(f, t - 6, 9)})`}}>{f < t - 6 ? '?' : 'NOPE'}</div><Huh mood="shocked" x={540} y={1040} h={300} at={t} /></>
         : <><Head y={150} size={150} color={YEL} at={st}>{y}</Head>
           <S><g transform={`translate(${bzz} 0) rotate(${bzz * 0.3} 540 800)`}><path d="M -40 640 Q 540 560 1130 640 V 1080 Q 540 1010 -40 1080 Z" fill="#E9AE80" stroke={INK} strokeWidth={11} /><Watch x={540} y={830} s={0.92} p={1} ring={YEL}><text y={22} textAnchor="middle" fontFamily="B8" fontSize={78} fill="#fff">10,000</text><text y={76} textAnchor="middle" fontFamily="B6" fontSize={38} fill={YEL}>GOAL</text></Watch></g>
             {f > bz && [0, 1].map((i) => <g key={i} stroke={YEL} strokeWidth={12} strokeLinecap="round" fill="none" opacity={(f + i * 5) % 10 < 6 ? 1 : 0.2}><path d={`M ${270 - i * 55} ${720 - i * 25} Q ${225 - i * 60} 830 ${270 - i * 55} ${940 + i * 25}`} /><path d={`M ${810 + i * 55} ${720 - i * 25} Q ${855 + i * 60} 830 ${810 + i * 55} ${940 + i * 25}`} /></g>)}</S>
@@ -170,7 +172,7 @@ const Review: React.FC = () => {
       <Head y={155} size={f < s - 4 ? 140 : 210} color={YEL} at={f < s - 4 ? 0 : s - 4}>{f < s - 4 ? '2025' : '7,000'}</Head>
       <Tag x={540} y={f < s - 4 ? 355 : 400} at={n} size={66} color="#fff">{f < s - 4 ? `${c} studies` : 'steps a day'}</Tag>
       <S>{Array.from({length: c}, (_, i) => { const at = 4 + (i / 57) * (n + 12); const d = lerp(f, at, at + 9, -500, 0); return <g key={i} transform={`translate(${330 + (random('p' + i) - 0.5) * 46} ${1262 - i * 12.6 + d}) rotate(${(random('q' + i) - 0.5) * 5})`}><rect x={-190} y={-13} width={380} height={24} rx={5} fill={['#FFF6DE', '#fff', '#F0E2BC'][i % 3]} stroke={INK} strokeWidth={4} /><rect x={-190} y={-13} width={26} height={24} fill={SHIRT[i % 5]} stroke={INK} strokeWidth={4} /></g>; })}
-        {f >= s - 4 && <g transform={`translate(785 860) scale(${sp(f, s - 4, 10)})`}><circle r={165} fill="#00000033" /><circle r={165} fill="none" stroke="#ffffff55" strokeWidth={54} /><circle r={165} fill="none" stroke={TEAL} strokeWidth={54} pathLength={1} strokeDasharray={`${lerp(f, m - 10, m + 12, 0.02, 0.88)} 1`} transform="rotate(-90)" /><text y={-4} textAnchor="middle" fontFamily="B8" fontSize={62} fill="#fff">most of</text><text y={54} textAnchor="middle" fontFamily="B8" fontSize={50} fill={YEL}>the benefit</text></g>}</S>
+        {f >= s - 4 && <g transform={`translate(785 860) scale(${sp(f, s - 4, 10)})`}><circle r={165} fill="#00000033" /><circle r={165} fill="none" stroke="#ffffff55" strokeWidth={54} /><circle r={165} fill="none" stroke={TEAL} strokeWidth={54} pathLength={1} strokeDasharray={`${lerp(f, m - 10, m + 12, 0.02, 0.88)} 1`} transform="rotate(-90)" /><text y={-4} textAnchor="middle" fontFamily="B8" fontSize={54} fill="#fff">most of</text><text y={54} textAnchor="middle" fontFamily="B8" fontSize={42} fill={YEL}>the benefit</text></g>}</S>
       <Huh mood={f > s ? 'laughing' : 'explaining'} x={830} y={1085} h={260} at={6} />
     </Stage>
   );
