@@ -1,0 +1,15 @@
+<!doctype html><meta charset="utf-8"><style>@font-face{font-family:Baloo;font-weight:800;src:url(/motion/public/baloo800.woff2)}body{margin:0;background:#000}</style>
+<script type="importmap">{"imports":{"three":"/motion3d/node_modules/three/build/three.module.js","three/addons/":"/motion3d/node_modules/three/examples/jsm/"}}</script>
+<canvas id="c"></canvas><script type="module">
+import {Stage} from '/motion3d/lib/core.js';
+const slug=new URLSearchParams(location.search).get('ep');
+await document.fonts.load('800 60px Baloo');
+const words=await (await fetch(`/motion3d/episodes/${slug}/words.json`)).json();
+const ep=await import(`/motion3d/episodes/${slug}/scene.js`);
+const st=new Stage(document.getElementById('c'));
+const film=ep.build(st,words);
+window.duration=film.duration; window.shots=film.shots.map(s=>[s.name,s.at]);
+window.cues=film.sfx||[];
+window.frame=(t,q=.93)=>{film.frame(t);return st.out.toDataURL('image/jpeg',q)};
+window.ready=true;
+</script>
