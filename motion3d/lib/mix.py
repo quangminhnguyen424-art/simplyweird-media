@@ -90,6 +90,35 @@ def spinout(): t = T(1.0); return norm(band(noise(1.0), 1200, 4200) * .5 + sweep
 def gulp():
     a = np.zeros(int(.5 * SR)); t = T(.17); b = sweep(240 - 700 * t + 90 * np.sin(2 * np.pi * 14 * t)) * np.sin(np.pi * t / .17); u = T(.2); c = sweep(150 + 900 * u) * np.exp(-u * 14)
     a[:len(b)] += b; i = int(.2 * SR); a[i:i + len(c)] += c * .8; return a
+def cricket():
+    a = np.zeros(int(1.5 * SR))
+    for k in range(3):
+        for j in range(4): t = T(.028); n = np.sin(2 * np.pi * 4300 * t) * np.sin(np.pi * t / .028); i = int((k * .5 + j * .045) * SR); a[i:i + len(n)] += n * .6
+    return a
+def twang(): t = T(.8); return sum(np.sin(2 * np.pi * 150 * h * (1 + .06 * np.exp(-14 * t)) * t) * np.exp(-t * (4 + 2.5 * h)) / h for h in (1, 2, 3, 4, 5)) * .5
+def thunder(): t = T(2.2); return norm(band(noise(2.2), 40, 420) * np.exp(-1.7 * t) * (.6 + .4 * np.sin(2 * np.pi * 5 * t + 2 * np.sin(9 * t))) + .5 * band(noise(2.2), 400, 5000) * np.exp(-14 * t))
+def bendup(): t = T(.6); return norm(sweep(130 + 420 * (t / .6) ** 2) * .7 + .2 * band(noise(.6), 600, 2500) * (np.sin(2 * np.pi * 26 * t) > .5)) * np.minimum(1, t * 20) * np.exp(-2.2 * t)
+def shiver(): t = T(1.0); return band(np.sign(np.sin(2 * np.pi * 24 * t)) * .3 + (np.sin(2 * np.pi * 24 * t) > .95) * noise(1.0), 900, 4200) * np.minimum(1, (1 - t) * 5)
+def suck(): t = T(.8); return norm(band(noise(.8), 300, 2600) * (t / .8) ** 2 + .3 * sweep(300 + 700 * t) * (t / .8) ** 2) * np.minimum(1, (.8 - t) * 40)
+def inflate():
+    a = np.zeros(int(1.35 * SR))
+    for k in range(3): t = T(.36); n = band(noise(.36), 900 + 250 * k, 6500) * np.sin(np.pi * t / .36) ** .7; i = int(k * .43 * SR); a[i:i + len(n)] += n
+    return a
+def popout(): t = T(.5); return norm(sweep(180 * np.exp(-9 * t) + 70) * np.exp(-6 * t) + .6 * band(noise(.5), 700, 6000) * np.exp(-22 * t))
+def trickle():
+    a = np.zeros(int(1.2 * SR))
+    for k in range(16): t = T(.07); n = sweep(700 + 900 * rng.random() + 5000 * t) * np.sin(np.pi * t / .07) * (.4 + .6 * rng.random()); i = int(rng.random() * 1.1 * SR); a[i:i + len(n)] += n[:len(a) - i]
+    return a
+def pour(): t = T(2.2); return norm(band(noise(2.2), 350, 1500) * .5 + sum(np.sin(2 * np.pi * (380 + 260 * t + 40 * np.sin(2 * np.pi * f * t)) * t) for f in (7, 11)) * .1) * np.minimum(1, t * 6) * np.minimum(1, (2.2 - t) * 4)
+def rattle():
+    a = np.zeros(int(.9 * SR))
+    for k in range(18): t = T(.05); n = (band(noise(.05), 400, 3500) + .6 * np.sin(2 * np.pi * (310 + 60 * (k % 3)) * t)) * np.exp(-t * 70); i = int(k * .048 * SR); a[i:i + len(n)] += n * (.5 + .5 * rng.random())
+    return a
+def tear(): t = T(.6); return norm(band(noise(.6), 700, 7000) * (.35 + .65 * (np.sin(2 * np.pi * (60 + 50 * t) * t) > 0))) * np.minimum(1, t * 30) * np.minimum(1, (.6 - t) * 9)
+def crack(): t = T(.5); return norm(band(noise(.5), 1500, 9000) * np.exp(-26 * t) + .5 * sum(np.sin(2 * np.pi * f * t) * np.exp(-t * 16) for f in (2100, 3300, 4700)))
+def creak(): t = T(.9); return norm(band(np.sign(np.sin(2 * np.pi * np.cumsum(38 + 30 * np.sin(2 * np.pi * 1.1 * t)) / SR)), 260, 1900)) * np.sin(np.pi * t / .9)
+_new = ('cricket', 'twang', 'thunder', 'bendup', 'shiver', 'suck', 'inflate', 'popout', 'trickle', 'pour', 'rattle', 'tear', 'crack', 'creak')
+for _n in _new: LIB[_n] = (globals()[_n], 0)
 for _n, _f in (('pop', pop), ('plop', plop), ('click', click), ('snap', snap), ('beep', beep), ('buzz', buzz), ('lowbat', lowbat), ('slide', slide), ('spinout', spinout), ('gulp', gulp)):
     if _n not in LIB or not os.path.exists(f"sfx/{_n}.mp3"): LIB[_n] = (_f, 0)
 

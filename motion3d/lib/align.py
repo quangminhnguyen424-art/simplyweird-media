@@ -5,7 +5,7 @@ import json, re, subprocess, sys
 from pocketsphinx import Decoder
 EXTRA = {  # words missing from the dictionary
  "admixture": "AE D M IH K S CH ER", "archimedes": "AA R K AH M IY D IY Z", "jackhammer": "JH AE K HH AE M ER", "gps": "JH IY P IY EH S", "rudder": "R AH D ER",
- "drifting": "D R IH F T IH NG", "satellites": "S AE T AH L AY T S", "spinner": "S P IH N ER", "props": "P R AA P S",
+  "lidar": "L AY D AA R", "springy": "S P R IH NG IY", "bedsheet": "B EH D SH IY T",  "drifting": "D R IH F T IH NG", "satellites": "S AE T AH L AY T S", "spinner": "S P IH N ER", "props": "P R AA P S",
 }
 def align(pcm, words):
     """pcm: 16 kHz mono s16 bytes. Returns [(start, end)] per word."""
