@@ -38,7 +38,9 @@ export const build = (st, words) => {
   const badge = (s, x, y, size, k0, t, o = {}) => { if (mute) return; const q = clamp(spring(t, k0, 2.4, 8), 0, 1.15); if (q > 0.01) O.text(s, x, y, size, {...o, scale: q}); };
   const label = (s, k0, t, y, obj, off, size, x = 540) => { const q = clamp(spring(t, k0, 2.3, 9), 0, 1.15); if (q > 0.01) O.callout(s, x, y, obj && st.px(obj, off), q, size); };
   const cross = (k0, t, x = 540, y = 620, r = 120) => O.mark(false, x, y, r, clamp(spring(t, k0, 2.4, 8), 0, 1.2)), tick = (k0, t, x = 540, y = 620, r = 90) => O.mark(true, x, y, r, clamp(spring(t, k0, 2.4, 8), 0, 1.2));
-  const end = (n) => { st.draw(n); st.vignette(); }, kick = (t, a, amt = 0.1) => (t < a ? 0 : amt * Math.exp(-6 * (t - a)));
+  const near = V(0, 0, 0);  // nothing may sit right in front of the lens: close snowflakes and the big tree step aside
+  const clear = () => { const e = st.cam.position; snow.children.forEach((m) => { m.visible = m.position.distanceTo(e) > 3.2; }); wn.tree.getWorldPosition(near); wn.tree.visible = Math.hypot(near.x - e.x, near.z - e.z) > 5; };
+  const end = (n) => { if (n === win) clear(); st.draw(n); st.vignette(); }, kick = (t, a, amt = 0.1) => (t < a ? 0 : amt * Math.exp(-6 * (t - a)));
 
   const VEL = 8.5, ZH = 8.55;                 // speed on the ice, and where the nose (or the tail) meets the bank
   /** mode: slide | brake | crank | gas | good. tb = moment of the hit (or, for good, of entering the bend). */

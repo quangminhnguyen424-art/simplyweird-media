@@ -107,7 +107,8 @@ LIB = {
 def put(buf, x, t, g):
     i = int(t * SR); j = max(0, -i); i = max(0, i); x = x[j:][:max(0, len(buf) - i)]; buf[i:i + len(x)] += x * g
 def rms_env(x, w=.05):
-    n = int(w * SR); return np.sqrt(np.convolve(x ** 2, np.ones(n) / n, "same") + 1e-12)
+    n = int(w * SR); s = np.concatenate([[0.], np.cumsum(x.astype(np.float64) ** 2)]); i = np.arange(len(x)); a = np.clip(i - n // 2, 0, len(x)); b = np.clip(i - n // 2 + n, 0, len(x))
+    return np.sqrt(np.maximum(s[b] - s[a], 0) / n + 1e-12)
 
 fxb, cache = np.zeros(N), {}
 for c in C["cues"]:
