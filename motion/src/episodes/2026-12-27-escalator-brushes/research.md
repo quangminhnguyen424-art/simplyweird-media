@@ -19,4 +19,5 @@ Format: Things Explained story (rookie escalator installer, Gus sweeps everythin
 - Higgsfield result host d8j0ntlcm91z4.cloudfront.net blocked (proxy 403) at 18:23 UTC Dec 22, and the balance is near the 150 floor, so 0 credits: all scenes code (side-view escalator, top view of step and skirt, checklist) plus the toy cut-outs in public/powerline/.
 
 ## QA
+- Voice: Liam (ElevenLabs eleven v4, takes made by another thread, each line loudness-matched to -18 LUFS before mixing), 110.6 s; replaced the first Kokoro render (116.5 s). Hook 3.6 s.
 - Stills sheet: fixed invisible steps (sawtooth below the skirt), clog overlapping the skirt, "77 ENTRAPMENTS" overlapping its badge. Final 2 fps sheet clean, no blur filters. -14.2 LUFS, peak -1.3 dBFS.
