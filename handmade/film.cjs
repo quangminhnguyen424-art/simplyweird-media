@@ -1,0 +1,15 @@
+// node film.cjs FOLDER still OUTDIR t1,t2,...   |   node film.cjs FOLDER video OUT.mp4 [workers]
+const { chromium } = require('playwright'), fs = require('fs'), path = require('path'), { spawn, execSync } = require('child_process');
+const [dir, what, out, arg] = process.argv.slice(2), D = path.resolve(dir), cfg = JSON.parse(fs.readFileSync(D + '/timing.json')), FPS = cfg.fps || 30; cfg.fonts = {};
+for (const f of fs.readdirSync(__dirname + '/fonts')) cfg.fonts[f.replace('-latin-400-normal.woff2', '')] = 'data:font/woff2;base64,' + fs.readFileSync(__dirname + '/fonts/' + f, 'base64');
+const libs = (cfg.libs || ['sketch.js']).map(f => fs.readFileSync(__dirname + '/' + f, 'utf8')).join('\n') + '\n' + fs.readFileSync(D + '/scenes.js', 'utf8');
+async function page(b) { const p = await b.newPage({ viewport: { width: 1080, height: 1920 } }); p.on('pageerror', e => console.log('ERR', e.message)); await p.setContent('<body style="margin:0"><canvas></canvas>'); await p.addScriptTag({ content: libs }); await p.evaluate(d => init(d), cfg); return p; }
+const shot = async (p, t) => Buffer.from((await p.evaluate(t => { render(t); return document.querySelector('canvas').toDataURL('image/jpeg', .93); }, t)).split(',')[1], 'base64');
+(async () => {
+  if (what === 'still') { const b = await chromium.launch(), p = await page(b); fs.mkdirSync(out, { recursive: true }); for (const t of arg.split(',')) fs.writeFileSync(`${out}/${(+t).toFixed(2).padStart(6, '0')}.jpg`, await shot(p, +t)); await b.close(); return; }
+  if (what === 'log') { const b = await chromium.launch(), p = await page(b); fs.writeFileSync(out, JSON.stringify(await p.evaluate(() => { const r = {}; for (let i = 0; i < S.length; i++) { LOG.length = 0; sceneAt(i, i + 1 < S.length ? start(i + 1) - .001 : DUR); r[i] = { start: start(i), items: [...LOG] }; } return r; }))); await b.close(); return; }
+  const total = Math.round((cfg.dur + (cfg.tail || 0)) * FPS), n = +arg || 4, parts = [];
+  await Promise.all(Array.from({ length: n }, async (_, k) => { const a = Math.floor(total * k / n), z = Math.floor(total * (k + 1) / n), f = `${out}.part${k}.mp4`; parts[k] = f; const b = await chromium.launch(), p = await page(b), ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-c:v', 'mjpeg', '-framerate', FPS, '-i', '-', '-vf', 'scale=in_range=pc:out_range=tv,format=yuv420p', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '17', '-threads', '1', '-color_range', 'tv', f], { stdio: ['pipe', 'inherit', 'inherit'] }); let last = null, key = null;
+    for (let i = a; i < z; i++) { const kk = cfg.step ? Math.floor(i / cfg.step) : i; if (kk !== key) { last = await shot(p, cfg.step ? kk * cfg.step / FPS : i / FPS); key = kk; } if (!ff.stdin.write(last)) await new Promise(r => ff.stdin.once('drain', r)); } ff.stdin.end(); await new Promise(r => ff.on('close', r)); await b.close(); }));
+  fs.writeFileSync(out + '.txt', parts.map(f => `file '${path.resolve(f)}'`).join('\n')); execSync(`ffmpeg -y -loglevel error -f concat -safe 0 -i ${out}.txt -c copy ${out}`); parts.forEach(f => fs.unlinkSync(f)); fs.unlinkSync(out + '.txt'); console.log('ok', out, total);
+})();
