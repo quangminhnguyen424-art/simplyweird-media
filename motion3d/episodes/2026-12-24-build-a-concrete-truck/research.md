@@ -13,6 +13,7 @@
 - Spiral blades: one direction pushes concrete deeper, the other direction forces it out like an Archimedes screw; hardened drums need jackhammers: https://en.wikipedia.org/wiki/Concrete_mixer
 - Archimedes screw in use in Egypt by about 250 BC: https://en.wikipedia.org/wiki/Archimedes%27_screw
 - Booster axle adds load capacity and spreads the weight over more axles: https://patents.google.com/patent/US7175189
+- Mixer payload is mostly limited by the federal Bridge Formula, which ties legal weight to axle count and spacing; a rear booster axle is the usual fix: https://ops.fhwa.dot.gov/freight/publications/brdg_frm_wghts and https://www.equipmentworld.com/roadbuilding/article/14960892/kenworth-truck-company-offers-advice-on-specing-a-mixer
 - Concrete sets by hydration, not drying: https://www.cement.org/Learn/education/concrete-in-the-classroom-(grades-7-12)/lesson-5-so-you-think-concrete-dries-out-
 - Sugar retards setting: https://trid.trb.org/View/95366 and https://researchonline.ljmu.ac.uk/12248/ (too much can do the opposite, so the video gives no recipe)
 - On-board water tank for washing drum and chute: https://patents.google.com/patent/US7824096
@@ -25,3 +26,6 @@
 
 ## Picture plan
 - 37 shots, all drawn in code (three.js, motion3d/). 0 Higgsfield image credits.
+
+## Second opinion
+- GPT Astra 6.3 critique (26.7 ElevenLabs credits). Used: "too heavy to tip" was wrong (dump trucks tip 20 tons), now "No bed to tip"; steep hill instead of any hill; bridge law and axle spacing instead of a bridge that says no; "a little sugar"; new gag where the whole truck backs up first ("Not the truck. The drum!"). Not used: moving the booster axle earlier.

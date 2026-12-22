@@ -64,7 +64,7 @@ export const build = (st, words) => {
 
   /* ---------- helpers ---------- */
   // per-shot zoom-out: portrait frames are narrow and the truck is long
-  const ZOOM = {hook: 1.54, loop: 1.54, bump: 1.5, soup: 1.22, sock: 1.12, shovel: 1.12, question: 1.12, archi: 1.42, bumper: 1.18, jug: 1.25, sugar: 1.35, realjob: 1.1, sets: 1.2, sink: 1.5, lever: 1.4, jackhammer: 1.3, leftover: 1.45, cantstop: 1.5, stuck: 1.5, rock: 1.45, bridge: 1.5, booster: 1.42}, mv0 = st.move.bind(st); let Z = 1;
+  const ZOOM = {'wrong-reverse': 1.55, hook: 1.54, loop: 1.54, bump: 1.5, soup: 1.22, sock: 1.12, shovel: 1.12, question: 1.12, archi: 1.42, bumper: 1.18, jug: 1.25, sugar: 1.35, realjob: 1.1, sets: 1.2, sink: 1.5, lever: 1.4, jackhammer: 1.3, leftover: 1.45, cantstop: 1.5, stuck: 1.5, rock: 1.45, bridge: 1.5, booster: 1.42}, mv0 = st.move.bind(st); let Z = 1;
   st.move = (a, b, k0, shake, t) => mv0({...a, fov: (a.fov || 36) * Z}, {...b, fov: (b.fov || a.fov || 36) * Z}, k0, shake, t);
   const shots = [], sfx = [], hum = [];
   const shot = (name, start, run) => shots.push({name, at: start, run});
@@ -146,11 +146,11 @@ export const build = (st, words) => {
   /* 5-6. the hill, then the tilt */
   const HILL = 0.2, onHill = (t, v) => { ramp.visible = true; ramp.rotation.z = HILL; ramp.position.set(0, 1.5, 0); put(road, 0, 1.5, 0); k.root.rotation.z = HILL; roadG.userData.scroll(t * v * 0.6); k.roll(t * v); ramp.children.forEach((m, i) => { if (i > 0 && i < 21) m.position.x = -30 + ((((i * 3.4 - t * v) % 68) + 68) % 68); }); };
   shot('hill', L(5) - 0.05, (t) => {
-    k.parts(2, true); onHill(t, 3); k.spin(t * 0.1); const p = L(5, 'pours') - 0.45, e = ease(t, p, 1.6); k.fill(t, {lvl: lerp(-0.3, -0.62, e), hill: HILL, x0: MOUTH, flow: 0.05, xb: -2.2});
+    k.parts(2, true); onHill(t, 3); k.spin(t * 0.1); const p = L(5, 'pouring') - 0.45, e = ease(t, p, 1.6); k.fill(t, {lvl: lerp(-0.3, -0.62, e), hill: HILL, x0: MOUTH, flow: 0.05, xb: -2.2});
     const m = k.mouth(); m.applyMatrix4(new THREE.Matrix4()); stream(fall.road, [m.x - 0.05, m.y - 0.55, 0.1], 0.0, t, (b) => b > p, [-1.0, 0], 1.3, 0.5);
     st.move({p: [1.0, 5.0, 19.5], q: [-0.5, 3.1, 0], fov: 28}, {p: [-3.4, 4.6, 19.5], q: [-1.6, 2.7, 0], fov: 28}, smooth(prog(t, L(5), 2.6))); end(road); badge('OOPS', 540, 400, 170, L(5, 'back') - 0.1, t, {rot: 0.05, color: '#ff8a8a'});
   });
-  fx(L(5, 'hill'), 'strain', 0.5); fx(L(5, 'pours'), 'slosh', 0.9); fx(L(5, 'out'), 'splat', 0.9); fx(L(5, 'back'), 'splat', 0.7);
+  fx(L(5, 'hill'), 'strain', 0.5); fx(L(5, 'pouring'), 'slosh', 0.9); fx(L(5, 'out'), 'splat', 0.9); fx(L(5, 'back'), 'splat', 0.7);
   shot('tilt', L(6) - 0.05, (t) => {
     const a = L(6, 'tilt') - 0.05, q = clamp(spring(t, a, 1.6, 6), 0, 1.2); k.parts(3); onHill(t, 3); k.drum.rotation.z = -TILT * q; k.spin(t * 0.25); st.move({p: [-7, 5.8, 17], q: [0, 3.5, 0], fov: 30}, {p: [-9, 5.8, 15.5], q: [-0.2, 3.5, 0], fov: 30}, smooth(prog(t, L(6), 2.4))); end(road);
     badge('MOUTH UP', 540, 400, 130, L(6, 'mouth'), t, {color: '#8ef06a'});
@@ -158,7 +158,7 @@ export const build = (st, words) => {
   fx(L(6, 'tilt'), 'strain', 0.5); fx(L(6, 'barrel'), 'clunk', 0.8);
   shot('screwdown', L(6, 'now') - 0.05, (t) => {
     k.parts(3, true); drumOnly(lab); k.spin(t * 0.42); k.fill(t, {lvl: 0.0, x0: -2.1, flow: 0.34, xb: -1.7}); secCam(t, L(6, 'now'), 4); flowIn.forEach((f, i) => { f.visible = true; f.scale.setScalar(clamp(spring(t, L(6, 'keeps') + i * 0.2, 2.4, 9), 0.01, 1.1)); f.position.x = -1.2 + i * 1.7 + 0.15 * Math.sin(t * 5); });
-    end(lab); badge('PUSHED TO THE BOTTOM', 540, 470, 84, L(6, 'down'), t, {color: '#8ef06a'});
+    end(lab); badge('PUSHED TO THE BOTTOM', 540, 470, 72, L(6, 'down'), t, {color: '#8ef06a'});
   });
   fx(L(6, 'screwing'), 'slosh', 0.6); fx(L(6, 'door'), 'pop', 0.4);
 
@@ -172,14 +172,14 @@ export const build = (st, words) => {
     k.parts(3, true); drumOnly(lab); k.spin(0.1); k.fill(0, {lvl: 0.05, x0: -2.1, wob: 0.0, xb: -1.7}); st.move({p: [-3.2, 4.6, 17], q: [-0.75, 2.2, 0], fov: 23}, {p: [0.2, 2.2, 13], q: [0.1, 2.0, 0], fov: 23}, smooth(prog(t, L(7, 'with'), 2.4))); end(lab); badge('20 TONS', 540, 470, 160, L(7, 'twenty'), t);
   });
   fx(L(7, 'twenty'), 'thump', 0.9);
-  shot('tip', L(7, 'too') - 0.05, (t) => {
-    k.parts(3); put(job); const a = L(7, 'heavy'), q = Math.sin(clamp(prog(t, a - 0.1, 0.9)) * Math.PI) * 0.16; k.body.rotation.z = q + 0.01 * Math.sin(t * 50) * (q > 0.02 ? 1 : 0); k.body.position.set(-q * 0.6, q * 0.5, 0); st.move({p: [5.5, 4.4, 18], q: [-0.2, 2, 0], fov: 29}, {p: [4.5, 4, 17], q: [-0.2, 2, 0], fov: 29}, prog(t, a, 1.4), 0.03 * (q > 0.05 ? 1 : 0), t); end(job);
+  shot('tip', L(7, 'no') - 0.05, (t) => {
+    k.parts(3); put(job); const a = L(7, 'bed'), q = Math.sin(clamp(prog(t, a - 0.1, 0.9)) * Math.PI) * 0.16; k.body.rotation.z = q + 0.01 * Math.sin(t * 50) * (q > 0.02 ? 1 : 0); k.body.position.set(-q * 0.6, q * 0.5, 0); st.move({p: [5.5, 4.4, 18], q: [-0.2, 2, 0], fov: 29}, {p: [4.5, 4, 17], q: [-0.2, 2, 0], fov: 29}, prog(t, a, 1.4), 0.03 * (q > 0.05 ? 1 : 0), t); end(job);
     O.mark(false, 540, 480, 74, clamp(spring(t, L(7, 'tip'), 2.4, 8), 0, 1.2));
   });
-  fx(L(7, 'heavy'), 'strain', 0.6); fx(L(7, 'tip') + 0.05, 'buzz', 0.45); fx(L(7, 'tip') + 0.2, 'thud', 0.6);
-  shot('shovel', L(7, 'too', 2) - 0.05, (t) => {
-    k.parts(3); put(job); joe.visible = true; const m = k.mouth(); joe.position.set(m.x - 1.0, m.y - 1.0, 0.5); joe.scale.setScalar(1.15); joe.rotation.y = 1.2 + 0.1 * Math.sin(t * 3); const sw = Math.sin((t - L(7, 'too', 2)) * 7); joe.userData.armR.rotation.x = -1.3 + 0.5 * sw; joe.userData.armL.rotation.x = -1.1 + 0.4 * sw; joe.userData.head.rotation.x = 0.35;
-    crate.visible = true; crate.position.set(m.x - 1.0, 0, 0.5); crate.scale.y = m.y - 1.0; st.move({p: [-8.6, 5.4, 9.5], q: [-3.4, 3.0, 0], fov: 32}, {p: [-7.8, 5.0, 8.6], q: [-3.4, 3.0, 0], fov: 32}, prog(t, L(7, 'too', 2), 1.5)); end(job); O.mark(false, 540, 420, 74, clamp(spring(t, L(7, 'shovel'), 2.4, 8), 0, 1.2));
+  fx(L(7, 'bed'), 'strain', 0.6); fx(L(7, 'tip') + 0.05, 'buzz', 0.45); fx(L(7, 'tip') + 0.2, 'thud', 0.6);
+  shot('shovel', L(7, 'too') - 0.05, (t) => {
+    k.parts(3); put(job); joe.visible = true; const m = k.mouth(); joe.position.set(m.x - 1.0, m.y - 1.0, 0.5); joe.scale.setScalar(1.15); joe.rotation.y = 1.2 + 0.1 * Math.sin(t * 3); const sw = Math.sin((t - L(7, 'too')) * 7); joe.userData.armR.rotation.x = -1.3 + 0.5 * sw; joe.userData.armL.rotation.x = -1.1 + 0.4 * sw; joe.userData.head.rotation.x = 0.35;
+    crate.visible = true; crate.position.set(m.x - 1.0, 0, 0.5); crate.scale.y = m.y - 1.0; st.move({p: [-8.6, 5.4, 9.5], q: [-3.4, 3.0, 0], fov: 32}, {p: [-7.8, 5.0, 8.6], q: [-3.4, 3.0, 0], fov: 32}, prog(t, L(7, 'too'), 1.5)); end(job); O.mark(false, 540, 420, 74, clamp(spring(t, L(7, 'shovel'), 2.4, 8), 0, 1.2));
   });
   const crate = group(job); mesh(box(1.5, 1, 1.5, 0.03), 0xe8b16b, {parent: crate, p: [0, 0.5, 0]}); extras.push(crate);
   fx(L(7, 'deep'), 'gravel', 0.5); fx(L(7, 'shovel') + 0.05, 'buzz', 0.45);
@@ -193,8 +193,16 @@ export const build = (st, words) => {
     k.root.visible = false; lever.visible = true; const q = clamp(spring(t, L(8, 'reverse') - 0.12, 2.2, 8), 0, 1.15); stick.rotation.z = lerp(-0.5, 0.5, q); st.move({p: [1.6, 4.6, 10], q: [0, 1.4, 0], fov: 32}, {p: [0.4, 3.9, 8.2], q: [0, 1.35, 0]}, smooth(prog(t, L(8), 1.3))); end(shop);
     O.text('POUR', 270, 540, 96, {color: q > 0.5 ? '#ff6b6b' : '#8b88a8'}); O.text('MIX', 820, 540, 96, {color: q > 0.5 ? '#8b88a8' : '#8ef06a'}); badge('REVERSE', 540, 380, 160, L(8, 'reverse'), t);
   });
-  fx(L(8, 'reverse') - 0.03, 'clunk', 1); fx(L(8, 'reverse') + 0.15, 'beep', 0.4); fx(L(8, 'reverse') + 0.5, 'beep', 0.35);
+  fx(L(8, 'reverse') - 0.03, 'clunk', 1); 
   const t8 = L(8, 'same');
+  // the gag: the whole truck backs up, brakes, and only then the drum turns
+  const tBk = L(8, 'reverse') + 0.42, tNot = L(8, 'not'), tDr = L(8, 'the', 2);
+  shot('wrong-reverse', tBk, (t) => {
+    const u = Math.min(t, tNot + 0.12) - tBk, x = 1.5 - 2.3 * Math.max(0, u), j = Math.max(0, t - tNot - 0.12), dz = Math.exp(-4 * j) * Math.sin(14 * j) * (j > 0 ? 1 : 0); k.parts(3); put(job, Math.max(-2.2, x), 0, 0); k.roll(Math.max(-2.2, x)); k.body.rotation.z = 0.035 * dz; k.spin(t > tDr ? -(t - tDr) * 0.9 : 0); boil(t);
+    st.move({p: [-8.5, 4.8, 17], q: [0, 1.9, 0], fov: 32}, {p: [-7.6, 4.3, 16], q: [-0.4, 2.1, 0], fov: 32}, smooth(prog(t, tBk, 2.4))); end(job);
+    if (t < tDr) { badge('BEEP BEEP', 540, 430, 120, tBk + 0.1, t < tNot ? t : 0, {color: '#ffd23f'}); O.mark(false, 540, 480, 74, clamp(spring(t, tNot, 2.4, 8), 0, 1.2)); } else badge('THE DRUM!', 540, 440, 150, tDr, t, {color: '#8ef06a'});
+  });
+  fx(tBk + 0.1, 'beep', 0.5); fx(tBk + 0.55, 'beep', 0.5); fx(tNot + 0.12, 'squeak', 0.6); fx(tNot, 'buzz', 0.4); fx(tDr, 'clunk', 0.8);
   shot('backwards', t8 - 0.05, (t) => {
     k.parts(3, true); drumOnly(lab); const x = Math.max(0, t - L(8, 'spinning') + 0.1); k.spin(0.8 - 0.55 * x); const q = ease(t, L(8, 'spinning'), 2.2); k.fill(t, {lvl: lerp(0.0, -0.05, q), push: 0.36 * q, x0: lerp(-2.1, MOUTH, clamp(q * 2)), dir: x > 0 ? -1 : 1, flow: x > 0 ? 0.3 : 0, xb: -1.7});
     flowOut.forEach((f, i) => { const g = clamp(spring(t, L(8, 'screws') + i * 0.2, 2.4, 9), 0, 1.1); f.visible = g > 0.02; f.scale.setScalar(Math.max(0.01, g)); });
@@ -228,9 +236,9 @@ export const build = (st, words) => {
   const t10 = L(10, 'so');
   shot('bridge', L(10) - 0.05, (t) => {
     const x = lerp(-19, -11.6, outCubic(prog(t, L(10) - 0.3, 2.4))); k.parts(4); put(riv, x, 0, 0); k.roll(x); k.spin(t * 0.2); k.body.rotation.z = -0.03 * Math.exp(-3 * Math.max(0, t - L(10) - 1.8)) * Math.sin(10 * Math.max(0, t - L(10) - 1.8)); sign.visible = true;
-    st.move({p: [-4, 6.4, 21], q: [-9.5, 1.6, 0], fov: 31}, {p: [-3.2, 4.8, 17], q: [-8.6, 1.9, 0], fov: 31}, smooth(prog(t, L(10), 3.4))); end(riv); const s = st.px(sign, [0, 3.4, 0.2]), s2 = st.px(sign, [0, 4.2, 0.2]), hpx = Math.abs(s2[1] - s[1]); O.text('NO', s[0], s[1], hpx * 1.05, {color: '#ff4b4b', stroke: 0.12, scale: 1 + 0.35 * Math.max(0, spring(t, L(10, 'no') - 0.05, 2.4, 8))}); badge('30+ TONS', 540, 400, 130, L(10, 'thirty') - 0.1, t);
+    st.move({p: [-4, 6.4, 21], q: [-9.5, 1.6, 0], fov: 31}, {p: [-3.2, 4.8, 17], q: [-8.6, 1.9, 0], fov: 31}, smooth(prog(t, L(10), 3.4))); end(riv); const s = st.px(sign, [0, 3.4, 0.2]), s2 = st.px(sign, [0, 4.2, 0.2]), hpx = Math.abs(s2[1] - s[1]); O.text('NO', s[0], s[1], hpx * 1.05, {color: '#ff4b4b', stroke: 0.12, scale: 1 + 0.35 * Math.max(0, spring(t, L(10, 'close') - 0.05, 2.4, 8))}); badge('30+ TONS', 540, 400, 130, L(10, 'thirty') - 0.1, t);
   });
-  fx(L(10, 'thirty'), 'thump', 0.7); fx(L(10, 'bridge'), 'hiss', 0.5); fx(L(10, 'no'), 'buzz', 0.6);
+  fx(L(10, 'thirty'), 'thump', 0.7); fx(L(10, 'bridge'), 'hiss', 0.5); fx(L(10, 'close'), 'buzz', 0.6);
   shot('booster', t10 - 0.05, (t) => {
     k.parts(5); put(riv, -11.6, 0, 0); k.spin(t * 0.2); const a = L(10, 'axle') - 0.25, q = clamp(spring(t, a, 1.7, 7), 0, 1.12), here = clamp((t - t10 + 0.05) / 0.3); k.boost.rotation.z = lerp(-1.35, 0.385, q); k.boost.scale.setScalar(Math.max(0.01, here)); k.body.position.y = 0.05 * Math.exp(-5 * Math.max(0, t - a - 0.2)) * Math.sin(20 * Math.max(0, t - a - 0.2)) + 0;
     const sp = ease(t, L(10, 'spread') - 0.1, 0.7), xs = [2.75, -0.95, -2.05, -4.82]; push.forEach((p, i) => { const on = clamp(spring(t, a + 0.35 + i * 0.05, 2.3, 9), 0, 1.1); p.visible = on > 0.02 && (i < 3 || sp > 0.02); const len = i === 0 ? 0.75 : i === 3 ? 0.85 * sp : lerp(1.45, 0.9, sp); p.scale.set(on, Math.max(0.02, on * len), on); p.position.set(-11.6 + xs[i], 0.62 + 1.5 * len * on * 0.98, 1.5); });
@@ -263,10 +271,10 @@ export const build = (st, words) => {
   });
   fx(L(12, 'pour') + 0.2, 'slosh', 0.7); fx(L(12, 'slows'), 'motordown', 0.4);
   shot('sugar', L(12, 'even') - 0.05, (t) => {
-    k.root.visible = false; bag.visible = true; const a = L(12, 'plain') - 0.15, q = ease(t, a, 0.35); bag.position.set(0.9, drop(t, L(12, 'even') - 0.15, 0.28) * 3 + 1.1 * q, 0); bag.rotation.z = 1.05 * q; lumps.forEach((c, i) => { const f = t - a - 0.25 - i * 0.035; c.visible = f > 0; const X = -1.6 - rnd(i) * 1.5, y = 2.6 + 0.8 * f - 7 * f * f, rest = 0.15 + (i % 3) * 0.27; c.position.set(lerp(-0.7, X + 0.6, clamp(f / 0.6)), Math.max(rest, y), 0.9 + (rnd(i + 5) - 0.5) * 1.6); c.rotation.set(f * 5 * (y > rest ? 1 : 0), i, 0); });
+    k.root.visible = false; bag.visible = true; const a = L(12, 'little') - 0.15, q = ease(t, a, 0.35); bag.position.set(0.9, drop(t, L(12, 'even') - 0.15, 0.28) * 3 + 1.1 * q, 0); bag.rotation.z = 1.05 * q; lumps.forEach((c, i) => { const f = t - a - 0.25 - i * 0.035; c.visible = f > 0; const X = -1.6 - rnd(i) * 1.5, y = 2.6 + 0.8 * f - 7 * f * f, rest = 0.15 + (i % 3) * 0.27; c.position.set(lerp(-0.7, X + 0.6, clamp(f / 0.6)), Math.max(rest, y), 0.9 + (rnd(i + 5) - 0.5) * 1.6); c.rotation.set(f * 5 * (y > rest ? 1 : 0), i, 0); });
     st.move({p: [1.8, 4.6, 12.5], q: [-0.3, 1.8, 0], fov: 32}, {p: [0.6, 3.8, 11], q: [-0.4, 1.6, 0]}, prog(t, L(12, 'even'), 2)); end(shop); badge('SUGAR WORKS TOO', 540, 380, 104, L(12, 'sugar'), t, {color: '#ff9ec7'}); label('ADMIXTURE', L(12, "that's") + 0.05, t, 540, null, null, 84);
   });
-  fx(L(12, 'plain'), 'gravel', 0.6); fx(L(12, 'sugar') + 0.2, 'pop', 0.4); fx(L(12, "that's") + 0.1, 'ding', 0.5);
+  fx(L(12, 'little'), 'gravel', 0.6); fx(L(12, 'sugar') + 0.2, 'pop', 0.4); fx(L(12, "that's") + 0.1, 'ding', 0.5);
 
   /* 13. rinse */
   const smear = (n, t = 0) => goo.forEach((g, i) => { const q = clamp(n * 1.25 - rnd(i + 3) * 0.25); g.visible = q > 0.02; const x = 1.7 - rnd(i) * 4, s = i % 3 === 0 ? 1 : -1; g.position.set(x, s * (rad(x) - 0.12 - rnd(i + 8) * 0.18), 0.07); g.scale.set(1.2 * q, 0.75 * q, 0.6 * q); void t; });

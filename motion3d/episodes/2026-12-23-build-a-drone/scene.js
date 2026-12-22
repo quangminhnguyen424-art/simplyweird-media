@@ -293,12 +293,12 @@ export const build = (st, words) => {
     const k = smooth(prog(t, tSv, at('but', 5) - tSv)), p = townPos(k * 0.86); d.parts(4); put(town, ...p); d.root.position.y += hover(t); d.root.rotation.y = Math.PI; d.root.rotation.x = 0.26 * Math.sin(Math.PI * clamp(k * 1.05)); d.blades(t); st.sunAt(town, 0, 0, -18);
     pad.visible = true; padPin.visible = true; padPin.position.set(0, 0.2 + 0.4 * Math.abs(Math.sin(t * 4)), -37); padPin.scale.setScalar(1.6); along(route, [p[0], p[1] - 0.4, p[2] - 2], [0, 2.5, -36.5], t, 1, 0.35);
     st.move({p: [0, 17.6, 17], q: [0, 6.4, -9], fov: 38}, {p: [6.5, 15.6, -13], q: [0.4, 4.4, -34]}, k); st.draw(town); st.vignette();
-    if (t < tRH) { battery(540, 400, 0.18, t, false, 0.9); badge('JUST ENOUGH', 540, 545, 84, at('enough'), t, {color: '#5ff0a0'}); } label('RETURN TO HOME', tRH + 0.08, t, 420, null, null, 84);
+    if (t < tRH) { battery(540, 400, 0.18, t, false, 0.9); badge('TURNS BACK IN TIME', 540, 545, 84, at('enough'), t, {color: '#5ff0a0'}); } label('RETURN TO HOME', tRH + 0.08, t, 420, null, null, 84);
   });
   fx(tSv + 0.1, 'whoosh', 0.45); fx(tRH + 0.08, 'ding', 0.55);
 
   /* 10. eyes */
-  const tTr = at('but', 5), tE = at('so', 9), tD = at('two', 5), tOS = at("that's", 5);
+  const tTr = at('but', 5), tE = at('so', 9), tD = at('two', 6), tOS = at("that's", 5);
   const treeX = 5.2, crash = at('through') + 0.12;
   const burst = (t, t0, x) => leaves.forEach((l, i) => { const y = t - t0; l.visible = y > 0; const a = i * 2.4, s = 2 + rnd(i) * 3.4, q = 1 - Math.exp(-3.2 * y); l.position.set(x + Math.cos(a) * s * q, 5.8 + Math.sin(a) * s * q * 0.8 - 1.6 * y * y, 1.2 + rnd(i + 3) * 2 * q); l.rotation.set(a + y * 4, y * 3, a); });
   shot('tree-crash', tTr - 0.05, (t) => {
