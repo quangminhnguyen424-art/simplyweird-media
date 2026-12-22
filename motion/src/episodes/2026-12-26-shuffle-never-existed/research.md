@@ -21,3 +21,6 @@ All drawn in code. 0 Higgsfield image credits.
 
 ## Sound plan
 Real effects per scene in script.json ("sfx"), from Epidemic Sound through Higgsfield; music stops for the main reveal. Voice: ElevenLabs Liam, one take, captions synced to the words.
+
+## Script critique (GPT Astra 6.3, Dec 22)
+- "Every new deck starts in the same order" was too strong: now "New decks usually start in the same order". The last line now says "probably", matching the first. Lines re-recorded with Liam.

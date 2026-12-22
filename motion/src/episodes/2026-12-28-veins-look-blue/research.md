@@ -20,3 +20,6 @@ All drawn in code. 0 Higgsfield image credits.
 
 ## Sound plan
 Real effects per scene in script.json ("sfx"), from Epidemic Sound through Higgsfield; music stops for the main reveal. Voice: ElevenLabs Liam, one take, captions synced to the words.
+
+## Script critique (GPT Astra 6.3, Dec 22)
+- Astra wanted the pixel and octopus lines re-recorded. Kept: the pixel line matches what Kitaoka reports for vein photos, and copper in place of iron matches the National Geographic source.

@@ -20,3 +20,6 @@ All drawn in code. 0 Higgsfield image credits.
 
 ## Sound plan
 Real effects per scene in script.json ("sfx"), from Epidemic Sound through Higgsfield; music stops for the main reveal. Voice: ElevenLabs Liam, one take, captions synced to the words.
+
+## Script critique (GPT Astra 6.3, Dec 22)
+- Added the step from 22 people (47.6%) to 23 people (50.7%) and the note that the model assumes 365 equally likely birthdays.

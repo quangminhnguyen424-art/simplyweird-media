@@ -136,18 +136,20 @@ const Pairs: React.FC = () => {
 };
 
 const Odds: React.FC = () => {
-  const f = useCurrentFrame(); const tip = cue('odds', 'tip'), fi = cue('odds', 'fifty', 1), pc = cue('odds', 'percent'); const over = lerp(f, tip - 4, pc + 6, 0, 1); const v = f < tip - 4 ? lin(f, 2, tip - 4, 0, 47) : 47 + 3.7 * over; const jit = Math.sin(f * 1.4) * (v > 44 ? 0.5 : 1.2); const a = -180 + (Math.min(50.9, v + (over < 1 ? jit : jit * 0.25)) / 100) * 180;
+  const f = useCurrentFrame(); const tip = cue('odds', 'tip'), fi = cue('odds', 'fifty', 1), pc = cue('odds', 'percent'); const over = lerp(f, pc - 8, pc + 6, 0, 1); const v = f < tip - 4 ? lin(f, 2, tip - 4, 0, 47.6) : 47.6 + 3.1 * over; const jit = Math.sin(f * 1.4) * (v > 44 ? 0.5 : 1.2); const a = -180 + (Math.min(50.9, v + (over < 1 ? jit : jit * 0.25)) / 100) * 180;
   const arc = (p: number, r: number) => { const t = Math.PI * (1 - p); return `${540 + Math.cos(t) * r} ${1010 - Math.sin(t) * r}`; };
   return (
     <Stage top="#8C2F45" bottom="#35101F" light="#FFD9C2">
-      <Head y={135} size={f > pc - 6 ? 225 : 118} color={YEL} at={f > pc - 6 ? pc - 6 : 0}>{f > pc - 6 ? '50.7%' : '253 chances'}</Head>
+      <Head y={135} size={f > pc - 6 ? 225 : f > tip - 4 ? 170 : 118} color={YEL} at={f > pc - 6 ? pc - 6 : f > tip - 4 ? tip - 4 : 0}>{f > pc - 6 ? '50.7%' : f > tip - 4 ? '47.6%' : '253 chances'}</Head>
+      {f > tip - 4 && <Tag x={540} y={400} at={tip - 4} size={64} color="#fff">{f > pc - 6 ? '23 people' : '22 people'}</Tag>}
+      <Tag x={540} y={1202} at={8} size={42} color="#ffffffcc">assumes 365 equally likely birthdays</Tag>
       <S>
         {Array.from({length: 40}, (_, i) => { const y = ((random('ty' + i) * 1500 + f * (9 + random('ts' + i) * 8)) % 1500) + 200; return <g key={i} transform={`translate(${random('tx' + i) * 1080} ${y}) rotate(${f * 2 + i * 50})`} opacity={0.3}><rect x={-38} y={-22} width={76} height={44} rx={8} fill={[YEL, PINK, TEAL][i % 3]} /></g>; })}
         <path d={`M ${arc(0, 400)} A 400 400 0 0 1 ${arc(1, 400)}`} fill="none" stroke={INK} strokeWidth={150} strokeLinecap="round" /><path d={`M ${arc(0, 400)} A 400 400 0 0 1 ${arc(0.5, 400)}`} fill="none" stroke="#6C7FD8" strokeWidth={118} strokeLinecap="round" /><path d={`M ${arc(0.5, 400)} A 400 400 0 0 1 ${arc(1, 400)}`} fill="none" stroke={over > 0.9 ? '#7CFFB0' : '#3FAF63'} strokeWidth={118} strokeLinecap="round" /><path d={`M ${arc(0.5, 330)} L ${arc(0.5, 480)}`} stroke="#fff" strokeWidth={14} />
         <text x={215} y={1140} fontFamily="B8" fontSize={54} fill="#fff" textAnchor="middle">no match</text><text x={865} y={1140} fontFamily="B8" fontSize={54} fill="#fff" textAnchor="middle">match</text><text x={540} y={505} fontFamily="B8" fontSize={60} fill="#fff" textAnchor="middle">50%</text>
         <g transform={`rotate(${a} 540 1010)`}><path d="M 540 984 L 880 1010 L 540 1036 Z" fill="#fff" {...stroke} /></g><circle cx={540} cy={1010} r={52} fill={PINK} {...stroke} />
       </S>
-      <Pill text="more likely than not!" x={540} y={1310} at={pc} bg={TEAL} color={INK} size={64} />
+      <Pill text="more likely than not!" x={540} y={1330} at={pc} bg={TEAL} color={INK} size={64} />
     </Stage>
   );
 };

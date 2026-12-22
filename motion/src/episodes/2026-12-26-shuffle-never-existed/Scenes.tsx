@@ -222,11 +222,11 @@ const Catch: React.FC = () => {
   const l = lerp(f, lz - 4, lz + 14, 0, 1);
   return (
     <Stage top="#2FA8D8" bottom="#0B3566" light="#E3F8FF" floor={1190}>
-      <Head y={150} size={f < lz - 4 ? 140 : 125} at={f < lz - 4 ? nw - 5 : lz - 4}>{f < lz - 4 ? <>every <span style={{color: YEL}}>new deck</span></> : <>1 lazy <span style={{color: YEL}}>shuffle</span></>}</Head>
+      <Head y={150} size={f < lz - 4 ? 140 : 125} at={f < lz - 4 ? nw - 5 : lz - 4}>{f < lz - 4 ? <><span style={{color: YEL}}>new decks</span></> : <>1 lazy <span style={{color: YEL}}>shuffle</span></>}</Head>
       <S>
         {[0, 1, 2].map((row) => <g key={row}>{(l > 0.5 ? [0, 7, 1, 8, 2, 9, 3, 10, 4, 11, 5, 12, 6] : [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]).map((i) => { const k = sp(f, nw + 2 + row * 3 + i, 14); const cut = i >= 7; const j = l > 0 ? (cut ? (i - 7) * 2 + 1 : i * 2) : i; const pos = i + (j - i) * l; return <Card key={i} x={150 + (i ? pos * 65 * k : pos * 65)} y={560 + row * 260 - Math.sin(l * Math.PI) * (cut ? 60 : -30)} s={0.82} r={0} id={13 * row + i} />; })}</g>)}
       </S>
-      <Tag x={540} y={350} at={sm} size={60} color="#fff">{f < lz - 4 ? 'A, 2, 3, 4, 5... every time' : 'still easy to copy'}</Tag>
+      <Tag x={540} y={350} at={sm} size={60} color="#fff">{f < lz - 4 ? 'A, 2, 3, 4, 5... usually' : 'still easy to copy'}</Tag>
       <Stamp text="REPEAT!" x={540} y={820} at={rp - 5} size={150} />
       <Huh mood={f > rp ? 'shocked' : 'explaining'} x={900} y={1160} h={250} at={nw} />
     </Stage>
@@ -254,12 +254,12 @@ const End: React.FC = () => {
   const f = useCurrentFrame(); const h = cue('end', 'holding'), nb = cue('end', 'nobody'), sv = cue('end', 'seven');
   return (
     <Stage {...FELT} rays>
-      {f < h - 4 ? <Head y={155} size={150} color={YEL} at={sv - 5}>7 shuffles</Head> : <><Head y={140} size={150} at={h - 4}>THIS ORDER</Head><Head y={300} size={146} color={YEL} at={h}>{f < nb ? 'IS YOURS' : 'IS BRAND NEW'}</Head></>}
+      {f < h - 4 ? <Head y={155} size={150} color={YEL} at={sv - 5}>7 shuffles</Head> : <><Head y={140} size={150} at={h - 4}>THIS ORDER</Head><Head y={300} size={f < nb ? 146 : 112} color={YEL} at={h}>{f < nb ? 'IS YOURS' : 'IS PROBABLY NEW'}</Head></>}
       <S><ellipse cx={540} cy={1160} rx={430} ry={70} fill="#00000040" />
         {f < h - 4 ? <Cascade t={(f * 1.35) % 58} x0={230} x1={850} y={1000} s={1.05} h={430} />
           : Array.from({length: 7}, (_, i) => { const k = sp(f, h - 4 + i * 1.2, 13); const a = (i - 3) * 9 * k; const glow = Math.max(0, Math.sin((f - nb) / 5 - i * 0.6)) * (f > nb ? 34 : 0); return <Card key={i} x={540 + Math.sin(a * 0.01745) * (780 + glow)} y={1610 - Math.cos(a * 0.01745) * (780 + glow) + (1 - k) * 160} s={1.42} r={a} id={ORD2[i + 30]} />; })}</S>
       <Huh mood="laughing" x={870} y={1110} h={290} at={h} />
-      <Pill text="seen before: 0 times" x={410} y={1290} at={nb + 4} bg={PINK} size={58} />
+      <Pill text="repeat odds: almost 0" x={400} y={1290} at={nb + 4} bg={PINK} size={54} />
     </Stage>
   );
 };
