@@ -1739,8 +1739,10 @@
     "https://livescience.com/goldfish-memory.html",
     "https://scienceblog.com/goldfish-memory-myth-months-levers-colours/"
    ],
-   "status": "ready",
-   "style": "classic"
+   "status": "scheduled",
+   "style": "classic",
+   "scheduled_for": "2026-12-24T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7651354102500574714"
   }
  ]
 }
