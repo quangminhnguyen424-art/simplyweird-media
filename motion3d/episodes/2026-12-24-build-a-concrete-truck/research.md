@@ -29,3 +29,8 @@
 
 ## Second opinion
 - GPT Astra 6.3 critique (26.7 ElevenLabs credits). Used: "too heavy to tip" was wrong (dump trucks tip 20 tons), now "No bed to tip"; steep hill instead of any hill; bridge law and axle spacing instead of a bridge that says no; "a little sugar"; new gag where the whole truck backs up first ("Not the truck. The drum!"). Not used: moving the booster axle earlier.
+
+## Review of the final file (Dec 22)
+- 1080x1920, 30 fps, 106 s, no black, frozen or silent stretches; -14.38 LUFS, true peak -4.3 dB, voice about 12 dB over the music. Sound judged by numbers only.
+- Whole video looked at on a 2 fps sheet; round 1 found the bridge shot standing for 5 s, so a wheelbase shot was added. Must-pass 5/5, quality 11/12 (Q6: the ending loops, no call to action; the question is in the first comment).
+- 39 shots. Voice: Liam, ElevenLabs eleven_v4. 0 Higgsfield credits.

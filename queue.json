@@ -1759,6 +1759,22 @@
    "style": "things_explained",
    "scheduled_for": "2026-12-25T08:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1534717098292429540"
+  },
+  {
+   "file": "videos/2026-12-23-build-a-drone.mp4",
+   "kind": "short",
+   "episode": "2026-12-23-build-a-drone",
+   "chapter": 0,
+   "title": "If you build a drone, don't forget the spin",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Quadcopter",
+    "https://ardupilot.org/copter/docs/high-loop-rate-tuning.html",
+    "https://www.hackster.io/news/this-drone-knows-where-it-is-without-gps-3672a3869fe8"
+   ],
+   "status": "scheduled",
+   "style": "build_up",
+   "scheduled_for": "2026-12-23T10:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5205231679240122432"
   }
  ]
 }

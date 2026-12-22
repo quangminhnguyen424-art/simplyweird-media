@@ -1,6 +1,7 @@
 // Usage: node render.mjs SLUG stills 0.5,3,10      -> out/motion3d/SLUG/stills/*.jpg
 //        node render.mjs SLUG shots                 -> one still in the middle of every shot
 //        node render.mjs SLUG video [workers]       -> out/motion3d/SLUG/silent.mp4 (30 fps; FPS=6 before the command gives a quick draft.mp4)
+//        node render.mjs SLUG patch 67.1,70.3         -> patch.mp4: only those seconds, to lay over silent.mp4
 //        node render.mjs SLUG cues                  -> sound cue list as JSON (cues.json)
 import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import {spawn} from 'node:child_process'; import {createRequire} from 'node:module';
 const require = createRequire(import.meta.url);
@@ -23,6 +24,11 @@ else if (mode === 'stills' || mode === 'shots') {
   let ts = arg ? arg.split(',').map(Number) : [];
   if (mode === 'shots') { const s = await p0.evaluate('shots'); ts = s.map(([, a], i) => a + ((s[i + 1]?.[1] ?? dur) - a) * (Number(arg) || 0.6)); console.log(s.map(([n, a]) => `${n}@${a.toFixed(2)}`).join(' ')); fs.readdirSync(path.join(out, 'stills')).forEach((f) => fs.unlinkSync(path.join(out, 'stills', f))); }
   for (const t of ts) { const q = Date.now(); fs.writeFileSync(path.join(out, 'stills', t.toFixed(2).padStart(6, '0') + '.jpg'), await grab(p0, t)); if (ts.length < 6) console.log(t, Date.now() - q, 'ms'); }
+} else if (mode === 'patch') {
+  const [a, b] = arg.split(',').map((x) => Math.round(Number(x) * FPS));
+  const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-c:v', 'mjpeg', '-r', FPS, '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '17', '-pix_fmt', 'yuv420p', '-r', FPS, path.join(out, 'patch.mp4')], {stdio: ['pipe', 'inherit', 'inherit']});
+  for (let f = a; f < b; f++) if (!ff.stdin.write(await grab(p0, f / FPS))) await new Promise((r) => ff.stdin.once('drain', r));
+  ff.stdin.end(); await new Promise((r) => ff.on('close', r)); console.log('patch frames', a, b);
 } else {
   const n = Math.round(dur * FPS), k = Number(arg) || 3, seg = Math.ceil(n / k), t0 = Date.now(); let done = 0;
   const tick = setInterval(() => console.log(`${done}/${n} frames, ${((Date.now() - t0) / 1000).toFixed(0)}s`), 60000);

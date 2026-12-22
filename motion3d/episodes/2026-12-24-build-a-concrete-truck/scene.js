@@ -64,7 +64,7 @@ export const build = (st, words) => {
 
   /* ---------- helpers ---------- */
   // per-shot zoom-out: portrait frames are narrow and the truck is long
-  const ZOOM = {'wrong-reverse': 1.55, hook: 1.54, loop: 1.54, bump: 1.5, soup: 1.22, sock: 1.12, shovel: 1.12, question: 1.12, archi: 1.42, bumper: 1.18, jug: 1.25, sugar: 1.35, realjob: 1.1, sets: 1.2, sink: 1.5, lever: 1.4, jackhammer: 1.3, leftover: 1.45, cantstop: 1.5, stuck: 1.5, rock: 1.45, bridge: 1.5, booster: 1.42}, mv0 = st.move.bind(st); let Z = 1;
+  const ZOOM = {'too-close': 1.4, 'wrong-reverse': 1.55, hook: 1.54, loop: 1.54, bump: 1.5, soup: 1.22, sock: 1.12, shovel: 1.12, question: 1.12, archi: 1.42, bumper: 1.18, jug: 1.25, sugar: 1.35, realjob: 1.1, sets: 1.2, sink: 1.5, lever: 1.4, jackhammer: 1.3, leftover: 1.45, cantstop: 1.5, stuck: 1.5, rock: 1.45, bridge: 1.5, booster: 1.42}, mv0 = st.move.bind(st); let Z = 1;
   st.move = (a, b, k0, shake, t) => mv0({...a, fov: (a.fov || 36) * Z}, {...b, fov: (b.fov || a.fov || 36) * Z}, k0, shake, t);
   const shots = [], sfx = [], hum = [];
   const shot = (name, start, run) => shots.push({name, at: start, run});
@@ -239,6 +239,14 @@ export const build = (st, words) => {
     st.move({p: [-4, 6.4, 21], q: [-9.5, 1.6, 0], fov: 31}, {p: [-3.2, 4.8, 17], q: [-8.6, 1.9, 0], fov: 31}, smooth(prog(t, L(10), 3.4))); end(riv); const s = st.px(sign, [0, 3.4, 0.2]), s2 = st.px(sign, [0, 4.2, 0.2]), hpx = Math.abs(s2[1] - s[1]); O.text('NO', s[0], s[1], hpx * 1.05, {color: '#ff4b4b', stroke: 0.12, scale: 1 + 0.35 * Math.max(0, spring(t, L(10, 'close') - 0.05, 2.4, 8))}); badge('30+ TONS', 540, 400, 130, L(10, 'thirty') - 0.1, t);
   });
   fx(L(10, 'thirty'), 'thump', 0.7); fx(L(10, 'bridge'), 'hiss', 0.5); fx(L(10, 'close'), 'buzz', 0.6);
+  shot('too-close', L(10, 'says') - 0.05, (t) => {
+    const a = L(10, 'says'), w = L(10, 'wheels') - 0.1, q = outCubic(prog(t, w, 0.45)), c = O.c; k.parts(4); put(riv, -11.6, 0, 0); k.spin(t * 0.2); boil(t);
+    st.move({p: [-11.6, 2.8, 20], q: [-11.6, 1.5, 0], fov: 30}, {p: [-11.6, 2.6, 18], q: [-11.6, 1.5, 0], fov: 30}, smooth(prog(t, a, 2.6))); end(riv);
+    if (q > 0.01) { const l = st.px(k.root, [-2.05, 0, 1.1]), r = st.px(k.root, [2.75, 0, 1.1]), y = Math.max(l[1], r[1]) + 60, m = (l[0] + r[0]) / 2, x0 = lerp(m, l[0], q), x1 = lerp(m, r[0], q);
+      for (const [col, lw] of [['#1d1836', 34], ['#ff5a5a', 18]]) { c.save(); c.strokeStyle = col; c.lineWidth = lw; c.lineCap = c.lineJoin = 'round'; c.beginPath(); c.moveTo(x0, y); c.lineTo(x1, y); c.moveTo(x0, y - 38); c.lineTo(x0, y + 38); c.moveTo(x1, y - 38); c.lineTo(x1, y + 38); c.stroke(); c.restore(); } }
+    badge('TOO CLOSE', 540, 440, 140, L(10, 'close') - 0.1, t, {color: '#ff6b6b'});
+  });
+  fx(L(10, 'wheels') - 0.05, 'whoosh', 0.4);
   shot('booster', t10 - 0.05, (t) => {
     k.parts(5); put(riv, -11.6, 0, 0); k.spin(t * 0.2); const a = L(10, 'axle') - 0.25, q = clamp(spring(t, a, 1.7, 7), 0, 1.12), here = clamp((t - t10 + 0.05) / 0.3); k.boost.rotation.z = lerp(-1.35, 0.385, q); k.boost.scale.setScalar(Math.max(0.01, here)); k.body.position.y = 0.05 * Math.exp(-5 * Math.max(0, t - a - 0.2)) * Math.sin(20 * Math.max(0, t - a - 0.2)) + 0;
     const sp = ease(t, L(10, 'spread') - 0.1, 0.7), xs = [2.75, -0.95, -2.05, -4.82]; push.forEach((p, i) => { const on = clamp(spring(t, a + 0.35 + i * 0.05, 2.3, 9), 0, 1.1); p.visible = on > 0.02 && (i < 3 || sp > 0.02); const len = i === 0 ? 0.75 : i === 3 ? 0.85 * sp : lerp(1.45, 0.9, sp); p.scale.set(on, Math.max(0.02, on * len), on); p.position.set(-11.6 + xs[i], 0.62 + 1.5 * len * on * 0.98, 1.5); });
