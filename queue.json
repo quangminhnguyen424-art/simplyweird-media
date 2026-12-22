@@ -1773,11 +1773,13 @@
     "https://pmc.ncbi.nlm.nih.gov/articles/PMC5928569",
     "https://www.chem.purdue.edu/chemsafety/Training/PPETrain/dblevels",
     "https://response.restoration.noaa.gov/node/371",
-    "https://nautil.us/the-sound-so-loud-that-it-circled-the-earth-four-times-235130/",
+    "https://nautil.us/the-sound-so-loud-that-it-circled-the-earth-four-times-235101/",
     "https://apps.dtic.mil/sti/pdfs/AD0653129.pdf"
    ],
-   "status": "ready",
-   "style": "ladder"
+   "status": "scheduled",
+   "style": "ladder",
+   "scheduled_for": "2026-12-24T20:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6125860764774546870"
   }
  ]
 }

@@ -17,7 +17,7 @@
 - 150 dB = jet take-off at 25 m (82 ft): https://www.chem.purdue.edu/chemsafety/Training/PPETrain/dblevels
 - Battery four seconds (computed): 150 dB at 1 m = 1,000 W/m2 x 12.6 m2 = 12.6 kW of sound; a 15 Wh battery holds 54 kJ = 4.3 s, with a perfect speaker.
 - 165 dB peak = 0.5 psi, where windows usually shatter (0.5 to 1 psi): NOAA ALOHA, https://response.restoration.noaa.gov/node/371
-- Krakatoa 1883: about 172 dB at 100 miles: https://nautil.us/the-sound-so-loud-that-it-circled-the-earth-four-times-235130/
+- Krakatoa 1883: about 172 dB at 100 miles: https://nautil.us/the-sound-so-loud-that-it-circled-the-earth-four-times-235101/
 - Eardrum rupture threshold about 5 psi = 185 dB peak: https://apps.dtic.mil/sti/pdfs/AD0653129.pdf (dB value computed). Some charts say 150 to 160 dB; we use the measured pressure figure and say "start to".
 - 194 dB: the trough of the wave reaches zero pressure (1 atm = 101,325 Pa peak = 194 dB); above it, a shock wave: Guinness, Science ABC, Hearing Health & Technology Matters.
 - 1,100 dB (computed): 1e98 W/m2 for one second over a 1 m sphere = 1.3e99 J = 1.4e82 kg, Schwarzschild radius about 2e55 m, far larger than the observable universe (4.4e26 m). Shown with the label "(JUST THE MATH)".
