@@ -1,0 +1,20 @@
+[
+ {"id": "hook", "say": "First day as an escalator installer. The new mall opens on Monday.", "sfx": [{"file": "rumble.wav", "at": 0.2, "gain": 0.4}]},
+ {"id": "gus", "say": "This is Gus. Gus sweeps. Everything. All day long. With the same old broom.", "sfx": [{"file": "scrape.wav", "at": 1.6, "gain": 0.35}, {"file": "scrape.wav", "at": 3.4, "gain": 0.35}]},
+ {"id": "job", "say": "Your job is the big escalator. The inspector comes on Friday. Fail, and the mall opens without it.", "sfx": [{"file": "slam.wav", "at": 3.4, "gain": 0.5}]},
+ {"id": "brush", "say": "You spot ugly brushes along both sides. Must be for cleaning shoes. So you take them off. Sleek.", "sfx": [{"file": "pop.wav", "at": 3.6, "gain": 0.4}, {"file": "pop.wav", "at": 4.1, "gain": 0.4}]},
+ {"id": "ride", "say": "Test ride. A worker in soft rubber clogs stands right at the edge.", "sfx": [{"file": "whoosh.wav", "at": 0.3, "gain": 0.4}]},
+ {"id": "gap", "say": "Here's the problem. The steps move. The metal side panel, called the skirt, does not. Between them is a gap thinner than a pencil.", "sfx": [{"file": "tick.wav", "at": 5.5, "gain": 0.4}]},
+ {"id": "pull", "say": "The soft shoe rubs against the still skirt while the step carries it up. The rubbing grabs the rubber and drags it into the gap.", "sfx": [{"file": "screech.wav", "at": 3.8, "gain": 0.35}]},
+ {"id": "stop", "say": "Emergency stop! The clog is chewed up. The foot is fine. This time.", "sfx": [{"file": "buzzer.wav", "at": 0.1, "gain": 0.4}, {"file": "thud.wav", "at": 1.2, "gain": 0.4}]},
+ {"id": "real", "say": "This really happens. From 2006 to mid 2008, U.S. safety regulators counted seventy-seven escalator entrapments. Nearly all involved soft clogs and slides.", "sfx": [{"file": "tick.wav", "at": 4.5, "gain": 0.4}]},
+ {"id": "try2", "say": "Try two. Close the gap. But the steps have to slide past the skirt, so it can never be zero. California allows up to three sixteenths of an inch on each side.", "sfx": [{"file": "scrape.wav", "at": 1.5, "gain": 0.3}]},
+ {"id": "try3", "say": "Try three. A giant sign: stand in the middle. Nobody reads signs on an escalator.", "sfx": [{"file": "slam.wav", "at": 1.6, "gain": 0.45}]},
+ {"id": "night", "say": "Thursday night. No ideas left. Gus sweeps past.", "sfx": [{"file": "scrape.wav", "at": 2.2, "gain": 0.35}]},
+ {"id": "eureka", "say": "His bristles push the dust away, and never scratch the floor. Wait a second.", "sfx": [{"file": "ding.wav", "at": 2.8, "gain": 0.5}]},
+ {"id": "explain", "say": "That's the job of those brushes. They're called skirt deflectors. When a shoe touches them, they push it back toward the middle, away from the gap.", "sfx": [{"file": "whoosh.wav", "at": 4.0, "gain": 0.35}]},
+ {"id": "fix", "say": "You put every brush back, along the whole ride, on both sides.", "sfx": [{"file": "pop.wav", "at": 1.2, "gain": 0.4}, {"file": "pop.wav", "at": 1.8, "gain": 0.4}]},
+ {"id": "pass", "say": "Friday. The inspector checks the gap, the brushes and the stop buttons. Pass.", "sfx": [{"file": "stamp.wav", "at": 4.3, "gain": 0.55}, {"file": "ding.wav", "at": 4.6, "gain": 0.4}]},
+ {"id": "tip", "say": "So when you ride, stand in the middle of the step, and keep your feet off the sides.", "sfx": [{"file": "beep.wav", "at": 0.3, "gain": 0.3}]},
+ {"id": "end", "say": "Opening day. Gus rides up, and cleans his shoes on the brushes. Of course he does.", "sfx": [{"file": "scrape.wav", "at": 2.4, "gain": 0.35}, {"file": "pop.wav", "at": 4.0, "gain": 0.4}]}
+]
