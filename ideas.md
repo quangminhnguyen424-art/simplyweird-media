@@ -34,6 +34,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 
 - [x] does ice melt faster in salt water? (no: cold meltwater floats on denser salt water as a blanket, no convection; fresh: cold melt sinks, warm rises; one home test ~2x as long; road salt works by touching + lower freezing point; NASA: Arctic melt freshens North Atlantic, harder to sink, AMOC can slow; NOAA 1,000-yr loop; food-colouring tip; loop ending) (2026-12-18-ice-melts-slower-salt-water)
 - [x] why do sidewalks have lines? (story format: you're the engineer; drying shrinkage ~0.05% = >1/2 in per 100 ft, ground grips the bottom, +1% water -> ~+3% shrinkage, chocolate-bar eureka, contraction joint 1/4 deep every 2-3x thickness in ft (4 in -> 8-12 ft), cut within hours; crack hides in the groove; loop ending) (2026-12-20-sidewalk-lines-planned-cracks)
+- [x] Why do escalators have brushes? Things Explained story: rookie installer removes the "shoe cleaning" brushes, soft clog gets dragged toward the step-to-skirt gap, Gus's broom is the eureka (CPSC 77 entrapments 2006-08, gap max 3/16 in) (2026-12-27-escalator-brushes)
 
 ## Countdown lists (use the `Counter` "n/N" bar, one item per scene)
 - [x] 5 animals with superpowers that sound fake (2026-12-08-animal-superpowers-sound-fake)
