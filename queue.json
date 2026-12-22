@@ -1844,8 +1844,10 @@
     "https://en.wikipedia.org/wiki/Traffic_signal_preemption",
     "https://www.dhs.gov/publication/ambulance-patient-guidebook"
    ],
-   "status": "ready",
-   "style": "build-up"
+   "status": "scheduled",
+   "style": "build-up",
+   "scheduled_for": "2026-12-28T20:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-2077529959978876869"
   }
  ]
 }
