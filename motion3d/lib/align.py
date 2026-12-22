@@ -4,7 +4,7 @@ Each script line is found between pauses, then its words are aligned inside it. 
 import json, re, subprocess, sys
 from pocketsphinx import Decoder
 EXTRA = {  # words missing from the dictionary
- "admixture": "AE D M IH K S CH ER", "archimedes": "AA R K AH M IY D IY Z", "jackhammer": "JH AE K HH AE M ER", "gps": "JH IY P IY EH S", "rudder": "R AH D ER",
+ "admixture": "AE D M IH K S CH ER", "archimedes": "AA R K AH M IY D IY Z", "jackhammer": "JH AE K HH AE M ER", "gps": "JH IY P IY EH S", "rudder": "R AH D ER", "icebreaking": "AY S B R EY K IH NG", "icebreaker": "AY S B R EY K ER", "waterline": "W AO T ER L AY N", "bubbler": "B AH B L ER", "nutcracker": "N AH T K R AE K ER", "heeling": "HH IY L IH NG", "wiggle": "W IH G AH L",
   "lidar": "L AY D AA R", "springy": "S P R IH NG IY", "bedsheet": "B EH D SH IY T",  "drifting": "D R IH F T IH NG", "satellites": "S AE T AH L AY T S", "spinner": "S P IH N ER", "props": "P R AA P S",
 }
 def align(pcm, words):
