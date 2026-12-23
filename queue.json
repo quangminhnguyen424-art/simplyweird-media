@@ -1778,6 +1778,21 @@
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7634776599414195819"
   },
   {
+   "file": "videos/2026-12-27-bulls-hate-red.mp4",
+   "kind": "short",
+   "episode": "2026-12-27-bulls-hate-red",
+   "chapter": 0,
+   "title": "Do bulls really hate red?",
+   "sources": [
+    "https://www.livescience.com/33700-bulls-charge-red.html",
+    "https://en.wikipedia.org/wiki/Muleta"
+   ],
+   "status": "scheduled",
+   "style": "classic",
+   "scheduled_for": "2026-12-25T17:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5506911310324742924"
+  },
+  {
    "file": "videos/2026-12-31-build-an-excavator.mp4",
    "kind": "short",
    "episode": "2026-12-31-build-an-excavator",
