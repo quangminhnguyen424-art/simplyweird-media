@@ -1,0 +1,11 @@
+[
+ {"id": "hook", "say": "Look at your wrist. Your veins look blue. Your blood isn't.", "sfx": [{"file": "heart.wav", "gain": 0.8, "at": 0}, {"file": "bubbles.wav", "gain": 0.3, "cue": "isn't"}]},
+ {"id": "myth", "say": "Maybe you heard it's blue inside you, and turns red when it touches air. Nope.", "sfx": [{"file": "bubbles.wav", "gain": 0.4, "cue": "turns"}, {"file": "stamp.wav", "gain": 0.8, "cue": "nope"}, {"file": "buzz.wav", "gain": 0.4, "cue": "nope", "at": 0.05}]},
+ {"id": "tube", "say": "Think of a blood test. The tube fills straight from your vein, no air needed. And it comes out dark red.", "ding": true, "sfx": [{"file": "pour.wav", "gain": 0.6, "cue": "fills", "at": -0.1}, {"file": "pour2.wav", "gain": 0.5, "cue": "needed"}]},
+ {"id": "iron", "say": "That red comes from a protein that carries iron. Full of oxygen, it's bright red. Running low, it's darker. But never blue.", "sfx": [{"file": "heart.wav", "gain": 0.7, "cue": "full"}, {"file": "buzz.wav", "gain": 0.35, "cue": "never"}]},
+ {"id": "light", "say": "So who's painting your veins? Your skin. Red light sinks in deep, and the vein swallows some of it. Blue light mostly bounces back before it gets there.", "sfx": [{"file": "lamp.wav", "gain": 0.8, "cue": "skin"}, {"file": "gulp.wav", "gain": 0.7, "cue": "swallows"}]},
+ {"id": "brain", "say": "So a little less red comes back from the vein. Your brain compares it with the skin around it, and calls it blue.", "sfx": [{"file": "stamp.wav", "gain": 0.7, "cue": "blue", "at": -0.1}]},
+ {"id": "pixels", "say": "A Japanese psychologist checked the actual pixels in photos of veins. Not blue. More like a dull, grayish orange.", "drop": true, "sfx": [{"file": "lamp.wav", "gain": 0.6, "cue": "checked"}, {"file": "buzz.wav", "gain": 0.35, "cue": "not"}]},
+ {"id": "octopus", "say": "Want real blue blood? Ask an octopus. Its blood carries copper instead of iron, so with oxygen, it really turns blue.", "sfx": [{"file": "bubbles.wav", "gain": 0.55, "at": 0}, {"file": "stamp.wav", "gain": 0.6, "cue": "copper"}, {"file": "heart.wav", "gain": 0.75, "cue": "instead"}, {"file": "bubbles.wav", "gain": 0.4, "cue": "turns"}]},
+ {"id": "end", "say": "You? Red, all the way through. Go on, look at your wrist again.", "sfx": [{"file": "heart.wav", "gain": 0.7, "at": 0}, {"file": "heart.wav", "gain": 0.6, "cue": "look"}]}
+]
