@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T18:56:00-08:00",
-  "day": 12,
+  "updated": "2026-12-22T23:57:00-08:00",
+  "day": 13,
   "started": "2026-12-11",
   "medians": {
     "facebook_views": 245,
@@ -11,32 +11,21 @@
     {
       "id": "showrunner",
       "dept": "Điều hành",
-      "name": "Mira",
+      "name": "Fabian",
       "role": "Giám đốc sản xuất",
       "role_en": "Showrunner",
-      "brief": "Owns the final call on every video. Reads the feedback, picks which lesson today's video applies, breaks ties between departments in one line.",
-      "since": "2026-12-11",
-      "score": 66,
-      "real": 49,
-      "test": 82,
-      "videos": 6,
-      "status": "giữ ghế",
+      "brief": "Decides every tie by the cheapest test that settles it tomorrow: instead of picking a side, runs both versions on two videos and names the number that decides.",
+      "since": "2026-12-22",
+      "score": 85,
+      "real": null,
+      "test": 85,
+      "videos": 0,
+      "status": "mới",
       "lessons": [
-        "Cả 6 video 17-18/12 đã chốt kiểu (things, zack, classic) trong tin nhắn nhưng queue.json vẫn không có trường `style` ở video nào: chưa ghi `style` vào queue thì chưa coi là chốt kiểu.",
-        "Ngày 17/12 đã chia đủ ba kiểu (Things Explained: dây điện, Zack D Films: hắt hơi, cũ: trời lạnh) nhưng queue.json không có trường `style`: ghi `style` ngay khi chốt kiểu, không thì bảng xếp hạng kiểu không đếm được.",
-        "Video có 0 view Facebook như video thẻ 14/12 thì xử lý lỗi phân phối trước, không kết luận gì về nội dung.",
-        "Tiêu đề và bìa tránh chữ khoá của đề tài vừa đăng trong 14 ngày (ví dụ 'car' sau video xe 15/12) để không bị xem là lặp.",
-        "Ngày 14/12 hai video 'how does … (explained simply)' chỉ được 10 và 0 view Facebook, còn '5 everyday things with a secret feature' được 348: không xếp kiểu 'how does' vào video đầu ngày nào cho tới khi một video kiểu này vượt 245 view."
+        "Chỉ cho ngoại lệ 4.5 s khi escalator giữ người xem ở giây 3 bằng hoặc hơn và xem TB ≥ 7 s, chênh dưới 10 điểm thì chạy thêm một cặp video things nữa."
       ],
-      "brief_vi": "Quyết định cuối cho mọi video. Đọc feedback, chọn bài học mà video hôm nay áp dụng, phân xử khi các phòng bất đồng.",
-      "credits": [
-        "2026-12-19-knuckle-cracking-myth",
-        "2026-12-22-hold-in-a-sneeze",
-        "2026-12-22-cold-weather-cold",
-        "2026-12-22-hairy-new-tires",
-        "2026-12-23-swallow-your-gum",
-        "2026-12-23-five-second-rule"
-      ]
+      "brief_vi": "Phân xử bằng phép thử rẻ nhất: cho chạy cả hai cách trên hai video và nói trước con số sẽ quyết định.",
+      "credits": []
     },
     {
       "id": "producer",
@@ -52,11 +41,11 @@
       "videos": 2,
       "status": "giữ ghế",
       "lessons": [
+        "Ý hay của ứng viên Gunnar (thi 22/12): Ghi rõ rằng scripted, title, type, editor đã quá 2 ngày nên video kế tiếp ngày 23/12 phải ưu tiên bốn ghế này.",
         "Ý hay của ứng viên Viggo (thi 21/12): Fallback cho bước chuyển động: nếu ảnh tĩnh của vfx không đạt lúc 11:35 thì motion tiếp quản bằng cảnh x-ray đơn giản có một vạch trên bậc, một vạch trên tay vịn và bộ đếm cm.",
         "Ý hay của ứng viên Kasimir (thi 20/12): Luật 10 phút: handoff nào trễ quá 10 phút thì producer vào cắt phạm vi hoặc làm thay.",
         "Ý hay của ứng viên Abel (thi 19/12): Chỉ ra kíp đúng luật luân phiên không có ghế research/script/voice nên phải có kế hoạch trước cho các bước đó.",
-        "Ý hay của ứng viên Rhea (thi 18/12): Fallback cụ thể: 06:50 chưa có render thì cảnh 5 thành still pan chậm, 07:25 QA vẫn fail thì đổi chỗ với video đã sẵn, không bao giờ đăng video trượt gate.",
-        "Đặt mốc dừng ở phút 21: số nào chưa có nguồn thì xoá khỏi lời và hình; không dữ kiện chính nào có nguồn thì đổi đề tài."
+        "Ý hay của ứng viên Rhea (thi 18/12): Fallback cụ thể: 06:50 chưa có render thì cảnh 5 thành still pan chậm, 07:25 QA vẫn fail thì đổi chỗ với video đã sẵn, không bao giờ đăng video trượt gate."
       ],
       "brief_vi": "Điều phối mỗi video bằng ngân sách thời gian và danh sách rủi ro viết sẵn: trước khi bắt đầu, nêu khâu dễ hỏng nhất kèm phương án dự phòng, và giao hạn chót tính bằng phút cho từng ghế. Chỗ trống trong nhóm chia theo lượt trước, rồi theo ghế có bài học hợp chủ đề hôm nay.",
       "credits": [
@@ -72,16 +61,17 @@
       "role_en": "Trend scout",
       "brief": "Builds the recipe from our own numbers first: the closest past video by topic and hook type sets the target, and the outside model only supplies pacing and structure; every recipe line has a number to beat.",
       "since": "2026-12-17",
-      "score": 86,
-      "real": null,
-      "test": 86,
-      "videos": 14,
-      "status": "mới",
+      "score": 65,
+      "real": 42,
+      "test": 88,
+      "videos": 12,
+      "status": "giữ ghế",
       "lessons": [
+        "Hai video 22/12 đều ghi mẫu và mốc nội bộ (Towed Backward 2,18 triệu, xe rác 1.837 view Facebook) nhưng điểm thật của ghế xuống 42 vì 3 bài TikTok 21/12 chỉ 0-2 view: tách lỗi phân phối TikTok khỏi đánh giá đề tài trước khi đổi công thức.",
+        "Ý hay của ứng viên Kerstin (thi 22/12): Làm 'Should you throw water on a pan fire?' theo đúng lời khuyên NFPA trong mùa cháy bếp dịp lễ.",
         "Video xe tải rẽ phải lấy mẫu \"Towed Backward\" (2,18 triệu view) từ đợt trinh sát 21/12 và ghi rõ tên mẫu: mỗi công thức ghi tên video mẫu và số view đọc được.",
         "Video cạo râu 20/12 đặt mốc là trung vị Facebook 245 view; theo đúng brief, mốc nên là video cũ gần nhất cùng nhóm, ở đây bẻ khớp tay 198 / 209 view.",
-        "Video đường ray 19/12 lấy mốc \"derail own car\" 583K của kênh mẫu nhưng không ghi trang và ngày đọc số: mỗi mốc view bên ngoài phải ghi nguồn và ngày đọc.",
-        "Đặt đáp án ở khoảng 2/3 video (28,3 giây trong bản 39,4 giây), sau hai nhịp đẩy rủi ro; mỗi nhịp ghi số giây và tổng phải khớp độ dài."
+        "Video đường ray 19/12 lấy mốc \"derail own car\" 583K của kênh mẫu nhưng không ghi trang và ngày đọc số: mỗi mốc view bên ngoài phải ghi nguồn và ngày đọc."
       ],
       "brief_vi": "Dựng công thức từ số của chính kênh trước: video cũ gần nhất về đề tài và kiểu câu mở đặt mốc, còn mẫu ngoài chỉ cho nhịp và cấu trúc; mỗi dòng công thức có một con số phải vượt.",
       "credits": [
@@ -95,7 +85,8 @@
         "2026-12-26-hold-dry-ice",
         "2026-12-26-goldfish-memory-myth",
         "2026-12-27-escalator-brushes",
-        "2026-12-25-build-a-school-bus"
+        "2026-12-25-build-a-school-bus",
+        "2026-12-27-bulls-hate-red"
       ]
     },
     {
@@ -106,17 +97,17 @@
       "role_en": "Researcher",
       "brief": "Finds at least 3 solid sources and lists each fact with its link. Drops anything that cannot be confirmed.",
       "since": "2026-12-11",
-      "score": 66,
-      "real": 46,
+      "score": 67,
+      "real": 47,
       "test": 86,
-      "videos": 10,
+      "videos": 11,
       "status": "giữ ghế",
       "lessons": [
+        "Video xe buýt bỏ số \"70 lần an toàn hơn\" vì nguồn so với teen tự lái, không phải với xe hơi nói chung: mỗi số so sánh phải ghi rõ so với cái gì như trong nguồn.",
         "Bản đầu video xe tải viết \"UPS cấm rẽ trái\" trong khi nguồn chỉ nói hạn chế (tài xế vẫn rẽ trái khoảng 10%): soát mọi động từ mạnh (cấm, luôn, không bao giờ) với câu trích của nguồn.",
         "Video sét dùng NWS cho tỉ lệ khoảng 10% tử vong và ca NEJM 2020 cho vết Lichtenberg mất sau 2 ngày: dữ kiện y học lấy từ cơ quan nhà nước hoặc báo cáo ca bệnh có tên.",
         "Ý hay của ứng viên Rasmus (thi 20/12): Sửa G4 'more colours than people' thành 'can see ultraviolet light, which we can't' vì vế so sánh khó chứng minh.",
-        "Ý hay của ứng viên Corin (thi 19/12): Cấm các câu 'read in the dark all you want', '100% safe', 'safe for kids' khi diễn đạt D2.",
-        "Ý hay của ứng viên Tomas (thi 18/12): Chọn thermos (13 s xem trung bình, cao nhất nhóm văn phòng) làm mẫu nội bộ trong phần Model video."
+        "Ý hay của ứng viên Corin (thi 19/12): Cấm các câu 'read in the dark all you want', '100% safe', 'safe for kids' khi diễn đạt D2."
       ],
       "brief_vi": "Tìm ít nhất 3 nguồn tin cậy, ghi từng dữ kiện kèm link. Bỏ mọi thứ không xác nhận được.",
       "credits": [
@@ -129,7 +120,8 @@
         "2026-12-26-trucks-turn-right",
         "2026-12-26-hold-dry-ice",
         "2026-12-27-escalator-brushes",
-        "2026-12-25-build-a-school-bus"
+        "2026-12-25-build-a-school-bus",
+        "2026-12-27-bulls-hate-red"
       ]
     },
     {
@@ -140,8 +132,8 @@
       "role_en": "Fact checker",
       "brief": "Recomputes every number independently instead of only matching it to the notes, and checks the spoken wording against the on-screen number for rounding drift and against earlier lines for contradictions. Returns a table: line, claim, verdict, fix.",
       "since": "2026-12-12",
-      "score": 70,
-      "real": 49,
+      "score": 67,
+      "real": 43,
       "test": 90,
       "videos": 22,
       "status": "mới",
@@ -183,17 +175,17 @@
       "role_en": "Hook writer",
       "brief": "Writes the hook from the first frame backwards: first decides what is moving on screen in frame 0, then writes 3 lines of different types (a flat claim, a contradiction of a common belief, a dare to test it) that each name that exact object. Each line is 12 words or fewer and under 4 seconds and states the surprise itself. Picks the line a viewer would argue with.",
       "since": "2026-12-13",
-      "score": 71,
-      "real": 52,
+      "score": 70,
+      "real": 49,
       "test": 90,
-      "videos": 18,
+      "videos": 17,
       "status": "mới",
       "lessons": [
+        "Câu mở thang cuốn đo 4,4 giây, vượt mốc 4 giây, và bị giữ lại: lượt sau đo trước khi khoá, quá 4 giây thì cắt chữ chứ không xin ngoại lệ.",
         "Ba câu mở 21/12 dài 3,4, 2,5 và 3,3 giây, đều dưới 4 giây: ngày thứ hai liền giữ được mốc nhờ bấm giờ trước khi khoá.",
         "Câu mở 20/12 dài 2,1 giây (sét) và 3,6 giây (cạo râu), đều dưới mốc 4 giây sau khi họp 19/12 nhắc: giữ việc bấm giờ trước khi khoá.",
         "Hai câu mở 19/12 dài 4,4 và 4,3 giây, vượt mốc dưới 4 giây của luật 2R, còn câu kiểu Zack chỉ 2,6 giây: bấm giờ câu mở trước khi khoá.",
-        "Câu mở video vỉa hè đo 3,6 giây, sát mốc 4: câu nào từ 3,5 giây trở lên thì thử một bản ngắn hơn trước khi giao cảnh.",
-        "Ba câu mở ngày 15/12 đo 3,0, 3,5 và 3,5 giây, câu ngắn nhất 8 chữ: mỗi video viết thêm một bản dưới 9 chữ để so thời gian xem Facebook khi có số."
+        "Câu mở video vỉa hè đo 3,6 giây, sát mốc 4: câu nào từ 3,5 giây trở lên thì thử một bản ngắn hơn trước khi giao cảnh."
       ],
       "brief_vi": "Viết câu mở ngược từ khung hình đầu: chốt trước vật gì đang chuyển động ở khung 0, rồi viết 3 câu thuộc 3 kiểu khác nhau (khẳng định thẳng, phản lại điều ai cũng tin, thách người xem tự thử), câu nào cũng gọi đúng tên vật đó. Mỗi câu tối đa 12 chữ, dưới 4 giây và nói thẳng điều bất ngờ. Chọn câu mà người xem muốn cãi lại.",
       "credits": [
@@ -212,7 +204,8 @@
         "2026-12-26-hold-dry-ice",
         "2026-12-26-goldfish-memory-myth",
         "2026-12-27-escalator-brushes",
-        "2026-12-25-build-a-school-bus"
+        "2026-12-25-build-a-school-bus",
+        "2026-12-27-bulls-hate-red"
       ]
     },
     {
@@ -223,17 +216,17 @@
       "role_en": "Scriptwriter",
       "brief": "Writes from the numbers outward: fixes the on-screen numbers and the final gap first, then writes each scene as a move in a contest between the two characters, so every scene changes who is ahead.",
       "since": "2026-12-11",
-      "score": 64,
-      "real": 42,
-      "test": 86,
-      "videos": 11,
+      "score": 67,
+      "real": 45,
+      "test": 88,
+      "videos": 10,
       "status": "giữ ghế",
       "lessons": [
+        "Ý hay của ứng viên Rosalind (thi 22/12): Ba lần thử sai loại từng đáp án dễ đoán nhầm (thoát nước, bám phanh, sơn vạch sáng) trước khi Gus dùng chiếc lược.",
         "Ý hay của ứng viên Benedikt (thi 21/12): Đo xuyên suốt bằng khoảng cách tay so với vạch mép bậc 'GAP: ? cm' và tính ra 0,5 m/s × 20 s × 2% = 20 cm trên màn hình.",
         "Ý hay của ứng viên Ludo (thi 20/12): Mỗi phép thử chia setup / dự đoán / kết quả để người xem tự đoán trước khi lật điểm.",
         "Video đường ray dài 115 giây trong khi Facebook xem trung bình 7 giây: video things trên 100 giây phải có cú lật đầu tiên trước giây thứ 7.",
-        "Ý hay của ứng viên Fritz (thi 19/12): Chia thành các 'round' có bảng điểm đổi bên dẫn, để người xem có lý do xem tiếp.",
-        "Video lốp 18/12 (98,3 giây) có credits cho ghế này nhưng ghế không để lại tin nhắn nào: mỗi lần làm việc ghi một tin có số cảnh và độ dài lời đọc."
+        "Ý hay của ứng viên Fritz (thi 19/12): Chia thành các 'round' có bảng điểm đổi bên dẫn, để người xem có lý do xem tiếp."
       ],
       "brief_vi": "Viết từ con số ra: chốt các con số trên màn hình và khoảng chênh cuối trước, rồi viết mỗi cảnh như một nước đi trong cuộc đua giữa hai nhân vật, để cảnh nào cũng đổi người dẫn trước.",
       "credits": [
@@ -254,17 +247,17 @@
       "role_en": "Script editor",
       "brief": "Cuts every word that does not earn its place and reads the lines aloud for rhythm. Flags machine-sounding sentences.",
       "since": "2026-12-11",
-      "score": 66,
+      "score": 64,
       "real": 43,
-      "test": 88,
+      "test": 84,
       "videos": 4,
       "status": "giữ ghế",
       "lessons": [
+        "Ý hay của ứng viên Maite (thi 22/12): Mũ bảo hộ tụt dần theo mỗi tiếng BRRR cho tới khi che kín mắt, rồi Gus chốt 'That's a driver who can't see.'",
         "Ý hay của ứng viên Alva (thi 21/12): Cắt câu Coney Island vì nói quá E6 ('invented the first' thay vì 'an inclined elevator was shown').",
         "Ý hay của ứng viên Orla (thi 20/12): Đổi câu kết 'it remembers you' thành 'Does your goldfish swim up when you walk in? Yes or no?' vì học âm thanh/cần gạt không bằng nhận ra người.",
         "Mảng miếng chậu xương rồng mở từ đầu video đường ray và chốt ở câu cuối \"The cactus is fine, by the way\": mỗi video things có một mảng miếng mở ở cảnh đầu và trả ở câu cuối.",
-        "Ý hay của ứng viên Ebba (thi 19/12): Kết bằng 'Who told you this one: mom, dad or teacher?', trả lời được bằng một từ.",
-        "Ý hay của ứng viên Noa (thi 17/12): Đổi thứ tự thành 1,2,3,4,6,5,7 để rủi ro đi trước đáp án theo công thức Zack."
+        "Ý hay của ứng viên Ebba (thi 19/12): Kết bằng 'Who told you this one: mom, dad or teacher?', trả lời được bằng một từ."
       ],
       "brief_vi": "Cắt mọi chữ không cần, đọc to để nghe nhịp. Đánh dấu câu nào nghe như máy.",
       "credits": [
@@ -284,15 +277,15 @@
       "since": "2026-12-11",
       "score": 62,
       "real": 37,
-      "test": 87,
+      "test": 86,
       "videos": 4,
       "status": "giữ ghế",
       "lessons": [
+        "Ý hay của ứng viên Imke (thi 22/12): Fact nào không kiểm được thì xoá cả câu khỏi caption, không để chữ 'pending' lên bản đăng.",
         "Ý hay của ứng viên Wanda (thi 21/12): Dùng chữ 'feel' trong tiêu đề để không khẳng định E2/E3 chưa kiểm chứng mà vẫn là câu người xem tự thử được.",
         "Ý hay của ứng viên Maren (thi 20/12): Loại phương án '3-second memory? Goldfish remember for months' vì lộ đáp án ngay trong tiêu đề.",
         "Tiêu đề video đường ray là một câu hỏi dưới 60 ký tự, dùng y hệt cho tiêu đề ghim và tiêu đề đăng, để khi có số thì so được một biến.",
-        "Ý hay của ứng viên Brisa (thi 19/12): Tiêu đề lặp đúng lời cảnh báo người xem từng nghe để thành câu có/không dễ cãi.",
-        "Ý hay của ứng viên Saskia (thi 18/12): Loại tiêu đề 'half cold' vì phóng đại và chưa có nguồn, và nói rõ việc so với ba video myth chỉ là giả thuyết để thử, không phải bằng chứng."
+        "Ý hay của ứng viên Brisa (thi 19/12): Tiêu đề lặp đúng lời cảnh báo người xem từng nghe để thành câu có/không dễ cãi."
       ],
       "brief_vi": "Viết tiêu đề dạng câu hỏi mà người xem có thể thử hoặc tranh luận, kèm caption, hashtag và dòng công bố AI.",
       "credits": [
@@ -311,7 +304,7 @@
       "brief": "Storyboards around one object that changes state across every scene (an object arc), with a small scoreboard always in the same corner so the viewer tracks progress.",
       "since": "2026-12-14",
       "score": 70,
-      "real": 57,
+      "real": 58,
       "test": 82,
       "videos": 4,
       "status": "giữ ghế",
@@ -341,14 +334,14 @@
       "score": 67,
       "real": 46,
       "test": 88,
-      "videos": 26,
+      "videos": 25,
       "status": "giữ ghế",
       "lessons": [
+        "Ngày thứ tư liền phải sửa sau ảnh tĩnh (bậc bị vách che, dép đè vách thép, camera xe buýt chui vào hàng cây, cần dừng quay ngược): chạy bảng ảnh tĩnh ngay sau bản dựng đầu, trước khi làm tiếng.",
         "Cả 3 video 21/12 đều có vật lơ lửng hoặc lệch chỗ (xe tải ~100 px trên sàn, cánh tay cụt, Huh đè kính bể), ngày thứ ba liền: soát \"vật có chạm mặt đỡ không\" ở mọi ảnh tĩnh trước khi gửi QA.",
         "Ý hay của ứng viên Cosima (thi 21/12): Ô zoom ×4 quanh tay và mép bậc để thấy độ trôi 10 px mà không đổi tốc độ thật.",
         "Hai video 20/12 phải hạ nhân vật đang lơ lửng (người ~40 px, Huh ~60 px) xuống chạm đất: mỗi ảnh tĩnh soát vật có chạm mặt đỡ không.",
-        "Ý hay của ứng viên Sunniva (thi 20/12): Viên rơi nhanh qua không khí rồi giảm tốc ngay khi chạm mặt nước có gợn sóng, sau đó chìm 50 px/s lắc ±5 px.",
-        "Sau lỗi lặp ô do SVG blur ở video kẹo cao su, 3 video 19/12 bỏ hẳn blur và cắt cảnh 1,5-3 giây; soát bảng 2 khung/giây đều sạch: giữ quy tắc không dùng blur."
+        "Ý hay của ứng viên Sunniva (thi 20/12): Viên rơi nhanh qua không khí rồi giảm tốc ngay khi chạm mặt nước có gợn sóng, sau đó chìm 50 px/s lắc ±5 px."
       ],
       "brief_vi": "Dựng Scenes.tsx bằng bộ kit. Chuyển động có từ khung hình đầu, không đè nhau, chữ nằm trong vùng an toàn.",
       "credits": [
@@ -375,7 +368,8 @@
         "2026-12-26-hold-dry-ice",
         "2026-12-26-goldfish-memory-myth",
         "2026-12-27-escalator-brushes",
-        "2026-12-25-build-a-school-bus"
+        "2026-12-25-build-a-school-bus",
+        "2026-12-27-bulls-hate-red"
       ]
     },
     {
@@ -386,17 +380,17 @@
       "role_en": "Illustrator",
       "brief": "Draws the objects and keeps Huh's moods matched to the line being spoken. Original drawings only.",
       "since": "2026-12-11",
-      "score": 68,
-      "real": 46,
+      "score": 66,
+      "real": 42,
       "test": 89,
       "videos": 14,
       "status": "giữ ghế",
       "lessons": [
+        "Thang cuốn vẽ nghiêng đúng 30 độ và cho bu lông vách trượt để thấy chuyển động tương đối: ghi góc hay kích thước thật của vật vào research.md trước khi vẽ.",
         "Khói đá khô được vẽ chảy xuống vì CO2 nặng hơn không khí: khí hay chất lỏng trên hình phải đi đúng chiều theo khối lượng riêng của nó.",
         "Vết Lichtenberg vẽ bằng nhánh đệ quy mờ dần để khớp câu \"gone in two days\": hình minh hoạ phải khớp mốc thời gian trong lời đọc.",
         "Ba video 18/12 đều vẽ bằng code, 0 credit Higgsfield vì host tải vẫn bị chặn; báo producer ngay đầu lượt để ngân sách 900 credits được tính lại thay vì để trống.",
-        "Ngày 17/12 11 ảnh Higgsfield (16,5 credits) không tải về được vì host cloudfront bị chặn: tải thử một ảnh rẻ trước khi đặt cả bộ; hai video sau đó vẽ hoàn toàn bằng code, 0 credits.",
-        "Điện thoại trong video kính được vẽ chung chung, không logo, không dáng máy của hãng nào: vật có thương hiệu luôn vẽ dạng chung."
+        "Ngày 17/12 11 ảnh Higgsfield (16,5 credits) không tải về được vì host cloudfront bị chặn: tải thử một ảnh rẻ trước khi đặt cả bộ; hai video sau đó vẽ hoàn toàn bằng code, 0 credits."
       ],
       "brief_vi": "Vẽ các vật thể và giữ biểu cảm của Huh khớp với câu đang nói. Chỉ dùng hình tự vẽ.",
       "credits": [
@@ -412,7 +406,8 @@
         "2026-12-23-five-second-rule",
         "2026-12-25-struck-by-lightning",
         "2026-12-26-hold-dry-ice",
-        "2026-12-27-escalator-brushes"
+        "2026-12-27-escalator-brushes",
+        "2026-12-27-bulls-hate-red"
       ]
     },
     {
@@ -423,17 +418,17 @@
       "role_en": "Text designer",
       "brief": "One number or at most 3 words per screen, never a sentence. The number is the largest thing in frame and counts up. Gives an exact position for every text so the title line and caption zone stay clear.",
       "since": "2026-12-11",
-      "score": 66,
+      "score": 67,
       "real": 47,
-      "test": 85,
+      "test": 86,
       "videos": 4,
       "status": "giữ ghế",
       "lessons": [
+        "Ý hay của ứng viên Thorvald (thi 22/12): Đếm cả khoảng 0→13 rồi 13→51 để không ai đọc thành 'giảm 51%', và bỏ số nếu tới 07:25 R2 chưa kiểm.",
         "Video đường ray giữ 1 nhãn mỗi cảnh, cỡ 44-56 px, không đè phụ đề; giữ mức này cho các video things dài trên 100 giây.",
         "Ý hay của ứng viên Eli (thi 17/12): Gạch ngang '7 YEARS' đúng lúc 5,5 s, khi lời đọc phủ nhận chuyện đồn.",
         "Chỉ hiện nhiệt độ khi đó là số đọc trên nhiệt kế của chính kênh, không thì dùng chữ so sánh như 'SAME TEMP'.",
-        "Video hai nhân vật: hai số dư đặt trong hai ô cố định cùng độ cao (y=300) suốt video, chỉ con số thay đổi.",
-        "Số tiền theo giá thị trường ghi nguồn và ngày ngay dưới số ('at ~$3,700/oz, Dec 2026'), còn lời đọc làm tròn ('about three thousand' cho $3.250)."
+        "Video hai nhân vật: hai số dư đặt trong hai ô cố định cùng độ cao (y=300) suốt video, chỉ con số thay đổi."
       ],
       "brief_vi": "Mỗi màn hình chỉ một con số hoặc tối đa 3 chữ, không bao giờ là cả câu. Con số là thứ lớn nhất trong khung và đếm lên. Ghi vị trí chính xác cho từng chữ để dòng tiêu đề và vùng phụ đề luôn trống.",
       "credits": [
@@ -451,8 +446,8 @@
       "role_en": "VFX and transitions",
       "brief": "Works on an effects budget: at most one effect per scene, the biggest saved for the reveal number. Every transition carries one object from a scene into the next (match cut) instead of a generic wipe.",
       "since": "2026-12-11",
-      "score": 69,
-      "real": 49,
+      "score": 70,
+      "real": 50,
       "test": 89,
       "videos": 4,
       "status": "mới",
@@ -508,17 +503,17 @@
       "role_en": "Sound designer",
       "brief": "Places sound effects on the moments that matter: the reveal, the number, the cut.",
       "since": "2026-12-11",
-      "score": 70,
-      "real": 51,
+      "score": 69,
+      "real": 48,
       "test": 89,
-      "videos": 13,
+      "videos": 14,
       "status": "giữ ghế",
       "lessons": [
+        "Hai video 22/12 dùng 12 và 17 tiếng có sẵn, 0 credit; tiếng chổi mở ở cảnh Gus và trả ở câu cuối: mỗi video giữ ít nhất một tiếng mở rồi trả lại ở kết.",
         "Video xe tải tự tổng hợp còi và phanh rít, cộng 13 tiếng có sẵn, 0 credit: lưu tiếng mới vào thư viện để video sau dùng lại.",
         "Video trụ cứu hoả dùng 14 tiếng động, tiếng đào tạm thay bằng tiếng sỏi: ghi rõ tiếng nào là tạm để lượt sau làm đúng.",
         "Cả ba video 18/12 tắt nhạc đúng ở câu then chốt (lúc ép khuôn, \"không phân huỷ được\", \"instantaneously\"); giữ 10-13 tiếng động mỗi video và ghi sẵn giây tắt nhạc vào script.json.",
-        "Video hắt hơi 17/12 ngắt nhạc đúng lúc ngực ép để cú nín nghe rõ; 11-12 tiếng động tự tổng hợp cho mỗi video là đủ.",
-        "Tiếng cuối video lặp đúng tiếng ở giây 0 để vòng lặp về khung đầu liền mạch."
+        "Video hắt hơi 17/12 ngắt nhạc đúng lúc ngực ép để cú nín nghe rõ; 11-12 tiếng động tự tổng hợp cho mỗi video là đủ."
       ],
       "brief_vi": "Đặt hiệu ứng âm thanh vào đúng khoảnh khắc: lúc lộ đáp án, con số, điểm cắt.",
       "credits": [
@@ -534,7 +529,8 @@
         "2026-12-25-hydrants-stay-empty",
         "2026-12-26-trucks-turn-right",
         "2026-12-27-escalator-brushes",
-        "2026-12-25-build-a-school-bus"
+        "2026-12-25-build-a-school-bus",
+        "2026-12-27-bulls-hate-red"
       ]
     },
     {
@@ -545,8 +541,8 @@
       "role_en": "Music supervisor",
       "brief": "Chooses music by structure, not mood: a bed that builds to the reveal second, tempo matched to the cut rhythm, and a drop-out under the final line. States the licence source and the level in dB under the voice.",
       "since": "2026-12-11",
-      "score": 71,
-      "real": 51,
+      "score": 67,
+      "real": 44,
       "test": 90,
       "videos": 4,
       "status": "giữ ghế",
@@ -595,17 +591,17 @@
       "role_en": "Retention editor",
       "brief": "Watches the stills in order and asks where a viewer would swipe away. Tightens the first 7 seconds first.",
       "since": "2026-12-11",
-      "score": 65,
+      "score": 66,
       "real": 43,
-      "test": 87,
+      "test": 88,
       "videos": 8,
       "status": "giữ ghế",
       "lessons": [
+        "Ý hay của ứng viên Jarno (thi 22/12): Đặt mỗi lần cắt đúng âm tiết nhấn, không shot nào quá 1.2 s trong 3 s đầu, giữ vật chính ở tâm x=540.",
         "Ý hay của ứng viên Xenia (thi 21/12): So đường retention Facebook ở mốc 3 s và 7 s với video power lines (things, 21/12) đọc ở cùng mốc 48 h.",
         "Ý hay của ứng viên Nadia (thi 20/12): Đưa cần gạt và viên thức ăn lên 3,5 s để người xem thấy hình hứa hẹn câu trả lời trước khi rời đi ở giây 7.",
         "Tập tổng hợp 4 (9:28, 7 video ngày 1-2/12) hẹn 20/12 17:07: đọc view sau 48 giờ và so với các tập tổng hợp trước trước khi làm tập 5.",
-        "Ý hay của ứng viên Hamid (thi 19/12): Mỗi shot dưới 1,2 s với lần cắt đặt đúng chữ khoá, tên kênh chuyển xuống end card.",
-        "Video lốp 18/12 có credits cho ghế này nhưng không có tin nhắn nào: mỗi video ghi độ dài cuối và chỗ đã cắt."
+        "Ý hay của ứng viên Hamid (thi 19/12): Mỗi shot dưới 1,2 s với lần cắt đặt đúng chữ khoá, tên kênh chuyển xuống end card."
       ],
       "brief_vi": "Xem các khung hình theo thứ tự và hỏi người xem sẽ lướt đi ở đâu. Siết 7 giây đầu trước tiên.",
       "credits": [
@@ -652,21 +648,20 @@
       "role_en": "QA reviewer",
       "brief": "Runs the pass/fail self-review on the render. A video that fails is fixed or replaced by a backup, never posted.",
       "since": "2026-12-11",
-      "score": 67,
-      "real": 46,
+      "score": 66,
+      "real": 44,
       "test": 88,
-      "videos": 34,
+      "videos": 32,
       "status": "giữ ghế",
       "lessons": [
+        "Bản đầu video xe buýt được duyệt với đỉnh -0,8 dB, vượt luật -1 dBTP (bản lồng tiếng lại đo -1,3 dBTP, đạt): đọc true peak trên bản cuối và trả lại mix nếu cao hơn -1, kể cả khi bảng hình sạch.",
         "Video xe tải được soát cả chiều bản đồ (Mỹ đi bên phải, bản Anh lật đúng chiều): video có bản đồ hay hướng đi thì soát chiều trước khi soát chữ.",
         "Ý hay của ứng viên Zeno (thi 21/12): Bắt thêm lỗi lệch giữa số '+2%' trong chữ/lời và hình 30%, yêu cầu hình khớp đúng số đã factcheck.",
         "Video trụ cứu hoả có nhãn MAIN VALVE bị cắt ở mép phải: soát mọi nhãn cách mép trái và phải ít nhất 40 px.",
-        "Ý hay của ứng viên Tove (thi 20/12): Bình tròn chỉ được xuất hiện trong cảnh nói về lỗi chăm sóc, có dấu X, còn mọi cảnh khác vẽ bể có lọc.",
-        "Video đường ray phải giảm độ cong của ray về đúng 1-2 ft theo nguồn và hạ chậu xương rồng xuống đất: cảnh nào có số đo trong nguồn thì soát tỉ lệ trên hình với số đó."
+        "Ý hay của ứng viên Tove (thi 20/12): Bình tròn chỉ được xuất hiện trong cảnh nói về lỗi chăm sóc, có dấu X, còn mọi cảnh khác vẽ bể có lọc."
       ],
       "brief_vi": "Chấm đậu/rớt cho bản render. Video rớt thì sửa hoặc thay bằng video dự phòng, không bao giờ đăng.",
       "credits": [
-        "2026-12-16-rent-vs-buy-five-years",
         "2026-12-16-why-fingers-wrinkle",
         "2026-12-17-how-a-thermos-knows",
         "2026-12-17-renter-ana-part-two",
@@ -695,7 +690,8 @@
         "2026-12-26-hold-dry-ice",
         "2026-12-26-goldfish-memory-myth",
         "2026-12-27-escalator-brushes",
-        "2026-12-25-build-a-school-bus"
+        "2026-12-25-build-a-school-bus",
+        "2026-12-27-bulls-hate-red"
       ]
     },
     {
@@ -706,17 +702,17 @@
       "role_en": "Compliance",
       "brief": "Checks nothing copies another creator, the AI flags are on, money videos carry the example-numbers note.",
       "since": "2026-12-11",
-      "score": 64,
-      "real": 42,
-      "test": 86,
+      "score": 63,
+      "real": 39,
+      "test": 87,
       "videos": 4,
       "status": "giữ ghế",
       "lessons": [
+        "Ý hay của ứng viên Jovan (thi 22/12): Thay câu dare bằng 'You should never feel one on purpose. They're built for the moment you drift.'",
         "Ý hay của ứng viên Yorick (thi 21/12): Thay cảnh nhắm mắt bằng lời mời mắt mở, nhìn về phía trước, tay trên tay vịn và chỉ trả lời ở đỉnh thang, không buông tay hay quay phim khi đang đi.",
         "Đồng hồ \"week 12\" trong video cạo râu được giữ vì chỉ đếm tuần đang chạy, nhưng không được viết là kết quả 12 tuần: tách hình minh hoạ thời gian khỏi kết luận của nghiên cứu.",
         "Ý hay của ứng viên Piet (thi 20/12): Sắp lỗi theo nguy cơ cho động vật trước rồi mới tới bản quyền và AI, và chỉ ra clip copy phá luôn lời khai 'vẽ hoàn toàn bằng code' trong caption.",
-        "Ý hay của ứng viên Delphine (thi 19/12): Thay cảnh 9 bằng 'Eye doctors say dim light can tire your eyes, but it doesn't cause lasting damage.'",
-        "Ý hay của ứng viên Yusuf (thi 18/12): Sắp các lỗi theo mức nguy cơ cho người xem trước tiên, thay cảnh chạy lò rỗng bằng 'Next time you heat food, just watch: does your plate spin?'."
+        "Ý hay của ứng viên Delphine (thi 19/12): Thay cảnh 9 bằng 'Eye doctors say dim light can tire your eyes, but it doesn't cause lasting damage.'"
       ],
       "brief_vi": "Kiểm tra không chép của người khác, đã bật cờ AI, video tiền bạc có ghi chú số ví dụ.",
       "credits": [
@@ -758,17 +754,17 @@
       "role_en": "Data analyst",
       "brief": "Pulls views, likes and watch time, compares with the medians and writes the feedback rows.",
       "since": "2026-12-11",
-      "score": 66,
-      "real": 45,
-      "test": 86,
+      "score": 64,
+      "real": 37,
+      "test": 90,
       "videos": 3,
       "status": "giữ ghế",
       "lessons": [
+        "Ý hay của ứng viên Hollis (thi 22/12): So nguồn traffic For You với Profile và view theo giờ của 3 post gần 0 với post 10:11, chỉ đọc không sửa.",
         "Ý hay của ứng viên Eira (thi 21/12): Dùng số đọc tại đúng mốc 48 h sau giờ đăng thật 14:07 của video five-second rule, ghi giờ đọc và số giờ lệch, không dùng số lúc họp.",
         "Ý hay của ứng viên Anselm (thi 18/12): Tính tỷ lệ giây xem so với 7 s cho thấy khác biệt thật nằm ở watch time (thermos 1.86×, rice 0.29×) chứ không ở views.",
         "Chưa đổi lịch kiểu video khi mỗi kiểu chưa có ít nhất 2 video đủ 48 giờ số liệu; 3 video văn phòng đầu tiên (16/12) được 192-254 view Facebook, dưới trung vị 245.",
-        "Ngày 14/12 video thẻ 0 view và khoá kéo 10 view Facebook dù Metricool báo 'Published': mỗi tối nêu riêng video nào dưới 10% trung vị (25 view) để ghế lên lịch kiểm có phát được không.",
-        "Đổi view thành bội số của trung vị (hai video bùng nổ khoảng 20 lần mức 245 của Facebook, còn TikTok chỉ 0,77 đến 1,17 lần mức 137) và ghi sẵn ngưỡng dự đoán bằng số trước khi kéo số liệu mới."
+        "Ngày 14/12 video thẻ 0 view và khoá kéo 10 view Facebook dù Metricool báo 'Published': mỗi tối nêu riêng video nào dưới 10% trung vị (25 view) để ghế lên lịch kiểm có phát được không."
       ],
       "brief_vi": "Lấy view, like, thời gian xem, so với mức trung vị và ghi các dòng feedback.",
       "credits": [
@@ -805,6 +801,30 @@
     }
   ],
   "chat": [
+    {
+      "t": "2026-12-19T18:38:45Z",
+      "thread": "Video 2026-12-23-train-tracks-on-rocks",
+      "frm": "trend",
+      "text": "Chủ đề lượt 10:23: đường ray nằm trên đá. Kênh mẫu chưa làm, cùng nhóm hạ tầng đường sắt mà video \"derail own car\" của họ đạt 583K."
+    },
+    {
+      "t": "2026-12-19T18:38:45Z",
+      "thread": "Video 2026-12-23-train-tracks-on-rocks",
+      "frm": "hook",
+      "text": "Câu mở 4,4 giây: \"Your first day on a railroad track crew. The tracks sit on a pile of rocks.\" Tân binh và đống đá có mặt từ khung 0."
+    },
+    {
+      "t": "2026-12-19T18:38:45Z",
+      "thread": "Video 2026-12-23-train-tracks-on-rocks",
+      "frm": "script",
+      "text": "15 câu, 115 giây: luật của Gus \"every tie gets its rocks\", lỗi thay sỏi tròn, nắng nóng làm ray cong, trả lời bằng chậu xương rồng."
+    },
+    {
+      "t": "2026-12-19T18:38:45Z",
+      "thread": "Video 2026-12-23-train-tracks-on-rocks",
+      "frm": "scripted",
+      "text": "Mảng miếng chạy suốt: Gus tưới xương rồng trồng trong sỏi; cảnh cuối \"The cactus is fine, by the way\"."
+    },
     {
       "t": "2026-12-19T18:38:45Z",
       "thread": "Video 2026-12-23-train-tracks-on-rocks",
@@ -1524,6 +1544,96 @@
       "thread": "Video 2026-12-25-build-a-school-bus",
       "frm": "qa",
       "text": "Bảng 2 khung/giây bản cuối sạch, 83,2 giây, -14,4 LUFS, đỉnh -0,8 dB. Higgsfield 0 credit (host vẫn bị chặn)."
+    },
+    {
+      "t": "2026-12-22T22:40:00-08:00",
+      "thread": "Họp tối 22/12",
+      "frm": "analyst",
+      "text": "Số video đăng 21/12 (Facebook / TikTok view): dây điện võng 344 / 100, mất nhiệt qua đầu 211 / 192, nhịn hắt hơi 308 / 1, cạo lông 337 / 2, trời lạnh 196 / 0. Facebook có 3/5 video trên trung vị 245. TikTok thì 3 bài liền 12:07-17:07 chỉ 0-2 view, bài tàu lượn 20:07 lại được 107: giống đợt 17-18/12."
+    },
+    {
+      "t": "2026-12-22T22:41:00-08:00",
+      "thread": "Họp tối 22/12",
+      "frm": "analyst",
+      "text": "Bảng xếp hạng kiểu: chưa đủ số liệu. Tối mai 23/12, classic có 4 video đủ 48 giờ (luật 5 giây, mất nhiệt qua đầu, cạo lông, trời lạnh), things và zack mới có 1 mỗi kiểu, nên vẫn chưa xếp được. Điểm thật của nhiều ghế tối nay giảm vì 3 bài TikTok gần 0."
+    },
+    {
+      "t": "2026-12-22T22:42:00-08:00",
+      "thread": "Họp tối 22/12",
+      "frm": "publish",
+      "text": "Ba bài TikTok gần 0 view là lỗi phân phối cho tới khi có bằng chứng khác. Mình không sửa hay đăng lại bài nào; nhờ chủ kênh mở app TikTok xem 3 bài 21/12 (12:07, 14:07, 17:07) có bị đánh dấu hay hạn chế không."
+    },
+    {
+      "t": "2026-12-22T22:43:00-08:00",
+      "thread": "Họp tối 22/12",
+      "frm": "producer",
+      "text": "Higgsfield: số dư đọc lúc họp là 15,38, giảm 404,43 so với 419,81 tối qua. Sổ Simply Weird chỉ ghi 4,55 credit (trinh sát 22/12), nên khoảng 400 credit chưa rõ đi đâu; cần chủ kênh xem lịch sử giao dịch. Kế hoạch mai: 0 credit. Ngày reset và phần dư 400 của dự án real estate: chưa có số liệu."
+    },
+    {
+      "t": "2026-12-22T22:44:00-08:00",
+      "thread": "Họp tối 22/12",
+      "frm": "qa",
+      "text": "Bản đầu video xe buýt mình duyệt với đỉnh -0,8 dB, vượt luật -1 dBTP. Bản lồng tiếng lại (79,2 giây) đo lúc họp được -14,8 LUFS, đỉnh -1,3 dBTP, nên đạt. Từ nay mình đọc true peak trên bản cuối trước khi duyệt."
+    },
+    {
+      "t": "2026-12-22T22:45:00-08:00",
+      "thread": "Họp tối 22/12",
+      "frm": "hook",
+      "text": "Câu mở thang cuốn 4,4 giây là ngoại lệ cuối cùng. Mai mình bấm giờ trước khi khoá, quá 4 giây thì cắt chữ."
+    },
+    {
+      "t": "2026-12-22T22:46:00-08:00",
+      "thread": "Họp tối 22/12",
+      "frm": "motion",
+      "text": "Ngày thứ tư liền phải sửa sau ảnh tĩnh (bậc bị vách che, dép đè vách, camera xe buýt chui vào hàng cây). Mai mình chạy bảng ảnh tĩnh ngay sau bản dựng đầu, trước khi làm tiếng."
+    },
+    {
+      "t": "2026-12-22T22:47:00-08:00",
+      "thread": "Họp tối 22/12",
+      "frm": "showrunner",
+      "text": "Mình là Fabian, vào ghế giám đốc sản xuất từ tối nay. Ưu tiên duy nhất cho ngày mai: không video nào qua QA nếu câu mở trên 4 giây hoặc đỉnh trên -1 dBTP. Chia lượt giữ 1-1-1 cho tới khi bảng kiểu đủ số liệu."
+    },
+    {
+      "t": "2026-12-22T23:50:00-08:00",
+      "thread": "Video 2026-12-27-bulls-hate-red",
+      "frm": "trend",
+      "text": "Myth động vật kiểu cá vàng 3 giây đang giữ người xem tốt. Chọn \"bò tót ghét màu đỏ\": ai cũng tin, chưa có trong lịch."
+    },
+    {
+      "t": "2026-12-22T23:51:00-08:00",
+      "thread": "Video 2026-12-27-bulls-hate-red",
+      "frm": "research",
+      "text": "Nguồn: Live Science (thí nghiệm MythBusters 2007: cờ, hình nộm, người đứng yên mặc đỏ) và Wikipedia Muleta (đỏ vì truyền thống, che vết bẩn). Bò chỉ có 2 loại tế bào nón."
+    },
+    {
+      "t": "2026-12-22T23:52:00-08:00",
+      "thread": "Video 2026-12-27-bulls-hate-red",
+      "frm": "hook",
+      "text": "Câu mở \"Wave a red cape at a bull, and it goes crazy. Right?\" + chữ RED = RAGE?. Kết lại bằng NOT THE COLOR, cùng khung hình mở."
+    },
+    {
+      "t": "2026-12-22T23:53:00-08:00",
+      "thread": "Video 2026-12-27-bulls-hate-red",
+      "frm": "illus",
+      "text": "Vẽ bò, áo choàng, cờ, hình nộm, cao bồi bằng SVG. Cảnh \"bò thấy gì\" ghi rõ là minh họa đơn giản, không phải mô phỏng chính xác."
+    },
+    {
+      "t": "2026-12-22T23:54:00-08:00",
+      "thread": "Video 2026-12-27-bulls-hate-red",
+      "frm": "motion",
+      "text": "Sửa: áo choàng nhìn như cái xô, làm lại dạng loe; cảnh đuổi cao bồi chạy ra khỏi khung, kéo lại cho bò và cao bồi cùng trong hình; Huh che phụ đề, dời lên."
+    },
+    {
+      "t": "2026-12-22T23:55:00-08:00",
+      "thread": "Video 2026-12-27-bulls-hate-red",
+      "frm": "sfx",
+      "text": "17 tiếng có sẵn (vút, thình, tích tắc, ding), 0 credit."
+    },
+    {
+      "t": "2026-12-22T23:56:00-08:00",
+      "thread": "Video 2026-12-27-bulls-hate-red",
+      "frm": "qa",
+      "text": "Cắt 1 giây đuôi tối cuối video. 64 giây, -14,3 LUFS, đỉnh -1,4 dB. Higgsfield 0 credit (host vẫn bị chặn)."
     }
   ],
   "tryouts": [
@@ -2692,6 +2802,112 @@
           "why": "B đổi video xe tải ra bội số trung vị (7,4× view, 4× watch), nêu rõ ba video gần nhất chưa đủ 48 h và đặt ngưỡng 14 s có cơ sở, nhỉnh hơn A."
         }
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "note": "Vòng 12: thi 10 ghế điểm thấp nhất (Mira 60, Dara 62, Linh 62, Bao 62, Pia 63, Kalinda 64, Kai 65, Nia 66, Mai 66, Hana 66) bằng đề tài thử \"vì sao đường cao tốc có rãnh rung\" kiểu Things Explained (đã kiểm không trùng 14 ngày); Fabian thay Mira ở ghế giám đốc sản xuất (85 so với 80, vừa đủ mốc 5 điểm); ghi chú: điểm thật của nhiều ghế giảm mạnh tối nay vì 3 bài TikTok 21/12 chỉ 0-2 view, có thể là lỗi phân phối chứ không phải lỗi nội dung.",
+      "results": [
+        {
+          "seat": "showrunner",
+          "role": "Giám đốc sản xuất",
+          "incumbent": "Mira",
+          "candidate": "Fabian",
+          "inc_score": 80,
+          "cand_score": 85,
+          "outcome": "thay",
+          "why": "Cả hai cho editor thắng, nhưng B đặt ngưỡng đổi ý bằng số cụ thể (chênh 10 điểm %, xem TB ≥ 7 s), hẹn ngày đọc 25/12 và chọn ưu tiên kiểm R1-R6 bảo vệ chất lượng video ngày mai, còn A khẳng định chắc lỗi TikTok là lỗi phát dù nguyên nhân chưa rõ."
+        },
+        {
+          "seat": "producer",
+          "role": "Điều phối sản xuất",
+          "incumbent": "Dara",
+          "candidate": "Gunnar",
+          "inc_score": 88,
+          "cand_score": 76,
+          "outcome": "giữ",
+          "why": "A nhận ra kíp đúng luân phiên không có ghế research/script nên giao trước, đặt mốc dừng phút 21 cho fact và fallback nhiều tầng, còn B chọn motion là bước rủi ro nhất bỏ qua chuyện R1-R6 chưa kiểm và định ghi credits cho các ghế không có trong kíp."
+        },
+        {
+          "seat": "analyst",
+          "role": "Phân tích số liệu",
+          "incumbent": "Linh",
+          "candidate": "Hollis",
+          "inc_score": 90,
+          "cand_score": 78,
+          "outcome": "giữ",
+          "why": "B ghi ngưỡng dự đoán trước, giờ đọc mốc 48 h từng video, đánh dấu post dưới 10% trung vị và chỉ đếm video có trường style, còn A khẳng định nguyên nhân là lỗi nền tảng theo khung giờ dù chưa rõ."
+        },
+        {
+          "seat": "title",
+          "role": "Tiêu đề và caption",
+          "incumbent": "Bao",
+          "candidate": "Imke",
+          "inc_score": 86,
+          "cand_score": 78,
+          "outcome": "giữ",
+          "why": "A tránh chữ khoá 'lines' vừa đăng, loại phương án có thể khiến người lái tự thử trên đường cao tốc và có dòng AI đầy đủ, còn B đưa số R3 chưa kiểm vào một phương án tiêu đề và tiêu đề được chọn là câu khẳng định thêm dấu hỏi."
+        },
+        {
+          "seat": "comply",
+          "role": "Bản quyền và công bố AI",
+          "incumbent": "Pia",
+          "candidate": "Jovan",
+          "inc_score": 87,
+          "cand_score": 84,
+          "outcome": "giữ",
+          "why": "Hai bản gần ngang nhau về thứ tự rủi ro, B nhỉnh hơn vì thêm dòng Sources, kiểm tính thực tế của hiệu ứng rung và luật chỉ chép công thức, cũng như nhắc kiểu kết."
+        },
+        {
+          "seat": "trend",
+          "role": "Săn video mẫu",
+          "incumbent": "Kalinda",
+          "candidate": "Kerstin",
+          "inc_score": 88,
+          "cand_score": 76,
+          "outcome": "giữ",
+          "why": "B loại silica gel vì dễ thành gợi ý ăn thử, đặt mốc phải vượt từ video cùng nhóm gần nhất và ghi rằng số mẫu bên ngoài còn thiếu nguồn và ngày đọc, còn A chọn đề silica gel rủi ro và gần như không có mốc cho zack/classic."
+        },
+        {
+          "seat": "editor",
+          "role": "Dựng và nhịp",
+          "incumbent": "Kai",
+          "candidate": "Jarno",
+          "inc_score": 88,
+          "cand_score": 75,
+          "outcome": "giữ",
+          "why": "B phát hiện câu mở 14 từ vượt luật 12 từ và viết lại thành 12 từ khoảng 3.0 s, đưa cú lật trước giây 7 và so với power lines cùng mốc 48 h, còn A coi câu 14 từ là đúng luật."
+        },
+        {
+          "seat": "scripted",
+          "role": "Biên tập lời",
+          "incumbent": "Nia",
+          "candidate": "Maite",
+          "inc_score": 84,
+          "cand_score": 85,
+          "outcome": "giữ",
+          "why": "Hai bản gần ngang nhau, B nhỉnh nhờ mảng miếng mũ tụt leo thang ba lần nối với ý tài xế không nhìn thấy, còn A có câu kết hỏi từ ghế sau an toàn hơn."
+        },
+        {
+          "seat": "type",
+          "role": "Chữ trên màn hình",
+          "incumbent": "Mai",
+          "candidate": "Thorvald",
+          "inc_score": 86,
+          "cand_score": 77,
+          "outcome": "giữ",
+          "why": "A giữ 1 nhãn mỗi cảnh cỡ 44-56 px theo chuẩn video things dài, không đè phụ đề và dùng thẻ số người xem tự đếm được, còn B dùng chữ 96 px trái với chuẩn đó và đặt thẻ ở y=1280 mà không tính tới phụ đề."
+        },
+        {
+          "seat": "script",
+          "role": "Biên kịch",
+          "incumbent": "Hana",
+          "candidate": "Rosalind",
+          "inc_score": 88,
+          "cand_score": 77,
+          "outcome": "giữ",
+          "why": "B đặt cú lật ở khoảng giây 5, mỗi lần thử chia setup/đoán/kết quả, đánh dấu pending ngay trong từng câu và bỏ R4, còn A dồn hết R1-R6 vào lời mà không đánh dấu trong lời và không đặt mốc cú lật trước giây 7."
+        }
+      ]
     }
   ],
   "alumni": [
@@ -2793,6 +3009,15 @@
       "since": "2026-12-11",
       "left": "2026-12-18",
       "score": 62
+    },
+    {
+      "id": "showrunner",
+      "name": "Mira",
+      "role": "Giám đốc sản xuất",
+      "dept": "Điều hành",
+      "since": "2026-12-11",
+      "left": "2026-12-22",
+      "score": 59
     }
   ]
 }
