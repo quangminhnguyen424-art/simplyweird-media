@@ -1761,6 +1761,23 @@
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1534717098292429540"
   },
   {
+   "file": "videos/2026-12-25-build-a-school-bus.mp4",
+   "kind": "short",
+   "episode": "2026-12-25-build-a-school-bus",
+   "chapter": 0,
+   "title": "If you build a school bus, don't forget to stop and listen",
+   "sources": [
+    "https://www.nhtsa.gov/road-safety/school-bus-safety",
+    "https://www.law.cornell.edu/cfr/text/49/392.10",
+    "https://en.wikipedia.org/wiki/Frank_W._Cyr",
+    "https://en.wikipedia.org/wiki/School_bus_crossing_arm"
+   ],
+   "status": "scheduled",
+   "style": "build_up",
+   "scheduled_for": "2026-12-25T12:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7634776599414195819"
+  },
+  {
    "file": "videos/2026-12-29-build-a-go-kart.mp4",
    "kind": "short",
    "episode": "2026-12-29-build-a-go-kart",
