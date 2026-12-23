@@ -206,16 +206,16 @@ const All: React.FC = () => {
 
 const Dummies: React.FC = () => {
   const f = useCurrentFrame();
-  const hits = [{x: 810, c: BLUE, at: 105}, {x: 520, c: WHITE, at: 135}, {x: 230, c: CAPE, at: 172}];
-  const bx = f < 96 ? lerp(f, 30, 96, 1300, 900) : f < 126 ? lerp(f, 96, 126, 900, 610) : f < 164 ? lerp(f, 126, 164, 610, 320) : 320;
+  const hits = [{x: 810, c: BLUE, at: 92}, {x: 520, c: WHITE, at: 118}, {x: 230, c: CAPE, at: 148}];
+  const bx = f < 84 ? lerp(f, 25, 84, 1300, 900) : f < 110 ? lerp(f, 84, 110, 900, 610) : f < 140 ? lerp(f, 110, 140, 610, 320) : 320;
   return (
     <Bg c1="#C7A6FF" c2="#8A63E0">
       <Ring>
         {[[230, CAPE], [520, WHITE], [810, BLUE]].map(([x, c]) => { const h = hits.find((q) => q.x === x)!; return <Dummy key={x} x={x as number} color={c as string} hit={f > h.at ? Math.min(1, (f - h.at) / 20) : 0} />; })}
-        {f > 30 && <Bull x={bx} s={0.75} dir={-1} run={f < 168 ? 1 : 0} />}
+        {f > 30 && <Bull x={bx} s={0.75} dir={-1} run={f < 144 ? 1 : 0} />}
       </Ring>
       {hits.map((h, i) => f > h.at && <div key={i} style={{position: 'absolute', left: h.x - 40, top: GY - 560, transform: `scale(${sp(f, h.at, 8)})`, ...lab(80, YEL)}}>{i + 1}</div>)}
-      {f > 178 && <Pill text="RED: LAST" x={540} y={300} at={178} bg={CAPE} size={70} />}
+      {f > 152 && <Pill text="RED: LAST" x={540} y={300} at={152} bg={CAPE} size={70} />}
     </Bg>
   );
 };
