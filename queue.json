@@ -1772,8 +1772,10 @@
         "https://en.wikipedia.org/wiki/Frank_W._Cyr",
         "https://en.wikipedia.org/wiki/School_bus_crossing_arm"
       ],
-      "status": "made",
-      "style": "build_up"
+      "status": "scheduled",
+      "style": "build_up",
+      "scheduled_for": "2026-12-25T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7634776599414195819"
     }
   ]
 }
