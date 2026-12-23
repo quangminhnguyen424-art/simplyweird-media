@@ -1,0 +1,12 @@
+{
+ "whoosh": {"from": "whoosh"}, "clang": {"from": "clang", "d": 1.5}, "ratchet": {"from": "ratchet", "a": 0.1, "d": 1.6}, "clank": {"from": "clank"},
+ "engine": {"from": "idle", "a": 1.0, "d": 2.2, "in": 0.1, "out": 0.5, "at": 0}, "idle": {"from": "idle", "a": 1.5, "d": 8, "in": 0.2, "out": 0.3, "at": 0},
+ "pump": {"from": "pump", "a": 2.0, "d": 2.4, "in": 0.15, "out": 0.5, "at": 0.1}, "hyd": {"from": "hyd", "a": 3.0, "d": 2.0, "in": 0.1, "out": 0.5, "at": 0.1},
+ "ding": {"from": "ding", "d": 1.2}, "dig": {"from": "dig", "a": 1.4, "d": 1.6, "out": 0.3, "at": 0.2}, "scrape": {"from": "scrape", "a": 2.0, "d": 1.8, "in": 0.05, "out": 0.3, "at": 0.3},
+ "chain": {"from": "chain", "a": 2.0, "d": 1.9, "out": 0.2, "at": 0.1}, "mud": {"from": "mud", "a": 1.6, "d": 2.0, "in": 0.05, "out": 0.4, "at": 0.1},
+ "tracks": {"from": "tracks", "a": 30, "d": 3.2, "in": 0.2, "out": 0.6, "at": 0.1}, "bearing": {"from": "bearing", "a": 0.4, "d": 1.8, "out": 0.3, "at": 0.2},
+ "motor": {"from": "motor", "d": 2.0, "in": 0.05, "out": 0.4, "at": 0.05}, "whirl": {"from": "motor", "a": 0.3, "d": 2.6, "rate": 1.5, "in": 0.05, "out": 0.4, "at": 0},
+ "dump": {"from": "dump", "a": 7.4, "d": 3.0, "in": 0.05, "out": 0.6, "at": 0.2}, "wring": {"from": "wring"}, "snapbig": {"from": "snapbig", "a": 9.2, "d": 1.4, "out": 0.4},
+ "question": {"from": "question", "d": 2.0}, "rewind": {"from": "rewind", "a": 0.05, "d": 1.2}, "zap": {"from": "zap", "d": 1.0}, "ring": {"from": "ring", "d": 1.3, "out": 0.1, "at": 0},
+ "spraycan": {"from": "spraycan", "a": 0.3, "d": 2.2, "out": 0.3, "at": 0.05}, "spade": {"from": "spade"}, "musicA": {"from": "musicA"}
+}
