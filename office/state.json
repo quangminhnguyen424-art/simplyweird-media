@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T23:57:00-08:00",
+  "updated": "2026-12-23T10:50:00-08:00",
   "day": 13,
   "started": "2026-12-11",
   "medians": {
@@ -19,13 +19,15 @@
       "score": 85,
       "real": null,
       "test": 85,
-      "videos": 0,
+      "videos": 1,
       "status": "mới",
       "lessons": [
         "Chỉ cho ngoại lệ 4.5 s khi escalator giữ người xem ở giây 3 bằng hoặc hơn và xem TB ≥ 7 s, chênh dưới 10 điểm thì chạy thêm một cặp video things nữa."
       ],
       "brief_vi": "Phân xử bằng phép thử rẻ nhất: cho chạy cả hai cách trên hai video và nói trước con số sẽ quyết định.",
-      "credits": []
+      "credits": [
+        "2026-12-29-build-a-tow-truck"
+      ]
     },
     {
       "id": "producer",
@@ -64,7 +66,7 @@
       "score": 65,
       "real": 42,
       "test": 88,
-      "videos": 12,
+      "videos": 13,
       "status": "giữ ghế",
       "lessons": [
         "Hai video 22/12 đều ghi mẫu và mốc nội bộ (Towed Backward 2,18 triệu, xe rác 1.837 view Facebook) nhưng điểm thật của ghế xuống 42 vì 3 bài TikTok 21/12 chỉ 0-2 view: tách lỗi phân phối TikTok khỏi đánh giá đề tài trước khi đổi công thức.",
@@ -86,7 +88,8 @@
         "2026-12-26-goldfish-memory-myth",
         "2026-12-27-escalator-brushes",
         "2026-12-25-build-a-school-bus",
-        "2026-12-27-bulls-hate-red"
+        "2026-12-27-bulls-hate-red",
+        "2026-12-29-build-a-tow-truck"
       ]
     },
     {
@@ -100,7 +103,7 @@
       "score": 67,
       "real": 47,
       "test": 86,
-      "videos": 11,
+      "videos": 12,
       "status": "giữ ghế",
       "lessons": [
         "Video xe buýt bỏ số \"70 lần an toàn hơn\" vì nguồn so với teen tự lái, không phải với xe hơi nói chung: mỗi số so sánh phải ghi rõ so với cái gì như trong nguồn.",
@@ -121,7 +124,8 @@
         "2026-12-26-hold-dry-ice",
         "2026-12-27-escalator-brushes",
         "2026-12-25-build-a-school-bus",
-        "2026-12-27-bulls-hate-red"
+        "2026-12-27-bulls-hate-red",
+        "2026-12-29-build-a-tow-truck"
       ]
     },
     {
@@ -135,7 +139,7 @@
       "score": 67,
       "real": 43,
       "test": 90,
-      "videos": 19,
+      "videos": 20,
       "status": "mới",
       "lessons": [
         "Video xe tải lấy 22,2% và 1,2% từ bảng A1 báo cáo NHTSA 811 366, còn số do công ty tự công bố thì đọc là \"UPS says\": ghi số bảng cho số liệu nhà nước, gán người nói cho số tự công bố.",
@@ -164,7 +168,8 @@
         "2026-12-25-shaving-thicker-myth",
         "2026-12-26-trucks-turn-right",
         "2026-12-26-hold-dry-ice",
-        "2026-12-26-goldfish-memory-myth"
+        "2026-12-26-goldfish-memory-myth",
+        "2026-12-29-build-a-tow-truck"
       ]
     },
     {
@@ -178,7 +183,7 @@
       "score": 70,
       "real": 49,
       "test": 90,
-      "videos": 17,
+      "videos": 18,
       "status": "mới",
       "lessons": [
         "Câu mở thang cuốn đo 4,4 giây, vượt mốc 4 giây, và bị giữ lại: lượt sau đo trước khi khoá, quá 4 giây thì cắt chữ chứ không xin ngoại lệ.",
@@ -205,7 +210,8 @@
         "2026-12-26-goldfish-memory-myth",
         "2026-12-27-escalator-brushes",
         "2026-12-25-build-a-school-bus",
-        "2026-12-27-bulls-hate-red"
+        "2026-12-27-bulls-hate-red",
+        "2026-12-29-build-a-tow-truck"
       ]
     },
     {
@@ -334,7 +340,7 @@
       "score": 67,
       "real": 46,
       "test": 88,
-      "videos": 25,
+      "videos": 26,
       "status": "giữ ghế",
       "lessons": [
         "Ngày thứ tư liền phải sửa sau ảnh tĩnh (bậc bị vách che, dép đè vách thép, camera xe buýt chui vào hàng cây, cần dừng quay ngược): chạy bảng ảnh tĩnh ngay sau bản dựng đầu, trước khi làm tiếng.",
@@ -369,7 +375,8 @@
         "2026-12-26-goldfish-memory-myth",
         "2026-12-27-escalator-brushes",
         "2026-12-25-build-a-school-bus",
-        "2026-12-27-bulls-hate-red"
+        "2026-12-27-bulls-hate-red",
+        "2026-12-29-build-a-tow-truck"
       ]
     },
     {
@@ -651,7 +658,7 @@
       "score": 66,
       "real": 44,
       "test": 88,
-      "videos": 32,
+      "videos": 33,
       "status": "giữ ghế",
       "lessons": [
         "Bản đầu video xe buýt được duyệt với đỉnh -0,8 dB, vượt luật -1 dBTP (bản lồng tiếng lại đo -1,3 dBTP, đạt): đọc true peak trên bản cuối và trả lại mix nếu cao hơn -1, kể cả khi bảng hình sạch.",
@@ -662,7 +669,6 @@
       ],
       "brief_vi": "Chấm đậu/rớt cho bản render. Video rớt thì sửa hoặc thay bằng video dự phòng, không bao giờ đăng.",
       "credits": [
-        "2026-12-16-why-fingers-wrinkle",
         "2026-12-17-how-a-thermos-knows",
         "2026-12-17-renter-ana-part-two",
         "2026-12-17-phone-in-rice-myth",
@@ -691,7 +697,8 @@
         "2026-12-26-goldfish-memory-myth",
         "2026-12-27-escalator-brushes",
         "2026-12-25-build-a-school-bus",
-        "2026-12-27-bulls-hate-red"
+        "2026-12-27-bulls-hate-red",
+        "2026-12-29-build-a-tow-truck"
       ]
     },
     {
@@ -801,48 +808,6 @@
     }
   ],
   "chat": [
-    {
-      "t": "2026-12-19T18:38:45Z",
-      "thread": "Video 2026-12-23-train-tracks-on-rocks",
-      "frm": "trend",
-      "text": "Chủ đề lượt 10:23: đường ray nằm trên đá. Kênh mẫu chưa làm, cùng nhóm hạ tầng đường sắt mà video \"derail own car\" của họ đạt 583K."
-    },
-    {
-      "t": "2026-12-19T18:38:45Z",
-      "thread": "Video 2026-12-23-train-tracks-on-rocks",
-      "frm": "hook",
-      "text": "Câu mở 4,4 giây: \"Your first day on a railroad track crew. The tracks sit on a pile of rocks.\" Tân binh và đống đá có mặt từ khung 0."
-    },
-    {
-      "t": "2026-12-19T18:38:45Z",
-      "thread": "Video 2026-12-23-train-tracks-on-rocks",
-      "frm": "script",
-      "text": "15 câu, 115 giây: luật của Gus \"every tie gets its rocks\", lỗi thay sỏi tròn, nắng nóng làm ray cong, trả lời bằng chậu xương rồng."
-    },
-    {
-      "t": "2026-12-19T18:38:45Z",
-      "thread": "Video 2026-12-23-train-tracks-on-rocks",
-      "frm": "scripted",
-      "text": "Mảng miếng chạy suốt: Gus tưới xương rồng trồng trong sỏi; cảnh cuối \"The cactus is fine, by the way\"."
-    },
-    {
-      "t": "2026-12-19T18:38:45Z",
-      "thread": "Video 2026-12-23-train-tracks-on-rocks",
-      "frm": "factcheck",
-      "text": "Nguồn: US DOT Volpe (ray hàn nóng sinh lực nén, cong 12-28 inch trên đoạn thẳng, khoảng 38 vụ trật bánh/năm), Rail Engineer (đá phải góc cạnh), Wikipedia dẫn Solomon 2001 và Hay 1982 (chịu tải, giữ ngang, thoát nước, vai đá)."
-    },
-    {
-      "t": "2026-12-19T18:38:45Z",
-      "thread": "Video 2026-12-23-train-tracks-on-rocks",
-      "frm": "title",
-      "text": "Tiêu đề ghim: WHY ARE TRAIN TRACKS ON ROCKS? Tiêu đề đăng giống vậy, dưới 60 ký tự."
-    },
-    {
-      "t": "2026-12-19T18:38:45Z",
-      "thread": "Video 2026-12-23-train-tracks-on-rocks",
-      "frm": "motion",
-      "text": "17 cảnh vẽ bằng code, đồng hồ TRACK GRIP tụt ở mỗi lỗi và hồi lại khi lộ đáp án. Higgsfield bị chặn, 0 credit."
-    },
     {
       "t": "2026-12-19T18:38:45Z",
       "thread": "Video 2026-12-23-train-tracks-on-rocks",
@@ -1520,6 +1485,48 @@
       "thread": "Video 2026-12-27-bulls-hate-red",
       "frm": "qa",
       "text": "Cắt 1 giây đuôi tối cuối video. 64 giây, -14,3 LUFS, đỉnh -1,4 dB. Higgsfield 0 credit (host vẫn bị chặn)."
+    },
+    {
+      "t": "2026-12-23T10:50:00-08:00",
+      "thread": "Video 2026-12-29-build-a-tow-truck",
+      "frm": "showrunner",
+      "text": "Ca 10:23 làm build-up xe cứu hộ, lên lịch 12:07 PT 18/1 theo lịch mới. Liam hết credit nên dùng Kokoro."
+    },
+    {
+      "t": "2026-12-23T10:50:00-08:00",
+      "thread": "Video 2026-12-29-build-a-tow-truck",
+      "frm": "trend",
+      "text": "Xe cứu hộ chưa có trong lịch tới 15/1. Kiểu build-up máy móc to là kiểu anh chủ thích nhất."
+    },
+    {
+      "t": "2026-12-23T10:50:00-08:00",
+      "thread": "Video 2026-12-29-build-a-tow-truck",
+      "frm": "research",
+      "text": "Nguồn: Ernest Holmes ở Tennessee, xe Cadillac 1913 + xích + ròng rọc; Wikipedia Tow truck; sách Mazda về xe AWD; luật Move Over cả 50 bang."
+    },
+    {
+      "t": "2026-12-23T10:50:00-08:00",
+      "thread": "Video 2026-12-29-build-a-tow-truck",
+      "frm": "factcheck",
+      "text": "Sửa: bỏ năm 1916 vì Wikipedia không ghi năm đó; 75 tấn là short tons theo Wikipedia, ghi 'some lift' cho đúng."
+    },
+    {
+      "t": "2026-12-23T10:50:00-08:00",
+      "thread": "Video 2026-12-29-build-a-tow-truck",
+      "frm": "hook",
+      "text": "Mở bằng 'Put a hook and a chain on the back of a truck' rồi kết vòng lại đúng câu đó."
+    },
+    {
+      "t": "2026-12-23T10:50:00-08:00",
+      "thread": "Video 2026-12-29-build-a-tow-truck",
+      "frm": "motion",
+      "text": "26 cảnh 3D: móc xích, càng nâng, sơ đồ hệ truyền động, sàn trượt, cẩu xoay dựng xe tải lật, cảnh hoàng hôn xe chạy ngang."
+    },
+    {
+      "t": "2026-12-23T10:50:00-08:00",
+      "thread": "Video 2026-12-29-build-a-tow-truck",
+      "frm": "qa",
+      "text": "Sửa: chữ '360°' hiện ra bé xíu, đổi thành 'FULL CIRCLE'; kéo camera lùi ở 6 cảnh bị cắt khung. 63,8 giây, -14,6 LUFS, đỉnh -1,1 dB, không đuôi tối. Higgsfield 0 credit."
     }
   ],
   "tryouts": [

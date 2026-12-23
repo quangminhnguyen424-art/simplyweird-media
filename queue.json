@@ -1713,86 +1713,6 @@
       "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8979485756424502753"
     },
     {
-      "file": "videos/2026-12-26-hold-dry-ice.mp4",
-      "kind": "short",
-      "episode": "2026-12-26-hold-dry-ice",
-      "chapter": 0,
-      "title": "What happens if you grab dry ice?",
-      "sources": [
-        "https://science.howstuffworks.com/touched-dry-ice.htm",
-        "https://health.clevelandclinic.org/dry-ice-burn",
-        "https://ibc.utah.edu/library/working-safely-with-dry-ice.php",
-        "https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely"
-      ],
-      "status": "scheduled",
-      "style": "zack",
-      "scheduled_for": "2026-12-23T17:07:00-08:00",
-      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-2061155753271669104"
-    },
-    {
-      "file": "videos/2026-12-26-goldfish-memory-myth.mp4",
-      "kind": "short",
-      "episode": "2026-12-26-goldfish-memory-myth",
-      "chapter": 0,
-      "title": "Do goldfish really have a 3-second memory?",
-      "sources": [
-        "https://livescience.com/goldfish-memory.html",
-        "https://scienceblog.com/goldfish-memory-myth-months-levers-colours/"
-      ],
-      "status": "scheduled",
-      "style": "classic",
-      "scheduled_for": "2026-12-24T17:07:00-08:00",
-      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7651354102500574714"
-    },
-    {
-      "file": "videos/2026-12-27-escalator-brushes.mp4",
-      "kind": "short",
-      "episode": "2026-12-27-escalator-brushes",
-      "chapter": 0,
-      "title": "Why do escalators have brushes?",
-      "sources": [
-        "https://www.cpsc.gov/Newsroom/News-Releases/2008/Know-the-Steps-to-Safety-When-Using-EscalatorsSome-shoes-more-likely-than-others-to-pose-risk",
-        "https://dbs.lacity.gov/sites/default/files/efs/forms/pc17/existing-escalator-clearance-between-the-skirt-and-the-step-ib-p-ev2002-001.pdf",
-        "https://jalopnik.com/heres-what-those-brushes-on-escalator-sides-are-for-and-1848235830"
-      ],
-      "status": "scheduled",
-      "style": "things_explained",
-      "scheduled_for": "2026-12-25T08:07:00-08:00",
-      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1534717098292429540"
-    },
-    {
-      "file": "videos/2026-12-25-build-a-school-bus.mp4",
-      "kind": "short",
-      "episode": "2026-12-25-build-a-school-bus",
-      "chapter": 0,
-      "title": "If you build a school bus, don't forget to stop and listen",
-      "sources": [
-        "https://www.nhtsa.gov/road-safety/school-bus-safety",
-        "https://www.law.cornell.edu/cfr/text/49/392.10",
-        "https://en.wikipedia.org/wiki/Frank_W._Cyr",
-        "https://en.wikipedia.org/wiki/School_bus_crossing_arm"
-      ],
-      "status": "scheduled",
-      "style": "build_up",
-      "scheduled_for": "2026-12-25T12:07:00-08:00",
-      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7634776599414195819"
-    },
-    {
-      "file": "videos/2026-12-27-bulls-hate-red.mp4",
-      "kind": "short",
-      "episode": "2026-12-27-bulls-hate-red",
-      "chapter": 0,
-      "title": "Do bulls really hate red?",
-      "sources": [
-        "https://www.livescience.com/33700-bulls-charge-red.html",
-        "https://en.wikipedia.org/wiki/Muleta"
-      ],
-      "status": "scheduled",
-      "style": "classic",
-      "scheduled_for": "2026-12-25T17:07:00-08:00",
-      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5506911310324742924"
-    },
-    {
       "file": "videos/2026-12-26-shuffle-never-existed.mp4",
       "kind": "short",
       "episode": "2026-12-26-shuffle-never-existed",
@@ -1940,6 +1860,105 @@
       "status": "scheduled",
       "style": "classic",
       "scheduled_for": "2027-01-06T14:07:00-08:00"
+    },
+    {
+      "file": "videos/2026-12-26-hold-dry-ice.mp4",
+      "kind": "short",
+      "episode": "2026-12-26-hold-dry-ice",
+      "chapter": 0,
+      "title": "What happens if you grab dry ice?",
+      "sources": [
+        "https://science.howstuffworks.com/touched-dry-ice.htm",
+        "https://health.clevelandclinic.org/dry-ice-burn",
+        "https://ibc.utah.edu/library/working-safely-with-dry-ice.php",
+        "https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely"
+      ],
+      "status": "scheduled",
+      "style": "zack",
+      "scheduled_for": "2026-12-23T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-2061155753271669104"
+    },
+    {
+      "file": "videos/2026-12-26-goldfish-memory-myth.mp4",
+      "kind": "short",
+      "episode": "2026-12-26-goldfish-memory-myth",
+      "chapter": 0,
+      "title": "Do goldfish really have a 3-second memory?",
+      "sources": [
+        "https://livescience.com/goldfish-memory.html",
+        "https://scienceblog.com/goldfish-memory-myth-months-levers-colours/"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2026-12-24T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7651354102500574714"
+    },
+    {
+      "file": "videos/2026-12-27-escalator-brushes.mp4",
+      "kind": "short",
+      "episode": "2026-12-27-escalator-brushes",
+      "chapter": 0,
+      "title": "Why do escalators have brushes?",
+      "sources": [
+        "https://www.cpsc.gov/Newsroom/News-Releases/2008/Know-the-Steps-to-Safety-When-Using-EscalatorsSome-shoes-more-likely-than-others-to-pose-risk",
+        "https://dbs.lacity.gov/sites/default/files/efs/forms/pc17/existing-escalator-clearance-between-the-skirt-and-the-step-ib-p-ev2002-001.pdf",
+        "https://jalopnik.com/heres-what-those-brushes-on-escalator-sides-are-for-and-1848235830"
+      ],
+      "status": "scheduled",
+      "style": "things_explained",
+      "scheduled_for": "2026-12-25T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1534717098292429540"
+    },
+    {
+      "file": "videos/2026-12-25-build-a-school-bus.mp4",
+      "kind": "short",
+      "episode": "2026-12-25-build-a-school-bus",
+      "chapter": 0,
+      "title": "If you build a school bus, don't forget to stop and listen",
+      "sources": [
+        "https://www.nhtsa.gov/road-safety/school-bus-safety",
+        "https://www.law.cornell.edu/cfr/text/49/392.10",
+        "https://en.wikipedia.org/wiki/Frank_W._Cyr",
+        "https://en.wikipedia.org/wiki/School_bus_crossing_arm"
+      ],
+      "status": "scheduled",
+      "style": "build_up",
+      "scheduled_for": "2026-12-25T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7634776599414195819"
+    },
+    {
+      "file": "videos/2026-12-27-bulls-hate-red.mp4",
+      "kind": "short",
+      "episode": "2026-12-27-bulls-hate-red",
+      "chapter": 0,
+      "title": "Do bulls really hate red?",
+      "sources": [
+        "https://www.livescience.com/33700-bulls-charge-red.html",
+        "https://en.wikipedia.org/wiki/Muleta"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2026-12-25T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5506911310324742924"
+    },
+    {
+      "file": "videos/2026-12-29-build-a-tow-truck.mp4",
+      "kind": "short",
+      "episode": "2026-12-29-build-a-tow-truck",
+      "chapter": 0,
+      "title": "If you build a tow truck, don't forget to move over",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ernest_Holmes_Sr.",
+        "https://en.wikipedia.org/wiki/Tow_truck",
+        "https://www.mazdausa.com/static/manuals/2026/cx-5/contents/3817411979.html",
+        "https://engineerfix.com/what-is-a-rotator-truck-and-how-does-it-work/",
+        "https://www.codot.gov/safety/shift-into-safe-news/2025/november/study-shows-1-in-3-drivers-ignore-roadside-safety-laws-aaa"
+      ],
+      "status": "scheduled",
+      "style": "build_up",
+      "scheduled_for": "2027-01-18T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8777392064582928789",
+      "voice": "kokoro (swap to Liam after Dec 27)"
     }
   ]
 }
