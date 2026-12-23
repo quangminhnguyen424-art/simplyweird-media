@@ -2058,9 +2058,10 @@
         "https://animals.howstuffworks.com/mammals/camel-go-without-water1.htm",
         "https://www.ksl.com/article/20657666/curious-things-about-camels"
       ],
-      "status": "ready",
+      "status": "scheduled",
       "style": "classic",
-      "scheduled_for": "2027-01-13T20:07:00-08:00"
+      "scheduled_for": "2027-01-13T20:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3327177784001411352"
     }
   ]
 }
