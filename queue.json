@@ -2042,9 +2042,10 @@
         "https://info.cmog.org/node/631",
         "https://spark.iop.org/dont-go-flow"
       ],
-      "status": "ready",
+      "status": "scheduled",
       "style": "classic",
-      "scheduled_for": "2027-01-12T20:07:00-08:00"
+      "scheduled_for": "2027-01-12T20:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2701723634771839078"
     }
   ]
 }
