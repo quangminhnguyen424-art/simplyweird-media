@@ -1895,6 +1895,21 @@
       "status": "ready",
       "style": "classic",
       "scheduled_for": "2027-01-04T20:07:00-08:00"
+    },
+    {
+      "file": "videos/2027-01-05-phone-gas-station.mp4",
+      "kind": "short",
+      "episode": "2027-01-05-phone-gas-station",
+      "chapter": 0,
+      "title": "Can your phone blow up a gas station?",
+      "sources": [
+        "https://webarchive.library.unt.edu/web/20120925030301/http://www.fcc.gov/guides/wireless-phones-gas-stations",
+        "https://pei.org/?p=5605",
+        "https://ops.colorado.gov/Petroleum/TankCompliance/FAQs"
+      ],
+      "status": "ready",
+      "style": "classic",
+      "scheduled_for": "2027-01-05T20:07:00-08:00"
     }
   ]
 }
