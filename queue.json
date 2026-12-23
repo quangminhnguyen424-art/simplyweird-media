@@ -1899,7 +1899,8 @@
       ],
       "status": "scheduled",
       "style": "build-up",
-      "scheduled_for": "2027-01-03T08:07:00-08:00"
+      "scheduled_for": "2027-01-03T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6996853245851582236"
     }
   ]
 }
