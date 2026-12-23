@@ -2062,6 +2062,25 @@
       "style": "classic",
       "scheduled_for": "2027-01-13T20:07:00-08:00",
       "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3327177784001411352"
+    },
+    {
+      "file": "videos/2026-12-29-build-a-tow-truck.mp4",
+      "kind": "short",
+      "episode": "2026-12-29-build-a-tow-truck",
+      "chapter": 0,
+      "title": "If you build a tow truck, don't forget to move over",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ernest_Holmes_Sr.",
+        "https://en.wikipedia.org/wiki/Tow_truck",
+        "https://www.mazdausa.com/static/manuals/2026/cx-5/contents/3817411979.html",
+        "https://engineerfix.com/what-is-a-rotator-truck-and-how-does-it-work/",
+        "https://www.codot.gov/safety/shift-into-safe-news/2025/november/study-shows-1-in-3-drivers-ignore-roadside-safety-laws-aaa"
+      ],
+      "status": "scheduled",
+      "style": "build_up",
+      "scheduled_for": "2027-01-18T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8777392064582928789",
+      "voice": "kokoro (swap to Liam after Dec 27)"
     }
   ]
 }
