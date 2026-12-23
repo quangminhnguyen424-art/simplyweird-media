@@ -1617,6 +1617,22 @@
       "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-367038681727414659"
     },
     {
+      "file": "videos/2026-12-24-eleven-days-awake.mp4",
+      "kind": "short",
+      "episode": "2026-12-24-eleven-days-awake",
+      "chapter": 0,
+      "title": "What happens if you stay awake for 11 days?",
+      "sources": [
+        "https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record",
+        "https://en.wikipedia.org/wiki/Randy_Gardner_sleep_deprivation_experiment",
+        "https://archive.cdc.gov/www_cdc_gov/niosh/emres/longhourstraining/impaired.html"
+      ],
+      "status": "scheduled",
+      "style": "zack",
+      "scheduled_for": "2026-12-23T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2087338924074681383"
+    },
+    {
       "file": "videos/2026-12-23-fold-paper-eight-times.mp4",
       "kind": "short",
       "episode": "2026-12-23-fold-paper-eight-times",
@@ -1664,22 +1680,6 @@
       "style": "classic",
       "scheduled_for": "2026-12-25T14:07:00-08:00",
       "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8176411425814168990"
-    },
-    {
-      "file": "videos/2026-12-24-eleven-days-awake.mp4",
-      "kind": "short",
-      "episode": "2026-12-24-eleven-days-awake",
-      "chapter": 0,
-      "title": "What happens if you stay awake for 11 days?",
-      "sources": [
-        "https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record",
-        "https://en.wikipedia.org/wiki/Randy_Gardner_sleep_deprivation_experiment",
-        "https://archive.cdc.gov/www_cdc_gov/niosh/emres/longhourstraining/impaired.html"
-      ],
-      "status": "scheduled",
-      "style": "zack",
-      "scheduled_for": "2026-12-23T12:07:00-08:00",
-      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2087338924074681383"
     },
     {
       "file": "videos/2026-12-24-heat-through-your-head.mp4",
@@ -1858,6 +1858,24 @@
       "style": "build_up",
       "scheduled_for": "2027-01-18T12:07:00-08:00",
       "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8777392064582928789",
+      "voice": "kokoro (swap to Liam after Dec 27)"
+    },
+    {
+      "file": "videos/2026-12-30-get-a-tattoo.mp4",
+      "kind": "short",
+      "episode": "2026-12-30-get-a-tattoo",
+      "chapter": 0,
+      "title": "What happens to your skin when you get a tattoo?",
+      "sources": [
+        "https://people.howstuffworks.com/tattoo.htm",
+        "https://presse.inserm.fr/en/tattoos-are-they-really-indelible/58117/",
+        "https://www.sciencenews.org/article/inked-mice-hint-how-tattoos-persist-people",
+        "https://www.esrf.fr/home/news/general/content-news/general/scientists-find-that-nanoparticles-from-tattoos-travel-inside-the-body.html"
+      ],
+      "status": "scheduled",
+      "style": "zack",
+      "scheduled_for": "2027-01-18T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=3827874425630707030",
       "voice": "kokoro (swap to Liam after Dec 27)"
     }
   ]
