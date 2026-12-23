@@ -1851,6 +1851,23 @@
    "style": "build-up",
    "scheduled_for": "2027-01-03T10:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-691290922105224478"
+  },
+  {
+   "file": "videos/2027-01-04-build-a-skyscraper.mp4",
+   "kind": "short",
+   "episode": "2027-01-04-build-a-skyscraper",
+   "chapter": 0,
+   "title": "If you build a skyscraper, don't forget the giant ball",
+   "sources": [
+    "Wikipedia: Monadnock Building",
+    "Guinness World Records: tallest load-bearing brick building; largest tuned mass damper",
+    "Grundfos: water supply systems in zones",
+    "Business Insider: Taipei 101 damper"
+   ],
+   "status": "scheduled",
+   "style": "build-up",
+   "scheduled_for": "2027-01-04T10:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=5475881532839250215"
   }
  ]
 }
