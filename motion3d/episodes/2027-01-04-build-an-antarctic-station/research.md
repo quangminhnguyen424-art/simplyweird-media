@@ -2,7 +2,7 @@
 
 Status (Dec 23, 2026): script and pictures are ready. NOT voiced, NOT checked by Astra, NOT scheduled.
 ElevenLabs credits ran out for the whole workspace; they reset Dec 27 at about 9:56 AM PT.
-Planned slot: 2027-01-04 08:07 PT, YouTube + TikTok + Facebook.
+Planned slot: Sunday 2027-01-17 12:07 PT, YouTube + TikTok + Facebook (moved from Jan 4 08:07 on Dec 23, when the owner went back to 3 videos a day; the calendar thread assigned the new slot). Check the slot is free before scheduling.
 
 ## Still to do after the credit reset
 
