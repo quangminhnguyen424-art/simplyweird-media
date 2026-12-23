@@ -5,6 +5,8 @@ import json, re, subprocess, sys
 from pocketsphinx import Decoder
 EXTRA = {  # words missing from the dictionary
  "impeller": "IH M P EH L ER",
+ "warmers": "W AO R M ER Z", "disqualified": "D IH S K W AA L AH F AY D", "celsius": "S EH L S IY AH S", "grooves": "G R UW V Z", "restraint": "R IH S T R EY N T", "eraser": "IH R EY S ER", "discs": "D IH S K S",
+ "downforce": "D AW N F AO R S", "tethers": "T EH DH ER Z", "top-level": "T AA P L EH V AH L",
  "kart": "K AA R T", "pinches": "P IH N CH AH Z", "jacking": "JH AE K IH NG", "pods": "P AA D Z", "bruises": "B R UW Z AH Z", "pivots": "P IH V AH T S", "twists": "T W IH S T S", "spring-loaded": "S P R IH NG L OW D AH D", "go-kart": "G OW K AA R T", "caliper": "K AE L AH P ER", "slicks": "S L IH K S", "handcuffed": "HH AE N D K AH F T", "plows": "P L AW Z", "centrifugal": "S EH N T R IH F Y AH G AH L",
  "admixture": "AE D M IH K S CH ER", "archimedes": "AA R K AH M IY D IY Z", "jackhammer": "JH AE K HH AE M ER", "gps": "JH IY P IY EH S", "rudder": "R AH D ER",
   "lidar": "L AY D AA R", "springy": "S P R IH NG IY", "bedsheet": "B EH D SH IY T",  "drifting": "D R IH F T IH NG", "satellites": "S AE T AH L AY T S", "spinner": "S P IH N ER", "props": "P R AA P S",
