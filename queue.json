@@ -1835,6 +1835,24 @@
    "status": "scheduled",
    "style": "build-up",
    "scheduled_for": "2026-12-30T14:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=4030615255472686379"
+  },
+  {
+   "file": "videos/2026-12-31-build-a-smartwatch.mp4",
+   "kind": "short",
+   "episode": "2026-12-31-build-a-smartwatch",
+   "chapter": 0,
+   "title": "If you build a smartwatch, don't forget the green light",
+   "sources": [
+    "https://www.macworld.com/article/225341",
+    "https://www.livescience.com/health/heart-circulation/how-do-fitness-trackers-measure-your-heart-rate",
+    "https://techcrunch.com/2015/05/01/apple-confirms-tattoos-can-affect-apple-watchs-heart-rate-sensor-readings",
+    "https://www.macrumors.com/2020/06/18/apple-watch-water-ejecting-slow-motion/",
+    "https://www.optus.com.au/connected/tech/the-smartwatch-that-doubles-as-a-fall-detector"
+   ],
+   "status": "scheduled",
+   "style": "build-up",
+   "scheduled_for": "2026-12-31T14:07:00-08:00",
    "planner": ""
   }
  ]
