@@ -2,91 +2,91 @@
  {
   "id": "hook",
   "say": "First day as an escalator installer. The new mall opens on Monday.",
-  "dur": 4.382
+  "dur": 3.568
  },
  {
   "id": "gus",
   "say": "This is Gus. Gus sweeps. Everything. All day long. With the same old broom.",
-  "dur": 4.635
+  "dur": 5.559
  },
  {
   "id": "job",
   "say": "Your job is the big escalator. The inspector comes on Friday. Fail, and the mall opens without it.",
-  "dur": 6.676
+  "dur": 5.769
  },
  {
   "id": "brush",
   "say": "You spot ugly brushes along both sides. Must be for cleaning shoes. So you take them off. Sleek.",
-  "dur": 6.202
+  "dur": 6.085
  },
  {
   "id": "ride",
   "say": "Test ride. A worker in soft rubber clogs stands right at the edge.",
-  "dur": 4.334
+  "dur": 4.212
  },
  {
   "id": "gap",
   "say": "Here's the problem. The steps move. The metal side panel, called the skirt, does not. Between them is a gap thinner than a pencil.",
-  "dur": 7.878
+  "dur": 8.112
  },
  {
   "id": "pull",
   "say": "The soft shoe rubs against the still skirt while the step carries it up. The rubbing grabs the rubber and drags it into the gap.",
-  "dur": 7.233
+  "dur": 6.756
  },
  {
   "id": "stop",
   "say": "Emergency stop! The clog is chewed up. The foot is fine. This time.",
-  "dur": 4.042
+  "dur": 4.691
  },
  {
   "id": "real",
   "say": "This really happens. From 2006 to mid 2008, U.S. safety regulators counted seventy-seven escalator entrapments. Nearly all involved soft clogs and slides.",
-  "dur": 12.563
+  "dur": 10.61
  },
  {
   "id": "try2",
   "say": "Try two. Close the gap. But the steps have to slide past the skirt, so it can never be zero. California allows up to three sixteenths of an inch on each side.",
-  "dur": 10.908
+  "dur": 9.261
  },
  {
   "id": "try3",
   "say": "Try three. A giant sign: stand in the middle. Nobody reads signs on an escalator.",
-  "dur": 5.713
+  "dur": 5.87
  },
  {
   "id": "night",
   "say": "Thursday night. No ideas left. Gus sweeps past.",
-  "dur": 3.258
+  "dur": 3.656
  },
  {
   "id": "eureka",
   "say": "His bristles push the dust away, and never scratch the floor. Wait a second.",
-  "dur": 4.502
+  "dur": 4.494
  },
  {
   "id": "explain",
   "say": "That's the job of those brushes. They're called skirt deflectors. When a shoe touches them, they push it back toward the middle, away from the gap.",
-  "dur": 8.43
+  "dur": 7.08
  },
  {
   "id": "fix",
   "say": "You put every brush back, along the whole ride, on both sides.",
-  "dur": 3.756
+  "dur": 3.812
  },
  {
   "id": "pass",
   "say": "Friday. The inspector checks the gap, the brushes and the stop buttons. Pass.",
-  "dur": 4.771
+  "dur": 4.624
  },
  {
   "id": "tip",
   "say": "So when you ride, stand in the middle of the step, and keep your feet off the sides.",
-  "dur": 4.456
+  "dur": 4.265
  },
  {
   "id": "end",
   "say": "Opening day. Gus rides up, and cleans his shoes on the brushes. Of course he does.",
-  "dur": 5.452
+  "dur": 4.909
  }
 ]
