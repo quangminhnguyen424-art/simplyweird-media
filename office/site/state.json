@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T23:57:00-08:00",
+  "updated": "2026-12-23T10:50:00-08:00",
   "day": 13,
   "started": "2026-12-11",
   "medians": {
@@ -19,13 +19,15 @@
       "score": 85,
       "real": null,
       "test": 85,
-      "videos": 0,
+      "videos": 1,
       "status": "mới",
       "lessons": [
         "Chỉ cho ngoại lệ 4.5 s khi escalator giữ người xem ở giây 3 bằng hoặc hơn và xem TB ≥ 7 s, chênh dưới 10 điểm thì chạy thêm một cặp video things nữa."
       ],
       "brief_vi": "Phân xử bằng phép thử rẻ nhất: cho chạy cả hai cách trên hai video và nói trước con số sẽ quyết định.",
-      "credits": []
+      "credits": [
+        "2026-12-29-build-a-tow-truck"
+      ]
     },
     {
       "id": "producer",
@@ -65,7 +67,7 @@
       "score": 65,
       "real": 42,
       "test": 88,
-      "videos": 14,
+      "videos": 15,
       "status": "giữ ghế",
       "lessons": [
         "Hai video 22/12 đều ghi mẫu và mốc nội bộ (Towed Backward 2,18 triệu, xe rác 1.837 view Facebook) nhưng điểm thật của ghế xuống 42 vì 3 bài TikTok 21/12 chỉ 0-2 view: tách lỗi phân phối TikTok khỏi đánh giá đề tài trước khi đổi công thức.",
@@ -88,6 +90,7 @@
         "2026-12-27-escalator-brushes",
         "2026-12-25-build-a-school-bus",
         "2026-12-27-bulls-hate-red",
+        "2026-12-29-build-a-tow-truck",
         "2026-12-23-fridge-never-stops",
         "2026-12-26-snowball-never-stops"
       ]
@@ -103,7 +106,7 @@
       "score": 67,
       "real": 47,
       "test": 86,
-      "videos": 12,
+      "videos": 13,
       "status": "giữ ghế",
       "lessons": [
         "Video xe buýt bỏ số \"70 lần an toàn hơn\" vì nguồn so với teen tự lái, không phải với xe hơi nói chung: mỗi số so sánh phải ghi rõ so với cái gì như trong nguồn.",
@@ -125,6 +128,7 @@
         "2026-12-27-escalator-brushes",
         "2026-12-25-build-a-school-bus",
         "2026-12-27-bulls-hate-red",
+        "2026-12-29-build-a-tow-truck",
         "2026-12-25-washer-never-stops"
       ]
     },
@@ -139,7 +143,7 @@
       "score": 67,
       "real": 43,
       "test": 90,
-      "videos": 23,
+      "videos": 24,
       "status": "mới",
       "lessons": [
         "Video xe tải lấy 22,2% và 1,2% từ bảng A1 báo cáo NHTSA 811 366, còn số do công ty tự công bố thì đọc là \"UPS says\": ghi số bảng cho số liệu nhà nước, gán người nói cho số tự công bố.",
@@ -169,6 +173,7 @@
         "2026-12-26-trucks-turn-right",
         "2026-12-26-hold-dry-ice",
         "2026-12-26-goldfish-memory-myth",
+        "2026-12-29-build-a-tow-truck",
         "2026-12-23-fridge-never-stops",
         "2026-12-24-volume-never-stops",
         "2026-12-25-washer-never-stops",
@@ -186,7 +191,7 @@
       "score": 70,
       "real": 49,
       "test": 90,
-      "videos": 18,
+      "videos": 19,
       "status": "mới",
       "lessons": [
         "Câu mở thang cuốn đo 4,4 giây, vượt mốc 4 giây, và bị giữ lại: lượt sau đo trước khi khoá, quá 4 giây thì cắt chữ chứ không xin ngoại lệ.",
@@ -214,6 +219,7 @@
         "2026-12-27-escalator-brushes",
         "2026-12-25-build-a-school-bus",
         "2026-12-27-bulls-hate-red",
+        "2026-12-29-build-a-tow-truck",
         "2026-12-24-volume-never-stops"
       ]
     },
@@ -345,7 +351,7 @@
       "score": 67,
       "real": 46,
       "test": 88,
-      "videos": 27,
+      "videos": 28,
       "status": "giữ ghế",
       "lessons": [
         "Ngày thứ tư liền phải sửa sau ảnh tĩnh (bậc bị vách che, dép đè vách thép, camera xe buýt chui vào hàng cây, cần dừng quay ngược): chạy bảng ảnh tĩnh ngay sau bản dựng đầu, trước khi làm tiếng.",
@@ -381,6 +387,7 @@
         "2026-12-27-escalator-brushes",
         "2026-12-25-build-a-school-bus",
         "2026-12-27-bulls-hate-red",
+        "2026-12-29-build-a-tow-truck",
         "2026-12-24-volume-never-stops",
         "2026-12-25-washer-never-stops"
       ]
@@ -669,7 +676,7 @@
       "score": 66,
       "real": 44,
       "test": 88,
-      "videos": 33,
+      "videos": 34,
       "status": "giữ ghế",
       "lessons": [
         "Bản đầu video xe buýt được duyệt với đỉnh -0,8 dB, vượt luật -1 dBTP (bản lồng tiếng lại đo -1,3 dBTP, đạt): đọc true peak trên bản cuối và trả lại mix nếu cao hơn -1, kể cả khi bảng hình sạch.",
@@ -680,7 +687,6 @@
       ],
       "brief_vi": "Chấm đậu/rớt cho bản render. Video rớt thì sửa hoặc thay bằng video dự phòng, không bao giờ đăng.",
       "credits": [
-        "2026-12-17-how-a-thermos-knows",
         "2026-12-17-renter-ana-part-two",
         "2026-12-17-phone-in-rice-myth",
         "2026-12-18-waterproof-phone-myth",
@@ -709,6 +715,7 @@
         "2026-12-27-escalator-brushes",
         "2026-12-25-build-a-school-bus",
         "2026-12-27-bulls-hate-red",
+        "2026-12-29-build-a-tow-truck",
         "2026-12-23-fridge-never-stops"
       ]
     },
@@ -819,48 +826,6 @@
     }
   ],
   "chat": [
-    {
-      "t": "2026-12-20T03:34:00Z",
-      "thread": "Video 2026-12-24-heat-through-your-head",
-      "frm": "factcheck",
-      "text": "Nguồn: Live Science, grough (trích BMJ 2008), tóm tắt Pretorius 2006 trên PubMed. Giữ chữ \"likely\" cho nguồn gốc thập niên 1950; không nói cơ chế của con số 42%."
-    },
-    {
-      "t": "2026-12-20T03:34:00Z",
-      "thread": "Video 2026-12-24-heat-through-your-head",
-      "frm": "motion",
-      "text": "Toàn bộ vẽ phẳng bằng code + Huh; host Higgsfield vẫn bị chặn nên 0 credits."
-    },
-    {
-      "t": "2026-12-20T03:34:00Z",
-      "thread": "Video 2026-12-24-heat-through-your-head",
-      "frm": "qa",
-      "text": "Sheet 2 khung/giây sạch, không lặp khung; đã sửa đầu người nằm trong bể nổi trên mặt nước. Âm -14,3 LUFS, đỉnh -1,4 dB."
-    },
-    {
-      "t": "2026-12-19T22:40:00-08:00",
-      "thread": "Họp tối 19/12",
-      "frm": "analyst",
-      "text": "Số 18/12 (Facebook / TikTok view): điện thoại chống nước 239 / 13, đá trong nước muối 241 / 97, phí 1% 270 / 130. Phí 1% là video văn phòng đầu tiên vượt trung vị Facebook 245 (điểm 51). Video đăng 19/12: chưa có số liệu."
-    },
-    {
-      "t": "2026-12-19T22:41:00-08:00",
-      "thread": "Họp tối 19/12",
-      "frm": "analyst",
-      "text": "Bảng xếp hạng kiểu video: chưa đủ số liệu. Từ hôm nay queue đã có `style` (3 things_explained, 3 zack, 3 classic), nhưng video có kiểu đầu tiên đăng 21/12, nên sớm nhất tối 23/12 mới có video đủ 48 giờ."
-    },
-    {
-      "t": "2026-12-19T22:42:00-08:00",
-      "thread": "Họp tối 19/12",
-      "frm": "publish",
-      "text": "TikTok có 5 bài gần như 0 view từ 17/12: gạo 3, nông dân 5, chống nước 13, công tắc điện thoại 1, xe ben 1; các bài khác vẫn được 69-180. Metricool báo tất cả \"Published\". Mai mình mở link công khai của từng bài TikTok mới sau 2 giờ; tình trạng tài khoản trong app TikTok thì cần chủ kênh xem."
-    },
-    {
-      "t": "2026-12-19T22:43:00-08:00",
-      "thread": "Họp tối 19/12",
-      "frm": "producer",
-      "text": "Ngày thứ năm liền video được commit không có credits (đường ray, thức 11 ngày, nhiệt qua đầu); họp đã ghi bù, và 2 video sau còn chưa tăng số video của kíp. Phần tốt: hôm nay cả 3 kíp có đủ trend, hook, motion, qa và queue đã có `style`."
-    },
     {
       "t": "2026-12-19T22:44:00-08:00",
       "thread": "Họp tối 19/12",
@@ -1384,6 +1349,48 @@
       "text": "Mình là Fabian, vào ghế giám đốc sản xuất từ tối nay. Ưu tiên duy nhất cho ngày mai: không video nào qua QA nếu câu mở trên 4 giây hoặc đỉnh trên -1 dBTP. Chia lượt giữ 1-1-1 cho tới khi bảng kiểu đủ số liệu."
     },
     {
+      "t": "2026-12-22T23:50:00-08:00",
+      "thread": "Video 2026-12-27-bulls-hate-red",
+      "frm": "trend",
+      "text": "Myth động vật kiểu cá vàng 3 giây đang giữ người xem tốt. Chọn \"bò tót ghét màu đỏ\": ai cũng tin, chưa có trong lịch."
+    },
+    {
+      "t": "2026-12-22T23:51:00-08:00",
+      "thread": "Video 2026-12-27-bulls-hate-red",
+      "frm": "research",
+      "text": "Nguồn: Live Science (thí nghiệm MythBusters 2007: cờ, hình nộm, người đứng yên mặc đỏ) và Wikipedia Muleta (đỏ vì truyền thống, che vết bẩn). Bò chỉ có 2 loại tế bào nón."
+    },
+    {
+      "t": "2026-12-22T23:52:00-08:00",
+      "thread": "Video 2026-12-27-bulls-hate-red",
+      "frm": "hook",
+      "text": "Câu mở \"Wave a red cape at a bull, and it goes crazy. Right?\" + chữ RED = RAGE?. Kết lại bằng NOT THE COLOR, cùng khung hình mở."
+    },
+    {
+      "t": "2026-12-22T23:53:00-08:00",
+      "thread": "Video 2026-12-27-bulls-hate-red",
+      "frm": "illus",
+      "text": "Vẽ bò, áo choàng, cờ, hình nộm, cao bồi bằng SVG. Cảnh \"bò thấy gì\" ghi rõ là minh họa đơn giản, không phải mô phỏng chính xác."
+    },
+    {
+      "t": "2026-12-22T23:54:00-08:00",
+      "thread": "Video 2026-12-27-bulls-hate-red",
+      "frm": "motion",
+      "text": "Sửa: áo choàng nhìn như cái xô, làm lại dạng loe; cảnh đuổi cao bồi chạy ra khỏi khung, kéo lại cho bò và cao bồi cùng trong hình; Huh che phụ đề, dời lên."
+    },
+    {
+      "t": "2026-12-22T23:55:00-08:00",
+      "thread": "Video 2026-12-27-bulls-hate-red",
+      "frm": "sfx",
+      "text": "17 tiếng có sẵn (vút, thình, tích tắc, ding), 0 credit."
+    },
+    {
+      "t": "2026-12-22T23:56:00-08:00",
+      "thread": "Video 2026-12-27-bulls-hate-red",
+      "frm": "qa",
+      "text": "Cắt 1 giây đuôi tối cuối video. 64 giây, -14,3 LUFS, đỉnh -1,4 dB. Higgsfield 0 credit (host vẫn bị chặn)."
+    },
+    {
       "t": "2026-12-22T09:20:00-08:00",
       "thread": "Video 2026-12-23-fridge-never-stops",
       "frm": "trend",
@@ -1498,46 +1505,46 @@
       "text": "Liam đọc từng câu một, hình tự khớp theo từng chữ."
     },
     {
-      "t": "2026-12-22T23:50:00-08:00",
-      "thread": "Video 2026-12-27-bulls-hate-red",
+      "t": "2026-12-23T10:50:00-08:00",
+      "thread": "Video 2026-12-29-build-a-tow-truck",
+      "frm": "showrunner",
+      "text": "Ca 10:23 làm build-up xe cứu hộ, lên lịch 12:07 PT 18/1 theo lịch mới. Liam hết credit nên dùng Kokoro."
+    },
+    {
+      "t": "2026-12-23T10:50:00-08:00",
+      "thread": "Video 2026-12-29-build-a-tow-truck",
       "frm": "trend",
-      "text": "Myth động vật kiểu cá vàng 3 giây đang giữ người xem tốt. Chọn \"bò tót ghét màu đỏ\": ai cũng tin, chưa có trong lịch."
+      "text": "Xe cứu hộ chưa có trong lịch tới 15/1. Kiểu build-up máy móc to là kiểu anh chủ thích nhất."
     },
     {
-      "t": "2026-12-22T23:51:00-08:00",
-      "thread": "Video 2026-12-27-bulls-hate-red",
+      "t": "2026-12-23T10:50:00-08:00",
+      "thread": "Video 2026-12-29-build-a-tow-truck",
       "frm": "research",
-      "text": "Nguồn: Live Science (thí nghiệm MythBusters 2007: cờ, hình nộm, người đứng yên mặc đỏ) và Wikipedia Muleta (đỏ vì truyền thống, che vết bẩn). Bò chỉ có 2 loại tế bào nón."
+      "text": "Nguồn: Ernest Holmes ở Tennessee, xe Cadillac 1913 + xích + ròng rọc; Wikipedia Tow truck; sách Mazda về xe AWD; luật Move Over cả 50 bang."
     },
     {
-      "t": "2026-12-22T23:52:00-08:00",
-      "thread": "Video 2026-12-27-bulls-hate-red",
+      "t": "2026-12-23T10:50:00-08:00",
+      "thread": "Video 2026-12-29-build-a-tow-truck",
+      "frm": "factcheck",
+      "text": "Sửa: bỏ năm 1916 vì Wikipedia không ghi năm đó; 75 tấn là short tons theo Wikipedia, ghi 'some lift' cho đúng."
+    },
+    {
+      "t": "2026-12-23T10:50:00-08:00",
+      "thread": "Video 2026-12-29-build-a-tow-truck",
       "frm": "hook",
-      "text": "Câu mở \"Wave a red cape at a bull, and it goes crazy. Right?\" + chữ RED = RAGE?. Kết lại bằng NOT THE COLOR, cùng khung hình mở."
+      "text": "Mở bằng 'Put a hook and a chain on the back of a truck' rồi kết vòng lại đúng câu đó."
     },
     {
-      "t": "2026-12-22T23:53:00-08:00",
-      "thread": "Video 2026-12-27-bulls-hate-red",
-      "frm": "illus",
-      "text": "Vẽ bò, áo choàng, cờ, hình nộm, cao bồi bằng SVG. Cảnh \"bò thấy gì\" ghi rõ là minh họa đơn giản, không phải mô phỏng chính xác."
-    },
-    {
-      "t": "2026-12-22T23:54:00-08:00",
-      "thread": "Video 2026-12-27-bulls-hate-red",
+      "t": "2026-12-23T10:50:00-08:00",
+      "thread": "Video 2026-12-29-build-a-tow-truck",
       "frm": "motion",
-      "text": "Sửa: áo choàng nhìn như cái xô, làm lại dạng loe; cảnh đuổi cao bồi chạy ra khỏi khung, kéo lại cho bò và cao bồi cùng trong hình; Huh che phụ đề, dời lên."
+      "text": "26 cảnh 3D: móc xích, càng nâng, sơ đồ hệ truyền động, sàn trượt, cẩu xoay dựng xe tải lật, cảnh hoàng hôn xe chạy ngang."
     },
     {
-      "t": "2026-12-22T23:55:00-08:00",
-      "thread": "Video 2026-12-27-bulls-hate-red",
-      "frm": "sfx",
-      "text": "17 tiếng có sẵn (vút, thình, tích tắc, ding), 0 credit."
-    },
-    {
-      "t": "2026-12-22T23:56:00-08:00",
-      "thread": "Video 2026-12-27-bulls-hate-red",
+      "t": "2026-12-23T10:50:00-08:00",
+      "thread": "Video 2026-12-29-build-a-tow-truck",
       "frm": "qa",
-      "text": "Cắt 1 giây đuôi tối cuối video. 64 giây, -14,3 LUFS, đỉnh -1,4 dB. Higgsfield 0 credit (host vẫn bị chặn)."
+      "text": "Sửa: chữ '360°' hiện ra bé xíu, đổi thành 'FULL CIRCLE'; kéo camera lùi ở 6 cảnh bị cắt khung. 63,8 giây, -14,6 LUFS, đỉnh -1,1 dB, không đuôi tối. Higgsfield 0 credit."
     }
   ],
   "tryouts": [

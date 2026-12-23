@@ -11,6 +11,7 @@ Reset date: not shown by the balance tool (plan "plus"); check show_plans_and_cr
 | 2026-12-22 | fridge never stops getting colder (ladder) | 19 stills + 10 clips + voice + 40 s music loop (3 clips not usable) | nano_banana_2_1, minimax 2.3 fast, elevenlabs_v4, elevenlabs_music_v2_5 | ~80 |
 | 2026-12-22 | phone volume never stops (ladder) | 11 stills + 8 clips + voice | same | ~55 (balance 187 after, other threads included) |
 | 2026-12-22 | scout analysis | 3 video analyses (deep): garbage truck fire, coal roller, branch shelter | video_analysis | 4.55 |
+| 2026-12-23 | scout analysis | 2 video analyses (glance; deep refused for low credits): railroad derail, Dodge Demon | video_analysis | 0.35 |
 
 **November 2026 used: 105 / 800**
 **December 2026: balance 734.91 after this run (other December entries are on the PR 1 branch log).**
