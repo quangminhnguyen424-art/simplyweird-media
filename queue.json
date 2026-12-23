@@ -1834,6 +1834,23 @@
    "style": "build-up",
    "scheduled_for": "2027-01-02T10:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=5918590774487698399"
+  },
+  {
+   "file": "videos/2027-01-03-build-a-suspension-bridge.mp4",
+   "kind": "short",
+   "episode": "2027-01-03-build-a-suspension-bridge",
+   "chapter": 0,
+   "title": "If you build a suspension bridge, don't forget the dehumidifier",
+   "sources": [
+    "goldengate.org design and construction statistics",
+    "Wikipedia: Tacoma Narrows Bridge (1940)",
+    "Live Science",
+    "STRUCTURE magazine: suspension bridge cable dehumidification"
+   ],
+   "status": "scheduled",
+   "style": "build-up",
+   "scheduled_for": "2027-01-03T10:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-691290922105224478"
   }
  ]
 }
