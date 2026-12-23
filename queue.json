@@ -1892,9 +1892,10 @@
         "https://www.pbs.org/newshour/amp/world/passenger-who-opened-door-on-south-korea-flight-told-police-he-felt-suffocated",
         "https://en.koreadaily.com/asiana-passenger-who-opened-plane-door-during-landing-ordered-to-pay-523k/"
       ],
-      "status": "ready",
+      "status": "scheduled",
       "style": "classic",
-      "scheduled_for": "2027-01-04T20:07:00-08:00"
+      "scheduled_for": "2027-01-04T20:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8735471522575567578"
     },
     {
       "file": "videos/2027-01-05-phone-gas-station.mp4",
@@ -1907,9 +1908,10 @@
         "https://pei.org/?p=5605",
         "https://ops.colorado.gov/Petroleum/TankCompliance/FAQs"
       ],
-      "status": "ready",
+      "status": "scheduled",
       "style": "classic",
-      "scheduled_for": "2027-01-05T20:07:00-08:00"
+      "scheduled_for": "2027-01-05T20:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8214745075508752920"
     },
     {
       "file": "videos/2027-01-06-phone-listening.mp4",
@@ -1923,9 +1925,10 @@
         "https://support.apple.com/en-us/108331",
         "https://source.android.com/docs/core/permissions/privacy-indicators"
       ],
-      "status": "ready",
+      "status": "scheduled",
       "style": "classic",
-      "scheduled_for": "2027-01-06T20:07:00-08:00"
+      "scheduled_for": "2027-01-06T20:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=4613774638972617526"
     }
   ]
 }
