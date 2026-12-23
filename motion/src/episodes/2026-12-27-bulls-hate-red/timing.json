@@ -1,0 +1,57 @@
+[
+ {
+  "id": "hook",
+  "say": "Wave a red cape at a bull, and it goes crazy. Right?",
+  "dur": 3.182
+ },
+ {
+  "id": "cones",
+  "say": "Here's the problem. Your eyes have three kinds of color cells. A bull's eyes have only two. It's red green color blind.",
+  "dur": 7.97
+ },
+ {
+  "id": "dull",
+  "say": "That bright red cape doesn't pop out for a bull the way it does for you. To a bull, it's just another dull color.",
+  "dur": 6.761
+ },
+ {
+  "id": "flags",
+  "say": "In 2007, the MythBusters put a real bull in a ring with three flags. Red, blue, and white.",
+  "dur": 6.726
+ },
+ {
+  "id": "all",
+  "say": "It charged all three. The color didn't matter.",
+  "dur": 2.782
+ },
+ {
+  "id": "dummies",
+  "say": "Then they dressed up dummies in red, blue, and white. The bull hit every one, and got to the red one last.",
+  "dur": 6.212
+ },
+ {
+  "id": "people",
+  "say": "Then the real test. A man in red stood perfectly still, while two cowboys moved around the ring.",
+  "dur": 6.088
+ },
+ {
+  "id": "chase",
+  "say": "The bull went after the cowboys, and left the man in red alone. Three tests. Same answer every time.",
+  "dur": 6.388
+ },
+ {
+  "id": "move",
+  "say": "So what makes a bull charge? Movement. A cape that swings and snaps is a moving target.",
+  "dur": 5.736
+ },
+ {
+  "id": "why",
+  "say": "Then why is the cape red? Mostly tradition. And red hides stains.",
+  "dur": 4.255
+ },
+ {
+  "id": "end",
+  "say": "So the bull isn't mad at the color. It's mad at whoever is waving it.",
+  "dur": 3.907
+ }
+]

@@ -13,4 +13,4 @@ Built with the motion3d kit (branch claude/project-thread-7yj1hd, PR 7); this fo
 | Driver opens the service door and driver window, turns off radio and noisy equipment, asks passengers for quiet | Georgia DDS CDL manual 10.4 (school bus railroad crossing procedure) |
 | Kids are nearly 8 times safer on a school bus than in a car | California Dept. of Education quoting NHTSA ("nearly eight times safer riding in a school bus than in cars") |
 
-Physics shown: bus stops before rails (green zone 15-50 ft), train passes on its own track, kids lurch forward into the padded seatback ahead in a crash (no flying). No AI images; voice Kokoro (AI).
+Physics shown: bus stops before rails (green zone 15-50 ft), train passes on its own track, kids lurch forward into the padded seatback ahead in a crash (no flying). No AI images; voice Liam (ElevenLabs eleven_v4, AI), recorded by another thread; first cut used Kokoro.
