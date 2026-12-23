@@ -106,7 +106,7 @@ def render(slug, picture=True):
     from make import mix_audio
     segs, lens, starts, total = layout(slug)
     w = work(slug); silent = os.path.join(w, "silent.mp4")
-    if picture: remotion("render", "src/index.ts", comp_id(slug), silent, "--concurrency=2", "--log=error")
+    if picture: remotion("render", "src/index.ts", comp_id(slug), silent, f"--concurrency={os.environ.get('CONC', '2')}", "--log=error")
     tl = []; fx = []; drops = []
     # optional per-scene sound from script.json (see RUNBOOK 2S):
     #   "ding": true                      ding on the reveal (engine mix_audio "num")

@@ -1879,6 +1879,22 @@
       "style": "classic",
       "scheduled_for": "2026-12-25T14:07:00-08:00",
       "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8176411425814168990"
+    },
+    {
+      "file": "videos/2027-01-04-open-plane-door.mp4",
+      "kind": "short",
+      "episode": "2027-01-04-open-plane-door",
+      "chapter": 0,
+      "title": "Can you open a plane door mid-flight?",
+      "sources": [
+        "https://news.yahoo.com/happens-open-plane-door-during-113301455.html",
+        "https://en.wikipedia.org/wiki/Plug_door",
+        "https://www.pbs.org/newshour/amp/world/passenger-who-opened-door-on-south-korea-flight-told-police-he-felt-suffocated",
+        "https://en.koreadaily.com/asiana-passenger-who-opened-plane-door-during-landing-ordered-to-pay-523k/"
+      ],
+      "status": "ready",
+      "style": "classic",
+      "scheduled_for": "2027-01-04T20:07:00-08:00"
     }
   ]
 }
