@@ -1,0 +1,173 @@
+[
+ {
+  "id": "hook",
+  "say": "Driving to the next star would take forty-four million years.",
+  "sfx": [
+   {
+    "file": "start.mp3",
+    "gain": 0.6,
+    "at": 0
+   },
+   {
+    "file": "pass.mp3",
+    "gain": 0.6,
+    "cue": "years",
+    "at": -0.2
+   }
+  ]
+ },
+ {
+  "id": "rules",
+  "say": "Sixty-five miles an hour, day and night. No traffic, no sleep, no bathroom breaks.",
+  "sfx": [
+   {
+    "file": "pass.mp3",
+    "gain": 0.45,
+    "at": 0
+   },
+   {
+    "file": "horn.mp3",
+    "gain": 0.45,
+    "cue": "traffic",
+    "at": 0.3
+   },
+   {
+    "file": "snore.mp3",
+    "gain": 0.7,
+    "cue": "sleep",
+    "at": 0.2
+   },
+   {
+    "file": "door.mp3",
+    "gain": 0.7,
+    "cue": "breaks",
+    "at": 0.4
+   }
+  ]
+ },
+ {
+  "id": "moon",
+  "say": "The Moon? Five months. That's practically next door.",
+  "sfx": [
+   {
+    "file": "horn.mp3",
+    "gain": 0.4,
+    "cue": "door",
+    "at": 0.2
+   }
+  ]
+ },
+ {
+  "id": "sun",
+  "say": "The Sun? A hundred and sixty-three years. And you really can't park there.",
+  "sfx": [
+   {
+    "file": "sizzle.mp3",
+    "gain": 0.6,
+    "cue": "years",
+    "at": 0.3
+   }
+  ]
+ },
+ {
+  "id": "neptune",
+  "say": "Neptune? Roughly five thousand years. To pull in today, you'd have to leave before the Great Pyramid was built.",
+  "sfx": [
+   {
+    "file": "pass.mp3",
+    "gain": 0.5,
+    "cue": "leave",
+    "at": 0
+   },
+   {
+    "file": "door.mp3",
+    "gain": 0.8,
+    "cue": "built",
+    "at": 0.1
+   }
+  ]
+ },
+ {
+  "id": "nothing",
+  "say": "And after that? Twenty-five trillion miles of almost nothing.",
+  "sfx": [
+   {
+    "file": "wind.mp3",
+    "gain": 0.6,
+    "at": 0
+   }
+  ],
+  "drop": true
+ },
+ {
+  "id": "whales",
+  "say": "Next stop, Proxima Centauri. To arrive today, you'd have to leave back when whales still had legs.",
+  "sfx": [
+   {
+    "file": "whale.mp3",
+    "gain": 0.8,
+    "cue": "whales",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "id": "gas",
+  "say": "At twenty-five miles a gallon, that's a trillion gallons of gas. Seven years of all the gasoline America burns.",
+  "sfx": [
+   {
+    "file": "pump.mp3",
+    "gain": 0.55,
+    "at": 0
+   },
+   {
+    "file": "sizzle.mp3",
+    "gain": 0.35,
+    "cue": "burns",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "id": "voyager",
+  "say": "Fine, go as fast as Voyager One. Thirty-eight thousand miles an hour. Still over seventy thousand years.",
+  "sfx": [
+   {
+    "file": "rocket.mp3",
+    "gain": 0.7,
+    "cue": "fast",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "id": "light",
+  "say": "Light does the whole trip in a little over four years. Show-off.",
+  "sfx": [
+   {
+    "file": "zap.mp3",
+    "gain": 0.7,
+    "cue": "light",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "id": "end",
+  "say": "And that's our closest neighbor. So no, kids. We are not there yet.",
+  "sfx": [
+   {
+    "file": "horn.mp3",
+    "gain": 0.3,
+    "cue": "neighbor",
+    "at": 0.2
+   },
+   {
+    "file": "door.mp3",
+    "gain": 1,
+    "cue": "no",
+    "at": 0
+   }
+  ]
+ }
+]

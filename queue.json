@@ -1895,6 +1895,21 @@
       "status": "scheduled",
       "style": "classic",
       "scheduled_for": "2027-01-04T14:07:00-08:00"
+    },
+    {
+      "file": "videos/2027-01-05-drive-to-the-next-star.mp4",
+      "kind": "short",
+      "episode": "2027-01-05-drive-to-the-next-star",
+      "chapter": 0,
+      "title": "How long would it take to drive to the next star?",
+      "sources": [
+        "https://www.universetoday.com/15403/how-long-would-it-take-to-travel-to-the-nearest-star/",
+        "https://www.eia.gov/todayinenergy/detail.php?id=67426",
+        "https://www.cbc.ca/news/science/four-legged-whale-1.5084694"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2027-01-05T14:07:00-08:00"
     }
   ]
 }
