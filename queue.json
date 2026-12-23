@@ -2008,9 +2008,26 @@
         "https://www.abc10.com/article/news/local/california/ceiling-fans-only-save-energy-if-used-the-right-way/103-456105915",
         "https://www.nbcdfw.com/news/national-international/extreme-heat-fans-indoors-temperature-experts-warn/4043877/"
       ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2027-01-10T20:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6151967764931525456"
+    },
+    {
+      "file": "videos/2027-01-11-ostrich-head-in-sand.mp4",
+      "kind": "short",
+      "episode": "2027-01-11-ostrich-head-in-sand",
+      "chapter": 0,
+      "title": "do ostriches bury their heads in the sand?",
+      "sources": [
+        "https://livescience.com/animals/birds/do-ostriches-really-bury-their-heads-in-the-sand",
+        "https://ripleys.com/stories/ostriches-bury-head",
+        "https://www.discoverwildlife.com/animal-facts/birds/do-ostriches-really-bury-their-heads-in-the-sand",
+        "https://www.guinnessworldrecords.com/world-records/516760-largest-eyes-for-a-land-animal"
+      ],
       "status": "ready",
       "style": "classic",
-      "scheduled_for": "2027-01-10T20:07:00-08:00"
+      "scheduled_for": "2027-01-11T20:07:00-08:00"
     }
   ]
 }
