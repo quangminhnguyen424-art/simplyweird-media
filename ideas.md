@@ -37,6 +37,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] Why do escalators have brushes? Things Explained story: rookie installer removes the "shoe cleaning" brushes, soft clog gets dragged toward the step-to-skirt gap, Gus's broom is the eureka (CPSC 77 entrapments 2006-08, gap max 3/16 in) (2026-12-27-escalator-brushes)
 - [x] Do bulls really hate red? (classic myth: cattle are red-green color blind; MythBusters 2007 flags, dummies, still man in red vs moving cowboys; movement triggers the charge; muleta red = tradition + hides stains) (2026-12-27-bulls-hate-red)
 - [x] If you build a school bus, don't forget to stop and listen (build-up 3D: 1939 yellow, stop arm, crossview mirrors, crossing arm, compartmentalization, rail crossing 15-50 ft + door/window open + radio off, ~8x safer than a car per NHTSA) (2026-12-25-build-a-school-bus)
+- [x] If you build a tow truck, don't forget to move over (build-up 3D: Holmes' Cadillac with poles/pulley/chain, sling scratches -> wheel lift, AWD drivetrain -> flatbed + winch, rotator 360 + outriggers up to 75 t, roadside deaths -> Slow Down Move Over in all 50 states) (2026-12-29-build-a-tow-truck)
 
 ## Countdown lists (use the `Counter` "n/N" bar, one item per scene)
 - [x] 5 animals with superpowers that sound fake (2026-12-08-animal-superpowers-sound-fake)
