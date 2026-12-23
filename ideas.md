@@ -128,3 +128,4 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] is metal really colder than wood? (same temperature; metal pulls heat out faster; ice melts faster on metal; shuttle tiles) (2027-01-07-metal-colder-than-wood)
 - [x] do dogs really see in black and white? (two cones: blue and yellow; red ball on green grass looks similar; meat box test, 8 of 8 dogs favored color) (2027-01-08-dogs-black-and-white)
 - [x] why does water climb into a glass over a candle? (hot air leaves, then cools; vapor condenses; oxygen only a small part) (2027-01-09-candle-water-climbs)
+- [x] does a fan cool your room? (it cools skin, not air; motor adds heat; turn it off when you leave; CDC line at 90 F) (2027-01-10-fan-cool-room)

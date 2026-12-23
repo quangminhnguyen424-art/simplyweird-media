@@ -1995,6 +1995,22 @@
       "style": "classic",
       "scheduled_for": "2027-01-09T20:07:00-08:00",
       "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=602156221365830470"
+    },
+    {
+      "file": "videos/2027-01-10-fan-cool-room.mp4",
+      "kind": "short",
+      "episode": "2027-01-10-fan-cool-room",
+      "chapter": 0,
+      "title": "does a fan cool your room?",
+      "sources": [
+        "https://webarchive.library.unt.edu/web/20161227070401/https://energy.gov/energysaver/fans-cooling",
+        "https://mn.gov/commerce-stat/pdfs/fans-the-first-line-of-cooling.pdf",
+        "https://www.abc10.com/article/news/local/california/ceiling-fans-only-save-energy-if-used-the-right-way/103-456105915",
+        "https://www.nbcdfw.com/news/national-international/extreme-heat-fans-indoors-temperature-experts-warn/4043877/"
+      ],
+      "status": "ready",
+      "style": "classic",
+      "scheduled_for": "2027-01-10T20:07:00-08:00"
     }
   ]
 }
