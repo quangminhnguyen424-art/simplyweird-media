@@ -44,7 +44,7 @@ export const pumpCut = (parent) => {
   slab([[-2.6, 0.62], [-1.45, 1.05], [1.3, 1.05], [2.62, 0.4], [4.22, -1.78], [4.22, -2.1], [1.9, -2.1], [0.9, -1.05], [-1.45, -1.05], [-2.6, -0.62]], STEEL, -0.62, 0.3);
   slab([[-2.62, 0.38], [-1.5, 0.8], [1.2, 0.8], [2.4, 0.2], [3.95, -1.9], [3.95, -2.12], [2.2, -2.12], [1.0, -0.8], [-1.5, -0.8], [-2.62, -0.38]], 0x1d3f8f, -0.5, 0.2, {line: 0});
   mesh(box(2.6, 0.3, 1.4, 0.05), 0xf7f3ea, {parent: shell, p: [5.5, -1.95, -0.4]}); mesh(box(3.6, 0.3, 1.4, 0.05), 0xf7f3ea, {parent: shell, p: [0.12, -1.95, -0.4]});
-  mesh(box(30, 6, 0.2, 0.02), 0x35a3e3, {parent: g, p: [0, -5.12, -0.9], line: 0, shadow: false});
+  mesh(box(40, 26, 0.2, 0.02), 0x35a3e3, {parent: g, p: [0, -15.12, -0.9], line: 0, shadow: false});
   mesh(cyl(0.09, 0.09, 3.0, 12), DK, {parent: g, p: [1.7, 0, 0], r: [0, 0, PI / 2], line: 3});        // drive shaft, from the engine
   const imp = rotor(g, 0.74, 4, 0xffc53a, {p: [0.2, 0, 0]});
   for (let i = 0; i < 3; i++) mesh(box(0.5, 0.72, 0.05, 0.02), 0x8b93a7, {parent: shell, p: [-0.95, 0, 0], r: [i * PI / 3, 0, 0], line: 3});   // fixed vanes that straighten the flow
