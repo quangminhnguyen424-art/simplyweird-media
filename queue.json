@@ -1854,6 +1854,23 @@
    "style": "build-up",
    "scheduled_for": "2026-12-31T14:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6361352834014163157"
+  },
+  {
+   "file": "videos/2027-01-01-build-a-helicopter.mp4",
+   "kind": "short",
+   "episode": "2027-01-01-build-a-helicopter",
+   "chapter": 0,
+   "title": "If you build a helicopter, don't forget how to fall",
+   "sources": [
+    "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook",
+    "https://en.wikipedia.org/wiki/Autorotation",
+    "https://en.wikipedia.org/wiki/Cierva_C.4",
+    "https://en.wikipedia.org/wiki/Westland_Lynx"
+   ],
+   "status": "scheduled",
+   "style": "build-up",
+   "scheduled_for": "2027-01-01T14:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=6728117359647277903"
   }
  ]
 }
