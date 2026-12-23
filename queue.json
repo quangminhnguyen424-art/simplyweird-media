@@ -1957,9 +1957,26 @@
         "https://spark.iop.org/thermal-conductivity-metal-v-plastic",
         "https://en.wikipedia.org/wiki/Space_Shuttle_thermal_protection_system"
       ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2027-01-07T20:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=4463533722627162719"
+    },
+    {
+      "file": "videos/2027-01-08-dogs-black-and-white.mp4",
+      "kind": "short",
+      "episode": "2027-01-08-dogs-black-and-white",
+      "chapter": 0,
+      "title": "do dogs really see in black and white?",
+      "sources": [
+        "https://www.akc.org/expert-advice/health/can-dogs-see-color/",
+        "https://phys.org/news/2013-07-dogs-differentiate.html",
+        "https://www.smithsonianmag.com/science-nature/new-study-shows-that-dogs-use-color-vision-after-all-13168563/",
+        "https://psychologytoday.com/us/blog/canine-corner/201307/do-dogs-actually-use-color-vision"
+      ],
       "status": "ready",
       "style": "classic",
-      "scheduled_for": "2027-01-07T20:07:00-08:00"
+      "scheduled_for": "2027-01-08T20:07:00-08:00"
     }
   ]
 }

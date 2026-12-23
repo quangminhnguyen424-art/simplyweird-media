@@ -126,3 +126,4 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 
 ## Everyday myths, Dec 23 push
 - [x] is metal really colder than wood? (same temperature; metal pulls heat out faster; ice melts faster on metal; shuttle tiles) (2027-01-07-metal-colder-than-wood)
+- [x] do dogs really see in black and white? (two cones: blue and yellow; red ball on green grass looks similar; meat box test, 8 of 8 dogs favored color) (2027-01-08-dogs-black-and-white)
