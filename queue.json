@@ -1854,6 +1854,24 @@
    "style": "build-up",
    "scheduled_for": "2026-12-31T14:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6361352834014163157"
+  },
+  {
+   "file": "videos/2027-01-01-build-a-toilet.mp4",
+   "kind": "short",
+   "episode": "2027-01-01-build-a-toilet",
+   "chapter": 0,
+   "title": "If you build a toilet, don't forget the roof",
+   "sources": [
+    "https://www.epa.gov/watersense/residential-toilets",
+    "https://map-testing.com/map-testing-protocol",
+    "https://en.wikipedia.org/wiki/MAP_test",
+    "https://en.wikipedia.org/wiki/Drain-waste-vent_system",
+    "https://patents.google.com/patent/US9003575"
+   ],
+   "status": "scheduled",
+   "style": "build-up",
+   "scheduled_for": "2027-01-01T20:07:00-08:00",
+   "planner": ""
   }
  ]
 }
