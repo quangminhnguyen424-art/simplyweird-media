@@ -1791,6 +1791,22 @@
    "style": "build_up",
    "scheduled_for": "2026-12-30T20:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=6373594059412684947"
+  },
+  {
+   "file": "videos/2026-12-31-build-a-race-car.mp4",
+   "kind": "short",
+   "episode": "2026-12-31-build-a-race-car",
+   "chapter": 0,
+   "title": "If you build a race car, don't forget the plank",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Skid_block",
+    "https://www.formula1.com/en/latest/article/f1-halo-strength-bus.51zS5jAngIIy6okOkUKmso",
+    "https://www.autosport.com/f1/news/the-ultra-light-material-behind-a-remarkable-f1-attribute/10432823/"
+   ],
+   "status": "scheduled",
+   "style": "build_up",
+   "scheduled_for": "2026-12-31T20:07:00-08:00",
+   "planner": ""
   }
  ]
 }

@@ -169,11 +169,11 @@ export const build = (st, words) => {
   fx(L(4), 'rev', 0.7); fx(L(4, 'slow'), 'huh', 0.6);
   const tDisc = L(4, 'brake'), tCarb = L(4, 'carbon');
   shot('carbon', L(4, 'so') - 0.05, (t, a) => {
-    c.root.visible = false; into(bc, rose); bc.position.y = 7 * drop(t, tDisc - 0.25, 0.36); BC.spin.rotation.z = -t * 7; BC.glow(0); BC.pads.forEach((m, i) => (m.position.z = (i ? -1 : 1) * 0.24));
+    c.root.visible = false; into(bc, rose); bc.position.y = 7 * drop(t, a + 0.2, 0.36); BC.spin.rotation.z = -t * 7; BC.glow(0); BC.pads.forEach((m, i) => (m.position.z = (i ? -1 : 1) * 0.24));
     st.move({p: [1.2, 0.2, 17], q: [0, -0.9, 0], fov: 30}, {p: [2.6, 0.5, 15.5], q: [0, -0.9, 0]}, prog(t, a, 3.1)); end(rose);
     badge('BRAKE DISC', 540, 330, 100, tDisc, t); badge('MADE OF CARBON', 540, 455, 96, tCarb - 0.15, t, {color: YEL});
   });
-  fx(tDisc - 0.05, 'clang', 0.8); fx(tDisc + 0.1, 'whirl', 0.5); fx(tCarb, 'ding', 0.5);
+  fx(L(4, 'so') + 0.4, 'clang', 0.8); fx(L(4, 'so') + 0.6, 'whirl', 0.5); fx(tCarb, 'ding', 0.5);
   const tGlow = L(4, 'glow'), tThou = L(4, 'thousand');
   shot('glow', L(4, 'they') - 0.05, (t, a) => {
     c.root.visible = false; into(bc, rose); const k = ease(t, tGlow - 0.2, 1.4), w = 7 - 5.5 * k; BC.spin.rotation.z = -(a * 7 + (t - a) * (7 + w) / 2); BC.glow(k); BC.pads.forEach((m, i) => (m.position.z = (i ? -1 : 1) * (0.24 - 0.1 * Math.min(1, k * 4))));
