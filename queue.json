@@ -1834,6 +1834,22 @@
    "style": "build-up",
    "scheduled_for": "2026-12-31T08:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5023934905177718038"
+  },
+  {
+   "file": "videos/2027-01-01-build-a-space-suit.mp4",
+   "kind": "short",
+   "episode": "2027-01-01-build-a-space-suit",
+   "chapter": 0,
+   "title": "If you build a space suit, don't forget the underwear",
+   "sources": [
+    "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-spacesuit-grades-5-8/",
+    "https://en.wikipedia.org/wiki/Extravehicular_Mobility_Unit",
+    "https://airandspace.si.edu"
+   ],
+   "status": "scheduled",
+   "style": "build-up",
+   "scheduled_for": "2027-01-01T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2816682105177460476"
   }
  ]
 }
