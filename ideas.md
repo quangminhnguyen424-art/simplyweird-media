@@ -121,3 +121,4 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 ## Big numbers, Dec 23 push
 - [x] every human alive in one box (half-mile cube, shorter than Burj Khalifa, 8,000 fill the Grand Canyon, sea rises 1/50 of a hair, 260 years to load at 1 per second, squeezed to nuclear density = one sugar cube of 400 million tons) (2027-01-04-everyone-in-one-box)
 - [x] driving to the next star at 65 mph (Moon 5 months, Sun 163 years, Neptune 5,000 years, Proxima 44 million years, a trillion gallons of gas = 7 years of US gasoline, Voyager 1 still 70,000+ years, light 4.2 years; are we there yet gag) (2027-01-05-drive-to-the-next-star)
+- [x] one glass of water has 1,400x more molecules than the oceans have glasses (8 septillion; 250 million years to count at a billion a second; tag, stir, scoop thought experiment; catch: hydrogen atoms swap; Cleopatra; hydrogen from the Big Bang) (2027-01-06-one-glass-of-water)

@@ -1903,13 +1903,28 @@
       "chapter": 0,
       "title": "How long would it take to drive to the next star?",
       "sources": [
-        "https://www.universetoday.com/15403/how-long-would-it-take-to-travel-to-the-nearest-star/",
+        "https://www.universetoday.com/15403/",
         "https://www.eia.gov/todayinenergy/detail.php?id=67426",
-        "https://www.cbc.ca/news/science/four-legged-whale-1.5084694"
+        "https://www.cbc.ca/1.5084694"
       ],
       "status": "scheduled",
       "style": "classic",
       "scheduled_for": "2027-01-05T14:07:00-08:00"
+    },
+    {
+      "file": "videos/2027-01-06-one-glass-of-water.mp4",
+      "kind": "short",
+      "episode": "2027-01-06-one-glass-of-water",
+      "chapter": 0,
+      "title": "One glass of water beats every ocean",
+      "sources": [
+        "https://oceanservice.noaa.gov/facts/oceanwater.html",
+        "https://arxiv.org/pdf/1312.4684",
+        "https://phys.org/news/2024-01-thirsty-common.html"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2027-01-06T14:07:00-08:00"
     }
   ]
 }
