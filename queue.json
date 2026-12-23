@@ -1974,9 +1974,26 @@
         "https://www.smithsonianmag.com/science-nature/new-study-shows-that-dogs-use-color-vision-after-all-13168563/",
         "https://psychologytoday.com/us/blog/canine-corner/201307/do-dogs-actually-use-color-vision"
       ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2027-01-08T20:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=3425984895693965097"
+    },
+    {
+      "file": "videos/2027-01-09-candle-water-climbs.mp4",
+      "kind": "short",
+      "episode": "2027-01-09-candle-water-climbs",
+      "chapter": 0,
+      "title": "why does the water climb? (candle under a glass)",
+      "sources": [
+        "https://indianapublicmedia.org/amomentofscience/the-rising-water-mystery.php",
+        "https://edu.rsc.org/resources/the-candle-in-the-bell-jar/605.article",
+        "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo27/demo27.html",
+        "https://www.explora.us/wp-content/uploads/2021/12/Thirsty-candle.pdf"
+      ],
       "status": "ready",
       "style": "classic",
-      "scheduled_for": "2027-01-08T20:07:00-08:00"
+      "scheduled_for": "2027-01-09T20:07:00-08:00"
     }
   ]
 }
