@@ -1766,11 +1766,15 @@
    "episode": "2026-12-29-build-a-go-kart",
    "chapter": 0,
    "title": "If you build a go-kart, don't forget to lift a wheel",
-   "sources": [],
+   "sources": [
+    "https://www.paradigmshiftracing.com/racing-basics/race-kart-setup-guide-1-a-three-wheeled-vehicle",
+    "https://flowracers.com/blog/go-kart-differential/",
+    "https://kartclass.com/blogs/news/chassis-flex-guide-meaning-impact-and-how-to-setup"
+   ],
    "status": "scheduled",
    "style": "build_up",
    "scheduled_for": "2026-12-29T20:07:00-08:00",
-   "planner": ""
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8508661069665682065"
   }
  ]
 }
