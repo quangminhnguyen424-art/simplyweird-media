@@ -1938,7 +1938,7 @@
    "status": "scheduled",
    "style": "build-up",
    "scheduled_for": "2027-01-03T20:07:00-08:00",
-   "planner": ""
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8526045579373659082"
   }
  ]
 }
