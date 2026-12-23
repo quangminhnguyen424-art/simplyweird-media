@@ -1965,6 +1965,20 @@
         "https://science.nasa.gov/image-article/apod-2022-april-3-cmb-dipole-speeding-through-the-universe/",
         "https://www.sciencefocus.com/qanda/speed-travelling-space-now"
       ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2027-01-08T14:07:00-08:00"
+    },
+    {
+      "file": "videos/2027-01-09-dna-to-pluto.mp4",
+      "kind": "short",
+      "episode": "2027-01-09-dna-to-pluto",
+      "chapter": 0,
+      "title": "Your DNA could reach Pluto",
+      "sources": [
+        "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=113009",
+        "https://scienceinsights.org/how-long-is-your-dna-if-you-stretched-it-out/"
+      ],
       "status": "ready",
       "style": "classic"
     }
