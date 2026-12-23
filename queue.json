@@ -1979,8 +1979,9 @@
         "https://bionumbers.hms.harvard.edu/bionumber.aspx?id=113009",
         "https://scienceinsights.org/how-long-is-your-dna-if-you-stretched-it-out/"
       ],
-      "status": "ready",
-      "style": "classic"
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2027-01-09T14:07:00-08:00"
     }
   ]
 }
