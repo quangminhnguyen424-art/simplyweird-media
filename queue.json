@@ -2046,6 +2046,21 @@
       "style": "classic",
       "scheduled_for": "2027-01-12T20:07:00-08:00",
       "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2701723634771839078"
+    },
+    {
+      "file": "videos/2027-01-13-camel-hump.mp4",
+      "kind": "short",
+      "episode": "2027-01-13-camel-hump",
+      "chapter": 0,
+      "title": "what's really in a camel's hump?",
+      "sources": [
+        "https://www.livescience.com/32366-why-do-camels-have-humps.html",
+        "https://animals.howstuffworks.com/mammals/camel-go-without-water1.htm",
+        "https://www.ksl.com/article/20657666/curious-things-about-camels"
+      ],
+      "status": "ready",
+      "style": "classic",
+      "scheduled_for": "2027-01-13T20:07:00-08:00"
     }
   ]
 }
