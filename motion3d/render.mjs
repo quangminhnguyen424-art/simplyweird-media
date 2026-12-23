@@ -27,6 +27,7 @@ else if (mode === 'stills' || mode === 'shots') {
   const n = Math.round(dur * FPS), k = Number(arg) || 3, seg = Math.ceil(n / k), t0 = Date.now(); let done = 0;
   const tick = setInterval(() => console.log(`${done}/${n} frames, ${((Date.now() - t0) / 1000).toFixed(0)}s`), 60000);
   await Promise.all([...Array(k)].map(async (_, i) => {
+    if (process.env.ONLY && Number(process.env.ONLY) !== i) return; /* ONLY=2 redoes one part after an interrupted render */
     const [b, p] = i ? await open() : [b0, p0];
     const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'image2pipe', '-c:v', 'mjpeg', '-r', FPS, '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '17', '-pix_fmt', 'yuv420p', '-r', FPS, path.join(out, `part${i}.mp4`)], {stdio: ['pipe', 'inherit', 'inherit']});
     for (let f = i * seg; f < Math.min(n, (i + 1) * seg); f++) { const j = await grab(p, f / FPS); if (!ff.stdin.write(j)) await new Promise((r) => ff.stdin.once('drain', r)); done++; }

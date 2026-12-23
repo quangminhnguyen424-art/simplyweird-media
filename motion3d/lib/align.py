@@ -5,13 +5,14 @@ import json, re, subprocess, sys
 from pocketsphinx import Decoder
 EXTRA = {  # words missing from the dictionary
  "admixture": "AE D M IH K S CH ER", "archimedes": "AA R K AH M IY D IY Z", "jackhammer": "JH AE K HH AE M ER", "gps": "JH IY P IY EH S", "rudder": "R AH D ER", "viewport": "V Y UW P AO R T", "syntactic": "S IH N T AE K T IH K", "dioxide": "D AY AA K S AY D", "deep-sea": "D IY P S IY", "icebreaking": "AY S B R EY K IH NG", "icebreaker": "AY S B R EY K ER", "waterline": "W AO T ER L AY N", "bubbler": "B AH B L ER", "nutcracker": "N AH T K R AE K ER", "heeling": "HH IY L IH NG", "wiggle": "W IH G AH L",
-  "lidar": "L AY D AA R", "springy": "S P R IH NG IY", "bedsheet": "B EH D SH IY T",  "drifting": "D R IH F T IH NG", "satellites": "S AE T AH L AY T S", "spinner": "S P IH N ER", "props": "P R AA P S", "convolutes": "K AA N V AH L UW T S", "sublimator": "S AH B L AH M EY T ER", "spacewalk": "S P EY S W AO K", "airtight": "EH R T AY T", "nasa": "N AE S AH", "bendy": "B EH N D IY",
+  "run-flat": "R AH N F L AE T", "runflat": "R AH N F L AE T", "bulkhead": "B AH L K HH EH D", "disruptor": "D IH S R AH P T ER", "kevlar": "K EH V L AA R", "hold-up": "HH OW L D AH P", "lidar": "L AY D AA R", "springy": "S P R IH NG IY", "bedsheet": "B EH D SH IY T",  "drifting": "D R IH F T IH NG", "satellites": "S AE T AH L AY T S", "spinner": "S P IH N ER", "props": "P R AA P S", "convolutes": "K AA N V AH L UW T S", "sublimator": "S AH B L AH M EY T ER", "spacewalk": "S P EY S W AO K", "airtight": "EH R T AY T", "nasa": "N AE S AH", "bendy": "B EH N D IY",
 }
+SPOKEN = {"1927": "nineteen twenty seven"}  # how numbers written as digits are said
 def align(pcm, words):
     """pcm: 16 kHz mono s16 bytes. Returns [(start, end)] per word."""
     d = Decoder(lm=None, loglevel="FATAL", beam=1e-150, pbeam=1e-150, wbeam=1e-120); toks, owner = [], []
     for i, w in enumerate(words):
-        for p in re.sub(r"[^a-z' ]", " ", w.lower()).split():
+        for p in re.sub(r"[^a-z' ]", " ", SPOKEN.get(re.sub(r"[^0-9a-z]", "", w.lower()), w).lower()).split():
             p = p.strip("'")
             if d.lookup_word(p) is None:
                 if p not in EXTRA: raise SystemExit(f"no pronunciation for '{p}': add it to EXTRA in lib/align.py")
