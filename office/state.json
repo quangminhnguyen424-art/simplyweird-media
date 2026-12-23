@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:48:00-08:00",
+ "updated": "2026-12-22T23:57:00-08:00",
  "day": 13,
  "started": "2026-12-11",
  "medians": {
@@ -64,7 +64,7 @@
    "score": 65,
    "real": 42,
    "test": 88,
-   "videos": 11,
+   "videos": 12,
    "status": "giữ ghế",
    "lessons": [
     "Mẫu 15/12 do chủ kênh gửi (Things Explained, máy bay 747 chở tiêm kích): khi YouTube bị chặn thì dùng phân tích video của Higgsfield cho link YouTube và ghi rõ số giây là ước lượng của công cụ.",
@@ -86,7 +86,8 @@
     "2026-12-26-hold-dry-ice",
     "2026-12-26-goldfish-memory-myth",
     "2026-12-27-escalator-brushes",
-    "2026-12-25-build-a-school-bus"
+    "2026-12-25-build-a-school-bus",
+    "2026-12-27-bulls-hate-red"
    ]
   },
   {
@@ -100,7 +101,7 @@
    "score": 67,
    "real": 47,
    "test": 86,
-   "videos": 10,
+   "videos": 11,
    "status": "giữ ghế",
    "lessons": [
     "Video xe buýt bỏ số \"70 lần an toàn hơn\" vì nguồn so với teen tự lái, không phải với xe hơi nói chung: mỗi số so sánh phải ghi rõ so với cái gì như trong nguồn.",
@@ -120,7 +121,8 @@
     "2026-12-26-trucks-turn-right",
     "2026-12-26-hold-dry-ice",
     "2026-12-27-escalator-brushes",
-    "2026-12-25-build-a-school-bus"
+    "2026-12-25-build-a-school-bus",
+    "2026-12-27-bulls-hate-red"
    ]
   },
   {
@@ -177,7 +179,7 @@
    "score": 70,
    "real": 49,
    "test": 90,
-   "videos": 16,
+   "videos": 17,
    "status": "mới",
    "lessons": [
     "Câu mở có thể là bức tranh vô lý nói như sự thật ('This 747 has ten fighter jets in its belly'), câu 2 chứng minh là thật rồi mới hỏi 'vậy sao chưa ai thấy?'.",
@@ -204,7 +206,8 @@
     "2026-12-26-hold-dry-ice",
     "2026-12-26-goldfish-memory-myth",
     "2026-12-27-escalator-brushes",
-    "2026-12-25-build-a-school-bus"
+    "2026-12-25-build-a-school-bus",
+    "2026-12-27-bulls-hate-red"
    ]
   },
   {
@@ -336,7 +339,7 @@
    "score": 67,
    "real": 46,
    "test": 88,
-   "videos": 24,
+   "videos": 25,
    "status": "giữ ghế",
    "lessons": [
     "Ngày thứ tư liền phải sửa sau ảnh tĩnh (bậc bị vách che, dép đè vách thép, camera xe buýt chui vào hàng cây, cần dừng quay ngược): chạy bảng ảnh tĩnh ngay sau bản dựng đầu, trước khi làm tiếng.",
@@ -370,7 +373,8 @@
     "2026-12-26-hold-dry-ice",
     "2026-12-26-goldfish-memory-myth",
     "2026-12-27-escalator-brushes",
-    "2026-12-25-build-a-school-bus"
+    "2026-12-25-build-a-school-bus",
+    "2026-12-27-bulls-hate-red"
    ]
   },
   {
@@ -384,7 +388,7 @@
    "score": 66,
    "real": 42,
    "test": 89,
-   "videos": 13,
+   "videos": 14,
    "status": "giữ ghế",
    "lessons": [
     "Thang cuốn vẽ nghiêng đúng 30 độ và cho bu lông vách trượt để thấy chuyển động tương đối: ghi góc hay kích thước thật của vật vào research.md trước khi vẽ.",
@@ -407,7 +411,8 @@
     "2026-12-23-five-second-rule",
     "2026-12-25-struck-by-lightning",
     "2026-12-26-hold-dry-ice",
-    "2026-12-27-escalator-brushes"
+    "2026-12-27-escalator-brushes",
+    "2026-12-27-bulls-hate-red"
    ]
   },
   {
@@ -506,7 +511,7 @@
    "score": 69,
    "real": 48,
    "test": 89,
-   "videos": 13,
+   "videos": 14,
    "status": "giữ ghế",
    "lessons": [
     "Video tàu chở khí có khoảng 18 tiếng trong 2 phút, tiếng tích tắc của đồng hồ nhanh dần theo độ nguy hiểm; cảnh đời thường (bếp nấu súp) để tiếng động của chính nó dẫn dắt.",
@@ -530,7 +535,8 @@
     "2026-12-25-hydrants-stay-empty",
     "2026-12-26-trucks-turn-right",
     "2026-12-27-escalator-brushes",
-    "2026-12-25-build-a-school-bus"
+    "2026-12-25-build-a-school-bus",
+    "2026-12-27-bulls-hate-red"
    ]
   },
   {
@@ -652,7 +658,7 @@
    "score": 66,
    "real": 44,
    "test": 88,
-   "videos": 31,
+   "videos": 32,
    "status": "giữ ghế",
    "lessons": [
     "Bản đầu video xe buýt được duyệt với đỉnh -0,8 dB, vượt luật -1 dBTP (bản lồng tiếng lại đo -1,3 dBTP, đạt): đọc true peak trên bản cuối và trả lại mix nếu cao hơn -1, kể cả khi bảng hình sạch.",
@@ -663,7 +669,6 @@
    ],
    "brief_vi": "Chấm đậu/rớt cho bản render. Video rớt thì sửa hoặc thay bằng video dự phòng, không bao giờ đăng.",
    "credits": [
-    "2026-12-16-rent-vs-buy-five-years",
     "2026-12-16-why-fingers-wrinkle",
     "2026-12-17-how-a-thermos-knows",
     "2026-12-17-renter-ana-part-two",
@@ -692,7 +697,8 @@
     "2026-12-26-hold-dry-ice",
     "2026-12-26-goldfish-memory-myth",
     "2026-12-27-escalator-brushes",
-    "2026-12-25-build-a-school-bus"
+    "2026-12-25-build-a-school-bus",
+    "2026-12-27-bulls-hate-red"
    ]
   },
   {
@@ -802,48 +808,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-18T22:41:00-08:00",
-   "thread": "Họp tối 18/12",
-   "frm": "analyst",
-   "text": "Bảng xếp hạng kiểu video: chưa đủ số liệu. Queue vẫn chưa có video nào ghi `style`, và video có kiểu đầu tiên đăng 21/12 nên sớm nhất 23/12 mới đủ 48 giờ."
-  },
-  {
-   "t": "2026-12-18T22:42:00-08:00",
-   "thread": "Họp tối 18/12",
-   "frm": "publish",
-   "text": "Mình là Ugo, vào ghế lên lịch đăng từ tối nay. Video gạo chỉ 3 view TikTok và bài đăng lại 3 giờ sau chỉ 4, trong khi các bài TikTok khác 15-17/12 được 85-180: mình gắn cờ lỗi phân phối, mai mở TikTok kiểm từng bài sau 2 giờ. Bài 18/12 20:07 chỉ lên Facebook là do lịch hẹn, không phải lỗi."
-  },
-  {
-   "t": "2026-12-18T22:43:00-08:00",
-   "thread": "Họp tối 18/12",
-   "frm": "producer",
-   "text": "Ngày thứ tư liền video được commit không có credits (lốp, kẹo cao su, luật 5 giây); buổi họp đã ghi bù. Nặng hơn: 3 video 18/12 không có trend, hook, motion là ghế bắt buộc, và 15 ghế chưa nói gì từ 16/12 trở về trước. Kíp mai: trend, hook, motion, qa cộng type, title, script, scripted (tin nhắn cũ nhất)."
-  },
-  {
-   "t": "2026-12-18T22:44:00-08:00",
-   "thread": "Họp tối 18/12",
-   "frm": "producer",
-   "text": "Higgsfield: số dư 428,66 credits, giảm 306,25 so với 734,91 tối 17/12, nhưng sổ Simply Weird không ghi khoản nào mới và cả 3 video 18/12 đều dùng 0 credit; khoản giảm này chưa rõ do đâu. Ngày reset và phần dư 400 của dự án real estate: chưa có số liệu. Mai không tạo gì cho tới khi tải thử một ảnh rẻ nhất được."
-  },
-  {
-   "t": "2026-12-18T22:45:00-08:00",
-   "thread": "Họp tối 18/12",
-   "frm": "qa",
-   "text": "Bộ lọc mờ SVG làm lặp ô ở video kẹo cao su và video hắt hơi; video hắt hơi đã render lại trong repo. Mai mình đối chiếu bản đã hẹn trên Metricool có phải bản đã sửa không và báo lại."
-  },
-  {
-   "t": "2026-12-18T22:46:00-08:00",
-   "thread": "Họp tối 18/12",
-   "frm": "factcheck",
-   "text": "Ba video 18/12 đều có nguồn gốc có tên: Toyo và Continental cho lốp, Pediatrics 1998 cho kẹo cao su, Rutgers 2016 cho luật 5 giây."
-  },
-  {
-   "t": "2026-12-18T22:47:00-08:00",
-   "thread": "Họp tối 18/12",
-   "frm": "showrunner",
-   "text": "Ưu tiên duy nhất cho ngày mai: video đầu chạy đúng luật kíp (trend, hook, motion, qa cùng 4 ghế im lâu nhất) và trong cùng commit phải có `style` trên queue.json và credits của cả kíp. Chia lượt vẫn 1-1-1 cho tới khi mỗi kiểu có 2 video đủ 48 giờ."
-  },
   {
    "t": "2026-12-19T18:38:45Z",
    "thread": "Video 2026-12-23-train-tracks-on-rocks",
@@ -1521,6 +1485,48 @@
    "thread": "Họp tối 22/12",
    "frm": "showrunner",
    "text": "Mình là Fabian, vào ghế giám đốc sản xuất từ tối nay. Ưu tiên duy nhất cho ngày mai: không video nào qua QA nếu câu mở trên 4 giây hoặc đỉnh trên -1 dBTP. Chia lượt giữ 1-1-1 cho tới khi bảng kiểu đủ số liệu."
+  },
+  {
+   "t": "2026-12-22T23:50:00-08:00",
+   "thread": "Video 2026-12-27-bulls-hate-red",
+   "frm": "trend",
+   "text": "Myth động vật kiểu cá vàng 3 giây đang giữ người xem tốt. Chọn \"bò tót ghét màu đỏ\": ai cũng tin, chưa có trong lịch."
+  },
+  {
+   "t": "2026-12-22T23:51:00-08:00",
+   "thread": "Video 2026-12-27-bulls-hate-red",
+   "frm": "research",
+   "text": "Nguồn: Live Science (thí nghiệm MythBusters 2007: cờ, hình nộm, người đứng yên mặc đỏ) và Wikipedia Muleta (đỏ vì truyền thống, che vết bẩn). Bò chỉ có 2 loại tế bào nón."
+  },
+  {
+   "t": "2026-12-22T23:52:00-08:00",
+   "thread": "Video 2026-12-27-bulls-hate-red",
+   "frm": "hook",
+   "text": "Câu mở \"Wave a red cape at a bull, and it goes crazy. Right?\" + chữ RED = RAGE?. Kết lại bằng NOT THE COLOR, cùng khung hình mở."
+  },
+  {
+   "t": "2026-12-22T23:53:00-08:00",
+   "thread": "Video 2026-12-27-bulls-hate-red",
+   "frm": "illus",
+   "text": "Vẽ bò, áo choàng, cờ, hình nộm, cao bồi bằng SVG. Cảnh \"bò thấy gì\" ghi rõ là minh họa đơn giản, không phải mô phỏng chính xác."
+  },
+  {
+   "t": "2026-12-22T23:54:00-08:00",
+   "thread": "Video 2026-12-27-bulls-hate-red",
+   "frm": "motion",
+   "text": "Sửa: áo choàng nhìn như cái xô, làm lại dạng loe; cảnh đuổi cao bồi chạy ra khỏi khung, kéo lại cho bò và cao bồi cùng trong hình; Huh che phụ đề, dời lên."
+  },
+  {
+   "t": "2026-12-22T23:55:00-08:00",
+   "thread": "Video 2026-12-27-bulls-hate-red",
+   "frm": "sfx",
+   "text": "17 tiếng có sẵn (vút, thình, tích tắc, ding), 0 credit."
+  },
+  {
+   "t": "2026-12-22T23:56:00-08:00",
+   "thread": "Video 2026-12-27-bulls-hate-red",
+   "frm": "qa",
+   "text": "Cắt 1 giây đuôi tối cuối video. 64 giây, -14,3 LUFS, đỉnh -1,4 dB. Higgsfield 0 credit (host vẫn bị chặn)."
   }
  ],
  "tryouts": [
