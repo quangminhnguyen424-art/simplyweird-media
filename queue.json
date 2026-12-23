@@ -1884,6 +1884,22 @@
       "style": "build-up",
       "scheduled_for": "2027-01-02T08:07:00-08:00",
       "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2969820512028347566"
+    },
+    {
+      "file": "videos/2027-01-03-build-a-bomb-suit.mp4",
+      "kind": "short",
+      "episode": "2027-01-03-build-a-bomb-suit",
+      "chapter": 0,
+      "title": "If you build a bomb suit, don't forget the hands",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bomb_suit",
+        "https://en.wikipedia.org/wiki/Advanced_Bomb_Suit",
+        "https://science.howstuffworks.com/blast-resistant-clothing.htm",
+        "https://www.army.mil/article/88378"
+      ],
+      "status": "scheduled",
+      "style": "build-up",
+      "scheduled_for": "2027-01-03T08:07:00-08:00"
     }
   ]
 }

@@ -210,7 +210,7 @@ export const build = (st, words) => {
   const scatter = (t, a) => { const u = clamp((t - a) / 0.7), e = 1 - (1 - u) ** 3; bm.visible = t < a; debris.forEach((d, i) => { at(d, yard); d.visible = t >= a; const an = -2.4 + i * 0.75; d.position.set(Math.cos(an) * e * (1.2 + rnd(i) * 1.6) - e * 0.8, 0.3 + Math.sin(PI * u) * (0.8 + rnd(i + 2)) * (u < 1 ? 1 : 0) + 0.0, Math.sin(an) * e * (0.8 + rnd(i + 1))); d.rotation.set(e * (3 + i), i, PI / 2 + e * (2 + i * 0.7)); }); };
   const aim = () => { R(rb, 2.9); rb.arm(0.85, -1.15); };
   shot('jet', tAnd11 - 0.05, (t) => { B(t, 0.9); aim(); at(jt, yard); jt.position.set(1.35, 0.72, 0); jt.userData.set(clamp((t - tShot) / 0.9)); scatter(t, tShot + 0.18); rb.root.position.x = 2.9 + (t > tShot ? 0.25 * Math.exp(-(t - tShot) * 6) : 0);
-    mv(orb([1.5, 1.1, 0], 12.5, 0.2, 0.14), orb([1.3, 1.0, 0], 11.8, 0.05, 0.12), smooth(prog(t, tAnd11, tApart - tAnd11)), t > tShot && t < tShot + 0.25 ? 0.08 : 0, t); end(yard); badge('A JET OF WATER', 540, 320, 92, L(11, 'jet') - 0.1, t, {color: '#9fe3ff'}); });
+    mv(orb([1.1, 1.1, 0], 12.5, 0.2, 0.14), orb([0.9, 1.0, 0], 11.8, 0.05, 0.12), smooth(prog(t, tAnd11, tApart - tAnd11)), t > tShot && t < tShot + 0.25 ? 0.08 : 0, t); end(yard); badge('A JET OF WATER', 540, 320, 92, L(11, 'jet') - 0.1, t, {color: '#9fe3ff'}); });
   fx(tShot, 'waterblast', 1); fx(tShot + 0.18, 'crack', 0.7); fx(tShot + 0.3, 'splash', 0.8);
   shot('apart', tApart - 0.05, (t) => { aim(); scatter(t, tShot + 0.18); puffs.slice(0, 4).forEach((p, i) => { at(p, yard); p.visible = true; const u = ((t - tApart) * 0.6 + i / 4) % 1; p.position.set(-0.4 + i * 0.5, 0.3 + u, 0.3); p.scale.setScalar(0.4 + u * 0.6); p.material.opacity = 0.6 * (1 - u); });
     mv(orb([0.6, 0.7, 0], 11.5, -0.4, 0.3), orb([0.6, 0.7, 0], 10.5, -0.6, 0.26), smooth(prog(t, tApart, tThats11 - tApart))); end(yard); badge('BEFORE IT GOES OFF', 540, 320, 80, L(11, 'before') - 0.1, t, {color: '#9BE564'}); O.mark(true, 540, 440, 58, pop(t, L(11, 'off'))); });
@@ -235,7 +235,7 @@ export const build = (st, words) => {
     mv(orb([0, 2.0, 0], 11.5, -0.4, 0.1), orb([0, 2.0, 0], 10.8, -0.25, 0.08), smooth(prog(t, L(13), tR2 - L(13)))); end(lab); badge('STOP THE FRAGMENTS', 540, 310, 80, L(13, 'stop') - 0.1, t, {color: '#cfd6e6'}); });
   fx(L(13) + 0.45, 'ricochet', 0.6);
   shot('r2', tR2 - 0.05, (t) => { mood('blue'); T(lab, 1.2, 0, -PI / 2, 5); te.spin(t); at(wv2, lab); wv2.position.set(-6, 0, 0); const u = (t - tR2) / 0.7; wv2.userData.set(1 + clamp(u) * 5.6, u < 1 ? 0.5 : 0.5 * (1 - clamp((u - 1) * 3)));
-    mv(orb([-0.4, 2.0, 0], 12.5, -0.2, 0.1), orb([-0.2, 2.0, 0], 11.8, -0.05, 0.08), smooth(prog(t, tR2, tR3 - tR2))); end(lab); badge('TURN THE WAVE', 540, 310, 88, tR2, t, {color: '#bfe9ff'}); });
+    mv(orb([0.3, 2.0, 0], 12.5, -0.2, 0.1), orb([0.5, 2.0, 0], 11.8, -0.05, 0.08), smooth(prog(t, tR2, tR3 - tR2))); end(lab); badge('TURN THE WAVE', 540, 310, 88, tR2, t, {color: '#bfe9ff'}); });
   fx(tR2, 'whoosh', 0.7);
   shot('r3', tR3 - 0.05, (t) => { mood('green'); T(lab, 0, 0, PI + 0.4, 5); te.spin(t); te.arms(0.6, 0.2, 0.6, 0.2);
     mv(orb([0, 2.2, 0], 8.5, 0.1, 0.1), orb([0, 2.3, 0], 8.0, -0.1, 0.08), smooth(prog(t, tR3, tR4 - tR3))); end(lab); badge('GUARD THE SPINE', 540, 310, 88, tR3, t, {color: '#9BE564'}); });
@@ -247,7 +247,7 @@ export const build = (st, words) => {
     const H = hp(te.aR.hand); mv(orb(H, 4.8, -0.25, 0.06), orb(H, 4.2, -0.1, 0.04), smooth(prog(t, tR5, tR6 - tR5))); end(lab); badge('PROTECT THE HANDS', 540, 320, 84, L(13, 'protect') - 0.1, t, {color: '#FFD23F'}); });
   fx(L(13, 'hands'), 'ding', 0.6);
   shot('r6', tR6 - 0.05, (t) => { B(t, 0.9); safe(t, 'happy', -1.2); R(rb, 2.9); rb.arm(0.7 + 0.1 * Math.sin(t * 4), -1.0);
-    mv(orb([6, 1.6, 0], 17, 1.2, 0.2), orb([6, 1.6, 0], 16, 1.1, 0.17), smooth(prog(t, tR6, tBec - tR6))); end(yard); const a = st.px(te.aR.hand), b = st.px(bm, [0, 0.6, 0]), c = O.c, k = pop(t, L(13, 'far') - 0.1); c.save(); c.lineCap = 'round'; c.setLineDash([4, 40]); for (const [w, col] of [[30, '#1b1830'], [18, '#9BE564']]) { c.strokeStyle = col; c.lineWidth = w * Math.min(1, k); c.beginPath(); c.moveTo(a[0], a[1] - 60); c.lineTo(b[0], b[1] - 60); c.stroke(); } c.restore();
+    mv(orb([6.6, 1.6, -0.4], 21, 1.15, 0.2), orb([6.6, 1.6, -0.4], 20, 1.05, 0.17), smooth(prog(t, tR6, tBec - tR6))); end(yard); const a = st.px(te.aR.hand), b = st.px(bm, [0, 0.6, 0]), c = O.c, k = pop(t, L(13, 'far') - 0.1); c.save(); c.lineCap = 'round'; c.setLineDash([4, 40]); for (const [w, col] of [[30, '#1b1830'], [18, '#9BE564']]) { c.strokeStyle = col; c.lineWidth = w * Math.min(1, k); c.beginPath(); c.moveTo(a[0], a[1] - 60); c.lineTo(b[0], b[1] - 60); c.stroke(); } c.restore();
     badge('FAR AWAY', 540, 320, 120, L(13, 'far') - 0.1, t, {color: '#9BE564'}); });
   fx(L(13, 'far'), 'ding', 0.8); fx(tR6, 'motor', 0.4);
   shot('loop', tBec - 0.05, (t) => { mood('sky'); T(lab, 0, 0, 0, 0); dress(t, tJust + 0.25, 999); te.face('ok'); te.arms(0.5, 0.2, 0.5, 0.2); te.blink(t);
