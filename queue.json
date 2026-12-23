@@ -1991,9 +1991,10 @@
         "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo27/demo27.html",
         "https://www.explora.us/wp-content/uploads/2021/12/Thirsty-candle.pdf"
       ],
-      "status": "ready",
+      "status": "scheduled",
       "style": "classic",
-      "scheduled_for": "2027-01-09T20:07:00-08:00"
+      "scheduled_for": "2027-01-09T20:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=602156221365830470"
     }
   ]
 }
