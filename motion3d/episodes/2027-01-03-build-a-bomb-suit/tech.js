@@ -74,7 +74,7 @@ export const makeTech = (parent) => {
   const spine = group(suit, {p: [0, 0, -0.42]}); for (let i = 0; i < 6; i++) mesh(box(0.34 - (i === 5 ? 0.06 : 0), 0.2, 0.16, 0.05), i % 2 ? 0x566349 : PLATE, {parent: spine, p: [0, 0.05 + i * 0.23, 0]});
   mesh(box(0.5, 0.36, 0.14, 0.08), 0x566349, {parent: spine, p: [0, 1.62, 0.04]});
   /* ---- 5: helmet fan ---- */
-  const fan = group(helmet, {p: [0.5, -0.22, 0.3], r: [0, 0.9, 0]}); mesh(cyl(0.16, 0.16, 0.1, 20), DARK, {parent: fan, r: [PI / 2, 0, 0]}); const blades = group(fan, {p: [0, 0, 0.06]}); for (let i = 0; i < 3; i++) mesh(box(0.24, 0.07, 0.02, 0.01), 0xffd23f, {parent: blades, r: [0, 0, i * PI / 3], line: 0, shadow: false});
+  const fan = group(helmet, {p: [0.54, 0.16, 0.2], r: [0, 1.15, 0]}); mesh(cyl(0.16, 0.16, 0.1, 20), DARK, {parent: fan, r: [PI / 2, 0, 0]}); const blades = group(fan, {p: [0, 0, 0.06]}); for (let i = 0; i < 3; i++) mesh(box(0.24, 0.07, 0.02, 0.01), 0xffd23f, {parent: blades, r: [0, 0, i * PI / 3], line: 0, shadow: false});
 
   const api = {root, body, head, person, pads, shoes, helmet, visor, chest, groin, collar, chin, spine, fan, pot, naive, tubes, pump, aL, aR, lL, lR, plates,
     parts(n, under = false) {

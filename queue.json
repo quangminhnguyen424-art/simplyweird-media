@@ -1,1889 +1,1889 @@
 {
- "note": "Posting queue for Simply Weird. The daily task posts the first item whose status is 'ready', then marks it 'scheduled'. Episodes produce one 'long' item and one 'short' item per chapter.",
- "items": [
-  {
-   "file": "videos/2026-11-23-buildings-cheat-physics-short1.mp4",
-   "kind": "short",
-   "episode": "2026-11-23-buildings-cheat-physics",
-   "chapter": 1,
-   "title": "Why Taipei 101 Hides a 660-Ton Steel Ball",
-   "status": "scheduled",
-   "scheduled_for": "2026-11-23T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=6960146751736202348"
-  },
-  {
-   "file": "videos/2026-11-23-buildings-cheat-physics-long.mp4",
-   "kind": "long",
-   "episode": "2026-11-23-buildings-cheat-physics",
-   "chapter": 0,
-   "title": "5 Skyscrapers That Cheat Physics (And How They Get Away With It)",
-   "status": "scheduled",
-   "scheduled_for": "2026-11-23T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=4074641231138672313"
-  },
-  {
-   "file": "videos/2026-11-24-cats-land-on-feet.mp4",
-   "kind": "short",
-   "episode": "2026-11-24-cats-land-on-feet",
-   "chapter": 0,
-   "title": "why cats always land on their feet (explained simply)",
-   "status": "scheduled",
-   "scheduled_for": "2026-11-24T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=898366367983289385",
-   "compiled_in": "2026-11-29-weird-things-explained-vol1"
-  },
-  {
-   "file": "videos/2026-11-25-ears-pop-on-planes.mp4",
-   "kind": "short",
-   "episode": "2026-11-25-ears-pop-on-planes",
-   "chapter": 0,
-   "title": "why your ears pop on a plane (explained simply)",
-   "sources": [
-    "https://www.mayoclinic.org/diseases-conditions/airplane-ear/symptoms-causes/syc-20351701",
-    "https://skybrary.aero/articles/cabin-altitude",
-    "https://www.nationalacademies.org/read/10238/chapter/13",
-    "https://www.britannica.com/science/eustachian-tube",
-    "https://en.wikipedia.org/wiki/Eustachian_tube",
-    "https://med.uth.edu/orl/2020/01/09/ears-and-altitude/"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-11-25T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=6862128942684979909",
-   "compiled_in": "2026-11-29-weird-things-explained-vol1"
-  },
-  {
-   "file": "videos/2026-11-26-microwave-heats-food.mp4",
-   "kind": "short",
-   "episode": "2026-11-26-microwave-heats-food",
-   "chapter": 0,
-   "title": "how a microwave heats your food (explained simply)",
-   "sources": [
-    "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
-    "https://hyperphysics.gsu.edu/hbase/Waves/mwoven.html",
-    "https://www.comsol.com/blogs/why-does-a-microwave-heat-food-unevenly/",
-    "https://www.aps.org/apsnews/2015/10/first-patent-for-microwave",
-    "https://lemelson.mit.edu/resources/percy-spencer"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-11-26T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-4695094266606435299",
-   "compiled_in": "2026-11-29-weird-things-explained-vol1"
-  },
-  {
-   "file": "videos/2026-11-23-buildings-cheat-physics-short2.mp4",
-   "kind": "short",
-   "episode": "2026-11-23-buildings-cheat-physics",
-   "chapter": 2,
-   "title": "The Skyscraper That Was Secretly Fixed at Night",
-   "status": "ready"
-  },
-  {
-   "file": "videos/2026-11-23-buildings-cheat-physics-short3.mp4",
-   "kind": "short",
-   "episode": "2026-11-23-buildings-cheat-physics",
-   "chapter": 3,
-   "title": "Tokyo Skytree's 1,300-Year-Old Earthquake Trick",
-   "status": "ready"
-  },
-  {
-   "file": "videos/2026-11-23-buildings-cheat-physics-short4.mp4",
-   "kind": "short",
-   "episode": "2026-11-23-buildings-cheat-physics",
-   "chapter": 4,
-   "title": "How the Burj Khalifa Confuses the Wind",
-   "status": "ready"
-  },
-  {
-   "file": "videos/2026-11-23-buildings-cheat-physics-short5.mp4",
-   "kind": "short",
-   "episode": "2026-11-23-buildings-cheat-physics",
-   "chapter": 5,
-   "title": "Why the Shanghai Tower Is Twisted",
-   "status": "ready"
-  },
-  {
-   "file": "videos/2026-11-29-weird-things-explained-vol1.mp4",
-   "kind": "long",
-   "episode": "2026-11-29-weird-things-explained-vol1",
-   "chapter": 0,
-   "title": "Every Weird Thing You Never Understood, Explained (Vol. 1)",
-   "status": "scheduled",
-   "scheduled_for": "2026-11-29T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8071956138683025750",
-   "compilation": true
-  },
-  {
-   "file": "videos/2026-11-25-how-heavy-is-a-cloud.mp4",
-   "kind": "short",
-   "episode": "2026-11-25-how-heavy-is-a-cloud",
-   "chapter": 0,
-   "title": "how heavy is a cloud? (explained simply)",
-   "sources": [
-    "https://www.usgs.gov/water-science-school/science/how-much-does-a-cloud-weigh",
-    "https://www.loc.gov/everyday-mysteries/meteorology-climatology/item/how-much-does-a-cloud-weigh/",
-    "https://www.livescience.com/planet-earth/why-do-clouds-float",
-    "https://www.scientificamerican.com/article/why-do-clouds-float-when/",
-    "https://geo.libretexts.org/Bookshelves/Meteorology_and_Climate_Science/Atmospheric_Processes_and_Phenomena/07%3A_Precipitation_Processes/7.02%3A_Cloud_Droplets",
-    "https://www.usgs.gov/water-science-school/science/precipitation-and-water-cycle"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-11-25T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7392027924195490123",
-   "compiled_in": "2026-12-06-weird-things-explained-vol2"
-  },
-  {
-   "file": "videos/2026-11-26-lightning-strikes-twice.mp4",
-   "kind": "short",
-   "episode": "2026-11-26-lightning-strikes-twice",
-   "chapter": 0,
-   "title": "does lightning really never strike twice? (explained simply)",
-   "sources": [
-    "https://www.weather.gov/safety/lightning-myths",
-    "https://www.noaa.gov/stories/5-striking-facts-versus-myths-about-lightning-you-should-know",
-    "https://www.weather.gov/safety/lightning-science-dart-leaders",
-    "https://www.guinnessworldrecords.com/news/2023/1/incredible-story-of-man-who-survived-being-struck-by-lightning-seven-times-733932"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-11-26T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3184346396191342212",
-   "compiled_in": "2026-12-06-weird-things-explained-vol2"
-  },
-  {
-   "file": "videos/2026-11-26-basically-immortal-animals.mp4",
-   "kind": "short",
-   "episode": "2026-11-26-basically-immortal-animals",
-   "chapter": 0,
-   "title": "5 animals that are basically immortal (or close)",
-   "sources": [
-    "https://www.britannica.com/animal/immortal-jellyfish",
-    "https://www.demogr.mpg.de/en/news_press/news/press/forever_young_4396.htm",
-    "https://www.sciencenews.org/article/study-ranks-greenland-shark-longest-lived-vertebrate",
-    "https://www.nationalgeographic.com/animals/article/greenland-sharks-animals-science-age",
-    "https://www.nationalgeographic.com/animals/article/131116-oldest-clam-dead-ming-science-ocean-507",
-    "https://elifesciences.org/articles/31157"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-11-26T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7899824505191416053",
-   "compiled_in": "2026-12-06-weird-things-explained-vol2"
-  },
-  {
-   "file": "videos/2026-11-27-noise-cancelling-headphones.mp4",
-   "kind": "short",
-   "episode": "2026-11-27-noise-cancelling-headphones",
-   "chapter": 0,
-   "title": "how noise-cancelling headphones work (explained simply)",
-   "sources": [
-    "https://www.scientificamerican.com/article/how-do-active-noise-canceling-headphones-work/",
-    "https://en.wikipedia.org/wiki/Noise-cancelling_headphones",
-    "https://www.sciencefocus.com/science/how-do-noise-cancelling-headphones-cancel-sounds/",
-    "https://support.sennheiser-hearing.com/hc/en-gb/articles/38785026673181-What-impacts-ANC-Active-Noise-Cancellation-performance-in-Headband-headphones",
-    "https://electronics.howstuffworks.com/gadgets/audio-music/noise-canceling-headset.htm"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-11-27T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-9047622332227369103",
-   "compiled_in": "2026-12-06-weird-things-explained-vol2"
-  },
-  {
-   "file": "videos/2026-11-27-drinkable-water.mp4",
-   "kind": "short",
-   "episode": "2026-11-27-drinkable-water",
-   "chapter": 0,
-   "title": "how much of earth's water can you actually drink? (explained simply)",
-   "sources": [
-    "https://www.usgs.gov/water-science-school/science/where-earths-water",
-    "https://www.usgs.gov/water-science-school/science/how-much-water-there-earth",
-    "https://www.discovermagazine.com/this-tiny-sphere-is-all-the-worlds-water-18445"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-11-27T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8777447826514986439",
-   "compiled_in": "2026-12-06-weird-things-explained-vol2"
-  },
-  {
-   "file": "videos/2026-11-27-car-engine-cinematic.mp4",
-   "kind": "short",
-   "episode": "2026-11-27-how-a-car-engine-works",
-   "chapter": 0,
-   "title": "how your car's engine actually works (explained simply)",
-   "status": "scheduled",
-   "scheduled_for": "2026-11-27T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-1033582561173682172",
-   "note": "replaced by Higgsfield cinematic cut",
-   "compiled_in": "2026-12-06-weird-things-explained-vol2"
-  },
-  {
-   "file": "videos/2026-11-28-ten-percent-brain-myth.mp4",
-   "kind": "short",
-   "episode": "2026-11-28-ten-percent-brain-myth",
-   "chapter": 0,
-   "title": "do we really use only 10% of our brain? (explained simply)",
-   "sources": [
-    "https://www.scientificamerican.com/article/do-we-really-use-only-10/",
-    "https://mcgovern.mit.edu/2024/01/26/do-we-use-only-10-percent-of-our-brain/",
-    "https://en.wikipedia.org/wiki/Ten-percent-of-the-brain_myth",
-    "https://humanorigins.si.edu/education/fun-facts/our-big-hungry-brain",
-    "https://faculty.washington.edu/chudler/tenper.html"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-11-28T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8859614433252493523",
-   "compiled_in": "2026-12-06-weird-things-explained-vol2"
-  },
-  {
-   "file": "videos/2026-11-28-heartbeats-in-a-lifetime.mp4",
-   "kind": "short",
-   "episode": "2026-11-28-heartbeats-in-a-lifetime",
-   "chapter": 0,
-   "title": "how many times does your heart beat in a lifetime? (explained simply)",
-   "sources": [
-    "https://www.livescience.com/health/heart-circulation/how-many-times-does-a-heart-beat-in-a-day-what-about-in-a-lifetime",
-    "https://health.clevelandclinic.org/fun-facts-about-your-heart",
-    "https://heartandvascular.smhs.gwu.edu/heart-facts",
-    "https://www.cedars-sinai.org/health-topics/about-the-heart-and-blood-vessels",
-    "https://www.audubon.org/news/hummingbird-hearts-beat-10-times-faster-yours",
-    "https://www.eurekalert.org/news-releases/506792",
-    "https://www.livescience.com/first-blue-whale-heartbeat.html"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-11-28T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=5499975648321228617",
-   "compiled_in": "2026-12-13-weird-things-explained-vol3"
-  },
-  {
-   "file": "videos/2026-11-28-how-a-drill-works.mp4",
-   "kind": "short",
-   "episode": "2026-11-28-how-a-drill-works",
-   "chapter": 0,
-   "title": "how a drill actually works (taken apart, explained simply)",
-   "status": "scheduled",
-   "scheduled_for": "2026-11-28T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-1023611263763789095",
-   "compiled_in": "2026-12-13-weird-things-explained-vol3"
-  },
-  {
-   "file": "videos/2026-11-27-two-friends-100-dollars.mp4",
-   "kind": "short",
-   "episode": "2026-11-27-two-friends-100-dollars",
-   "chapter": 0,
-   "title": "two friends, same $100, very different results",
-   "status": "scheduled",
-   "scheduled_for": "2026-11-29T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=3975283741969108776",
-   "compiled_in": "2026-12-13-weird-things-explained-vol3"
-  },
-  {
-   "file": "videos/2026-11-30-wheels-spin-backwards.mp4",
-   "kind": "short",
-   "episode": "2026-11-30-wheels-spin-backwards",
-   "chapter": 0,
-   "title": "why car wheels look like they spin backwards on camera",
-   "status": "scheduled",
-   "scheduled_for": "2026-11-29T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-1781711870100487057",
-   "higgsfield": true,
-   "compiled_in": "2026-12-13-weird-things-explained-vol3"
-  },
-  {
-   "file": "videos/2026-11-30-spark-plug-lightning.mp4",
-   "kind": "short",
-   "episode": "2026-11-30-spark-plug-lightning",
-   "chapter": 0,
-   "title": "how a spark plug makes lightning inside your engine",
-   "status": "scheduled",
-   "scheduled_for": "2026-11-29T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7214831426304785139",
-   "higgsfield": true,
-   "compiled_in": "2026-12-13-weird-things-explained-vol3"
-  },
-  {
-   "file": "videos/2026-11-29-sky-blue-sunset-orange.mp4",
-   "kind": "short",
-   "episode": "2026-11-29-sky-blue-sunset-orange",
-   "chapter": 0,
-   "title": "why is the sky blue but sunsets orange? (explained simply)",
-   "sources": [
-    "https://spaceplace.nasa.gov/blue-sky/",
-    "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue",
-    "https://metoffice.gov.uk/learning/optics/why-is-the-sunset-red",
-    "https://math.ucr.edu/home/baez/physics/General/BlueSky/blue_sky.html",
-    "https://www.weather.gov/fgz/SkyBlue",
-    "https://spc.noaa.gov/publications/corfidi/sunset.html",
-    "https://www.jpl.nasa.gov/news/nasas-curiosity-rover-views-serene-sundown-on-mars/"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-11-30T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=796453033886043823",
-   "compiled_in": "2026-12-13-weird-things-explained-vol3"
-  },
-  {
-   "file": "videos/2026-11-30-penny-from-skyscraper.mp4",
-   "kind": "short",
-   "episode": "2026-11-30-penny-from-skyscraper",
-   "chapter": 0,
-   "title": "can a penny dropped from a skyscraper kill you?",
-   "sources": [
-    "https://www.scientificamerican.com/article/could-a-penny-dropped-off/",
-    "https://livescience.com/18832-penny-dropped-skyscraper.html",
-    "https://www.todayifoundout.com/index.php/2010/10/dropping-a-penny-from-the-top-of-the-empire-state-building-isnt-dangerous/",
-    "https://www.usmint.gov/learn/coin-and-medal-programs/coin-specifications",
-    "https://www.esbnyc.com/about/facts-figures"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-11-30T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-1824776000236532100",
-   "compiled_in": "2026-12-13-weird-things-explained-vol3"
-  },
-  {
-   "file": "videos/2026-12-01-why-ice-floats.mp4",
-   "kind": "short",
-   "episode": "2026-12-01-why-ice-floats",
-   "chapter": 0,
-   "title": "why does ice float? (explained simply)",
-   "voice": "elevenlabs:Liam",
-   "sources": [
-    "https://courses.lumenlearning.com/umes-cheminter/chapter/the-structure-of-ice/",
-    "https://www.livescience.com/chemistry/why-does-ice-float",
-    "https://www.britannica.com/summary/ice",
-    "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(CK-12)/15:_Water/15.02:_Structure_of_Ice",
-    "https://www.childrensmuseum.org/stories/why-does-ice-float",
-    "https://cordis.europa.eu/article/id/454697-why-does-ice-float"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-11-30T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8681863813890816016",
-   "compiled_in": "2026-12-20-weird-things-explained-vol4"
-  },
-  {
-   "file": "videos/2026-12-01-how-gps-works.mp4",
-   "kind": "short",
-   "episode": "2026-12-01-how-gps-works",
-   "chapter": 0,
-   "title": "how does gps know where you are? (explained simply)",
-   "voice": "kokoro (ElevenLabs audio download blocked by proxy)",
-   "sources": [
-    "https://oceanservice.noaa.gov/facts/gps.html",
-    "https://www.gps.gov/systems/gps/space",
-    "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps",
-    "https://courses.ems.psu.edu/geog862/node/1714",
-    "https://www.iflscience.com/your-sat-nav-does-not-ping-any-satellites-so-how-does-gps-actually-work-75331"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-01T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7403361193678622436",
-   "compiled_in": "2026-12-20-weird-things-explained-vol4"
-  },
-  {
-   "file": "videos/2026-12-02-tokyo-subway-history.mp4",
-   "kind": "short",
-   "episode": "2026-12-02-tokyo-subway-history",
-   "chapter": 0,
-   "title": "how tokyo's subway began (with a pocket full of beans)",
-   "voice": "elevenlabs:Liam",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Noritsugu_Hayakawa",
-    "https://www.wikiwand.com/en/articles/Ginza_Line",
-    "https://www.oldtokyo.com/?p=31585",
-    "https://www.toshiseibi.metro.tokyo.lg.jp/keikaku_chousa_singikai/pdf/tokyotoshizukuri/en_2_05.pdf",
-    "https://www.tokyometro.jp/lang_en/news/224586.html",
-    "https://en.wikipedia.org/wiki/Tokyo_subway",
-    "https://www.english.metro.tokyo.lg.jp/documents/d/english/about_tokyo_documents_tokyo_brochure_14_1-pdf"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-01T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=5180910878025270647",
-   "compiled_in": "2026-12-20-weird-things-explained-vol4"
-  },
-  {
-   "file": "videos/2026-12-01-credit-card-minimum-trap.mp4",
-   "kind": "short",
-   "episode": "2026-12-01-credit-card-minimum-trap",
-   "chapter": 0,
-   "title": "why paying the credit card minimum takes 15 years",
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "sources": [
-    "https://www.federalreserve.gov/releases/g19/20261106/g19.pdf",
-    "https://www.consumerfinance.gov/ask-cfpb/what-is-the-minimum-payment-on-my-credit-card-en-36/",
-    "https://www.consumerfinance.gov/ask-cfpb/what-is-the-three-year-payment-information-on-a-credit-card-statement-en-36/",
-    "https://www.nerdwallet.com/credit-cards/learn/credit-card-issuer-minimum-payment",
-    "https://www.experian.com/blogs/ask-experian/how-is-your-credit-card-minimum-payment-calculated"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-01T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-115052967062321758",
-   "compiled_in": "2026-12-20-weird-things-explained-vol4"
-  },
-  {
-   "file": "videos/2026-12-02-how-qr-codes-work.mp4",
-   "kind": "short",
-   "episode": "2026-12-02-how-qr-codes-work",
-   "chapter": 0,
-   "title": "how a torn qr code still works (explained simply)",
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "sources": [
-    "https://spectrum.ieee.org/how-a-board-game-and-skyscrapers-inspired-the-development-of-the-qr-code",
-    "https://www.jpo.go.jp/e/news/koho/innovation/01_qrcode_e.html",
-    "https://www.keyence.com/ss/products/auto_id/codereader/basic_2d/qr.jsp",
-    "https://www.scandit.com/blog/how-qr-code-personalization-works-an-in-depth-look-at-qr-code-error-correction/",
-    "https://en.wikipedia.org/wiki/Masahiro_Hara"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-02T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8927565465522583097",
-   "compiled_in": "2026-12-20-weird-things-explained-vol4"
-  },
-  {
-   "file": "videos/2026-12-02-invented-by-accident.mp4",
-   "kind": "short",
-   "episode": "2026-12-02-invented-by-accident",
-   "chapter": 0,
-   "title": "7 everyday things invented by total accident",
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "sources": [
-    "https://lemelson.mit.edu/resources/art-fry-spencer-silver",
-    "https://www.npr.org/2014/07/26/335402996/an-idea-that-stuck-how-a-hymnal-bookmark-helped-inspire-the-post-it-note",
-    "https://www.wipo.int/web/ip-advantage/w/stories/hooked-on-innovation",
-    "https://www.npr.org/sections/thesalt/2015/07/22/425294957/how-an-11-year-old-boy-invented-the-popsicle",
-    "https://www.popsci.com/technology/super-glue-invention-mistake/",
-    "https://www.smithsonianmag.com/innovation/accidental-invention-slinky-180973016/",
-    "https://www.smithsonianmag.com/innovation/accidental-invention-play-doh-180973527/",
-    "https://lemelson.mit.edu/resources/will-kellogg"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-02T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2767187132065596059",
-   "compiled_in": "2026-12-20-weird-things-explained-vol4"
-  },
-  {
-   "file": "videos/2026-12-02-inflation-shoebox.mp4",
-   "kind": "short",
-   "episode": "2026-12-02-inflation-shoebox",
-   "chapter": 0,
-   "title": "where did grandpa's $100 go? (inflation, explained simply)",
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "sources": [
-    "https://www.federalreserve.gov/faqs/economy_14419.htm",
-    "https://www.bls.gov/opub/hom/cpi/data.htm",
-    "https://www.bls.gov/opub/hom/cpi/design.htm",
-    "https://www.in2013dollars.com/us/inflation/2000?amount=100",
-    "https://www.clevelandfed.org/center-for-inflation-research/inflation-explained-your-guide-to-inflation-basics/what-causes-inflation",
-    "https://www.rba.gov.au/education/resources/explainers/causes-of-inflation.html",
-    "https://www.federalreserve.gov/monetarypolicy/2026-07-mpr-statement.htm",
-    "https://www.stlouisfed.org/open-vault/2019/january/fed-inflation-target-2-percent"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-02T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8287112048379146478",
-   "compiled_in": "2026-12-20-weird-things-explained-vol4"
-  },
-  {
-   "file": "videos/2026-12-03-how-planes-stay-up.mp4",
-   "kind": "short",
-   "episode": "2026-12-03-how-planes-stay-up",
-   "chapter": 0,
-   "title": "how does a 400-ton plane stay in the air? (explained simply)",
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "sources": [
-    "https://www.grc.nasa.gov/WWW/k-12/VirtualAero/BottleRocket/airplane/wrong1.html",
-    "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-3",
-    "https://www.scientificamerican.com/article/no-one-can-explain-why-planes-stay-in-the-air/",
-    "https://en.wikipedia.org/wiki/List_of_airliners_by_maximum_takeoff_weight",
-    "https://en.wikipedia.org/wiki/Boeing_747-8"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-03T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=6715679326602084419"
-  },
-  {
-   "file": "videos/2026-12-03-facts-you-learned-wrong.mp4",
-   "kind": "short",
-   "episode": "2026-12-03-facts-you-learned-wrong",
-   "chapter": 0,
-   "title": "7 facts you learned in school that are totally wrong",
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "sources": [
-    "https://www.livescience.com/33700-bulls-charge-red.html",
-    "https://www.discoverwildlife.com/animal-facts/fish/goldfish-memory",
-    "https://www.scientificamerican.com/article/is-chinas-great-wall-visible-from-space/",
-    "https://www.smithsonianmag.com/science-nature/neat-and-tidy-map-tastes-tongue-you-learned-school-all-wrong-180963407/",
-    "https://www.usgs.gov/faqs/are-bats-blind",
-    "https://www.allaboutbirds.org/news/if-i-handle-a-baby-bird-will-the-parents-abandon-it/",
-    "https://www.britannica.com/story/was-napoleon-short"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-03T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8053231052834621979"
-  },
-  {
-   "file": "videos/2026-12-03-latte-costs-a-house.mp4",
-   "kind": "short",
-   "episode": "2026-12-03-latte-costs-a-house",
-   "chapter": 0,
-   "title": "is your $5 latte really costing you a house?",
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "sources": [
-    "https://thehustle.co/originals/just-stop-buying-lattes-the-origins-of-a-millennial-housing-myth",
-    "https://www.bls.gov/news.release/cesan.htm",
-    "https://www.bls.gov/opub/ted/2026/housing-and-transportation-accounted-for-50-percent-of-household-spending-in-2024.htm",
-    "https://www.fidelity.com/learning-center/trading-investing/sp-500-average-return",
-    "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-03T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-1617011021418443830"
-  },
-  {
-   "file": "videos/2026-12-04-why-onions-make-you-cry.mp4",
-   "kind": "short",
-   "episode": "2026-12-04-why-onions-make-you-cry",
-   "chapter": 0,
-   "title": "why do onions make you cry? (explained simply)",
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "sources": [
-    "https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article",
-    "https://www.loc.gov/everyday-mysteries/food-and-nutrition/item/why-does-chopping-an-onion-make-you-cry/",
-    "https://www.news.cornell.edu/stories/2025/10/mist-opportunity-reveals-how-onions-make-cooks-cry",
-    "https://www.smithsonianmag.com/smart-news/whats-the-best-way-to-cut-onions-without-crying-new-research-suggests-that-thin-sharp-blades-are-key-to-minimizing-tears-180986650/"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-04T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5701657355956434262"
-  },
-  {
-   "file": "videos/2026-12-04-places-break-geography.mp4",
-   "kind": "short",
-   "episode": "2026-12-04-places-break-geography",
-   "chapter": 0,
-   "title": "5 places on earth that break the rules of geography",
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "sources": [
-    "https://oceanservice.noaa.gov/facts/highestpoint.html",
-    "https://en.wikipedia.org/wiki/Pheasant_Island",
-    "https://en.wikipedia.org/wiki/Bir_Tawil",
-    "https://en.wikipedia.org/wiki/Diomede_Islands",
-    "https://www.dutchnews.nl/features/2021/08/dutch-destinations-untangle-the-history-of-baarle-nassau-baarle-hertog/",
-    "https://assets.atlasobscura.com/places/voordeurwissel"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-04T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3820366841943864441"
-  },
-  {
-   "file": "videos/2026-12-03-same-approval-letter.mp4",
-   "kind": "short",
-   "episode": "2026-12-03-same-approval-letter",
-   "chapter": 0,
-   "title": "two friends, same approval letter, very different houses",
-   "voice": "elevenlabs:George",
-   "sources": [
-    "https://www.nerdwallet.com/mortgages/learn/fha-loan",
-    "https://resources.tellusapp.com/passive-income/financing-investment-properties/fha-owner-occupied-multi-family",
-    "https://finance.yahoo.com/economy/policy/articles/fha-loan-investment-property-rules-212321873.html",
-    "https://www.homes.com/learn/fha-loans/",
-    "https://www.bankrate.com/real-estate/what-is-house-poor/"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-04T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7735988590994305573"
-  },
-  {
-   "file": "videos/2026-12-05-napoleon-life.mp4",
-   "kind": "short",
-   "episode": "2026-12-05-napoleon-life",
-   "chapter": 0,
-   "title": "napoleon's whole life, explained simply",
-   "voice": "elevenlabs:Storyteller",
-   "sources": [
-    "https://www.history.com/news/napoleon-complex-short",
-    "https://www.britannica.com/biography/Napoleon-I",
-    "https://library.brown.edu/cds/napoleon/time1.html",
-    "https://www.worldhistory.org/Napoleon_Bonaparte/",
-    "https://www.britannica.com/topic/Napoleon-The-Man-Behind-the-Legend",
-    "https://www.britannica.com/event/Napoleonic-Wars/The-retreat-from-Moscow",
-    "https://www.worldhistory.org/Hundred_Days/"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-05T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8305271153257460145"
-  },
-  {
-   "file": "videos/2026-12-05-why-cant-you-tickle-yourself.mp4",
-   "kind": "short",
-   "episode": "2026-12-05-why-cant-you-tickle-yourself",
-   "chapter": 0,
-   "title": "why can't you tickle yourself? (explained simply)",
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "sources": [
-    "https://wolpertlab.neuroscience.columbia.edu/sites/default/files/content/papers/BlaWolFri99.pdf",
-    "https://www.britannica.com/story/why-cant-you-tickle-yourself",
-    "https://www.ucl.ac.uk/news/headlines/2016/sep/why-cant-i-tickle-myself",
-    "https://www.livescience.com/health/why-cant-you-tickle-yourself",
-    "https://theconversation.com/why-we-cant-tickle-ourselves-59698"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-05T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3450538414084898053"
-  },
-  {
-   "file": "videos/2026-12-05-sounds-you-wont-believe.mp4",
-   "kind": "short",
-   "episode": "2026-12-05-sounds-you-wont-believe",
-   "chapter": 0,
-   "title": "5 sounds you won't believe are real",
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "sources": [
-    "https://livescience.com/48309-acoustics-of-ice-skipping-rocks.html",
-    "https://authors.library.caltech.edu/28368",
-    "https://oceanservice.noaa.gov/facts/bloop.html",
-    "https://pmel.noaa.gov/acoustics/sounds/bloop.html",
-    "https://www.whoi.edu/oceanus/feature/snap-chat-eavesdropping-on-snapping-shrimp-communication/",
-    "https://theconversation.com/lyrebirds-mimicking-chainsaws-fact-or-lie-22529",
-    "https://www.audubon.org/magazine/lyrebird"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-05T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6902168912810784442"
-  },
-  {
-   "file": "videos/2026-12-06-how-seeds-know-up.mp4",
-   "kind": "short",
-   "episode": "2026-12-06-how-seeds-know-up",
-   "chapter": 0,
-   "title": "how does a seed know which way is up? (explained simply)",
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "sources": [
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7601833/",
-    "https://en.wikipedia.org/wiki/Gravitropism",
-    "https://www.npr.org/sections/krulwich/2012/06/21/155508849/how-do-plants-know-which-way-is-up-and-which-way-is-down",
-    "https://www.sciencefocus.com/nature/how-do-seeds-know-which-way-to-grow",
-    "https://www-archiv.fdm.uni-hamburg.de/b-online/e32/32c.htm"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-06T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7364863112382860799"
-  },
-  {
-   "file": "videos/2026-12-06-numbers-run-your-body.mp4",
-   "kind": "short",
-   "episode": "2026-12-06-numbers-run-your-body",
-   "chapter": 0,
-   "title": "6 numbers that secretly run your body",
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "sources": [
-    "https://www.lung.ca/lung-health/lung-info/breathing",
-    "https://www.lung.org/blog/how-your-lungs-work",
-    "https://www.guinnessworldrecords.com/world-records/379703-fastest-nerve-impulse",
-    "https://discovermagazine.com/health/numbers-the-nervous-system-from-268-mph-signals-to-trillions-of-synapses",
-    "https://medlineplus.gov/ency/anatomyvideos/000104.htm",
-    "https://med.stanford.edu/news/all-news/2020/01/human-body-temperature-has-decreased-in-united-states.html",
-    "https://www.scientificamerican.com/article/scientists-bust-myth-that-our-bodies-have-more-bacteria-than-human-cells/",
-    "https://www.nationalgeographic.com/science/article/160111-microbiome-estimate-count-ratio-human-health-science",
-    "https://pubmed.ncbi.nlm.nih.gov/27541692/"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-06T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7623145412690949134"
-  },
-  {
-   "file": "videos/2026-12-06-why-prices-end-in-99.mp4",
-   "kind": "short",
-   "episode": "2026-12-06-why-prices-end-in-99",
-   "chapter": 0,
-   "title": "why do prices end in 99? (explained simply)",
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "sources": [
-    "https://phys.org/news/2005-06-consumers-react-prices.html",
-    "https://ideas.repec.org/a/oup/jconrs/v32y2005i1p54-64.html",
-    "https://www.chicagobooth.edu/review/yours-only-1999",
-    "https://www.kellogg.northwestern.edu/academics-research/research/detail/2003/effects-of-9-price-endings-on-retail-sales-evidence/",
-    "https://www.livescience.com/33045-why-do-most-prices-end-in-99-cents-.html",
-    "https://www.mentalfloss.com/culture/business/reason-so-many-prices-end-99",
-    "https://www.core77.com/posts/79408/Did-You-Know-The-Bell-on-Early-Cash-Registers-Not-Marketing-is-Why-Prices-Like-199-Rather-Than-200-Exist",
-    "https://money.cnn.com/2013/02/27/news/companies/jc-penney/",
-    "https://www.library.hbs.edu/working-knowledge/what-went-wrong-at-j-c-penney"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-06T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8051797772999373606"
-  },
-  {
-   "file": "videos/2026-12-07-hot-water-freezes-faster.mp4",
-   "kind": "short",
-   "episode": "2026-12-07-hot-water-freezes-faster",
-   "chapter": 0,
-   "title": "does hot water freeze faster than cold? (explained simply)",
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "sources": [
-    "https://www.pbs.org/wgbh/nova/article/why-hot-water-freezes-faster",
-    "https://en.wikipedia.org/wiki/Mpemba_effect",
-    "https://water.lsbu.ac.uk/water/Mpemba_effect.html",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5121640",
-    "https://pubmed.ncbi.nlm.nih.gov/32760048/",
-    "https://www.sciencenews.org/article/you-really-can-freeze-hot-water-faster-cold",
-    "https://edu.rsc.org/feature/the-mpemba-effect/3007451.article"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-07T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7355045356704153035"
-  },
-  {
-   "file": "videos/2026-12-07-how-big-is-a-billion.mp4",
-   "kind": "short",
-   "episode": "2026-12-07-how-big-is-a-billion",
-   "chapter": 0,
-   "title": "how big is a billion dollars? (it reaches space)",
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "sources": [
-    "https://www.bep.gov/currency/faqs",
-    "https://www.uscurrency.gov/about-us/currency-facts",
-    "https://britannica.com/one-good-fact/whats-the-difference-between-a-million-and-a-billion-seconds",
-    "https://www.britannica.com/topic/Burj-Khalifa",
-    "https://www.britannica.com/science/Karman-line",
-    "https://www.britannica.com/question/Where-did-writing-first-develop",
-    "https://www.bep.gov/currency/how-money-is-made"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-07T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7160740608754104821"
-  },
-  {
-   "file": "videos/2026-12-07-how-touchscreens-work.mp4",
-   "kind": "short",
-   "episode": "2026-12-07-how-touchscreens-work",
-   "chapter": 0,
-   "title": "how does your phone feel your finger? (explained simply)",
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "sources": [
-    "https://www.sciencealert.com/how-does-a-touchscreen-actually-work",
-    "https://engineering.mit.edu/ask-an-engineer/how-do-touch-sensitive-screens-work",
-    "https://www.explainthatstuff.com/touchscreens.html",
-    "https://www.aip.org/inside-science/why-does-water-confuse-my-touch-screen",
-    "https://www.billbuxton.com/inputTimeline.html",
-    "https://www.npr.org/2011/12/23/144185699/timeline-a-history-of-touch-screen-technology"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-07T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5695874452006155991"
-  },
-  {
-   "file": "videos/2026-12-08-phone-battery-myths.mp4",
-   "kind": "short",
-   "episode": "2026-12-08-phone-battery-myths",
-   "chapter": 0,
-   "title": "3 phone battery myths you still believe (explained simply)",
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "sources": [
-    "https://www.apple.com/batteries/why-lithium-ion/",
-    "https://www.apple.com/batteries/maximizing-performance/",
-    "https://support.apple.com/en-us/105105",
-    "https://www.batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries/",
-    "https://www.batteryuniversity.com/article/bu-415-how-to-charge-and-when-to-charge/",
-    "https://www.gsmarena.com/apple_software_svp_says_closing_recent_apps_does_not_improve_battery_life-blog-17184.php",
-    "https://www.techradar.com/phones/iphone/does-closing-apps-on-your-iphone-save-battery-life-the-surprising-answer-is-no-heres-why"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-08T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-4210098156238124511"
-  },
-  {
-   "file": "videos/2026-12-08-why-is-the-ocean-salty.mp4",
-   "kind": "short",
-   "episode": "2026-12-08-why-is-the-ocean-salty",
-   "chapter": 0,
-   "title": "why is the ocean salty? (but rivers aren't)",
-   "sources": [
-    "https://oceanservice.noaa.gov/facts/whysalty.html",
-    "https://oceanservice.noaa.gov/facts/riversnotsalty.html",
-    "https://www.usgs.gov/faqs/why-ocean-salty",
-    "https://www.usgs.gov/special-topic/water-science-school/science/why-ocean-salty",
-    "https://www.whoi.edu/ocean-learning-hub/ocean-facts/what-makes-the-ocean-salty/",
-    "https://svs.gsfc.nasa.gov/vis/a010000/a010700/a010709/script_8982_03.html"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-08T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8819245259918655458"
-  },
-  {
-   "file": "videos/2026-12-08-animal-superpowers-sound-fake.mp4",
-   "kind": "short",
-   "episode": "2026-12-08-animal-superpowers-sound-fake",
-   "chapter": 0,
-   "title": "5 animal superpowers that sound fake (but are real)",
-   "sources": [
-    "https://news.mit.edu/2015/how-bombardier-beetles-produce-defensive-spray-0430",
-    "https://www.nhm.ac.uk/discover/bombardier-beetles-and-their-caustic-chemical-cannon.html",
-    "https://www.nationalgeographic.com/science/article/how-this-beetle-creates-500-explosions-per-second-in-its-bum",
-    "https://daily.jstor.org/the-amazing-eyes-of-the-archerfish",
-    "https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm",
-    "https://www.smithsonianmag.com/smithsonian-institution/smithsonian-researchers-triple-number-electric-eel-fish-species-including-one-record-setting-shock-ability-180973079/",
-    "https://www.sciencenews.org/article/platypus-glow-blue-green-ultraviolet-light-fluorescent-fur"
-   ],
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "status": "scheduled",
-   "scheduled_for": "2026-12-08T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6788104610934337958"
-  },
-  {
-   "file": "videos/2026-12-09-contactless-card-no-battery.mp4",
-   "kind": "short",
-   "episode": "2026-12-09-contactless-card-no-battery",
-   "chapter": 0,
-   "title": "how does a card pay with no battery? (explained simply)",
-   "sources": [
-    "https://www.androidcentral.com/phones/tech-talk-nfc-is-getting-an-upgrade-but-how-does-nfc-work",
-    "https://www.antenna-theory.com/definitions/nfc-antenna.php",
-    "https://www.lumafield.com/first-article/posts/inside-a-contactless-credit-card",
-    "https://www.mastercard.com/contactless/doc/MasterCardContactless_SecurityFactSheet_2015.pdf",
-    "https://www.chase.com/personal/credit-cards/education/basics/what-is-a-contactless-credit-card"
-   ],
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "status": "scheduled",
-   "scheduled_for": "2026-12-09T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6085080011034967042"
-  },
-  {
-   "file": "videos/2026-12-09-leap-years-lost-days.mp4",
-   "kind": "short",
-   "episode": "2026-12-09-leap-years-lost-days",
-   "chapter": 0,
-   "title": "why do leap years exist? (and the 11 lost days)",
-   "sources": [
-    "https://aa.usno.navy.mil/faq/leap_years",
-    "https://www.timeanddate.com/date/leapyear.html",
-    "https://www.scientificamerican.com/article/why-do-we-have-a-leap-year-anyway/",
-    "https://blog.nationalarchives.gov.uk/260-years-of-double-dating/",
-    "https://www.britannica.com/story/did-a-calendar-change-cause-riots-in-england"
-   ],
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "status": "scheduled",
-   "scheduled_for": "2026-12-09T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=5890613444320578337"
-  },
-  {
-   "file": "videos/2026-12-06-weird-things-explained-vol2.mp4",
-   "kind": "long",
-   "episode": "2026-12-06-weird-things-explained-vol2",
-   "chapter": 0,
-   "title": "Every Weird Thing You Never Understood, Explained (Vol. 2)",
-   "status": "scheduled",
-   "compilation": true,
-   "scheduled_for": "2026-12-06T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=3373102735390296816"
-  },
-  {
-   "file": "videos/2026-12-09-older-than-you-think.mp4",
-   "kind": "short",
-   "episode": "2026-12-09-older-than-you-think",
-   "chapter": 0,
-   "title": "5 things that are way older than you think",
-   "sources": [
-    "https://www.britannica.com/one-good-fact/how-was-ancient-egypt-ancient-even-to-cleopatra",
-    "https://www.nationalgeographic.com/science/article/woolly-mammoth-last-extinction-genetics",
-    "https://www.britannica.com/one-good-fact/what-university-is-older-than-the-aztec-empire",
-    "https://electronics.howstuffworks.com/gadgets/fax/history-of-fax.htm",
-    "https://www.livescience.com/animals/sharks/are-sharks-really-older-than-trees",
-    "https://gizmodo.com/less-time-separates-us-from-t-rex-than-t-rex-from-stego-1614025559"
-   ],
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "status": "scheduled",
-   "scheduled_for": "2026-12-09T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-336140599502028145"
-  },
-  {
-   "file": "videos/2026-12-10-how-fridges-make-cold.mp4",
-   "kind": "short",
-   "episode": "2026-12-10-how-fridges-make-cold",
-   "chapter": 0,
-   "title": "how does a fridge make cold? (it doesn't)",
-   "sources": [
-    "https://explainthatstuff.com/refrigerator.html",
-    "https://courses.ems.psu.edu/egee102/node/2402",
-    "https://www.ifixit.com/Wiki/How_a_Refrigerator_Works",
-    "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/refrigeration",
-    "https://www.asme.org/about-asme/engineering-history/landmarks/274-perkins-vapor-compression-cycle-for-refrigeration"
-   ],
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "status": "scheduled",
-   "scheduled_for": "2026-12-10T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=4557092457632910451"
-  },
-  {
-   "file": "videos/2026-12-10-penny-costs-four-cents.mp4",
-   "kind": "short",
-   "episode": "2026-12-10-penny-costs-four-cents",
-   "chapter": 0,
-   "title": "a penny costs almost 4 cents to make (so the US quit)",
-   "sources": [
-    "https://www.stlouisfed.org/publications/page-one-economics/2026/may/penny-costs-more-than-penny-economics-behind-ending-the-cent",
-    "https://home.treasury.gov/system/files/266/19.-USMINT-FY-2026-CJ.pdf",
-    "https://federalreserve.gov/faqs/currency_12771.htm",
-    "https://www.axios.com/2025/05/22/penny-coins-end-production-2026"
-   ],
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "status": "scheduled",
-   "scheduled_for": "2026-12-10T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2039220950965505253"
-  },
-  {
-   "file": "videos/2026-12-10-space-myths.mp4",
-   "kind": "short",
-   "episode": "2026-12-10-space-myths",
-   "chapter": 0,
-   "title": "4 space myths you still believe (explained simply)",
-   "sources": [
-    "https://www.nasa.gov/wp-content/uploads/static/history/PDFs/great_wall_less_great_from_space.pdf",
-    "https://www.scientificamerican.com/article/is-chinas-great-wall-visible-from-space/",
-    "https://www.aljazeera.com/news/2003/10/17/chinas-spaceman-shatters-a-myth",
-    "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
-    "https://science.gsfc.nasa.gov/attic/eclipse2017.gsfc.nasa.gov/what-color-sun.html",
-    "https://www.mcgill.ca/oss/article/did-you-know/dark-side-moon",
-    "https://science.nasa.gov/moon/tidal-locking/",
-    "https://science.nasa.gov/resource/first-close-up-of-the-far-side-of-moon/"
-   ],
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "status": "scheduled",
-   "scheduled_for": "2026-12-10T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7823230337540535881"
-  },
-  {
-   "file": "videos/2026-12-11-why-goosebumps.mp4",
-   "kind": "short",
-   "episode": "2026-12-11-why-goosebumps",
-   "chapter": 0,
-   "title": "why do we get goosebumps? (explained simply)",
-   "sources": [
-    "https://www.nih.gov/news-events/nih-research-matters/what-goosebumps-are",
-    "https://hscrb.harvard.edu/news/the-real-reason-behind-goosebumps/",
-    "https://pubmed.ncbi.nlm.nih.gov/32679029/",
-    "https://www.health.harvard.edu/blog/wondering-about-goosebumps-of-course-you-are-2020080320688",
-    "https://www.livescience.com/32349-what-causes-goose-bumps.html",
-    "https://www.scientificamerican.com/article/goose-bumps-extra-nipples-and-leftover-tails-remind-us-of-what-we-once-were/",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4107937/"
-   ],
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "status": "scheduled",
-   "scheduled_for": "2026-12-11T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6165148559320399626"
-  },
-  {
-   "file": "videos/2026-12-11-dont-eat-your-seed-corn.mp4",
-   "kind": "short",
-   "episode": "2026-12-11-dont-eat-your-seed-corn",
-   "chapter": 0,
-   "title": "why smart farmers never eat their seed corn (a money story)",
-   "sources": [
-    "https://www.agry.purdue.edu/ext/corn/news/articles.03/earsize-0609.html",
-    "https://crops.extension.iastate.edu/encyclopedia/corn-yield-estimates",
-    "https://www.dictionary.com/browse/seed-corn",
-    "https://wikiwand.com/en/dictionary/eat_one's_seed_corn",
-    "https://www.regjeringen.no/en/topics/food-fisheries-and-agriculture/svalbard-global-seed-vault/id462220/",
-    "https://www.croptrust.org/news-events/news/celebration-meets-urgency-at-latest-seed-vault-opening-in-svalbard/",
-    "https://jamesclear.com/book-summaries/the-richest-man-in-babylon"
-   ],
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "status": "scheduled",
-   "scheduled_for": "2026-12-11T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3168513592890273974"
-  },
-  {
-   "file": "videos/2026-12-11-phone-billion-switches.mp4",
-   "kind": "short",
-   "episode": "2026-12-11-phone-billion-switches",
-   "chapter": 0,
-   "title": "your phone has 19 billion switches (and it's not the record)",
-   "sources": [
-    "https://www.tomshardware.com/news/apple-a17-pro-3nm-iphone-15-pro",
-    "https://en.wikipedia.org/wiki/Transistor_count",
-    "https://newsroom.intel.com/tech101/the-transistor-explained",
-    "https://news.un.org/en/story/2024/07/1151971",
-    "https://www.engineering.upenn.edu/about/history-heritage/eniac/",
-    "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/",
-    "https://www.intel.com/content/www/us/en/history/museum-story-of-intel-4004.html"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-11T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1166043160766071079"
-  },
-  {
-   "file": "videos/2026-12-12-how-a-key-opens-a-lock.mp4",
-   "kind": "short",
-   "episode": "2026-12-12-how-a-key-opens-a-lock",
-   "chapter": 0,
-   "title": "how does a key open a lock? (explained simply)",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Pin_tumbler_lock",
-    "https://theengineeringmindset.com/how-padlocks-work/",
-    "https://www.britannica.com/technology/lock-security/Introduction",
-    "https://lemelson.mit.edu/resources/linus-yale",
-    "https://www.asme.org/topics-resources/content/linus-yale-jr"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-12T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-9080995129230800973"
-  },
-  {
-   "file": "videos/2026-12-12-airplane-mode-myth.mp4",
-   "kind": "short",
-   "episode": "2026-12-12-airplane-mode-myth",
-   "chapter": 0,
-   "title": "can your phone really crash a plane? (airplane mode, explained)",
-   "sources": [
-    "https://www.law.cornell.edu/cfr/text/47/22.925",
-    "https://en.wikipedia.org/wiki/Mobile_phones_on_aircraft",
-    "https://www.cbsnews.com/minnesota/news/what-happens-dont-put-phone-airplane-mode",
-    "https://www.popsci.com/science/is-airplane-mode-necessary/",
-    "https://digital-strategy.ec.europa.eu/en/news/5g-planes-wi-fi-road-commission-decision-opens-new-opportunities-innovation"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-12T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=5488281214332980930"
-  },
-  {
-   "file": "videos/2026-12-12-secretly-radioactive-things.mp4",
-   "kind": "short",
-   "episode": "2026-12-12-secretly-radioactive-things",
-   "chapter": 0,
-   "title": "5 things that are secretly radioactive (even you)",
-   "sources": [
-    "https://www.epa.gov/radtown/natural-radioactivity-food",
-    "https://www.energy.gov/ne/articles/5-radioactive-products-we-use-every-day",
-    "https://www.mcgill.ca/oss/article/you-asked/it-true-banana-radioactive",
-    "https://www.orau.org/health-physics-museum/collection/consumer/food/brazil-nuts.html",
-    "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/smoke-detectors.html",
-    "https://hps.org/ate_faq/faqradbods/",
-    "https://hps.org/ate_faq/consumerproducts/"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-12T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8145937712723346913"
-  },
-  {
-   "file": "videos/2026-12-13-vending-machine-fake-coins.mp4",
-   "kind": "short",
-   "episode": "2026-12-13-vending-machine-fake-coins",
-   "chapter": 0,
-   "title": "how does a vending machine spot a fake coin? (explained simply)",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Currency_detector",
-    "https://hackaday.com/2022/04/10/coin-acceptors-are-higher-tech-than-you-think",
-    "https://www.sciencenews.org/article/buck-starts-here",
-    "https://patents.google.com/patent/US3193075A/en",
-    "https://copper.org/publications/newsletters/discover/2000/Ct89/newcoin.php",
-    "https://www.usmint.gov/learn/coins-and-medals/circulating-coins/sacagawea-golden-dollar"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-13T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5970118009128990634"
-  },
-  {
-   "file": "videos/2026-12-13-how-many-ants-on-earth.mp4",
-   "kind": "short",
-   "episode": "2026-12-13-how-many-ants-on-earth",
-   "chapter": 0,
-   "title": "there are 20 quadrillion ants on earth (here's how they counted)",
-   "sources": [
-    "https://www.pnas.org/doi/10.1073/pnas.2201550119",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC9586285",
-    "https://www.npr.org/2022/09/21/1124216118/ants-number-study-quadrillion",
-    "https://phys.org/news/2022-09-ants-earth-quadrillion.html",
-    "https://news.mongabay.com/2022/12/how-many-ants-live-on-earth-at-least-20-quadrillion-scientists-say/",
-    "https://www.nhm.ac.uk/discover/when-did-dinosaurs-live.html"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-13T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3767278001305927661"
-  },
-  {
-   "file": "videos/2026-12-13-chessboard-wheat-doubling.mp4",
-   "kind": "short",
-   "episode": "2026-12-13-chessboard-wheat-doubling",
-   "chapter": 0,
-   "title": "one grain of wheat almost broke a king (the chessboard math)",
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Wheat_and_chessboard_problem",
-    "https://www.mathscareers.org.uk/the-rice-and-chessboard-legend/",
-    "https://www.npr.org/sections/krulwich/2012/09/15/160879929/that-old-rice-grains-on-the-chessboard-con-with-a-new-twist",
-    "https://www.ipm.org/show/amomentofscience/2019-11-11/the-ancient-riddle-of-geometric-increase"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-13T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-2899751455480396747"
-  },
-  {
-   "file": "videos/2026-12-14-incognito-mode-myths.mp4",
-   "kind": "short",
-   "episode": "2026-12-14-incognito-mode-myths",
-   "chapter": 0,
-   "title": "is incognito mode really private? (4 myths, explained)",
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "sources": [
-    "https://support.google.com/chrome/answer/95464",
-    "https://en.wikipedia.org/wiki/Private_browsing",
-    "https://www.bgr.com/2147132/common-myths-about-incognito-mode/",
-    "https://abc7.com/google-lawsuit-incognito-searching-browsing-history-third-party-cookies/14606586/",
-    "https://www.nbcnews.com/tech/tech-news/google-destroy-browsing-data-settle-consumer-privacy-lawsuit-rcna145881"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-14T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2709118886115033614"
-  },
-  {
-   "file": "videos/2026-12-14-how-a-zipper-works.mp4",
-   "kind": "short",
-   "episode": "2026-12-14-how-a-zipper-works",
-   "chapter": 0,
-   "title": "how does a zipper work? (explained simply)",
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Zipper",
-    "https://science.howstuffworks.com/innovation/everyday-innovations/zipper2.htm",
-    "https://lemelson.mit.edu/resources/whitcomb-judson",
-    "https://daily.jstor.org/how-wwi-made-the-zipper-a-success/",
-    "https://www.britannica.com/art/zipper"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-14T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-208202924772799370"
-  },
-  {
-   "file": "videos/2026-12-14-secret-features-everyday-objects.mp4",
-   "kind": "short",
-   "episode": "2026-12-14-secret-features-everyday-objects",
-   "chapter": 0,
-   "title": "5 everyday things with a secret feature (you never noticed)",
-   "sources": [
-    "https://www.motor1.com/features/804101/what-fuel-gauge-arrow-means/",
-    "https://foxnews.com/auto/motoring-mystery-solved-inventor-of-that-triangle-that-tells-you-what-side-to-fill-a-car-up-on-revealed.amp",
-    "https://www.britannica.com/story/why-do-jeans-have-that-tiny-pocket",
-    "https://levistrauss.com/2017/01/12/pockets-full-history/",
-    "https://www.computerhope.com/issues/ch000922.htm",
-    "https://www.afar.com/magazine/why-airplane-windows-have-tiny-holes",
-    "https://www.mentalfloss.com/transportation/planes-airports/why-airplane-windows-have-tiny-holes",
-    "https://www.snopes.com/fact-check/holes-pen-caps-prevent-choking/"
-   ],
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "status": "scheduled",
-   "scheduled_for": "2026-12-14T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1905372435908609784"
-  },
-  {
-   "file": "videos/2026-12-15-why-mints-make-soda-erupt.mp4",
-   "kind": "short",
-   "episode": "2026-12-15-why-mints-make-soda-erupt",
-   "chapter": 0,
-   "title": "why do mints make diet soda erupt? (zero chemistry)",
-   "sources": [
-    "https://www.sciencedaily.com/releases/2008/06/080612173622.htm",
-    "https://www.newswise.com/articles/students-explore-the-physics-of-fizz",
-    "https://en.wikipedia.org/wiki/Soda_geyser",
-    "https://hilo.hawaii.edu/depts/geology/mentos.php"
-   ],
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "length": "short cut 49.8 s",
-   "status": "scheduled",
-   "scheduled_for": "2026-12-15T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8518478380046110655"
-  },
-  {
-   "file": "videos/2026-12-15-new-car-vs-three-year-old.mp4",
-   "kind": "short",
-   "episode": "2026-12-15-new-car-vs-three-year-old",
-   "chapter": 0,
-   "title": "new car or 3 years old? one friend keeps $19,500",
-   "sources": [
-    "https://www.kbb.com/car-depreciation",
-    "https://www.experian.com/blogs/ask-experian/how-much-do-cars-depreciate-per-year/",
-    "https://www.coxautoinc.com/insights/nov-2026-atp-report/",
-    "https://www.experian.com/blogs/ask-experian/auto-loan-rates-financing/",
-    "https://www.aarp.org/auto/car-buying/new-vs-used-car-depreciation"
-   ],
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "length": "79.2 s",
-   "status": "scheduled",
-   "scheduled_for": "2026-12-15T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1729847675604323774"
-  },
-  {
-   "file": "videos/2026-12-15-why-elevators-dont-fall.mp4",
-   "kind": "short",
-   "episode": "2026-12-15-why-elevators-dont-fall",
-   "chapter": 0,
-   "title": "why don't elevators fall? (even if every cable snaps)",
-   "sources": [
-    "https://www.asme.org/topics-resources/content/elisha-graves-otis",
-    "https://time.com/4700084/elevator-patent-history-otis-safety",
-    "https://www.otis.com/tools-resources/high-rise-safety-systems",
-    "https://science.howstuffworks.com/science-vs-myth/everyday-myths/question730.htm",
-    "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm"
-   ],
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "length": "79.4 s",
-   "status": "scheduled",
-   "scheduled_for": "2026-12-15T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3093190088139782934"
-  },
-  {
-   "file": "videos/2026-12-16-elevator-close-button.mp4",
-   "kind": "short",
-   "episode": "2026-12-16-elevator-close-button",
-   "chapter": 0,
-   "title": "does the elevator close button even work?",
-   "sources": [
-    "https://www.popsci.com/health/buttons-that-dont-do-anything/",
-    "https://www.cbsnews.com/boston/news/door-close-elevator-button-dont-work-placebo/",
-    "https://abc7news.com/post/does-the-elevator-close-door-button-really-work/3187917/",
-    "https://www.aol.com/article/lifestyle/2016/11/02/door-close-buttons-on-most-elevators-don-t-work-for-a-reason/21597268/"
-   ],
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "length": "49.1 s (short cut)",
-   "status": "scheduled",
-   "scheduled_for": "2026-12-16T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5529400388994119865"
-  },
-  {
-   "file": "videos/2026-12-16-rent-vs-buy-five-years.mp4",
-   "kind": "short",
-   "episode": "2026-12-16-rent-vs-buy-five-years",
-   "chapter": 0,
-   "title": "should you rent or buy? same house, 5 years later",
-   "sources": [
-    "https://www.freddiemac.com/pmms",
-    "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november",
-    "https://myhome.freddiemac.com/blog/homebuying/what-are-closing-costs-and-how-much-will-i-pay",
-    "https://www.redfin.com/blog/what-are-closing-costs/",
-    "https://www.experian.com/blogs/ask-experian/cost-of-selling-house/"
-   ],
-   "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
-   "length": "80.0 s",
-   "status": "scheduled",
-   "scheduled_for": "2026-12-16T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3931546343101216014"
-  },
-  {
-   "file": "videos/2026-12-13-weird-things-explained-vol3.mp4",
-   "kind": "long",
-   "episode": "2026-12-13-weird-things-explained-vol3",
-   "chapter": 0,
-   "title": "Every Weird Thing You Never Understood, Explained (Vol. 3)",
-   "status": "scheduled",
-   "compilation": true,
-   "scheduled_for": "2026-12-13T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-2440287651234495665"
-  },
-  {
-   "file": "videos/2026-12-16-why-fingers-wrinkle.mp4",
-   "kind": "short",
-   "episode": "2026-12-16-why-fingers-wrinkle",
-   "chapter": 0,
-   "title": "why do fingers wrinkle in water? (it's not the water)",
-   "sources": [
-    "https://www.pbs.org/newshour/science/wrinkled-when-wet-accidental-or-adaptive",
-    "https://www.ncl.ac.uk/press/articles/archive/2013/01/getagrip-whywegetwrinklyfingersandtoes.html",
-    "https://www.nature.com/articles/nature.2013.12175",
-    "https://www.scientificamerican.com/article/water-logged-prune-fingers-grip-better/",
-    "https://www.popsci.com/science/why-do-fingers-wrinkle-in-water/",
-    "https://pubmed.ncbi.nlm.nih.gov/24416318/",
-    "https://www.yahoo.com/news/fingers-wrinkle-same-way-every-173340713.html"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-16T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8929190978654091415"
-  },
-  {
-   "file": "videos/2026-12-17-how-a-thermos-knows.mp4",
-   "kind": "short",
-   "episode": "2026-12-17-how-a-thermos-knows",
-   "chapter": 0,
-   "title": "how does a thermos know hot from cold?",
-   "sources": [
-    "https://home.howstuffworks.com/thermos2.htm",
-    "https://www.explainthatstuff.com/vacuumflasks.html",
-    "https://www.iflscience.com/how-does-a-thermos-know-to-keep-hot-things-hot-and-cold-things-cold-78117",
-    "https://www.rigb.org/explore-science/explore/collection/james-dewars-vacuum-flask",
-    "https://thermos.com/pages/history",
-    "https://torch.si.edu/2014/09/one-for-the-road",
-    "https://www.ipm.org/amomentofscience/learn-thermoses-work/"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-17T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7152510250642553475"
-  },
-  {
-   "file": "videos/2026-12-17-renter-ana-part-two.mp4",
-   "kind": "short",
-   "episode": "2026-12-17-renter-ana-part-two",
-   "chapter": 0,
-   "title": "can a renter beat a homeowner? (rent vs buy, part 2)",
-   "sources": [
-    "https://investors.zillowgroup.com/news-and-events/news/news-details/2026/Rental-demand-is-up-20-as-high-lending-costs-stifle-the-for-sale-market/default.aspx",
-    "https://wolfstreet.com/2026/11/19/single-family-rents-multifamily-rents-in-25-large-us-metros/",
-    "https://newslink.mba.org/mba-newslinks/2026/april/mba-newslink-monday-april-13-2026/average-property-tax-bill-rose-3-in-2025-attom-finds/",
-    "https://www.nerdwallet.com/article/insurance/average-homeowners-insurance-cost",
-    "https://www.fool.com/research/average-stock-market-return/",
-    "https://www.fidelity.com/learning-center/trading-investing/sp-500-average-return",
-    "https://www.freddiemac.com/pmms"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-17T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2850031983730510508"
-  },
-  {
-   "file": "videos/2026-12-17-phone-in-rice-myth.mp4",
-   "kind": "short",
-   "episode": "2026-12-17-phone-in-rice-myth",
-   "chapter": 0,
-   "title": "does rice really save a wet phone? (it lost to cat litter)",
-   "sources": [
-    "https://www.macrumors.com/how-to/do-not-put-wet-iphone-in-rice/",
-    "https://www.popsci.com/technology/apple-iphone-rice-disproven/",
-    "https://support.apple.com/en-us/102643",
-    "https://smartphones.gadgethacks.com/how-to/myth-debunked-uncooked-rice-isnt-best-way-save-your-water-damaged-phone-0154799",
-    "https://www.ifixit.com/News/30047/rice-is-for-dinner-not-repair",
-    "https://www.pbs.org/newshour/science/is-your-phone-waterproof-a-researcher-debunks-myths-about-what-happens-when-your-devices-get-wet",
-    "https://hothardware.com/news/youtube-video-45m-views-hitting-play-fix-wet-smartphone",
-    "https://www.tomsguide.com/phones/youtube-videos-really-can-get-water-out-of-your-phone-heres-how"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-17T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7441760241247535226"
-  },
-  {
-   "file": "videos/2026-12-18-waterproof-phone-myth.mp4",
-   "kind": "short",
-   "episode": "2026-12-18-waterproof-phone-myth",
-   "chapter": 0,
-   "title": "is your waterproof phone really waterproof? (IP68, explained)",
-   "sources": [
-    "https://support.apple.com/en-us/108039",
-    "https://www.samsung.com/au/support/mobile-devices/water-and-dust-protection-ip68-rating/",
-    "https://www.engadget.com/2222493/phone-ip68-rating-misleading-heres-why/",
-    "https://www.ifixit.com/News/your-phone-is-never-waterproof-no-matter-what-the-maker-says",
-    "https://www.accc.gov.au/media-release/samsung-australia-to-pay-14m-penalty-for-misleading-water-resistance-claims"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-18T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3981520602969063244"
-  },
-  {
-   "file": "videos/2026-12-18-ice-melts-slower-salt-water.mp4",
-   "kind": "short",
-   "episode": "2026-12-18-ice-melts-slower-salt-water",
-   "chapter": 0,
-   "title": "does ice melt faster in salt water? (try it tonight)",
-   "sources": [
-    "https://van.physics.illinois.edu/qa/listing.php?id=13496",
-    "https://web.mit.edu/blossoms/sites/default/files/video/transcript/Ice-CubeMelt-Transcript.pdf",
-    "https://mirjamglessmer.com/2018/07/23/experiment-ice-cubes-melting-in-fresh-water-and-salt-water/",
-    "https://ronnyerrmann.uk/2022/02/24/expiment-melting-a-dyed-ice-cube-in-salt-water-and-fresh-water-which-one-melts-first/",
-    "https://www.scientificamerican.com/article/salt-on-ice/",
-    "https://science.nasa.gov/earth/earth-observatory/slowdown-of-the-motion-of-the-ocean/",
-    "https://oceanservice.noaa.gov/facts/amoc.html"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-18T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7175059609658410579"
-  },
-  {
-   "file": "videos/2026-12-18-one-percent-fee.mp4",
-   "kind": "short",
-   "episode": "2026-12-18-one-percent-fee",
-   "chapter": 0,
-   "title": "a 1% fee ate a third of his money (same fund, 40 years)",
-   "sources": [
-    "https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-how-fees-expenses-affect-your",
-    "https://www.investor.gov/investing-basics/guiding-principles/understanding-fees",
-    "https://www.morningstar.com/business/insights/blog/us-fund-fee-study"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-18T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=5114856129241238006"
-  },
-  {
-   "file": "videos/2026-12-19-knuckle-cracking-myth.mp4",
-   "kind": "short",
-   "episode": "2026-12-19-knuckle-cracking-myth",
-   "chapter": 0,
-   "title": "does cracking your knuckles cause arthritis? (nope)",
-   "sources": [
-    "https://www.ualberta.ca/rehabilitation/news-and-events/news/2015/april/pull-my-finger-say-scientists-who-solve-knuckle-cracking-riddle.html",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549",
-    "https://www.news-medical.net/health/MythBusting-Does-Knuckle-Cracking-Really-Lead-to-Arthritis.aspx",
-    "https://www.popsci.com/knuckle-cracking-health-myths/"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-19T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-4145015136882176472"
-  },
-  {
-   "file": "videos/2026-12-19-all-the-gold-cube.mp4",
-   "kind": "short",
-   "episode": "2026-12-19-all-the-gold-cube",
-   "chapter": 0,
-   "title": "all the gold ever mined fits in one small cube",
-   "sources": [
-    "https://www.gold.org/goldhub/data/how-much-gold",
-    "https://www.mlb.com/glossary/rules/field-dimensions",
-    "https://www.census.gov/newsroom/stories/world-population-day.html",
-    "https://pricegold.net/2026/december/11/"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-19T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-4911012146012010240"
-  },
-  {
-   "file": "videos/2026-12-19-sugar-hyper-myth.mp4",
-   "kind": "short",
-   "episode": "2026-12-19-sugar-hyper-myth",
-   "chapter": 0,
-   "title": "does sugar really make kids hyper?",
-   "sources": [
-    "https://pubmed.ncbi.nlm.nih.gov/8277950/",
-    "https://pubmed.ncbi.nlm.nih.gov/7474248/",
-    "https://pubmed.ncbi.nlm.nih.gov/7963081/"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-19T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=3156373460033489644"
-  },
-  {
-   "file": "videos/2026-12-20-thousand-dollar-surprise.mp4",
-   "kind": "short",
-   "episode": "2026-12-20-thousand-dollar-surprise",
-   "chapter": 0,
-   "title": "a $1,000 surprise cost him $1,788",
-   "sources": [
-    "https://www.federalreserve.gov/releases/g19/20261207/g19.pdf",
-    "https://www.bankrate.com/press-releases/just-30-of-americans-say-they-would-pay-an-emergency-expense-of-1000-from-savings/"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-20T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=3590155892234538620"
-  },
-  {
-   "file": "videos/2026-12-20-sidewalk-lines-planned-cracks.mp4",
-   "kind": "short",
-   "episode": "2026-12-20-sidewalk-lines-planned-cracks",
-   "chapter": 0,
-   "title": "sidewalk lines are cracks someone planned",
-   "sources": [
-    "https://www.concretenetwork.com/concrete-joints/contraction-joints.html",
-    "https://www.jlconline.com/how-to/foundations/q-a-preventing-cracks-in-concrete-slabs_o",
-    "https://nrmca.org/wp-content/uploads/2020/04/TIP17w.pdf",
-    "https://www.engr.psu.edu/ce/courses/ce584/concrete/library/cracking/dryshrinkage/dryingshrinkage.html"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-20T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1078439978689315473"
-  },
-  {
-   "file": "videos/2026-12-20-phone-glass-salt-bath.mp4",
-   "kind": "short",
-   "episode": "2026-12-20-phone-glass-salt-bath",
-   "chapter": 0,
-   "title": "your phone screen was cooked in hot salt",
-   "sources": [
-    "https://www.corning.com/worldwide/en/innovation/the-glass-age/science-of-glass/how-it-works-strengthening-glass.html",
-    "https://en.wikipedia.org/wiki/Gorilla_Glass",
-    "https://patents.google.com/patent/US11079309B2"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-20T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6480261478017711513"
-  },
-  {
-   "file": "videos/2026-12-21-power-lines-droop.mp4",
-   "kind": "short",
-   "episode": "2026-12-21-power-lines-droop",
-   "chapter": 0,
-   "title": "Why do power lines droop?",
-   "sources": [
-    "https://rd.usda.gov/sites/default/files/UEP_Bulletin_1724E-152.pdf",
-    "https://ferc.gov/frequently-asked-questions-faqs-0/tree-trimming-and-vegetation-management-landowners-faq",
-    "https://www.cbc.ca/news2/background/poweroutage/explained.html"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-21T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7709658436872158966",
-   "style": "things_explained"
-  },
-  {
-   "file": "videos/2026-12-22-hold-in-a-sneeze.mp4",
-   "kind": "short",
-   "episode": "2026-12-22-hold-in-a-sneeze",
-   "chapter": 0,
-   "title": "What happens if you hold in a sneeze?",
-   "sources": [
-    "https://casereports.bmj.com/content/2018/bcr-2016-218906",
-    "https://www.livescience.com/health/in-worlds-1st-known-case-man-tears-windpipe-from-holding-sneeze",
-    "https://www.npr.org/sections/thetwo-way/2018/01/16/578410729/man-ruptures-his-throat-by-stifling-a-big-sneeze-prompting-doctors-warning"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-21T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3434158848884129356",
-   "style": "zack"
-  },
-  {
-   "file": "videos/2026-12-22-cold-weather-cold.mp4",
-   "kind": "short",
-   "episode": "2026-12-22-cold-weather-cold",
-   "chapter": 0,
-   "title": "does cold weather give you a cold?",
-   "sources": [
-    "https://www.cdc.gov/common-cold/about/index.html",
-    "https://news.yale.edu/2015/01/05/cold-virus-replicates-better-cooler-temperatures",
-    "https://hms.harvard.edu/news/why-upper-respiratory-infections-are-more-common-colder-temperatures"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-21T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-2248689158809566576",
-   "style": "classic"
-  },
-  {
-   "file": "videos/2026-12-22-hairy-new-tires.mp4",
-   "kind": "short",
-   "episode": "2026-12-22-hairy-new-tires",
-   "chapter": 0,
-   "title": "Why do new tires have hairs?",
-   "sources": [
-    "https://www.motor1.com/features/805426/why-new-tires-have-rubber-hairs/",
-    "https://www.toyotires.com.au/news/why-do-my-tyres-have-hairs",
-    "https://continental-tires.com/products/b2b/conti-bladders/curing-bladders"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-22T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8795169605745528571",
-   "style": "things_explained"
-  },
-  {
-   "file": "videos/2026-12-23-swallow-your-gum.mp4",
-   "kind": "short",
-   "episode": "2026-12-23-swallow-your-gum",
-   "chapter": 0,
-   "title": "What happens if you swallow your gum?",
-   "sources": [
-    "https://www.mayoclinic.org/digestive-system/expert-answers/faq-20058446",
-    "https://health.clevelandclinic.org/what-happens-when-you-swallow-gum/",
-    "https://www.scientificamerican.com/article/fact-or-fiction-chewing-gum-takes-seven-years-to-digest/",
-    "https://businessinsider.in/articleshow/100624791.cms",
-    "https://pubmed.ncbi.nlm.nih.gov/9685468/"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-22T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=3004420539554873766",
-   "style": "zack"
-  },
-  {
-   "file": "videos/2026-12-23-five-second-rule.mp4",
-   "kind": "short",
-   "episode": "2026-12-23-five-second-rule",
-   "chapter": 0,
-   "title": "Is the five-second rule real?",
-   "sources": [
-    "https://www.rutgers.edu/news/rutgers-researchers-debunk-five-second-rule-eating-food-floor-isnt-safe",
-    "https://www.smithsonianmag.com/smart-news/what-does-science-say-about-fivesecond-rule-its-complicated-180960434/"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-22T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8062491231834425908",
-   "style": "classic"
-  },
-  {
-   "file": "videos/2026-12-23-train-tracks-on-rocks.mp4",
-   "kind": "short",
-   "episode": "2026-12-23-train-tracks-on-rocks",
-   "chapter": 0,
-   "title": "Why are train tracks on rocks?",
-   "style": "things_explained",
-   "sources": [
-    "https://www.volpe.dot.gov/infrastructure-systems-and-technology/structures-and-dynamics/track-buckling-research",
-    "https://www.railengineer.co.uk/sustainabilitys-rocky-road/",
-    "https://en.wikipedia.org/wiki/Sub-ballast"
-   ],
-   "status": "scheduled",
-   "scheduled_for": "2026-12-23T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5184487399903837412"
-  },
-  {
-   "file": "videos/2026-12-20-weird-things-explained-vol4.mp4",
-   "kind": "long",
-   "episode": "2026-12-20-weird-things-explained-vol4",
-   "chapter": 0,
-   "title": "Every Weird Thing You Never Understood, Explained (Vol. 4)",
-   "status": "scheduled",
-   "compilation": true,
-   "scheduled_for": "2026-12-20T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-367038681727414659"
-  },
-  {
-   "file": "videos/2026-12-24-eleven-days-awake.mp4",
-   "kind": "short",
-   "episode": "2026-12-24-eleven-days-awake",
-   "chapter": 0,
-   "title": "What happens if you stay awake for 11 days?",
-   "sources": [
-    "https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record",
-    "https://en.wikipedia.org/wiki/Randy_Gardner_sleep_deprivation_experiment",
-    "https://archive.cdc.gov/www_cdc_gov/niosh/emres/longhourstraining/impaired.html"
-   ],
-   "status": "scheduled",
-   "style": "zack",
-   "scheduled_for": "2026-12-23T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2087338924074681383"
-  },
-  {
-   "file": "videos/2026-12-24-heat-through-your-head.mp4",
-   "kind": "short",
-   "episode": "2026-12-24-heat-through-your-head",
-   "chapter": 0,
-   "title": "Do you lose most of your heat through your head?",
-   "sources": [
-    "https://www.livescience.com/34411-body-heat-loss-head.html",
-    "https://www.grough.co.uk/magazine/2008/12/19/hats-heads-and-heat-medics-debunk-decades-old-myth",
-    "https://pubmed.ncbi.nlm.nih.gov/16614357/"
-   ],
-   "status": "scheduled",
-   "style": "classic",
-   "scheduled_for": "2026-12-23T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7207584971053577593"
-  },
-  {
-   "file": "videos/2026-12-25-hydrants-stay-empty.mp4",
-   "kind": "short",
-   "episode": "2026-12-25-hydrants-stay-empty",
-   "chapter": 0,
-   "title": "Why are fire hydrants empty inside?",
-   "sources": [
-    "https://en.wikipedia.org/wiki/Fire_hydrant",
-    "https://gizmodo.com/why-fire-hydrants-don-t-freeze-and-burst-during-winter-1619974872",
-    "https://www.usgs.gov/water-science-school/science/water-density"
-   ],
-   "status": "scheduled",
-   "style": "things_explained",
-   "scheduled_for": "2026-12-24T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6072277734012991009"
-  },
-  {
-   "file": "videos/2026-12-25-struck-by-lightning.mp4",
-   "kind": "short",
-   "episode": "2026-12-25-struck-by-lightning",
-   "chapter": 0,
-   "title": "What happens if you get struck by lightning?",
-   "sources": [
-    "https://www.weather.gov/safety/lightning-struck",
-    "https://www.weather.gov/safety/lightning-odds",
-    "https://www.livescience.com/health/what-happens-if-you-get-struck-by-lightning-and-survive"
-   ],
-   "status": "scheduled",
-   "style": "zack",
-   "scheduled_for": "2026-12-24T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=9052238867644566983"
-  },
-  {
-   "file": "videos/2026-12-25-shaving-thicker-myth.mp4",
-   "kind": "short",
-   "episode": "2026-12-25-shaving-thicker-myth",
-   "chapter": 0,
-   "title": "Does shaving make hair grow back thicker?",
-   "sources": [
-    "https://www.scientificamerican.com/article/fact-or-fiction-if-you-shave-or-wax-your-hair-will-come-back-thicker/",
-    "https://sites.utexas.edu/think-twice/does-shaving-make-hair-grow-back-thicker-and-darker/"
-   ],
-   "status": "replaced",
-   "style": "classic",
-   "scheduled_for": "2026-12-24T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7651354102500574714",
-   "note": "duplicate topic: another thread posted a shaving myth Dec 21 14:07; its Dec 24 17:07 slot now carries 2026-12-26-goldfish-memory-myth"
-  },
-  {
-   "file": "videos/2026-12-26-trucks-turn-right.mp4",
-   "kind": "short",
-   "episode": "2026-12-26-trucks-turn-right",
-   "chapter": 0,
-   "title": "Why do delivery trucks avoid left turns?",
-   "sources": [
-    "https://www.mentalfloss.com/transportation/cars-trucks/why-dont-ups-drivers-turn-left",
-    "https://qz.com/895691/ups-drivers-dont-turn-left-and-it-saves-them-10-million-gallons-of-gas-a-year",
-    "https://crashstats.nhtsa.dot.gov/Api/Public/Publication/811366"
-   ],
-   "status": "scheduled",
-   "style": "things_explained",
-   "scheduled_for": "2026-12-22T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8979485756424502753"
-  },
-  {
-   "file": "videos/2026-12-26-hold-dry-ice.mp4",
-   "kind": "short",
-   "episode": "2026-12-26-hold-dry-ice",
-   "chapter": 0,
-   "title": "What happens if you grab dry ice?",
-   "sources": [
-    "https://science.howstuffworks.com/touched-dry-ice.htm",
-    "https://health.clevelandclinic.org/dry-ice-burn",
-    "https://ibc.utah.edu/library/working-safely-with-dry-ice.php",
-    "https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely"
-   ],
-   "status": "scheduled",
-   "style": "zack",
-   "scheduled_for": "2026-12-23T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-2061155753271669104"
-  },
-  {
-   "file": "videos/2026-12-26-goldfish-memory-myth.mp4",
-   "kind": "short",
-   "episode": "2026-12-26-goldfish-memory-myth",
-   "chapter": 0,
-   "title": "Do goldfish really have a 3-second memory?",
-   "sources": [
-    "https://livescience.com/goldfish-memory.html",
-    "https://scienceblog.com/goldfish-memory-myth-months-levers-colours/"
-   ],
-   "status": "scheduled",
-   "style": "classic",
-   "scheduled_for": "2026-12-24T17:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7651354102500574714"
-  },
-  {
-   "file": "videos/2026-12-27-escalator-brushes.mp4",
-   "kind": "short",
-   "episode": "2026-12-27-escalator-brushes",
-   "chapter": 0,
-   "title": "Why do escalators have brushes?",
-   "sources": [
-    "https://www.cpsc.gov/Newsroom/News-Releases/2008/Know-the-Steps-to-Safety-When-Using-EscalatorsSome-shoes-more-likely-than-others-to-pose-risk",
-    "https://dbs.lacity.gov/sites/default/files/efs/forms/pc17/existing-escalator-clearance-between-the-skirt-and-the-step-ib-p-ev2002-001.pdf",
-    "https://jalopnik.com/heres-what-those-brushes-on-escalator-sides-are-for-and-1848235830"
-   ],
-   "status": "scheduled",
-   "style": "things_explained",
-   "scheduled_for": "2026-12-25T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1534717098292429540"
-  },
-  {
-   "file": "videos/2026-12-25-build-a-school-bus.mp4",
-   "kind": "short",
-   "episode": "2026-12-25-build-a-school-bus",
-   "chapter": 0,
-   "title": "If you build a school bus, don't forget to stop and listen",
-   "sources": [
-    "https://www.nhtsa.gov/road-safety/school-bus-safety",
-    "https://www.law.cornell.edu/cfr/text/49/392.10",
-    "https://en.wikipedia.org/wiki/Frank_W._Cyr",
-    "https://en.wikipedia.org/wiki/School_bus_crossing_arm"
-   ],
-   "status": "scheduled",
-   "style": "build_up",
-   "scheduled_for": "2026-12-25T12:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7634776599414195819"
-  },
-  {
-   "file": "videos/2026-12-25-build-a-robot-vacuum.mp4",
-   "kind": "short",
-   "episode": "2026-12-25-build-a-robot-vacuum",
-   "chapter": 0,
-   "title": "If you build a robot vacuum, don't forget the dog",
-   "sources": [
-    "https://www.techradar.com/home/robot-vacuums/how-do-robot-vacuums-navigate",
-    "https://www.eufy.com/uk/blogs/robovac/how-does-a-robot-vacuum-cleaner-work",
-    "https://www.mi.com/global/support/article/KA-07748/",
-    "https://www.tp-link.com/mx/support/faq/3464",
-    "https://patents.justia.com/patent/20200031226",
-    "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8255081",
-    "https://homesupport.irobot.com/articles/en_US/Knowledge/10224",
-    "https://www.syfy.com/syfy-wire/robot-vacuum-ai-avoids-dog-poop",
-    "https://www.apartmenttherapy.com/roomba-dog-poop-36981089"
-   ],
-   "status": "scheduled",
-   "style": "build-up",
-   "scheduled_for": "2026-12-25T10:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=6414657333674919094"
-  },
-  {
-   "file": "videos/2026-12-26-build-a-tent.mp4",
-   "kind": "short",
-   "episode": "2026-12-26-build-a-tent",
-   "chapter": 0,
-   "title": "If you build a tent, don't forget that you leak",
-   "sources": [
-    "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Fluid_Physiology_(Brandis)/03%3A_Water_Balance/3.02%3A_Insensible_Water_Loss",
-    "https://sectionhiker.com",
-    "https://www.rei.com/learn/expert-advice/sleeping-pads.htm",
-    "https://www.outdoorlife.com/gear/what-is-r-value/",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC5451829",
-    "https://www.rei.com/learn/expert-advice/tent-set-up"
-   ],
-   "status": "scheduled",
-   "style": "build-up",
-   "scheduled_for": "2026-12-26T10:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2945670272284246422"
-  },
-  {
-   "file": "videos/2026-12-30-build-an-icebreaker.mp4",
-   "kind": "short",
-   "episode": "2026-12-30-build-an-icebreaker",
-   "chapter": 0,
-   "title": "If you build an icebreaker, don't forget to wiggle",
-   "sources": [
-    "https://www.canada.ca/en/coast-guard.html",
-    "https://divediscover.whoi.edu/archives/expedition11/hottopics/ice.html",
-    "https://www.coolantarctica.com",
-    "https://en.wikipedia.org/wiki/Double_acting_ship",
-    "https://en.wikipedia.org/wiki/USCGC_Polar_Star"
-   ],
-   "status": "scheduled",
-   "style": "build-up",
-   "scheduled_for": "2026-12-30T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2879641654773891360"
-  },
-  {
-   "file": "videos/2026-12-31-build-a-deep-sea-sub.mp4",
-   "kind": "short",
-   "episode": "2026-12-31-build-a-deep-sea-sub",
-   "chapter": 0,
-   "title": "If you build a deep-sea sub, don't forget to drop the weights",
-   "sources": [
-    "https://www.whoi.edu/what-we-do/explore/underwater-vehicles/hov-alvin/",
-    "https://divediscover.whoi.edu",
-    "https://en.wikipedia.org/wiki/DSV_Alvin"
-   ],
-   "status": "scheduled",
-   "style": "build-up",
-   "scheduled_for": "2026-12-31T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5023934905177718038"
-  },
-  {
-   "file": "videos/2027-01-01-build-a-space-suit.mp4",
-   "kind": "short",
-   "episode": "2027-01-01-build-a-space-suit",
-   "chapter": 0,
-   "title": "If you build a space suit, don't forget the underwear",
-   "sources": [
-    "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-spacesuit-grades-5-8/",
-    "https://en.wikipedia.org/wiki/Extravehicular_Mobility_Unit",
-    "https://airandspace.si.edu"
-   ],
-   "status": "scheduled",
-   "style": "build-up",
-   "scheduled_for": "2027-01-01T08:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2816682105177460476"
-  },
-  {
-   "file": "videos/2027-01-02-build-an-armored-truck.mp4",
-   "kind": "short",
-   "episode": "2027-01-02-build-an-armored-truck",
-   "chapter": 0,
-   "title": "If you build an armored truck, don't forget the sidewalk",
-   "sources": [
-    "https://www.encyclopedia.com/manufacturing/news-wires-white-papers-and-books/armored-truck",
-    "https://en.wikipedia.org/wiki/Flathead_gang",
-    "https://patents.google.com/patent/US4239447",
-    "https://en.wikipedia.org/wiki/Intelligent_banknote_neutralisation_system"
-   ],
-   "status": "scheduled",
-   "style": "build-up",
-   "scheduled_for": "2027-01-02T08:07:00-08:00",
-   "planner": ""
-  }
- ]
+  "note": "Posting queue for Simply Weird. The daily task posts the first item whose status is 'ready', then marks it 'scheduled'. Episodes produce one 'long' item and one 'short' item per chapter.",
+  "items": [
+    {
+      "file": "videos/2026-11-23-buildings-cheat-physics-short1.mp4",
+      "kind": "short",
+      "episode": "2026-11-23-buildings-cheat-physics",
+      "chapter": 1,
+      "title": "Why Taipei 101 Hides a 660-Ton Steel Ball",
+      "status": "scheduled",
+      "scheduled_for": "2026-11-23T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=6960146751736202348"
+    },
+    {
+      "file": "videos/2026-11-23-buildings-cheat-physics-long.mp4",
+      "kind": "long",
+      "episode": "2026-11-23-buildings-cheat-physics",
+      "chapter": 0,
+      "title": "5 Skyscrapers That Cheat Physics (And How They Get Away With It)",
+      "status": "scheduled",
+      "scheduled_for": "2026-11-23T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=4074641231138672313"
+    },
+    {
+      "file": "videos/2026-11-24-cats-land-on-feet.mp4",
+      "kind": "short",
+      "episode": "2026-11-24-cats-land-on-feet",
+      "chapter": 0,
+      "title": "why cats always land on their feet (explained simply)",
+      "status": "scheduled",
+      "scheduled_for": "2026-11-24T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=898366367983289385",
+      "compiled_in": "2026-11-29-weird-things-explained-vol1"
+    },
+    {
+      "file": "videos/2026-11-25-ears-pop-on-planes.mp4",
+      "kind": "short",
+      "episode": "2026-11-25-ears-pop-on-planes",
+      "chapter": 0,
+      "title": "why your ears pop on a plane (explained simply)",
+      "sources": [
+        "https://www.mayoclinic.org/diseases-conditions/airplane-ear/symptoms-causes/syc-20351701",
+        "https://skybrary.aero/articles/cabin-altitude",
+        "https://www.nationalacademies.org/read/10238/chapter/13",
+        "https://www.britannica.com/science/eustachian-tube",
+        "https://en.wikipedia.org/wiki/Eustachian_tube",
+        "https://med.uth.edu/orl/2020/01/09/ears-and-altitude/"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-11-25T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=6862128942684979909",
+      "compiled_in": "2026-11-29-weird-things-explained-vol1"
+    },
+    {
+      "file": "videos/2026-11-26-microwave-heats-food.mp4",
+      "kind": "short",
+      "episode": "2026-11-26-microwave-heats-food",
+      "chapter": 0,
+      "title": "how a microwave heats your food (explained simply)",
+      "sources": [
+        "https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-ovens",
+        "https://hyperphysics.gsu.edu/hbase/Waves/mwoven.html",
+        "https://www.comsol.com/blogs/why-does-a-microwave-heat-food-unevenly/",
+        "https://www.aps.org/apsnews/2015/10/first-patent-for-microwave",
+        "https://lemelson.mit.edu/resources/percy-spencer"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-11-26T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-4695094266606435299",
+      "compiled_in": "2026-11-29-weird-things-explained-vol1"
+    },
+    {
+      "file": "videos/2026-11-23-buildings-cheat-physics-short2.mp4",
+      "kind": "short",
+      "episode": "2026-11-23-buildings-cheat-physics",
+      "chapter": 2,
+      "title": "The Skyscraper That Was Secretly Fixed at Night",
+      "status": "ready"
+    },
+    {
+      "file": "videos/2026-11-23-buildings-cheat-physics-short3.mp4",
+      "kind": "short",
+      "episode": "2026-11-23-buildings-cheat-physics",
+      "chapter": 3,
+      "title": "Tokyo Skytree's 1,300-Year-Old Earthquake Trick",
+      "status": "ready"
+    },
+    {
+      "file": "videos/2026-11-23-buildings-cheat-physics-short4.mp4",
+      "kind": "short",
+      "episode": "2026-11-23-buildings-cheat-physics",
+      "chapter": 4,
+      "title": "How the Burj Khalifa Confuses the Wind",
+      "status": "ready"
+    },
+    {
+      "file": "videos/2026-11-23-buildings-cheat-physics-short5.mp4",
+      "kind": "short",
+      "episode": "2026-11-23-buildings-cheat-physics",
+      "chapter": 5,
+      "title": "Why the Shanghai Tower Is Twisted",
+      "status": "ready"
+    },
+    {
+      "file": "videos/2026-11-29-weird-things-explained-vol1.mp4",
+      "kind": "long",
+      "episode": "2026-11-29-weird-things-explained-vol1",
+      "chapter": 0,
+      "title": "Every Weird Thing You Never Understood, Explained (Vol. 1)",
+      "status": "scheduled",
+      "scheduled_for": "2026-11-29T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8071956138683025750",
+      "compilation": true
+    },
+    {
+      "file": "videos/2026-11-25-how-heavy-is-a-cloud.mp4",
+      "kind": "short",
+      "episode": "2026-11-25-how-heavy-is-a-cloud",
+      "chapter": 0,
+      "title": "how heavy is a cloud? (explained simply)",
+      "sources": [
+        "https://www.usgs.gov/water-science-school/science/how-much-does-a-cloud-weigh",
+        "https://www.loc.gov/everyday-mysteries/meteorology-climatology/item/how-much-does-a-cloud-weigh/",
+        "https://www.livescience.com/planet-earth/why-do-clouds-float",
+        "https://www.scientificamerican.com/article/why-do-clouds-float-when/",
+        "https://geo.libretexts.org/Bookshelves/Meteorology_and_Climate_Science/Atmospheric_Processes_and_Phenomena/07%3A_Precipitation_Processes/7.02%3A_Cloud_Droplets",
+        "https://www.usgs.gov/water-science-school/science/precipitation-and-water-cycle"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-11-25T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7392027924195490123",
+      "compiled_in": "2026-12-06-weird-things-explained-vol2"
+    },
+    {
+      "file": "videos/2026-11-26-lightning-strikes-twice.mp4",
+      "kind": "short",
+      "episode": "2026-11-26-lightning-strikes-twice",
+      "chapter": 0,
+      "title": "does lightning really never strike twice? (explained simply)",
+      "sources": [
+        "https://www.weather.gov/safety/lightning-myths",
+        "https://www.noaa.gov/stories/5-striking-facts-versus-myths-about-lightning-you-should-know",
+        "https://www.weather.gov/safety/lightning-science-dart-leaders",
+        "https://www.guinnessworldrecords.com/news/2023/1/incredible-story-of-man-who-survived-being-struck-by-lightning-seven-times-733932"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-11-26T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3184346396191342212",
+      "compiled_in": "2026-12-06-weird-things-explained-vol2"
+    },
+    {
+      "file": "videos/2026-11-26-basically-immortal-animals.mp4",
+      "kind": "short",
+      "episode": "2026-11-26-basically-immortal-animals",
+      "chapter": 0,
+      "title": "5 animals that are basically immortal (or close)",
+      "sources": [
+        "https://www.britannica.com/animal/immortal-jellyfish",
+        "https://www.demogr.mpg.de/en/news_press/news/press/forever_young_4396.htm",
+        "https://www.sciencenews.org/article/study-ranks-greenland-shark-longest-lived-vertebrate",
+        "https://www.nationalgeographic.com/animals/article/greenland-sharks-animals-science-age",
+        "https://www.nationalgeographic.com/animals/article/131116-oldest-clam-dead-ming-science-ocean-507",
+        "https://elifesciences.org/articles/31157"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-11-26T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7899824505191416053",
+      "compiled_in": "2026-12-06-weird-things-explained-vol2"
+    },
+    {
+      "file": "videos/2026-11-27-noise-cancelling-headphones.mp4",
+      "kind": "short",
+      "episode": "2026-11-27-noise-cancelling-headphones",
+      "chapter": 0,
+      "title": "how noise-cancelling headphones work (explained simply)",
+      "sources": [
+        "https://www.scientificamerican.com/article/how-do-active-noise-canceling-headphones-work/",
+        "https://en.wikipedia.org/wiki/Noise-cancelling_headphones",
+        "https://www.sciencefocus.com/science/how-do-noise-cancelling-headphones-cancel-sounds/",
+        "https://support.sennheiser-hearing.com/hc/en-gb/articles/38785026673181-What-impacts-ANC-Active-Noise-Cancellation-performance-in-Headband-headphones",
+        "https://electronics.howstuffworks.com/gadgets/audio-music/noise-canceling-headset.htm"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-11-27T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-9047622332227369103",
+      "compiled_in": "2026-12-06-weird-things-explained-vol2"
+    },
+    {
+      "file": "videos/2026-11-27-drinkable-water.mp4",
+      "kind": "short",
+      "episode": "2026-11-27-drinkable-water",
+      "chapter": 0,
+      "title": "how much of earth's water can you actually drink? (explained simply)",
+      "sources": [
+        "https://www.usgs.gov/water-science-school/science/where-earths-water",
+        "https://www.usgs.gov/water-science-school/science/how-much-water-there-earth",
+        "https://www.discovermagazine.com/this-tiny-sphere-is-all-the-worlds-water-18445"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-11-27T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8777447826514986439",
+      "compiled_in": "2026-12-06-weird-things-explained-vol2"
+    },
+    {
+      "file": "videos/2026-11-27-car-engine-cinematic.mp4",
+      "kind": "short",
+      "episode": "2026-11-27-how-a-car-engine-works",
+      "chapter": 0,
+      "title": "how your car's engine actually works (explained simply)",
+      "status": "scheduled",
+      "scheduled_for": "2026-11-27T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-1033582561173682172",
+      "note": "replaced by Higgsfield cinematic cut",
+      "compiled_in": "2026-12-06-weird-things-explained-vol2"
+    },
+    {
+      "file": "videos/2026-11-28-ten-percent-brain-myth.mp4",
+      "kind": "short",
+      "episode": "2026-11-28-ten-percent-brain-myth",
+      "chapter": 0,
+      "title": "do we really use only 10% of our brain? (explained simply)",
+      "sources": [
+        "https://www.scientificamerican.com/article/do-we-really-use-only-10/",
+        "https://mcgovern.mit.edu/2024/01/26/do-we-use-only-10-percent-of-our-brain/",
+        "https://en.wikipedia.org/wiki/Ten-percent-of-the-brain_myth",
+        "https://humanorigins.si.edu/education/fun-facts/our-big-hungry-brain",
+        "https://faculty.washington.edu/chudler/tenper.html"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-11-28T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8859614433252493523",
+      "compiled_in": "2026-12-06-weird-things-explained-vol2"
+    },
+    {
+      "file": "videos/2026-11-28-heartbeats-in-a-lifetime.mp4",
+      "kind": "short",
+      "episode": "2026-11-28-heartbeats-in-a-lifetime",
+      "chapter": 0,
+      "title": "how many times does your heart beat in a lifetime? (explained simply)",
+      "sources": [
+        "https://www.livescience.com/health/heart-circulation/how-many-times-does-a-heart-beat-in-a-day-what-about-in-a-lifetime",
+        "https://health.clevelandclinic.org/fun-facts-about-your-heart",
+        "https://heartandvascular.smhs.gwu.edu/heart-facts",
+        "https://www.cedars-sinai.org/health-topics/about-the-heart-and-blood-vessels",
+        "https://www.audubon.org/news/hummingbird-hearts-beat-10-times-faster-yours",
+        "https://www.eurekalert.org/news-releases/506792",
+        "https://www.livescience.com/first-blue-whale-heartbeat.html"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-11-28T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=5499975648321228617",
+      "compiled_in": "2026-12-13-weird-things-explained-vol3"
+    },
+    {
+      "file": "videos/2026-11-28-how-a-drill-works.mp4",
+      "kind": "short",
+      "episode": "2026-11-28-how-a-drill-works",
+      "chapter": 0,
+      "title": "how a drill actually works (taken apart, explained simply)",
+      "status": "scheduled",
+      "scheduled_for": "2026-11-28T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-1023611263763789095",
+      "compiled_in": "2026-12-13-weird-things-explained-vol3"
+    },
+    {
+      "file": "videos/2026-11-27-two-friends-100-dollars.mp4",
+      "kind": "short",
+      "episode": "2026-11-27-two-friends-100-dollars",
+      "chapter": 0,
+      "title": "two friends, same $100, very different results",
+      "status": "scheduled",
+      "scheduled_for": "2026-11-29T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=3975283741969108776",
+      "compiled_in": "2026-12-13-weird-things-explained-vol3"
+    },
+    {
+      "file": "videos/2026-11-30-wheels-spin-backwards.mp4",
+      "kind": "short",
+      "episode": "2026-11-30-wheels-spin-backwards",
+      "chapter": 0,
+      "title": "why car wheels look like they spin backwards on camera",
+      "status": "scheduled",
+      "scheduled_for": "2026-11-29T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-1781711870100487057",
+      "higgsfield": true,
+      "compiled_in": "2026-12-13-weird-things-explained-vol3"
+    },
+    {
+      "file": "videos/2026-11-30-spark-plug-lightning.mp4",
+      "kind": "short",
+      "episode": "2026-11-30-spark-plug-lightning",
+      "chapter": 0,
+      "title": "how a spark plug makes lightning inside your engine",
+      "status": "scheduled",
+      "scheduled_for": "2026-11-29T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7214831426304785139",
+      "higgsfield": true,
+      "compiled_in": "2026-12-13-weird-things-explained-vol3"
+    },
+    {
+      "file": "videos/2026-11-29-sky-blue-sunset-orange.mp4",
+      "kind": "short",
+      "episode": "2026-11-29-sky-blue-sunset-orange",
+      "chapter": 0,
+      "title": "why is the sky blue but sunsets orange? (explained simply)",
+      "sources": [
+        "https://spaceplace.nasa.gov/blue-sky/",
+        "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue",
+        "https://metoffice.gov.uk/learning/optics/why-is-the-sunset-red",
+        "https://math.ucr.edu/home/baez/physics/General/BlueSky/blue_sky.html",
+        "https://www.weather.gov/fgz/SkyBlue",
+        "https://spc.noaa.gov/publications/corfidi/sunset.html",
+        "https://www.jpl.nasa.gov/news/nasas-curiosity-rover-views-serene-sundown-on-mars/"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-11-30T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=796453033886043823",
+      "compiled_in": "2026-12-13-weird-things-explained-vol3"
+    },
+    {
+      "file": "videos/2026-11-30-penny-from-skyscraper.mp4",
+      "kind": "short",
+      "episode": "2026-11-30-penny-from-skyscraper",
+      "chapter": 0,
+      "title": "can a penny dropped from a skyscraper kill you?",
+      "sources": [
+        "https://www.scientificamerican.com/article/could-a-penny-dropped-off/",
+        "https://livescience.com/18832-penny-dropped-skyscraper.html",
+        "https://www.todayifoundout.com/index.php/2010/10/dropping-a-penny-from-the-top-of-the-empire-state-building-isnt-dangerous/",
+        "https://www.usmint.gov/learn/coin-and-medal-programs/coin-specifications",
+        "https://www.esbnyc.com/about/facts-figures"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-11-30T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-1824776000236532100",
+      "compiled_in": "2026-12-13-weird-things-explained-vol3"
+    },
+    {
+      "file": "videos/2026-12-01-why-ice-floats.mp4",
+      "kind": "short",
+      "episode": "2026-12-01-why-ice-floats",
+      "chapter": 0,
+      "title": "why does ice float? (explained simply)",
+      "voice": "elevenlabs:Liam",
+      "sources": [
+        "https://courses.lumenlearning.com/umes-cheminter/chapter/the-structure-of-ice/",
+        "https://www.livescience.com/chemistry/why-does-ice-float",
+        "https://www.britannica.com/summary/ice",
+        "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introductory_Chemistry_(CK-12)/15:_Water/15.02:_Structure_of_Ice",
+        "https://www.childrensmuseum.org/stories/why-does-ice-float",
+        "https://cordis.europa.eu/article/id/454697-why-does-ice-float"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-11-30T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8681863813890816016",
+      "compiled_in": "2026-12-20-weird-things-explained-vol4"
+    },
+    {
+      "file": "videos/2026-12-01-how-gps-works.mp4",
+      "kind": "short",
+      "episode": "2026-12-01-how-gps-works",
+      "chapter": 0,
+      "title": "how does gps know where you are? (explained simply)",
+      "voice": "kokoro (ElevenLabs audio download blocked by proxy)",
+      "sources": [
+        "https://oceanservice.noaa.gov/facts/gps.html",
+        "https://www.gps.gov/systems/gps/space",
+        "https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps",
+        "https://courses.ems.psu.edu/geog862/node/1714",
+        "https://www.iflscience.com/your-sat-nav-does-not-ping-any-satellites-so-how-does-gps-actually-work-75331"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-01T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7403361193678622436",
+      "compiled_in": "2026-12-20-weird-things-explained-vol4"
+    },
+    {
+      "file": "videos/2026-12-02-tokyo-subway-history.mp4",
+      "kind": "short",
+      "episode": "2026-12-02-tokyo-subway-history",
+      "chapter": 0,
+      "title": "how tokyo's subway began (with a pocket full of beans)",
+      "voice": "elevenlabs:Liam",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Noritsugu_Hayakawa",
+        "https://www.wikiwand.com/en/articles/Ginza_Line",
+        "https://www.oldtokyo.com/?p=31585",
+        "https://www.toshiseibi.metro.tokyo.lg.jp/keikaku_chousa_singikai/pdf/tokyotoshizukuri/en_2_05.pdf",
+        "https://www.tokyometro.jp/lang_en/news/224586.html",
+        "https://en.wikipedia.org/wiki/Tokyo_subway",
+        "https://www.english.metro.tokyo.lg.jp/documents/d/english/about_tokyo_documents_tokyo_brochure_14_1-pdf"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-01T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=5180910878025270647",
+      "compiled_in": "2026-12-20-weird-things-explained-vol4"
+    },
+    {
+      "file": "videos/2026-12-01-credit-card-minimum-trap.mp4",
+      "kind": "short",
+      "episode": "2026-12-01-credit-card-minimum-trap",
+      "chapter": 0,
+      "title": "why paying the credit card minimum takes 15 years",
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "sources": [
+        "https://www.federalreserve.gov/releases/g19/20261106/g19.pdf",
+        "https://www.consumerfinance.gov/ask-cfpb/what-is-the-minimum-payment-on-my-credit-card-en-36/",
+        "https://www.consumerfinance.gov/ask-cfpb/what-is-the-three-year-payment-information-on-a-credit-card-statement-en-36/",
+        "https://www.nerdwallet.com/credit-cards/learn/credit-card-issuer-minimum-payment",
+        "https://www.experian.com/blogs/ask-experian/how-is-your-credit-card-minimum-payment-calculated"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-01T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-115052967062321758",
+      "compiled_in": "2026-12-20-weird-things-explained-vol4"
+    },
+    {
+      "file": "videos/2026-12-02-how-qr-codes-work.mp4",
+      "kind": "short",
+      "episode": "2026-12-02-how-qr-codes-work",
+      "chapter": 0,
+      "title": "how a torn qr code still works (explained simply)",
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "sources": [
+        "https://spectrum.ieee.org/how-a-board-game-and-skyscrapers-inspired-the-development-of-the-qr-code",
+        "https://www.jpo.go.jp/e/news/koho/innovation/01_qrcode_e.html",
+        "https://www.keyence.com/ss/products/auto_id/codereader/basic_2d/qr.jsp",
+        "https://www.scandit.com/blog/how-qr-code-personalization-works-an-in-depth-look-at-qr-code-error-correction/",
+        "https://en.wikipedia.org/wiki/Masahiro_Hara"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-02T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8927565465522583097",
+      "compiled_in": "2026-12-20-weird-things-explained-vol4"
+    },
+    {
+      "file": "videos/2026-12-02-invented-by-accident.mp4",
+      "kind": "short",
+      "episode": "2026-12-02-invented-by-accident",
+      "chapter": 0,
+      "title": "7 everyday things invented by total accident",
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "sources": [
+        "https://lemelson.mit.edu/resources/art-fry-spencer-silver",
+        "https://www.npr.org/2014/07/26/335402996/an-idea-that-stuck-how-a-hymnal-bookmark-helped-inspire-the-post-it-note",
+        "https://www.wipo.int/web/ip-advantage/w/stories/hooked-on-innovation",
+        "https://www.npr.org/sections/thesalt/2015/07/22/425294957/how-an-11-year-old-boy-invented-the-popsicle",
+        "https://www.popsci.com/technology/super-glue-invention-mistake/",
+        "https://www.smithsonianmag.com/innovation/accidental-invention-slinky-180973016/",
+        "https://www.smithsonianmag.com/innovation/accidental-invention-play-doh-180973527/",
+        "https://lemelson.mit.edu/resources/will-kellogg"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-02T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2767187132065596059",
+      "compiled_in": "2026-12-20-weird-things-explained-vol4"
+    },
+    {
+      "file": "videos/2026-12-02-inflation-shoebox.mp4",
+      "kind": "short",
+      "episode": "2026-12-02-inflation-shoebox",
+      "chapter": 0,
+      "title": "where did grandpa's $100 go? (inflation, explained simply)",
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "sources": [
+        "https://www.federalreserve.gov/faqs/economy_14419.htm",
+        "https://www.bls.gov/opub/hom/cpi/data.htm",
+        "https://www.bls.gov/opub/hom/cpi/design.htm",
+        "https://www.in2013dollars.com/us/inflation/2000?amount=100",
+        "https://www.clevelandfed.org/center-for-inflation-research/inflation-explained-your-guide-to-inflation-basics/what-causes-inflation",
+        "https://www.rba.gov.au/education/resources/explainers/causes-of-inflation.html",
+        "https://www.federalreserve.gov/monetarypolicy/2026-07-mpr-statement.htm",
+        "https://www.stlouisfed.org/open-vault/2019/january/fed-inflation-target-2-percent"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-02T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8287112048379146478",
+      "compiled_in": "2026-12-20-weird-things-explained-vol4"
+    },
+    {
+      "file": "videos/2026-12-03-how-planes-stay-up.mp4",
+      "kind": "short",
+      "episode": "2026-12-03-how-planes-stay-up",
+      "chapter": 0,
+      "title": "how does a 400-ton plane stay in the air? (explained simply)",
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "sources": [
+        "https://www.grc.nasa.gov/WWW/k-12/VirtualAero/BottleRocket/airplane/wrong1.html",
+        "https://www1.grc.nasa.gov/beginners-guide-to-aeronautics/lift-3",
+        "https://www.scientificamerican.com/article/no-one-can-explain-why-planes-stay-in-the-air/",
+        "https://en.wikipedia.org/wiki/List_of_airliners_by_maximum_takeoff_weight",
+        "https://en.wikipedia.org/wiki/Boeing_747-8"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-03T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=6715679326602084419"
+    },
+    {
+      "file": "videos/2026-12-03-facts-you-learned-wrong.mp4",
+      "kind": "short",
+      "episode": "2026-12-03-facts-you-learned-wrong",
+      "chapter": 0,
+      "title": "7 facts you learned in school that are totally wrong",
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "sources": [
+        "https://www.livescience.com/33700-bulls-charge-red.html",
+        "https://www.discoverwildlife.com/animal-facts/fish/goldfish-memory",
+        "https://www.scientificamerican.com/article/is-chinas-great-wall-visible-from-space/",
+        "https://www.smithsonianmag.com/science-nature/neat-and-tidy-map-tastes-tongue-you-learned-school-all-wrong-180963407/",
+        "https://www.usgs.gov/faqs/are-bats-blind",
+        "https://www.allaboutbirds.org/news/if-i-handle-a-baby-bird-will-the-parents-abandon-it/",
+        "https://www.britannica.com/story/was-napoleon-short"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-03T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8053231052834621979"
+    },
+    {
+      "file": "videos/2026-12-03-latte-costs-a-house.mp4",
+      "kind": "short",
+      "episode": "2026-12-03-latte-costs-a-house",
+      "chapter": 0,
+      "title": "is your $5 latte really costing you a house?",
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "sources": [
+        "https://thehustle.co/originals/just-stop-buying-lattes-the-origins-of-a-millennial-housing-myth",
+        "https://www.bls.gov/news.release/cesan.htm",
+        "https://www.bls.gov/opub/ted/2026/housing-and-transportation-accounted-for-50-percent-of-household-spending-in-2024.htm",
+        "https://www.fidelity.com/learning-center/trading-investing/sp-500-average-return",
+        "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-03T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-1617011021418443830"
+    },
+    {
+      "file": "videos/2026-12-04-why-onions-make-you-cry.mp4",
+      "kind": "short",
+      "episode": "2026-12-04-why-onions-make-you-cry",
+      "chapter": 0,
+      "title": "why do onions make you cry? (explained simply)",
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "sources": [
+        "https://edu.rsc.org/magnificent-molecules/propanethial-s-oxide/3010038.article",
+        "https://www.loc.gov/everyday-mysteries/food-and-nutrition/item/why-does-chopping-an-onion-make-you-cry/",
+        "https://www.news.cornell.edu/stories/2025/10/mist-opportunity-reveals-how-onions-make-cooks-cry",
+        "https://www.smithsonianmag.com/smart-news/whats-the-best-way-to-cut-onions-without-crying-new-research-suggests-that-thin-sharp-blades-are-key-to-minimizing-tears-180986650/"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-04T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5701657355956434262"
+    },
+    {
+      "file": "videos/2026-12-04-places-break-geography.mp4",
+      "kind": "short",
+      "episode": "2026-12-04-places-break-geography",
+      "chapter": 0,
+      "title": "5 places on earth that break the rules of geography",
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "sources": [
+        "https://oceanservice.noaa.gov/facts/highestpoint.html",
+        "https://en.wikipedia.org/wiki/Pheasant_Island",
+        "https://en.wikipedia.org/wiki/Bir_Tawil",
+        "https://en.wikipedia.org/wiki/Diomede_Islands",
+        "https://www.dutchnews.nl/features/2021/08/dutch-destinations-untangle-the-history-of-baarle-nassau-baarle-hertog/",
+        "https://assets.atlasobscura.com/places/voordeurwissel"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-04T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3820366841943864441"
+    },
+    {
+      "file": "videos/2026-12-03-same-approval-letter.mp4",
+      "kind": "short",
+      "episode": "2026-12-03-same-approval-letter",
+      "chapter": 0,
+      "title": "two friends, same approval letter, very different houses",
+      "voice": "elevenlabs:George",
+      "sources": [
+        "https://www.nerdwallet.com/mortgages/learn/fha-loan",
+        "https://resources.tellusapp.com/passive-income/financing-investment-properties/fha-owner-occupied-multi-family",
+        "https://finance.yahoo.com/economy/policy/articles/fha-loan-investment-property-rules-212321873.html",
+        "https://www.homes.com/learn/fha-loans/",
+        "https://www.bankrate.com/real-estate/what-is-house-poor/"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-04T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7735988590994305573"
+    },
+    {
+      "file": "videos/2026-12-05-napoleon-life.mp4",
+      "kind": "short",
+      "episode": "2026-12-05-napoleon-life",
+      "chapter": 0,
+      "title": "napoleon's whole life, explained simply",
+      "voice": "elevenlabs:Storyteller",
+      "sources": [
+        "https://www.history.com/news/napoleon-complex-short",
+        "https://www.britannica.com/biography/Napoleon-I",
+        "https://library.brown.edu/cds/napoleon/time1.html",
+        "https://www.worldhistory.org/Napoleon_Bonaparte/",
+        "https://www.britannica.com/topic/Napoleon-The-Man-Behind-the-Legend",
+        "https://www.britannica.com/event/Napoleonic-Wars/The-retreat-from-Moscow",
+        "https://www.worldhistory.org/Hundred_Days/"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-05T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8305271153257460145"
+    },
+    {
+      "file": "videos/2026-12-05-why-cant-you-tickle-yourself.mp4",
+      "kind": "short",
+      "episode": "2026-12-05-why-cant-you-tickle-yourself",
+      "chapter": 0,
+      "title": "why can't you tickle yourself? (explained simply)",
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "sources": [
+        "https://wolpertlab.neuroscience.columbia.edu/sites/default/files/content/papers/BlaWolFri99.pdf",
+        "https://www.britannica.com/story/why-cant-you-tickle-yourself",
+        "https://www.ucl.ac.uk/news/headlines/2016/sep/why-cant-i-tickle-myself",
+        "https://www.livescience.com/health/why-cant-you-tickle-yourself",
+        "https://theconversation.com/why-we-cant-tickle-ourselves-59698"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-05T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3450538414084898053"
+    },
+    {
+      "file": "videos/2026-12-05-sounds-you-wont-believe.mp4",
+      "kind": "short",
+      "episode": "2026-12-05-sounds-you-wont-believe",
+      "chapter": 0,
+      "title": "5 sounds you won't believe are real",
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "sources": [
+        "https://livescience.com/48309-acoustics-of-ice-skipping-rocks.html",
+        "https://authors.library.caltech.edu/28368",
+        "https://oceanservice.noaa.gov/facts/bloop.html",
+        "https://pmel.noaa.gov/acoustics/sounds/bloop.html",
+        "https://www.whoi.edu/oceanus/feature/snap-chat-eavesdropping-on-snapping-shrimp-communication/",
+        "https://theconversation.com/lyrebirds-mimicking-chainsaws-fact-or-lie-22529",
+        "https://www.audubon.org/magazine/lyrebird"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-05T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6902168912810784442"
+    },
+    {
+      "file": "videos/2026-12-06-how-seeds-know-up.mp4",
+      "kind": "short",
+      "episode": "2026-12-06-how-seeds-know-up",
+      "chapter": 0,
+      "title": "how does a seed know which way is up? (explained simply)",
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7601833/",
+        "https://en.wikipedia.org/wiki/Gravitropism",
+        "https://www.npr.org/sections/krulwich/2012/06/21/155508849/how-do-plants-know-which-way-is-up-and-which-way-is-down",
+        "https://www.sciencefocus.com/nature/how-do-seeds-know-which-way-to-grow",
+        "https://www-archiv.fdm.uni-hamburg.de/b-online/e32/32c.htm"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-06T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7364863112382860799"
+    },
+    {
+      "file": "videos/2026-12-06-numbers-run-your-body.mp4",
+      "kind": "short",
+      "episode": "2026-12-06-numbers-run-your-body",
+      "chapter": 0,
+      "title": "6 numbers that secretly run your body",
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "sources": [
+        "https://www.lung.ca/lung-health/lung-info/breathing",
+        "https://www.lung.org/blog/how-your-lungs-work",
+        "https://www.guinnessworldrecords.com/world-records/379703-fastest-nerve-impulse",
+        "https://discovermagazine.com/health/numbers-the-nervous-system-from-268-mph-signals-to-trillions-of-synapses",
+        "https://medlineplus.gov/ency/anatomyvideos/000104.htm",
+        "https://med.stanford.edu/news/all-news/2020/01/human-body-temperature-has-decreased-in-united-states.html",
+        "https://www.scientificamerican.com/article/scientists-bust-myth-that-our-bodies-have-more-bacteria-than-human-cells/",
+        "https://www.nationalgeographic.com/science/article/160111-microbiome-estimate-count-ratio-human-health-science",
+        "https://pubmed.ncbi.nlm.nih.gov/27541692/"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-06T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7623145412690949134"
+    },
+    {
+      "file": "videos/2026-12-06-why-prices-end-in-99.mp4",
+      "kind": "short",
+      "episode": "2026-12-06-why-prices-end-in-99",
+      "chapter": 0,
+      "title": "why do prices end in 99? (explained simply)",
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "sources": [
+        "https://phys.org/news/2005-06-consumers-react-prices.html",
+        "https://ideas.repec.org/a/oup/jconrs/v32y2005i1p54-64.html",
+        "https://www.chicagobooth.edu/review/yours-only-1999",
+        "https://www.kellogg.northwestern.edu/academics-research/research/detail/2003/effects-of-9-price-endings-on-retail-sales-evidence/",
+        "https://www.livescience.com/33045-why-do-most-prices-end-in-99-cents-.html",
+        "https://www.mentalfloss.com/culture/business/reason-so-many-prices-end-99",
+        "https://www.core77.com/posts/79408/Did-You-Know-The-Bell-on-Early-Cash-Registers-Not-Marketing-is-Why-Prices-Like-199-Rather-Than-200-Exist",
+        "https://money.cnn.com/2013/02/27/news/companies/jc-penney/",
+        "https://www.library.hbs.edu/working-knowledge/what-went-wrong-at-j-c-penney"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-06T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8051797772999373606"
+    },
+    {
+      "file": "videos/2026-12-07-hot-water-freezes-faster.mp4",
+      "kind": "short",
+      "episode": "2026-12-07-hot-water-freezes-faster",
+      "chapter": 0,
+      "title": "does hot water freeze faster than cold? (explained simply)",
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "sources": [
+        "https://www.pbs.org/wgbh/nova/article/why-hot-water-freezes-faster",
+        "https://en.wikipedia.org/wiki/Mpemba_effect",
+        "https://water.lsbu.ac.uk/water/Mpemba_effect.html",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5121640",
+        "https://pubmed.ncbi.nlm.nih.gov/32760048/",
+        "https://www.sciencenews.org/article/you-really-can-freeze-hot-water-faster-cold",
+        "https://edu.rsc.org/feature/the-mpemba-effect/3007451.article"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-07T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7355045356704153035"
+    },
+    {
+      "file": "videos/2026-12-07-how-big-is-a-billion.mp4",
+      "kind": "short",
+      "episode": "2026-12-07-how-big-is-a-billion",
+      "chapter": 0,
+      "title": "how big is a billion dollars? (it reaches space)",
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "sources": [
+        "https://www.bep.gov/currency/faqs",
+        "https://www.uscurrency.gov/about-us/currency-facts",
+        "https://britannica.com/one-good-fact/whats-the-difference-between-a-million-and-a-billion-seconds",
+        "https://www.britannica.com/topic/Burj-Khalifa",
+        "https://www.britannica.com/science/Karman-line",
+        "https://www.britannica.com/question/Where-did-writing-first-develop",
+        "https://www.bep.gov/currency/how-money-is-made"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-07T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7160740608754104821"
+    },
+    {
+      "file": "videos/2026-12-07-how-touchscreens-work.mp4",
+      "kind": "short",
+      "episode": "2026-12-07-how-touchscreens-work",
+      "chapter": 0,
+      "title": "how does your phone feel your finger? (explained simply)",
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "sources": [
+        "https://www.sciencealert.com/how-does-a-touchscreen-actually-work",
+        "https://engineering.mit.edu/ask-an-engineer/how-do-touch-sensitive-screens-work",
+        "https://www.explainthatstuff.com/touchscreens.html",
+        "https://www.aip.org/inside-science/why-does-water-confuse-my-touch-screen",
+        "https://www.billbuxton.com/inputTimeline.html",
+        "https://www.npr.org/2011/12/23/144185699/timeline-a-history-of-touch-screen-technology"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-07T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5695874452006155991"
+    },
+    {
+      "file": "videos/2026-12-08-phone-battery-myths.mp4",
+      "kind": "short",
+      "episode": "2026-12-08-phone-battery-myths",
+      "chapter": 0,
+      "title": "3 phone battery myths you still believe (explained simply)",
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "sources": [
+        "https://www.apple.com/batteries/why-lithium-ion/",
+        "https://www.apple.com/batteries/maximizing-performance/",
+        "https://support.apple.com/en-us/105105",
+        "https://www.batteryuniversity.com/article/bu-808-how-to-prolong-lithium-based-batteries/",
+        "https://www.batteryuniversity.com/article/bu-415-how-to-charge-and-when-to-charge/",
+        "https://www.gsmarena.com/apple_software_svp_says_closing_recent_apps_does_not_improve_battery_life-blog-17184.php",
+        "https://www.techradar.com/phones/iphone/does-closing-apps-on-your-iphone-save-battery-life-the-surprising-answer-is-no-heres-why"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-08T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-4210098156238124511"
+    },
+    {
+      "file": "videos/2026-12-08-why-is-the-ocean-salty.mp4",
+      "kind": "short",
+      "episode": "2026-12-08-why-is-the-ocean-salty",
+      "chapter": 0,
+      "title": "why is the ocean salty? (but rivers aren't)",
+      "sources": [
+        "https://oceanservice.noaa.gov/facts/whysalty.html",
+        "https://oceanservice.noaa.gov/facts/riversnotsalty.html",
+        "https://www.usgs.gov/faqs/why-ocean-salty",
+        "https://www.usgs.gov/special-topic/water-science-school/science/why-ocean-salty",
+        "https://www.whoi.edu/ocean-learning-hub/ocean-facts/what-makes-the-ocean-salty/",
+        "https://svs.gsfc.nasa.gov/vis/a010000/a010700/a010709/script_8982_03.html"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-08T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8819245259918655458"
+    },
+    {
+      "file": "videos/2026-12-08-animal-superpowers-sound-fake.mp4",
+      "kind": "short",
+      "episode": "2026-12-08-animal-superpowers-sound-fake",
+      "chapter": 0,
+      "title": "5 animal superpowers that sound fake (but are real)",
+      "sources": [
+        "https://news.mit.edu/2015/how-bombardier-beetles-produce-defensive-spray-0430",
+        "https://www.nhm.ac.uk/discover/bombardier-beetles-and-their-caustic-chemical-cannon.html",
+        "https://www.nationalgeographic.com/science/article/how-this-beetle-creates-500-explosions-per-second-in-its-bum",
+        "https://daily.jstor.org/the-amazing-eyes-of-the-archerfish",
+        "https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm",
+        "https://www.smithsonianmag.com/smithsonian-institution/smithsonian-researchers-triple-number-electric-eel-fish-species-including-one-record-setting-shock-ability-180973079/",
+        "https://www.sciencenews.org/article/platypus-glow-blue-green-ultraviolet-light-fluorescent-fur"
+      ],
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "status": "scheduled",
+      "scheduled_for": "2026-12-08T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6788104610934337958"
+    },
+    {
+      "file": "videos/2026-12-09-contactless-card-no-battery.mp4",
+      "kind": "short",
+      "episode": "2026-12-09-contactless-card-no-battery",
+      "chapter": 0,
+      "title": "how does a card pay with no battery? (explained simply)",
+      "sources": [
+        "https://www.androidcentral.com/phones/tech-talk-nfc-is-getting-an-upgrade-but-how-does-nfc-work",
+        "https://www.antenna-theory.com/definitions/nfc-antenna.php",
+        "https://www.lumafield.com/first-article/posts/inside-a-contactless-credit-card",
+        "https://www.mastercard.com/contactless/doc/MasterCardContactless_SecurityFactSheet_2015.pdf",
+        "https://www.chase.com/personal/credit-cards/education/basics/what-is-a-contactless-credit-card"
+      ],
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "status": "scheduled",
+      "scheduled_for": "2026-12-09T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6085080011034967042"
+    },
+    {
+      "file": "videos/2026-12-09-leap-years-lost-days.mp4",
+      "kind": "short",
+      "episode": "2026-12-09-leap-years-lost-days",
+      "chapter": 0,
+      "title": "why do leap years exist? (and the 11 lost days)",
+      "sources": [
+        "https://aa.usno.navy.mil/faq/leap_years",
+        "https://www.timeanddate.com/date/leapyear.html",
+        "https://www.scientificamerican.com/article/why-do-we-have-a-leap-year-anyway/",
+        "https://blog.nationalarchives.gov.uk/260-years-of-double-dating/",
+        "https://www.britannica.com/story/did-a-calendar-change-cause-riots-in-england"
+      ],
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "status": "scheduled",
+      "scheduled_for": "2026-12-09T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=5890613444320578337"
+    },
+    {
+      "file": "videos/2026-12-06-weird-things-explained-vol2.mp4",
+      "kind": "long",
+      "episode": "2026-12-06-weird-things-explained-vol2",
+      "chapter": 0,
+      "title": "Every Weird Thing You Never Understood, Explained (Vol. 2)",
+      "status": "scheduled",
+      "compilation": true,
+      "scheduled_for": "2026-12-06T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=3373102735390296816"
+    },
+    {
+      "file": "videos/2026-12-09-older-than-you-think.mp4",
+      "kind": "short",
+      "episode": "2026-12-09-older-than-you-think",
+      "chapter": 0,
+      "title": "5 things that are way older than you think",
+      "sources": [
+        "https://www.britannica.com/one-good-fact/how-was-ancient-egypt-ancient-even-to-cleopatra",
+        "https://www.nationalgeographic.com/science/article/woolly-mammoth-last-extinction-genetics",
+        "https://www.britannica.com/one-good-fact/what-university-is-older-than-the-aztec-empire",
+        "https://electronics.howstuffworks.com/gadgets/fax/history-of-fax.htm",
+        "https://www.livescience.com/animals/sharks/are-sharks-really-older-than-trees",
+        "https://gizmodo.com/less-time-separates-us-from-t-rex-than-t-rex-from-stego-1614025559"
+      ],
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "status": "scheduled",
+      "scheduled_for": "2026-12-09T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-336140599502028145"
+    },
+    {
+      "file": "videos/2026-12-10-how-fridges-make-cold.mp4",
+      "kind": "short",
+      "episode": "2026-12-10-how-fridges-make-cold",
+      "chapter": 0,
+      "title": "how does a fridge make cold? (it doesn't)",
+      "sources": [
+        "https://explainthatstuff.com/refrigerator.html",
+        "https://courses.ems.psu.edu/egee102/node/2402",
+        "https://www.ifixit.com/Wiki/How_a_Refrigerator_Works",
+        "https://www.encyclopedia.com/reference/encyclopedias-almanacs-transcripts-and-maps/refrigeration",
+        "https://www.asme.org/about-asme/engineering-history/landmarks/274-perkins-vapor-compression-cycle-for-refrigeration"
+      ],
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "status": "scheduled",
+      "scheduled_for": "2026-12-10T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=4557092457632910451"
+    },
+    {
+      "file": "videos/2026-12-10-penny-costs-four-cents.mp4",
+      "kind": "short",
+      "episode": "2026-12-10-penny-costs-four-cents",
+      "chapter": 0,
+      "title": "a penny costs almost 4 cents to make (so the US quit)",
+      "sources": [
+        "https://www.stlouisfed.org/publications/page-one-economics/2026/may/penny-costs-more-than-penny-economics-behind-ending-the-cent",
+        "https://home.treasury.gov/system/files/266/19.-USMINT-FY-2026-CJ.pdf",
+        "https://federalreserve.gov/faqs/currency_12771.htm",
+        "https://www.axios.com/2025/05/22/penny-coins-end-production-2026"
+      ],
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "status": "scheduled",
+      "scheduled_for": "2026-12-10T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2039220950965505253"
+    },
+    {
+      "file": "videos/2026-12-10-space-myths.mp4",
+      "kind": "short",
+      "episode": "2026-12-10-space-myths",
+      "chapter": 0,
+      "title": "4 space myths you still believe (explained simply)",
+      "sources": [
+        "https://www.nasa.gov/wp-content/uploads/static/history/PDFs/great_wall_less_great_from_space.pdf",
+        "https://www.scientificamerican.com/article/is-chinas-great-wall-visible-from-space/",
+        "https://www.aljazeera.com/news/2003/10/17/chinas-spaceman-shatters-a-myth",
+        "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-5-8/",
+        "https://science.gsfc.nasa.gov/attic/eclipse2017.gsfc.nasa.gov/what-color-sun.html",
+        "https://www.mcgill.ca/oss/article/did-you-know/dark-side-moon",
+        "https://science.nasa.gov/moon/tidal-locking/",
+        "https://science.nasa.gov/resource/first-close-up-of-the-far-side-of-moon/"
+      ],
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "status": "scheduled",
+      "scheduled_for": "2026-12-10T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7823230337540535881"
+    },
+    {
+      "file": "videos/2026-12-11-why-goosebumps.mp4",
+      "kind": "short",
+      "episode": "2026-12-11-why-goosebumps",
+      "chapter": 0,
+      "title": "why do we get goosebumps? (explained simply)",
+      "sources": [
+        "https://www.nih.gov/news-events/nih-research-matters/what-goosebumps-are",
+        "https://hscrb.harvard.edu/news/the-real-reason-behind-goosebumps/",
+        "https://pubmed.ncbi.nlm.nih.gov/32679029/",
+        "https://www.health.harvard.edu/blog/wondering-about-goosebumps-of-course-you-are-2020080320688",
+        "https://www.livescience.com/32349-what-causes-goose-bumps.html",
+        "https://www.scientificamerican.com/article/goose-bumps-extra-nipples-and-leftover-tails-remind-us-of-what-we-once-were/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4107937/"
+      ],
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "status": "scheduled",
+      "scheduled_for": "2026-12-11T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6165148559320399626"
+    },
+    {
+      "file": "videos/2026-12-11-dont-eat-your-seed-corn.mp4",
+      "kind": "short",
+      "episode": "2026-12-11-dont-eat-your-seed-corn",
+      "chapter": 0,
+      "title": "why smart farmers never eat their seed corn (a money story)",
+      "sources": [
+        "https://www.agry.purdue.edu/ext/corn/news/articles.03/earsize-0609.html",
+        "https://crops.extension.iastate.edu/encyclopedia/corn-yield-estimates",
+        "https://www.dictionary.com/browse/seed-corn",
+        "https://wikiwand.com/en/dictionary/eat_one's_seed_corn",
+        "https://www.regjeringen.no/en/topics/food-fisheries-and-agriculture/svalbard-global-seed-vault/id462220/",
+        "https://www.croptrust.org/news-events/news/celebration-meets-urgency-at-latest-seed-vault-opening-in-svalbard/",
+        "https://jamesclear.com/book-summaries/the-richest-man-in-babylon"
+      ],
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "status": "scheduled",
+      "scheduled_for": "2026-12-11T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3168513592890273974"
+    },
+    {
+      "file": "videos/2026-12-11-phone-billion-switches.mp4",
+      "kind": "short",
+      "episode": "2026-12-11-phone-billion-switches",
+      "chapter": 0,
+      "title": "your phone has 19 billion switches (and it's not the record)",
+      "sources": [
+        "https://www.tomshardware.com/news/apple-a17-pro-3nm-iphone-15-pro",
+        "https://en.wikipedia.org/wiki/Transistor_count",
+        "https://newsroom.intel.com/tech101/the-transistor-explained",
+        "https://news.un.org/en/story/2024/07/1151971",
+        "https://www.engineering.upenn.edu/about/history-heritage/eniac/",
+        "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/",
+        "https://www.intel.com/content/www/us/en/history/museum-story-of-intel-4004.html"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-11T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1166043160766071079"
+    },
+    {
+      "file": "videos/2026-12-12-how-a-key-opens-a-lock.mp4",
+      "kind": "short",
+      "episode": "2026-12-12-how-a-key-opens-a-lock",
+      "chapter": 0,
+      "title": "how does a key open a lock? (explained simply)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pin_tumbler_lock",
+        "https://theengineeringmindset.com/how-padlocks-work/",
+        "https://www.britannica.com/technology/lock-security/Introduction",
+        "https://lemelson.mit.edu/resources/linus-yale",
+        "https://www.asme.org/topics-resources/content/linus-yale-jr"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-12T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-9080995129230800973"
+    },
+    {
+      "file": "videos/2026-12-12-airplane-mode-myth.mp4",
+      "kind": "short",
+      "episode": "2026-12-12-airplane-mode-myth",
+      "chapter": 0,
+      "title": "can your phone really crash a plane? (airplane mode, explained)",
+      "sources": [
+        "https://www.law.cornell.edu/cfr/text/47/22.925",
+        "https://en.wikipedia.org/wiki/Mobile_phones_on_aircraft",
+        "https://www.cbsnews.com/minnesota/news/what-happens-dont-put-phone-airplane-mode",
+        "https://www.popsci.com/science/is-airplane-mode-necessary/",
+        "https://digital-strategy.ec.europa.eu/en/news/5g-planes-wi-fi-road-commission-decision-opens-new-opportunities-innovation"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-12T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=5488281214332980930"
+    },
+    {
+      "file": "videos/2026-12-12-secretly-radioactive-things.mp4",
+      "kind": "short",
+      "episode": "2026-12-12-secretly-radioactive-things",
+      "chapter": 0,
+      "title": "5 things that are secretly radioactive (even you)",
+      "sources": [
+        "https://www.epa.gov/radtown/natural-radioactivity-food",
+        "https://www.energy.gov/ne/articles/5-radioactive-products-we-use-every-day",
+        "https://www.mcgill.ca/oss/article/you-asked/it-true-banana-radioactive",
+        "https://www.orau.org/health-physics-museum/collection/consumer/food/brazil-nuts.html",
+        "https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/smoke-detectors.html",
+        "https://hps.org/ate_faq/faqradbods/",
+        "https://hps.org/ate_faq/consumerproducts/"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-12T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8145937712723346913"
+    },
+    {
+      "file": "videos/2026-12-13-vending-machine-fake-coins.mp4",
+      "kind": "short",
+      "episode": "2026-12-13-vending-machine-fake-coins",
+      "chapter": 0,
+      "title": "how does a vending machine spot a fake coin? (explained simply)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Currency_detector",
+        "https://hackaday.com/2022/04/10/coin-acceptors-are-higher-tech-than-you-think",
+        "https://www.sciencenews.org/article/buck-starts-here",
+        "https://patents.google.com/patent/US3193075A/en",
+        "https://copper.org/publications/newsletters/discover/2000/Ct89/newcoin.php",
+        "https://www.usmint.gov/learn/coins-and-medals/circulating-coins/sacagawea-golden-dollar"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-13T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5970118009128990634"
+    },
+    {
+      "file": "videos/2026-12-13-how-many-ants-on-earth.mp4",
+      "kind": "short",
+      "episode": "2026-12-13-how-many-ants-on-earth",
+      "chapter": 0,
+      "title": "there are 20 quadrillion ants on earth (here's how they counted)",
+      "sources": [
+        "https://www.pnas.org/doi/10.1073/pnas.2201550119",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9586285",
+        "https://www.npr.org/2022/09/21/1124216118/ants-number-study-quadrillion",
+        "https://phys.org/news/2022-09-ants-earth-quadrillion.html",
+        "https://news.mongabay.com/2022/12/how-many-ants-live-on-earth-at-least-20-quadrillion-scientists-say/",
+        "https://www.nhm.ac.uk/discover/when-did-dinosaurs-live.html"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-13T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3767278001305927661"
+    },
+    {
+      "file": "videos/2026-12-13-chessboard-wheat-doubling.mp4",
+      "kind": "short",
+      "episode": "2026-12-13-chessboard-wheat-doubling",
+      "chapter": 0,
+      "title": "one grain of wheat almost broke a king (the chessboard math)",
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wheat_and_chessboard_problem",
+        "https://www.mathscareers.org.uk/the-rice-and-chessboard-legend/",
+        "https://www.npr.org/sections/krulwich/2012/09/15/160879929/that-old-rice-grains-on-the-chessboard-con-with-a-new-twist",
+        "https://www.ipm.org/show/amomentofscience/2019-11-11/the-ancient-riddle-of-geometric-increase"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-13T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-2899751455480396747"
+    },
+    {
+      "file": "videos/2026-12-14-incognito-mode-myths.mp4",
+      "kind": "short",
+      "episode": "2026-12-14-incognito-mode-myths",
+      "chapter": 0,
+      "title": "is incognito mode really private? (4 myths, explained)",
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "sources": [
+        "https://support.google.com/chrome/answer/95464",
+        "https://en.wikipedia.org/wiki/Private_browsing",
+        "https://www.bgr.com/2147132/common-myths-about-incognito-mode/",
+        "https://abc7.com/google-lawsuit-incognito-searching-browsing-history-third-party-cookies/14606586/",
+        "https://www.nbcnews.com/tech/tech-news/google-destroy-browsing-data-settle-consumer-privacy-lawsuit-rcna145881"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-14T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2709118886115033614"
+    },
+    {
+      "file": "videos/2026-12-14-how-a-zipper-works.mp4",
+      "kind": "short",
+      "episode": "2026-12-14-how-a-zipper-works",
+      "chapter": 0,
+      "title": "how does a zipper work? (explained simply)",
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zipper",
+        "https://science.howstuffworks.com/innovation/everyday-innovations/zipper2.htm",
+        "https://lemelson.mit.edu/resources/whitcomb-judson",
+        "https://daily.jstor.org/how-wwi-made-the-zipper-a-success/",
+        "https://www.britannica.com/art/zipper"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-14T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-208202924772799370"
+    },
+    {
+      "file": "videos/2026-12-14-secret-features-everyday-objects.mp4",
+      "kind": "short",
+      "episode": "2026-12-14-secret-features-everyday-objects",
+      "chapter": 0,
+      "title": "5 everyday things with a secret feature (you never noticed)",
+      "sources": [
+        "https://www.motor1.com/features/804101/what-fuel-gauge-arrow-means/",
+        "https://foxnews.com/auto/motoring-mystery-solved-inventor-of-that-triangle-that-tells-you-what-side-to-fill-a-car-up-on-revealed.amp",
+        "https://www.britannica.com/story/why-do-jeans-have-that-tiny-pocket",
+        "https://levistrauss.com/2017/01/12/pockets-full-history/",
+        "https://www.computerhope.com/issues/ch000922.htm",
+        "https://www.afar.com/magazine/why-airplane-windows-have-tiny-holes",
+        "https://www.mentalfloss.com/transportation/planes-airports/why-airplane-windows-have-tiny-holes",
+        "https://www.snopes.com/fact-check/holes-pen-caps-prevent-choking/"
+      ],
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "status": "scheduled",
+      "scheduled_for": "2026-12-14T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1905372435908609784"
+    },
+    {
+      "file": "videos/2026-12-15-why-mints-make-soda-erupt.mp4",
+      "kind": "short",
+      "episode": "2026-12-15-why-mints-make-soda-erupt",
+      "chapter": 0,
+      "title": "why do mints make diet soda erupt? (zero chemistry)",
+      "sources": [
+        "https://www.sciencedaily.com/releases/2008/06/080612173622.htm",
+        "https://www.newswise.com/articles/students-explore-the-physics-of-fizz",
+        "https://en.wikipedia.org/wiki/Soda_geyser",
+        "https://hilo.hawaii.edu/depts/geology/mentos.php"
+      ],
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "length": "short cut 49.8 s",
+      "status": "scheduled",
+      "scheduled_for": "2026-12-15T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8518478380046110655"
+    },
+    {
+      "file": "videos/2026-12-15-new-car-vs-three-year-old.mp4",
+      "kind": "short",
+      "episode": "2026-12-15-new-car-vs-three-year-old",
+      "chapter": 0,
+      "title": "new car or 3 years old? one friend keeps $19,500",
+      "sources": [
+        "https://www.kbb.com/car-depreciation",
+        "https://www.experian.com/blogs/ask-experian/how-much-do-cars-depreciate-per-year/",
+        "https://www.coxautoinc.com/insights/nov-2026-atp-report/",
+        "https://www.experian.com/blogs/ask-experian/auto-loan-rates-financing/",
+        "https://www.aarp.org/auto/car-buying/new-vs-used-car-depreciation"
+      ],
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "length": "79.2 s",
+      "status": "scheduled",
+      "scheduled_for": "2026-12-15T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1729847675604323774"
+    },
+    {
+      "file": "videos/2026-12-15-why-elevators-dont-fall.mp4",
+      "kind": "short",
+      "episode": "2026-12-15-why-elevators-dont-fall",
+      "chapter": 0,
+      "title": "why don't elevators fall? (even if every cable snaps)",
+      "sources": [
+        "https://www.asme.org/topics-resources/content/elisha-graves-otis",
+        "https://time.com/4700084/elevator-patent-history-otis-safety",
+        "https://www.otis.com/tools-resources/high-rise-safety-systems",
+        "https://science.howstuffworks.com/science-vs-myth/everyday-myths/question730.htm",
+        "https://science.howstuffworks.com/transport/engines-equipment/elevator3.htm"
+      ],
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "length": "79.4 s",
+      "status": "scheduled",
+      "scheduled_for": "2026-12-15T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3093190088139782934"
+    },
+    {
+      "file": "videos/2026-12-16-elevator-close-button.mp4",
+      "kind": "short",
+      "episode": "2026-12-16-elevator-close-button",
+      "chapter": 0,
+      "title": "does the elevator close button even work?",
+      "sources": [
+        "https://www.popsci.com/health/buttons-that-dont-do-anything/",
+        "https://www.cbsnews.com/boston/news/door-close-elevator-button-dont-work-placebo/",
+        "https://abc7news.com/post/does-the-elevator-close-door-button-really-work/3187917/",
+        "https://www.aol.com/article/lifestyle/2016/11/02/door-close-buttons-on-most-elevators-don-t-work-for-a-reason/21597268/"
+      ],
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "length": "49.1 s (short cut)",
+      "status": "scheduled",
+      "scheduled_for": "2026-12-16T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5529400388994119865"
+    },
+    {
+      "file": "videos/2026-12-16-rent-vs-buy-five-years.mp4",
+      "kind": "short",
+      "episode": "2026-12-16-rent-vs-buy-five-years",
+      "chapter": 0,
+      "title": "should you rent or buy? same house, 5 years later",
+      "sources": [
+        "https://www.freddiemac.com/pmms",
+        "https://www.nar.realtor/newsroom/existing-home-sales-decreased-6-2-percent-in-november",
+        "https://myhome.freddiemac.com/blog/homebuying/what-are-closing-costs-and-how-much-will-i-pay",
+        "https://www.redfin.com/blog/what-are-closing-costs/",
+        "https://www.experian.com/blogs/ask-experian/cost-of-selling-house/"
+      ],
+      "voice": "kokoro:am_michael (ElevenLabs audio download blocked)",
+      "length": "80.0 s",
+      "status": "scheduled",
+      "scheduled_for": "2026-12-16T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3931546343101216014"
+    },
+    {
+      "file": "videos/2026-12-13-weird-things-explained-vol3.mp4",
+      "kind": "long",
+      "episode": "2026-12-13-weird-things-explained-vol3",
+      "chapter": 0,
+      "title": "Every Weird Thing You Never Understood, Explained (Vol. 3)",
+      "status": "scheduled",
+      "compilation": true,
+      "scheduled_for": "2026-12-13T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-2440287651234495665"
+    },
+    {
+      "file": "videos/2026-12-16-why-fingers-wrinkle.mp4",
+      "kind": "short",
+      "episode": "2026-12-16-why-fingers-wrinkle",
+      "chapter": 0,
+      "title": "why do fingers wrinkle in water? (it's not the water)",
+      "sources": [
+        "https://www.pbs.org/newshour/science/wrinkled-when-wet-accidental-or-adaptive",
+        "https://www.ncl.ac.uk/press/articles/archive/2013/01/getagrip-whywegetwrinklyfingersandtoes.html",
+        "https://www.nature.com/articles/nature.2013.12175",
+        "https://www.scientificamerican.com/article/water-logged-prune-fingers-grip-better/",
+        "https://www.popsci.com/science/why-do-fingers-wrinkle-in-water/",
+        "https://pubmed.ncbi.nlm.nih.gov/24416318/",
+        "https://www.yahoo.com/news/fingers-wrinkle-same-way-every-173340713.html"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-16T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8929190978654091415"
+    },
+    {
+      "file": "videos/2026-12-17-how-a-thermos-knows.mp4",
+      "kind": "short",
+      "episode": "2026-12-17-how-a-thermos-knows",
+      "chapter": 0,
+      "title": "how does a thermos know hot from cold?",
+      "sources": [
+        "https://home.howstuffworks.com/thermos2.htm",
+        "https://www.explainthatstuff.com/vacuumflasks.html",
+        "https://www.iflscience.com/how-does-a-thermos-know-to-keep-hot-things-hot-and-cold-things-cold-78117",
+        "https://www.rigb.org/explore-science/explore/collection/james-dewars-vacuum-flask",
+        "https://thermos.com/pages/history",
+        "https://torch.si.edu/2014/09/one-for-the-road",
+        "https://www.ipm.org/amomentofscience/learn-thermoses-work/"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-17T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7152510250642553475"
+    },
+    {
+      "file": "videos/2026-12-17-renter-ana-part-two.mp4",
+      "kind": "short",
+      "episode": "2026-12-17-renter-ana-part-two",
+      "chapter": 0,
+      "title": "can a renter beat a homeowner? (rent vs buy, part 2)",
+      "sources": [
+        "https://investors.zillowgroup.com/news-and-events/news/news-details/2026/Rental-demand-is-up-20-as-high-lending-costs-stifle-the-for-sale-market/default.aspx",
+        "https://wolfstreet.com/2026/11/19/single-family-rents-multifamily-rents-in-25-large-us-metros/",
+        "https://newslink.mba.org/mba-newslinks/2026/april/mba-newslink-monday-april-13-2026/average-property-tax-bill-rose-3-in-2025-attom-finds/",
+        "https://www.nerdwallet.com/article/insurance/average-homeowners-insurance-cost",
+        "https://www.fool.com/research/average-stock-market-return/",
+        "https://www.fidelity.com/learning-center/trading-investing/sp-500-average-return",
+        "https://www.freddiemac.com/pmms"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-17T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2850031983730510508"
+    },
+    {
+      "file": "videos/2026-12-17-phone-in-rice-myth.mp4",
+      "kind": "short",
+      "episode": "2026-12-17-phone-in-rice-myth",
+      "chapter": 0,
+      "title": "does rice really save a wet phone? (it lost to cat litter)",
+      "sources": [
+        "https://www.macrumors.com/how-to/do-not-put-wet-iphone-in-rice/",
+        "https://www.popsci.com/technology/apple-iphone-rice-disproven/",
+        "https://support.apple.com/en-us/102643",
+        "https://smartphones.gadgethacks.com/how-to/myth-debunked-uncooked-rice-isnt-best-way-save-your-water-damaged-phone-0154799",
+        "https://www.ifixit.com/News/30047/rice-is-for-dinner-not-repair",
+        "https://www.pbs.org/newshour/science/is-your-phone-waterproof-a-researcher-debunks-myths-about-what-happens-when-your-devices-get-wet",
+        "https://hothardware.com/news/youtube-video-45m-views-hitting-play-fix-wet-smartphone",
+        "https://www.tomsguide.com/phones/youtube-videos-really-can-get-water-out-of-your-phone-heres-how"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-17T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7441760241247535226"
+    },
+    {
+      "file": "videos/2026-12-18-waterproof-phone-myth.mp4",
+      "kind": "short",
+      "episode": "2026-12-18-waterproof-phone-myth",
+      "chapter": 0,
+      "title": "is your waterproof phone really waterproof? (IP68, explained)",
+      "sources": [
+        "https://support.apple.com/en-us/108039",
+        "https://www.samsung.com/au/support/mobile-devices/water-and-dust-protection-ip68-rating/",
+        "https://www.engadget.com/2222493/phone-ip68-rating-misleading-heres-why/",
+        "https://www.ifixit.com/News/your-phone-is-never-waterproof-no-matter-what-the-maker-says",
+        "https://www.accc.gov.au/media-release/samsung-australia-to-pay-14m-penalty-for-misleading-water-resistance-claims"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-18T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3981520602969063244"
+    },
+    {
+      "file": "videos/2026-12-18-ice-melts-slower-salt-water.mp4",
+      "kind": "short",
+      "episode": "2026-12-18-ice-melts-slower-salt-water",
+      "chapter": 0,
+      "title": "does ice melt faster in salt water? (try it tonight)",
+      "sources": [
+        "https://van.physics.illinois.edu/qa/listing.php?id=13496",
+        "https://web.mit.edu/blossoms/sites/default/files/video/transcript/Ice-CubeMelt-Transcript.pdf",
+        "https://mirjamglessmer.com/2018/07/23/experiment-ice-cubes-melting-in-fresh-water-and-salt-water/",
+        "https://ronnyerrmann.uk/2022/02/24/expiment-melting-a-dyed-ice-cube-in-salt-water-and-fresh-water-which-one-melts-first/",
+        "https://www.scientificamerican.com/article/salt-on-ice/",
+        "https://science.nasa.gov/earth/earth-observatory/slowdown-of-the-motion-of-the-ocean/",
+        "https://oceanservice.noaa.gov/facts/amoc.html"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-18T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7175059609658410579"
+    },
+    {
+      "file": "videos/2026-12-18-one-percent-fee.mp4",
+      "kind": "short",
+      "episode": "2026-12-18-one-percent-fee",
+      "chapter": 0,
+      "title": "a 1% fee ate a third of his money (same fund, 40 years)",
+      "sources": [
+        "https://www.investor.gov/additional-resources/news-alerts/alerts-bulletins/investor-bulletin-how-fees-expenses-affect-your",
+        "https://www.investor.gov/investing-basics/guiding-principles/understanding-fees",
+        "https://www.morningstar.com/business/insights/blog/us-fund-fee-study"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-18T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=5114856129241238006"
+    },
+    {
+      "file": "videos/2026-12-19-knuckle-cracking-myth.mp4",
+      "kind": "short",
+      "episode": "2026-12-19-knuckle-cracking-myth",
+      "chapter": 0,
+      "title": "does cracking your knuckles cause arthritis? (nope)",
+      "sources": [
+        "https://www.ualberta.ca/rehabilitation/news-and-events/news/2015/april/pull-my-finger-say-scientists-who-solve-knuckle-cracking-riddle.html",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4398549",
+        "https://www.news-medical.net/health/MythBusting-Does-Knuckle-Cracking-Really-Lead-to-Arthritis.aspx",
+        "https://www.popsci.com/knuckle-cracking-health-myths/"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-19T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-4145015136882176472"
+    },
+    {
+      "file": "videos/2026-12-19-all-the-gold-cube.mp4",
+      "kind": "short",
+      "episode": "2026-12-19-all-the-gold-cube",
+      "chapter": 0,
+      "title": "all the gold ever mined fits in one small cube",
+      "sources": [
+        "https://www.gold.org/goldhub/data/how-much-gold",
+        "https://www.mlb.com/glossary/rules/field-dimensions",
+        "https://www.census.gov/newsroom/stories/world-population-day.html",
+        "https://pricegold.net/2026/december/11/"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-19T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-4911012146012010240"
+    },
+    {
+      "file": "videos/2026-12-19-sugar-hyper-myth.mp4",
+      "kind": "short",
+      "episode": "2026-12-19-sugar-hyper-myth",
+      "chapter": 0,
+      "title": "does sugar really make kids hyper?",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/8277950/",
+        "https://pubmed.ncbi.nlm.nih.gov/7474248/",
+        "https://pubmed.ncbi.nlm.nih.gov/7963081/"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-19T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=3156373460033489644"
+    },
+    {
+      "file": "videos/2026-12-20-thousand-dollar-surprise.mp4",
+      "kind": "short",
+      "episode": "2026-12-20-thousand-dollar-surprise",
+      "chapter": 0,
+      "title": "a $1,000 surprise cost him $1,788",
+      "sources": [
+        "https://www.federalreserve.gov/releases/g19/20261207/g19.pdf",
+        "https://www.bankrate.com/press-releases/just-30-of-americans-say-they-would-pay-an-emergency-expense-of-1000-from-savings/"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-20T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=3590155892234538620"
+    },
+    {
+      "file": "videos/2026-12-20-sidewalk-lines-planned-cracks.mp4",
+      "kind": "short",
+      "episode": "2026-12-20-sidewalk-lines-planned-cracks",
+      "chapter": 0,
+      "title": "sidewalk lines are cracks someone planned",
+      "sources": [
+        "https://www.concretenetwork.com/concrete-joints/contraction-joints.html",
+        "https://www.jlconline.com/how-to/foundations/q-a-preventing-cracks-in-concrete-slabs_o",
+        "https://nrmca.org/wp-content/uploads/2020/04/TIP17w.pdf",
+        "https://www.engr.psu.edu/ce/courses/ce584/concrete/library/cracking/dryshrinkage/dryingshrinkage.html"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-20T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1078439978689315473"
+    },
+    {
+      "file": "videos/2026-12-20-phone-glass-salt-bath.mp4",
+      "kind": "short",
+      "episode": "2026-12-20-phone-glass-salt-bath",
+      "chapter": 0,
+      "title": "your phone screen was cooked in hot salt",
+      "sources": [
+        "https://www.corning.com/worldwide/en/innovation/the-glass-age/science-of-glass/how-it-works-strengthening-glass.html",
+        "https://en.wikipedia.org/wiki/Gorilla_Glass",
+        "https://patents.google.com/patent/US11079309B2"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-20T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6480261478017711513"
+    },
+    {
+      "file": "videos/2026-12-21-power-lines-droop.mp4",
+      "kind": "short",
+      "episode": "2026-12-21-power-lines-droop",
+      "chapter": 0,
+      "title": "Why do power lines droop?",
+      "sources": [
+        "https://rd.usda.gov/sites/default/files/UEP_Bulletin_1724E-152.pdf",
+        "https://ferc.gov/frequently-asked-questions-faqs-0/tree-trimming-and-vegetation-management-landowners-faq",
+        "https://www.cbc.ca/news2/background/poweroutage/explained.html"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-21T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7709658436872158966",
+      "style": "things_explained"
+    },
+    {
+      "file": "videos/2026-12-22-hold-in-a-sneeze.mp4",
+      "kind": "short",
+      "episode": "2026-12-22-hold-in-a-sneeze",
+      "chapter": 0,
+      "title": "What happens if you hold in a sneeze?",
+      "sources": [
+        "https://casereports.bmj.com/content/2018/bcr-2016-218906",
+        "https://www.livescience.com/health/in-worlds-1st-known-case-man-tears-windpipe-from-holding-sneeze",
+        "https://www.npr.org/sections/thetwo-way/2018/01/16/578410729/man-ruptures-his-throat-by-stifling-a-big-sneeze-prompting-doctors-warning"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-21T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3434158848884129356",
+      "style": "zack"
+    },
+    {
+      "file": "videos/2026-12-22-cold-weather-cold.mp4",
+      "kind": "short",
+      "episode": "2026-12-22-cold-weather-cold",
+      "chapter": 0,
+      "title": "does cold weather give you a cold?",
+      "sources": [
+        "https://www.cdc.gov/common-cold/about/index.html",
+        "https://news.yale.edu/2015/01/05/cold-virus-replicates-better-cooler-temperatures",
+        "https://hms.harvard.edu/news/why-upper-respiratory-infections-are-more-common-colder-temperatures"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-21T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-2248689158809566576",
+      "style": "classic"
+    },
+    {
+      "file": "videos/2026-12-22-hairy-new-tires.mp4",
+      "kind": "short",
+      "episode": "2026-12-22-hairy-new-tires",
+      "chapter": 0,
+      "title": "Why do new tires have hairs?",
+      "sources": [
+        "https://www.motor1.com/features/805426/why-new-tires-have-rubber-hairs/",
+        "https://www.toyotires.com.au/news/why-do-my-tyres-have-hairs",
+        "https://continental-tires.com/products/b2b/conti-bladders/curing-bladders"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-22T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8795169605745528571",
+      "style": "things_explained"
+    },
+    {
+      "file": "videos/2026-12-23-swallow-your-gum.mp4",
+      "kind": "short",
+      "episode": "2026-12-23-swallow-your-gum",
+      "chapter": 0,
+      "title": "What happens if you swallow your gum?",
+      "sources": [
+        "https://www.mayoclinic.org/digestive-system/expert-answers/faq-20058446",
+        "https://health.clevelandclinic.org/what-happens-when-you-swallow-gum/",
+        "https://www.scientificamerican.com/article/fact-or-fiction-chewing-gum-takes-seven-years-to-digest/",
+        "https://businessinsider.in/articleshow/100624791.cms",
+        "https://pubmed.ncbi.nlm.nih.gov/9685468/"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-22T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=3004420539554873766",
+      "style": "zack"
+    },
+    {
+      "file": "videos/2026-12-23-five-second-rule.mp4",
+      "kind": "short",
+      "episode": "2026-12-23-five-second-rule",
+      "chapter": 0,
+      "title": "Is the five-second rule real?",
+      "sources": [
+        "https://www.rutgers.edu/news/rutgers-researchers-debunk-five-second-rule-eating-food-floor-isnt-safe",
+        "https://www.smithsonianmag.com/smart-news/what-does-science-say-about-fivesecond-rule-its-complicated-180960434/"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-22T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8062491231834425908",
+      "style": "classic"
+    },
+    {
+      "file": "videos/2026-12-23-train-tracks-on-rocks.mp4",
+      "kind": "short",
+      "episode": "2026-12-23-train-tracks-on-rocks",
+      "chapter": 0,
+      "title": "Why are train tracks on rocks?",
+      "style": "things_explained",
+      "sources": [
+        "https://www.volpe.dot.gov/infrastructure-systems-and-technology/structures-and-dynamics/track-buckling-research",
+        "https://www.railengineer.co.uk/sustainabilitys-rocky-road/",
+        "https://en.wikipedia.org/wiki/Sub-ballast"
+      ],
+      "status": "scheduled",
+      "scheduled_for": "2026-12-23T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5184487399903837412"
+    },
+    {
+      "file": "videos/2026-12-20-weird-things-explained-vol4.mp4",
+      "kind": "long",
+      "episode": "2026-12-20-weird-things-explained-vol4",
+      "chapter": 0,
+      "title": "Every Weird Thing You Never Understood, Explained (Vol. 4)",
+      "status": "scheduled",
+      "compilation": true,
+      "scheduled_for": "2026-12-20T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-367038681727414659"
+    },
+    {
+      "file": "videos/2026-12-24-eleven-days-awake.mp4",
+      "kind": "short",
+      "episode": "2026-12-24-eleven-days-awake",
+      "chapter": 0,
+      "title": "What happens if you stay awake for 11 days?",
+      "sources": [
+        "https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record",
+        "https://en.wikipedia.org/wiki/Randy_Gardner_sleep_deprivation_experiment",
+        "https://archive.cdc.gov/www_cdc_gov/niosh/emres/longhourstraining/impaired.html"
+      ],
+      "status": "scheduled",
+      "style": "zack",
+      "scheduled_for": "2026-12-23T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2087338924074681383"
+    },
+    {
+      "file": "videos/2026-12-24-heat-through-your-head.mp4",
+      "kind": "short",
+      "episode": "2026-12-24-heat-through-your-head",
+      "chapter": 0,
+      "title": "Do you lose most of your heat through your head?",
+      "sources": [
+        "https://www.livescience.com/34411-body-heat-loss-head.html",
+        "https://www.grough.co.uk/magazine/2008/12/19/hats-heads-and-heat-medics-debunk-decades-old-myth",
+        "https://pubmed.ncbi.nlm.nih.gov/16614357/"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2026-12-23T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7207584971053577593"
+    },
+    {
+      "file": "videos/2026-12-25-hydrants-stay-empty.mp4",
+      "kind": "short",
+      "episode": "2026-12-25-hydrants-stay-empty",
+      "chapter": 0,
+      "title": "Why are fire hydrants empty inside?",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fire_hydrant",
+        "https://gizmodo.com/why-fire-hydrants-don-t-freeze-and-burst-during-winter-1619974872",
+        "https://www.usgs.gov/water-science-school/science/water-density"
+      ],
+      "status": "scheduled",
+      "style": "things_explained",
+      "scheduled_for": "2026-12-24T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6072277734012991009"
+    },
+    {
+      "file": "videos/2026-12-25-struck-by-lightning.mp4",
+      "kind": "short",
+      "episode": "2026-12-25-struck-by-lightning",
+      "chapter": 0,
+      "title": "What happens if you get struck by lightning?",
+      "sources": [
+        "https://www.weather.gov/safety/lightning-struck",
+        "https://www.weather.gov/safety/lightning-odds",
+        "https://www.livescience.com/health/what-happens-if-you-get-struck-by-lightning-and-survive"
+      ],
+      "status": "scheduled",
+      "style": "zack",
+      "scheduled_for": "2026-12-24T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=9052238867644566983"
+    },
+    {
+      "file": "videos/2026-12-25-shaving-thicker-myth.mp4",
+      "kind": "short",
+      "episode": "2026-12-25-shaving-thicker-myth",
+      "chapter": 0,
+      "title": "Does shaving make hair grow back thicker?",
+      "sources": [
+        "https://www.scientificamerican.com/article/fact-or-fiction-if-you-shave-or-wax-your-hair-will-come-back-thicker/",
+        "https://sites.utexas.edu/think-twice/does-shaving-make-hair-grow-back-thicker-and-darker/"
+      ],
+      "status": "replaced",
+      "style": "classic",
+      "scheduled_for": "2026-12-24T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7651354102500574714",
+      "note": "duplicate topic: another thread posted a shaving myth Dec 21 14:07; its Dec 24 17:07 slot now carries 2026-12-26-goldfish-memory-myth"
+    },
+    {
+      "file": "videos/2026-12-26-trucks-turn-right.mp4",
+      "kind": "short",
+      "episode": "2026-12-26-trucks-turn-right",
+      "chapter": 0,
+      "title": "Why do delivery trucks avoid left turns?",
+      "sources": [
+        "https://www.mentalfloss.com/transportation/cars-trucks/why-dont-ups-drivers-turn-left",
+        "https://qz.com/895691/ups-drivers-dont-turn-left-and-it-saves-them-10-million-gallons-of-gas-a-year",
+        "https://crashstats.nhtsa.dot.gov/Api/Public/Publication/811366"
+      ],
+      "status": "scheduled",
+      "style": "things_explained",
+      "scheduled_for": "2026-12-22T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8979485756424502753"
+    },
+    {
+      "file": "videos/2026-12-26-hold-dry-ice.mp4",
+      "kind": "short",
+      "episode": "2026-12-26-hold-dry-ice",
+      "chapter": 0,
+      "title": "What happens if you grab dry ice?",
+      "sources": [
+        "https://science.howstuffworks.com/touched-dry-ice.htm",
+        "https://health.clevelandclinic.org/dry-ice-burn",
+        "https://ibc.utah.edu/library/working-safely-with-dry-ice.php",
+        "https://www.fda.gov/consumers/consumer-updates/are-you-storing-food-safely"
+      ],
+      "status": "scheduled",
+      "style": "zack",
+      "scheduled_for": "2026-12-23T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-2061155753271669104"
+    },
+    {
+      "file": "videos/2026-12-26-goldfish-memory-myth.mp4",
+      "kind": "short",
+      "episode": "2026-12-26-goldfish-memory-myth",
+      "chapter": 0,
+      "title": "Do goldfish really have a 3-second memory?",
+      "sources": [
+        "https://livescience.com/goldfish-memory.html",
+        "https://scienceblog.com/goldfish-memory-myth-months-levers-colours/"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2026-12-24T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7651354102500574714"
+    },
+    {
+      "file": "videos/2026-12-27-escalator-brushes.mp4",
+      "kind": "short",
+      "episode": "2026-12-27-escalator-brushes",
+      "chapter": 0,
+      "title": "Why do escalators have brushes?",
+      "sources": [
+        "https://www.cpsc.gov/Newsroom/News-Releases/2008/Know-the-Steps-to-Safety-When-Using-EscalatorsSome-shoes-more-likely-than-others-to-pose-risk",
+        "https://dbs.lacity.gov/sites/default/files/efs/forms/pc17/existing-escalator-clearance-between-the-skirt-and-the-step-ib-p-ev2002-001.pdf",
+        "https://jalopnik.com/heres-what-those-brushes-on-escalator-sides-are-for-and-1848235830"
+      ],
+      "status": "scheduled",
+      "style": "things_explained",
+      "scheduled_for": "2026-12-25T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1534717098292429540"
+    },
+    {
+      "file": "videos/2026-12-25-build-a-school-bus.mp4",
+      "kind": "short",
+      "episode": "2026-12-25-build-a-school-bus",
+      "chapter": 0,
+      "title": "If you build a school bus, don't forget to stop and listen",
+      "sources": [
+        "https://www.nhtsa.gov/road-safety/school-bus-safety",
+        "https://www.law.cornell.edu/cfr/text/49/392.10",
+        "https://en.wikipedia.org/wiki/Frank_W._Cyr",
+        "https://en.wikipedia.org/wiki/School_bus_crossing_arm"
+      ],
+      "status": "scheduled",
+      "style": "build_up",
+      "scheduled_for": "2026-12-25T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7634776599414195819"
+    },
+    {
+      "file": "videos/2026-12-25-build-a-robot-vacuum.mp4",
+      "kind": "short",
+      "episode": "2026-12-25-build-a-robot-vacuum",
+      "chapter": 0,
+      "title": "If you build a robot vacuum, don't forget the dog",
+      "sources": [
+        "https://www.techradar.com/home/robot-vacuums/how-do-robot-vacuums-navigate",
+        "https://www.eufy.com/uk/blogs/robovac/how-does-a-robot-vacuum-cleaner-work",
+        "https://www.mi.com/global/support/article/KA-07748/",
+        "https://www.tp-link.com/mx/support/faq/3464",
+        "https://patents.justia.com/patent/20200031226",
+        "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8255081",
+        "https://homesupport.irobot.com/articles/en_US/Knowledge/10224",
+        "https://www.syfy.com/syfy-wire/robot-vacuum-ai-avoids-dog-poop",
+        "https://www.apartmenttherapy.com/roomba-dog-poop-36981089"
+      ],
+      "status": "scheduled",
+      "style": "build-up",
+      "scheduled_for": "2026-12-25T10:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=6414657333674919094"
+    },
+    {
+      "file": "videos/2026-12-26-build-a-tent.mp4",
+      "kind": "short",
+      "episode": "2026-12-26-build-a-tent",
+      "chapter": 0,
+      "title": "If you build a tent, don't forget that you leak",
+      "sources": [
+        "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Fluid_Physiology_(Brandis)/03%3A_Water_Balance/3.02%3A_Insensible_Water_Loss",
+        "https://sectionhiker.com",
+        "https://www.rei.com/learn/expert-advice/sleeping-pads.htm",
+        "https://www.outdoorlife.com/gear/what-is-r-value/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5451829",
+        "https://www.rei.com/learn/expert-advice/tent-set-up"
+      ],
+      "status": "scheduled",
+      "style": "build-up",
+      "scheduled_for": "2026-12-26T10:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2945670272284246422"
+    },
+    {
+      "file": "videos/2026-12-30-build-an-icebreaker.mp4",
+      "kind": "short",
+      "episode": "2026-12-30-build-an-icebreaker",
+      "chapter": 0,
+      "title": "If you build an icebreaker, don't forget to wiggle",
+      "sources": [
+        "https://www.canada.ca/en/coast-guard.html",
+        "https://divediscover.whoi.edu/archives/expedition11/hottopics/ice.html",
+        "https://www.coolantarctica.com",
+        "https://en.wikipedia.org/wiki/Double_acting_ship",
+        "https://en.wikipedia.org/wiki/USCGC_Polar_Star"
+      ],
+      "status": "scheduled",
+      "style": "build-up",
+      "scheduled_for": "2026-12-30T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2879641654773891360"
+    },
+    {
+      "file": "videos/2026-12-31-build-a-deep-sea-sub.mp4",
+      "kind": "short",
+      "episode": "2026-12-31-build-a-deep-sea-sub",
+      "chapter": 0,
+      "title": "If you build a deep-sea sub, don't forget to drop the weights",
+      "sources": [
+        "https://www.whoi.edu/what-we-do/explore/underwater-vehicles/hov-alvin/",
+        "https://divediscover.whoi.edu",
+        "https://en.wikipedia.org/wiki/DSV_Alvin"
+      ],
+      "status": "scheduled",
+      "style": "build-up",
+      "scheduled_for": "2026-12-31T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5023934905177718038"
+    },
+    {
+      "file": "videos/2027-01-01-build-a-space-suit.mp4",
+      "kind": "short",
+      "episode": "2027-01-01-build-a-space-suit",
+      "chapter": 0,
+      "title": "If you build a space suit, don't forget the underwear",
+      "sources": [
+        "https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-a-spacesuit-grades-5-8/",
+        "https://en.wikipedia.org/wiki/Extravehicular_Mobility_Unit",
+        "https://airandspace.si.edu"
+      ],
+      "status": "scheduled",
+      "style": "build-up",
+      "scheduled_for": "2027-01-01T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2816682105177460476"
+    },
+    {
+      "file": "videos/2027-01-02-build-an-armored-truck.mp4",
+      "kind": "short",
+      "episode": "2027-01-02-build-an-armored-truck",
+      "chapter": 0,
+      "title": "If you build an armored truck, don't forget the sidewalk",
+      "sources": [
+        "https://www.encyclopedia.com/manufacturing/news-wires-white-papers-and-books/armored-truck",
+        "https://en.wikipedia.org/wiki/Flathead_gang",
+        "https://patents.google.com/patent/US4239447",
+        "https://en.wikipedia.org/wiki/Intelligent_banknote_neutralisation_system"
+      ],
+      "status": "scheduled",
+      "style": "build-up",
+      "scheduled_for": "2027-01-02T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2969820512028347566"
+    }
+  ]
 }

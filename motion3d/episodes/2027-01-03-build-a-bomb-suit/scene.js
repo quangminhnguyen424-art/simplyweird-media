@@ -29,7 +29,7 @@ export const build = (st, words) => {
   const feathers = [...Array(8)].map(() => keep(mesh(ball(0.1, 8, 6), 0xffffff, {parent: yard, s: [1.6, 0.4, 0.8], line: 3, shadow: false})));
   const remote = mesh(box(0.34, 0.24, 0.1, 0.04), 0x2c2a40, {parent: te.aR.j2, p: [0, -0.74, 0.12]}); mesh(cyl(0.015, 0.015, 0.3, 6), 0x2c2a40, {parent: remote, p: [0.1, 0.25, 0], line: 0});
 
-  const ZOOM = {hook: 1.05, have: 1.05, frag: 1.25, fast: 1.1, kevlar: 1.0, plates: 1.0, armor: 1.1, wall: 1.3, lungs: 0.85, stiff: 1.15, gap: 0.75, collar: 0.8, thrown: 1.35, spine: 0.95, spinelabel: 0.8, weigh: 1.1, heat: 1.05, cooking: 0.8, vest: 0.95, pump: 0.8, cooling: 1.0, fog: 0.7, fan: 0.7, perfect: 1.1, c1: 0.7, c2: 0.7, c3: 0.7, c4: 0.8, every: 1.15, almost: 0.6, how: 1.2, fingers: 0.75, gloves: 0.75, noarmor: 0.65, closest: 1.1, upclose: 1.0, name: 1.3, lonely: 1.45, stop: 1.2, robot: 1.15, rolls: 1.1, camera: 0.8, jet: 1.05, apart: 1.0, disruptor: 0.8, noback: 1.2, another: 1.2, r1: 1.05, r2: 1.15, r3: 0.9, r4: 0.85, r5: 0.65, r6: 1.1, loop: 1.05};
+  const ZOOM = {hook: 1.05, have: 1.05, frag: 1.25, fast: 1.1, kevlar: 1.0, plates: 1.0, armor: 1.1, wall: 1.3, lungs: 0.85, stiff: 1.15, gap: 0.75, collar: 0.8, thrown: 1.35, spine: 0.95, spinelabel: 0.8, weigh: 1.1, heat: 1.05, cooking: 0.8, vest: 0.95, pump: 0.8, cooling: 1.0, fog: 0.7, fan: 0.7, perfect: 1.1, c1: 0.7, c2: 0.7, c3: 0.7, c4: 0.8, every: 1.15, almost: 0.6, how: 1.2, fingers: 1.0, gloves: 1.0, noarmor: 0.65, closest: 1.1, upclose: 1.0, name: 1.3, lonely: 1.45, stop: 1.2, robot: 1.15, rolls: 1.1, camera: 0.8, jet: 1.05, apart: 1.0, disruptor: 0.8, noback: 1.2, another: 1.2, r1: 1.05, r2: 1.15, r3: 0.9, r4: 0.85, r5: 0.65, r6: 1.1, loop: 1.05};
   const F = makeFilm(st, words, {zoom: ZOOM, reset: () => {
     ex.forEach((x) => (x.visible = false)); hold.visible = false; remote.visible = false; bm.position.set(0, 0, 0); bm.rotation.set(0, 0, 0); bm.scale.setScalar(1); bm.userData.b.rotation.set(0, 0, 0); te.head.visible = true;
     [rb, rb2].forEach((r) => { r.root.rotation.set(0, 0, 0); r.root.scale.setScalar(1); r.arm(0.5, -0.9); });
@@ -83,7 +83,7 @@ export const build = (st, words) => {
   fx(L(2, 'injure'), 'wobble', 0.7); fx(L(2, 'lungs'), 'thump', 0.7); fx(L(2, 'lungs') + 0.4, 'thump', 0.6);
   shot('stiff', tSo2 - 0.05, (t) => { mood('blue'); T(lab, 1.2, 0, -PI / 2, 2); at(wv2, lab); wv2.position.set(-6, 0, 0); const u = (t - tTurn + 0.6) / 1.0, r = u > 0 ? 1 + Math.min(u, 1) * 5.6 : 0; wv2.userData.set(r, u < 1 ? 0.5 : 0.5 * (1 - clamp((u - 1) * 3)));
     grnA.slice(0, 2).forEach((a, i) => { at(a, lab); const k = pop(t, tTurn + 0.4); a.visible = k > 0.02; a.position.set(0.5, 2.5 + (i ? 0.5 : -0.6), 0.9); a.rotation.set(0, 0, i ? 0.9 : 2.3); a.scale.setScalar(k); }); te.face('happy');
-    mv(orb([-0.6, 2.0, 0], 13, 0.25, 0.1), orb([-0.2, 2.0, 0], 12, 0.1, 0.08), smooth(prog(t, tSo2, L(3) - tSo2))); end(lab); label('STIFF CHEST PLATE', L(2, 'stiff') - 0.1, t, 330, te.chest, [0, 0.2, 0.12]); });
+    mv(orb([0.2, 2.0, 0], 13, 0.25, 0.1), orb([0.5, 2.0, 0], 12, 0.1, 0.08), smooth(prog(t, tSo2, L(3) - tSo2))); end(lab); label('STIFF CHEST PLATE', L(2, 'stiff') - 0.1, t, 330, te.chest, [0, 0.2, 0.12]); });
   fx(L(2, 'stiff'), 'ding', 0.6); fx(tTurn - 0.5, 'whoosh', 0.8); fx(tTurn + 0.4, 'boing', 0.6);
 
   /* ---------- 3 the gap under the helmet: collar ---------- */
