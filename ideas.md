@@ -117,3 +117,6 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] how many times can you fold paper? (7 folds = 128 layers, half an inch; Britney Gallivan 12 folds in 2002 on 4,000 ft of toilet paper; 23 folds beats Burj Khalifa, 30 = space, 42 = past the Moon, strip needed about 107,000 light-years; loop ending) (2026-12-23-fold-paper-eight-times)
 - [x] does water drain backwards in Australia? (Coriolis real for hurricanes, about ten million times weaker than gravity in a sink; toilet jets decide; Shapiro MIT 1962 24 h wait = counterclockwise, Sydney 1965 = clockwise) (2026-12-24-water-drains-backwards)
 - [x] do you really need 10,000 steps a day? (Manpo-kei step counter, Japan 1965; Harvard 2019: 16,741 women, 4,400 vs 2,700 steps = 41% lower death rate, levels off near 7,500; Lancet Public Health 2025, 57 studies, about 7,000) (2026-12-25-ten-thousand-steps)
+
+## Big numbers, Dec 23 push
+- [x] every human alive in one box (half-mile cube, shorter than Burj Khalifa, 8,000 fill the Grand Canyon, sea rises 1/50 of a hair, 260 years to load at 1 per second, squeezed to nuclear density = one sugar cube of 400 million tons) (2027-01-04-everyone-in-one-box)

@@ -1879,6 +1879,22 @@
       "style": "classic",
       "scheduled_for": "2026-12-25T14:07:00-08:00",
       "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8176411425814168990"
+    },
+    {
+      "file": "videos/2027-01-04-everyone-in-one-box.mp4",
+      "kind": "short",
+      "episode": "2027-01-04-everyone-in-one-box",
+      "chapter": 0,
+      "title": "Every human alive fits in one box",
+      "sources": [
+        "https://www.census.gov/newsroom/stories/world-population-day.html",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3408371",
+        "https://www.nps.gov/grca/learn/management/statistics.htm",
+        "https://ourworldindata.org/births-and-deaths"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2027-01-04T14:07:00-08:00"
     }
   ]
 }
