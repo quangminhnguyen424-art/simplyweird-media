@@ -1812,6 +1812,24 @@
       "voice": "kokoro (swap to Liam after Dec 27)"
     },
     {
+      "file": "videos/2026-12-30-get-a-tattoo.mp4",
+      "kind": "short",
+      "episode": "2026-12-30-get-a-tattoo",
+      "chapter": 0,
+      "title": "What happens to your skin when you get a tattoo?",
+      "sources": [
+        "https://people.howstuffworks.com/tattoo.htm",
+        "https://presse.inserm.fr/en/tattoos-are-they-really-indelible/58117/",
+        "https://www.sciencenews.org/article/inked-mice-hint-how-tattoos-persist-people",
+        "https://www.esrf.fr/home/news/general/content-news/general/scientists-find-that-nanoparticles-from-tattoos-travel-inside-the-body.html"
+      ],
+      "status": "scheduled",
+      "style": "zack",
+      "scheduled_for": "2027-01-18T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=3827874425630707030",
+      "voice": "kokoro (swap to Liam after Dec 27)"
+    },
+    {
       "file": "videos/2026-12-26-shuffle-never-existed.mp4",
       "kind": "short",
       "episode": "2026-12-26-shuffle-never-existed",
