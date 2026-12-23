@@ -1775,6 +1775,22 @@
    "style": "build_up",
    "scheduled_for": "2026-12-29T20:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8508661069665682065"
+  },
+  {
+   "file": "videos/2026-12-30-build-a-jet-ski.mp4",
+   "kind": "short",
+   "episode": "2026-12-30-build-a-jet-ski",
+   "chapter": 0,
+   "title": "If you build a jet ski, don't forget it needs gas to turn",
+   "sources": [
+    "https://webarchive.library.unt.edu/web/20121014054218/http:/www.ntsb.gov/news/events/1998/SS-98-01/index.html",
+    "https://sbt.com/blogs/technical/a-quick-guide-to-jet-ski-braking-systems",
+    "https://patents.google.com/patent/US6893303"
+   ],
+   "status": "scheduled",
+   "style": "build_up",
+   "scheduled_for": "2026-12-30T20:07:00-08:00",
+   "planner": ""
   }
  ]
 }
