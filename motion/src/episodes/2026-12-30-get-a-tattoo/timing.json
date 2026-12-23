@@ -1,0 +1,42 @@
+[
+ {
+  "id": "hook",
+  "say": "What happens to your skin when you get a tattoo?",
+  "dur": 2.244
+ },
+ {
+  "id": "needle",
+  "say": "A needle starts punching you. Up to three thousand times a minute. About one millimeter deep, every time.",
+  "dur": 6.512
+ },
+ {
+  "id": "shed",
+  "say": "It goes right through your top layer of skin. Good thing. That layer keeps shedding, and ink up there would just flake away.",
+  "dur": 7.074
+ },
+ {
+  "id": "dermis",
+  "say": "So the ink lands in the dermis, the layer underneath. And your body treats it like a wound full of dirt.",
+  "dur": 6.308
+ },
+ {
+  "id": "eat",
+  "say": "Immune cells called macrophages rush in and swallow the ink. But they can't digest it. So they just hold it.",
+  "dur": 7.112
+ },
+ {
+  "id": "die",
+  "say": "When one of those cells dies, it spits the ink back out. And a new cell swallows it again. Scientists watched this happen in tattooed mice.",
+  "dur": 8.869
+ },
+ {
+  "id": "lymph",
+  "say": "Some ink does escape. Tiny specks travel to your lymph nodes, and stain them the color of your tattoo.",
+  "dur": 6.202
+ },
+ {
+  "id": "end",
+  "say": "So your tattoo isn't really drawn on your skin. Your immune system is holding it for you, for life.",
+  "dur": 5.907
+ }
+]
