@@ -5,6 +5,7 @@ import json, re, subprocess, sys
 from pocketsphinx import Decoder
 EXTRA = {  # words missing from the dictionary
  "squashes": "S K W AA SH IH Z",
+ "cutterhead": "K AH T ER HH EH D", "erector": "IH R EH K T ER", "grouting": "G R AW T IH NG", "airlock": "EH R L AA K", "pressurized": "P R EH SH ER AY Z D",
  "admixture": "AE D M IH K S CH ER", "archimedes": "AA R K AH M IY D IY Z", "jackhammer": "JH AE K HH AE M ER", "gps": "JH IY P IY EH S", "rudder": "R AH D ER",
   "lidar": "L AY D AA R", "springy": "S P R IH NG IY", "bedsheet": "B EH D SH IY T",  "drifting": "D R IH F T IH NG", "satellites": "S AE T AH L AY T S", "spinner": "S P IH N ER", "props": "P R AA P S",
 }
