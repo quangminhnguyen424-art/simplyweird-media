@@ -4,7 +4,7 @@ Each script line is found between pauses, then its words are aligned inside it. 
 import json, re, subprocess, sys
 from pocketsphinx import Decoder
 EXTRA = {  # words missing from the dictionary
- "superheats": "S UW P ER HH IY T S", "thermostat": "TH ER M AH S T AE T", "monoxide": "M AH N AA K S AY D", "anode": "AE N OW D", "psi": "P IY EH S AY", "drainpipe": "D R EY N P AY P", "flapper": "F L AE P ER", "soybean": "S OY B IY N", "testers": "T EH S T ER Z", "siphon": "S AY F AH N", "flange": "F L AE N JH", "flushes": "F L AH SH AH Z", "overflows": "OW V ER F L OW Z", "refills": "R IY F IH L Z",
+ "sectional": "S EH K SH AH N AH L", "torsion": "T AO R SH AH N", "unwinds": "AH N W AY N D Z", "trolley": "T R AA L IY", "unhooks": "AH N HH UH K S", "reels": "R IY L Z", "superheats": "S UW P ER HH IY T S", "thermostat": "TH ER M AH S T AE T", "monoxide": "M AH N AA K S AY D", "anode": "AE N OW D", "psi": "P IY EH S AY", "drainpipe": "D R EY N P AY P", "flapper": "F L AE P ER", "soybean": "S OY B IY N", "testers": "T EH S T ER Z", "siphon": "S AY F AH N", "flange": "F L AE N JH", "flushes": "F L AH SH AH Z", "overflows": "OW V ER F L OW Z", "refills": "R IY F IH L Z",
  "impeller": "IH M P EH L ER",
  "warmers": "W AO R M ER Z", "disqualified": "D IH S K W AA L AH F AY D", "celsius": "S EH L S IY AH S", "grooves": "G R UW V Z", "restraint": "R IH S T R EY N T", "eraser": "IH R EY S ER", "discs": "D IH S K S",
  "downforce": "D AW N F AO R S", "tethers": "T EH DH ER Z", "top-level": "T AA P L EH V AH L",

@@ -1872,6 +1872,24 @@
    "style": "build-up",
    "scheduled_for": "2027-01-01T20:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7218028242191074769"
+  },
+  {
+   "file": "videos/2027-01-02-build-a-water-heater.mp4",
+   "kind": "short",
+   "episode": "2027-01-02-build-a-water-heater",
+   "chapter": 0,
+   "title": "If you build a water heater, don't forget the sacrifice",
+   "sources": [
+    "https://www.energy.gov/energysaver/storage-water-heaters",
+    "https://www.cpsc.gov/safety-education/safety-guides/home/avoiding-tap-water-scalds",
+    "https://en.wikipedia.org/wiki/Galvanic_anode",
+    "https://www.cdc.gov/carbon-monoxide/about/index.html",
+    "https://en.wikipedia.org/wiki/Water_heating"
+   ],
+   "status": "scheduled",
+   "style": "build-up",
+   "scheduled_for": "2027-01-02T20:07:00-08:00",
+   "planner": ""
   }
  ]
 }
