@@ -1617,6 +1617,90 @@
       "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-367038681727414659"
     },
     {
+      "file": "videos/2026-12-23-build-a-drone.mp4",
+      "kind": "short",
+      "episode": "2026-12-23-build-a-drone",
+      "chapter": 0,
+      "title": "If you build a drone, don't forget the spin",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Quadcopter",
+        "https://ardupilot.org/copter/docs/high-loop-rate-tuning.html",
+        "https://www.hackster.io/news/this-drone-knows-where-it-is-without-gps-3672a3869fe8"
+      ],
+      "status": "scheduled",
+      "style": "build_up",
+      "scheduled_for": "2026-12-23T10:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5205231679240122432"
+    },
+    {
+      "file": "videos/2026-12-24-build-a-concrete-truck.mp4",
+      "kind": "short",
+      "episode": "2026-12-24-build-a-concrete-truck",
+      "chapter": 0,
+      "title": "If you build a concrete truck, don't forget reverse",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Concrete_mixer",
+        "https://en.wikipedia.org/wiki/Archimedes%27_screw",
+        "https://ops.fhwa.dot.gov/freight/publications/brdg_frm_wghts",
+        "https://stacks.cdc.gov/view/cdc/174903"
+      ],
+      "status": "scheduled",
+      "style": "build_up",
+      "scheduled_for": "2026-12-24T10:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=433813805443597215"
+    },
+    {
+      "file": "videos/2026-12-28-build-a-tower-crane.mp4",
+      "kind": "short",
+      "episode": "2026-12-28-build-a-tower-crane",
+      "chapter": 0,
+      "title": "If you build a tower crane, don't forget to let go",
+      "sources": [
+        "https://science.howstuffworks.com/transport/engines-equipment/tower-crane.htm",
+        "https://www.hse.gov.uk/safetybulletins/tower-crane-slew-brakes.htm",
+        "https://www.bigge.com/crane-charts/liebherr-280-ec-h/load-chart-specs/"
+      ],
+      "status": "scheduled",
+      "style": "build_up",
+      "scheduled_for": "2026-12-28T10:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=6008667100769832619"
+    },
+    {
+      "file": "videos/2026-12-29-build-a-haul-truck.mp4",
+      "kind": "short",
+      "episode": "2026-12-29-build-a-haul-truck",
+      "chapter": 0,
+      "title": "If you build a mining truck, don't forget the toaster",
+      "sources": [
+        "https://www.komatsu.com/en/products/trucks/electric-drive-mining-trucks/980e-5/",
+        "https://www.constructionequipment.com/michelin-4",
+        "https://patents.justia.com/patent/8847524",
+        "https://www.freightwaves.com/news/moving-behemoths"
+      ],
+      "status": "scheduled",
+      "style": "build_up",
+      "scheduled_for": "2026-12-29T10:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=4935573832383679652"
+    },
+    {
+      "file": "videos/2026-12-30-build-a-snowplow.mp4",
+      "kind": "short",
+      "episode": "2026-12-30-build-a-snowplow",
+      "chapter": 0,
+      "title": "If you build a snowplow, don't forget the beet juice",
+      "sources": [
+        "https://portal.ct.gov/-/media/dot/documents/dmaintenance/anatomyofaplowtruck.pdf",
+        "https://patents.google.com/patent/US5437113",
+        "https://publications.iowa.gov/26302/1/TN_Oct-Dec_2016.pdf",
+        "https://aashtojournal.transportation.org/?p=6588",
+        "https://ops.fhwa.dot.gov/weather/resources/publications/tech_briefs/cs027.htm"
+      ],
+      "status": "scheduled",
+      "style": "build_up",
+      "scheduled_for": "2026-12-30T10:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3903267809386478904"
+    },
+    {
       "file": "videos/2026-12-24-eleven-days-awake.mp4",
       "kind": "short",
       "episode": "2026-12-24-eleven-days-awake",
@@ -1793,88 +1877,23 @@
       "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5506911310324742924"
     },
     {
-      "file": "videos/2026-12-23-build-a-drone.mp4",
+      "file": "videos/2026-12-29-build-a-tow-truck.mp4",
       "kind": "short",
-      "episode": "2026-12-23-build-a-drone",
+      "episode": "2026-12-29-build-a-tow-truck",
       "chapter": 0,
-      "title": "If you build a drone, don't forget the spin",
+      "title": "If you build a tow truck, don't forget to move over",
       "sources": [
-        "https://en.wikipedia.org/wiki/Quadcopter",
-        "https://ardupilot.org/copter/docs/high-loop-rate-tuning.html",
-        "https://www.hackster.io/news/this-drone-knows-where-it-is-without-gps-3672a3869fe8"
+        "https://en.wikipedia.org/wiki/Ernest_Holmes_Sr.",
+        "https://en.wikipedia.org/wiki/Tow_truck",
+        "https://www.mazdausa.com/static/manuals/2026/cx-5/contents/3817411979.html",
+        "https://engineerfix.com/what-is-a-rotator-truck-and-how-does-it-work/",
+        "https://www.codot.gov/safety/shift-into-safe-news/2025/november/study-shows-1-in-3-drivers-ignore-roadside-safety-laws-aaa"
       ],
       "status": "scheduled",
       "style": "build_up",
-      "scheduled_for": "2026-12-23T10:07:00-08:00",
-      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5205231679240122432"
-    },
-    {
-      "file": "videos/2026-12-24-build-a-concrete-truck.mp4",
-      "kind": "short",
-      "episode": "2026-12-24-build-a-concrete-truck",
-      "chapter": 0,
-      "title": "If you build a concrete truck, don't forget reverse",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Concrete_mixer",
-        "https://en.wikipedia.org/wiki/Archimedes%27_screw",
-        "https://ops.fhwa.dot.gov/freight/publications/brdg_frm_wghts",
-        "https://stacks.cdc.gov/view/cdc/174903"
-      ],
-      "status": "scheduled",
-      "style": "build_up",
-      "scheduled_for": "2026-12-24T10:07:00-08:00",
-      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=433813805443597215"
-    },
-    {
-      "file": "videos/2026-12-28-build-a-tower-crane.mp4",
-      "kind": "short",
-      "episode": "2026-12-28-build-a-tower-crane",
-      "chapter": 0,
-      "title": "If you build a tower crane, don't forget to let go",
-      "sources": [
-        "https://science.howstuffworks.com/transport/engines-equipment/tower-crane.htm",
-        "https://www.hse.gov.uk/safetybulletins/tower-crane-slew-brakes.htm",
-        "https://www.bigge.com/crane-charts/liebherr-280-ec-h/load-chart-specs/"
-      ],
-      "status": "scheduled",
-      "style": "build_up",
-      "scheduled_for": "2026-12-28T10:07:00-08:00",
-      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=6008667100769832619"
-    },
-    {
-      "file": "videos/2026-12-29-build-a-haul-truck.mp4",
-      "kind": "short",
-      "episode": "2026-12-29-build-a-haul-truck",
-      "chapter": 0,
-      "title": "If you build a mining truck, don't forget the toaster",
-      "sources": [
-        "https://www.komatsu.com/en/products/trucks/electric-drive-mining-trucks/980e-5/",
-        "https://www.constructionequipment.com/michelin-4",
-        "https://patents.justia.com/patent/8847524",
-        "https://www.freightwaves.com/news/moving-behemoths"
-      ],
-      "status": "scheduled",
-      "style": "build_up",
-      "scheduled_for": "2026-12-29T10:07:00-08:00",
-      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=4935573832383679652"
-    },
-    {
-      "file": "videos/2026-12-30-build-a-snowplow.mp4",
-      "kind": "short",
-      "episode": "2026-12-30-build-a-snowplow",
-      "chapter": 0,
-      "title": "If you build a snowplow, don't forget the beet juice",
-      "sources": [
-        "https://portal.ct.gov/-/media/dot/documents/dmaintenance/anatomyofaplowtruck.pdf",
-        "https://patents.google.com/patent/US5437113",
-        "https://publications.iowa.gov/26302/1/TN_Oct-Dec_2016.pdf",
-        "https://aashtojournal.transportation.org/?p=6588",
-        "https://ops.fhwa.dot.gov/weather/resources/publications/tech_briefs/cs027.htm"
-      ],
-      "status": "scheduled",
-      "style": "build_up",
-      "scheduled_for": "2026-12-30T10:07:00-08:00",
-      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3903267809386478904"
+      "scheduled_for": "2027-01-18T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8777392064582928789",
+      "voice": "kokoro (swap to Liam after Dec 27)"
     }
   ]
 }
