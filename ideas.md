@@ -121,4 +121,4 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 ## Phone, flying and tech myths, Dec 23 push
 - [x] can you open a plane door mid-flight? (8 psi, about 20,000 lb = 4 pickups; plug doors; Korea 2023 at 700 ft, court bill about $500k) (2027-01-04-open-plane-door)
 - [x] can your phone blow up a gas station? (no documented case; static from sliding off the car seat, almost 200 fires) (2027-01-05-phone-gas-station)
-- [ ] is your phone listening to you? (17,260 apps tested, no secret audio; screen recordings; FTC 2026 Active Listening; mic dots) (2027-01-06-phone-listening)
+- [x] is your phone listening to you? (17,260 apps tested, no secret audio; screen recordings; FTC 2026 Active Listening; mic dots) (2027-01-06-phone-listening)

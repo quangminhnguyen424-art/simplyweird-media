@@ -1910,6 +1910,22 @@
       "status": "ready",
       "style": "classic",
       "scheduled_for": "2027-01-05T20:07:00-08:00"
+    },
+    {
+      "file": "videos/2027-01-06-phone-listening.mp4",
+      "kind": "short",
+      "episode": "2027-01-06-phone-listening",
+      "chapter": 0,
+      "title": "Is your phone listening to you?",
+      "sources": [
+        "https://gizmodo.com/these-academics-spent-the-last-year-testing-whether-you-1826961188",
+        "https://ftc.gov/news-events/news/press-releases/2026/05/ftc-require-cox-media-group-two-other-firms-pay-nearly-1-million-settle-charges-they-deceived",
+        "https://support.apple.com/en-us/108331",
+        "https://source.android.com/docs/core/permissions/privacy-indicators"
+      ],
+      "status": "ready",
+      "style": "classic",
+      "scheduled_for": "2027-01-06T20:07:00-08:00"
     }
   ]
 }
