@@ -1,0 +1,200 @@
+[
+ {
+  "id": "hook",
+  "say": "Wave a red cape at a bull, and it goes crazy. Right?",
+  "sfx": [
+   {
+    "file": "swipe.wav",
+    "at": 0.4,
+    "gain": 0.5
+   },
+   {
+    "file": "rumble.wav",
+    "at": 1.6,
+    "gain": 0.4
+   },
+   {
+    "file": "buzzer.wav",
+    "at": 3.0,
+    "gain": 0.35
+   }
+  ]
+ },
+ {
+  "id": "cones",
+  "say": "Here's the problem. Your eyes have three kinds of color cells. A bull's eyes have only two. It's red green color blind.",
+  "sfx": [
+   {
+    "file": "pop.wav",
+    "at": 2.4,
+    "gain": 0.4
+   },
+   {
+    "file": "pop.wav",
+    "at": 2.9,
+    "gain": 0.4
+   },
+   {
+    "file": "pop.wav",
+    "at": 3.4,
+    "gain": 0.4
+   },
+   {
+    "file": "buzzer.wav",
+    "at": 5.6,
+    "gain": 0.35
+   }
+  ]
+ },
+ {
+  "id": "dull",
+  "say": "That bright red cape doesn't pop out for a bull the way it does for you. To a bull, it's just another dull color.",
+  "sfx": [
+   {
+    "file": "whoosh.wav",
+    "at": 1.2,
+    "gain": 0.4
+   }
+  ]
+ },
+ {
+  "id": "flags",
+  "say": "In 2007, the MythBusters put a real bull in a ring with three flags. Red, blue, and white.",
+  "sfx": [
+   {
+    "file": "pop.wav",
+    "at": 4.4,
+    "gain": 0.4
+   },
+   {
+    "file": "pop.wav",
+    "at": 4.9,
+    "gain": 0.4
+   },
+   {
+    "file": "pop.wav",
+    "at": 5.5,
+    "gain": 0.4
+   }
+  ]
+ },
+ {
+  "id": "all",
+  "say": "It charged all three. The color didn't matter.",
+  "sfx": [
+   {
+    "file": "thud.wav",
+    "at": 0.7,
+    "gain": 0.5
+   },
+   {
+    "file": "thud.wav",
+    "at": 1.3,
+    "gain": 0.5
+   },
+   {
+    "file": "thud.wav",
+    "at": 1.9,
+    "gain": 0.5
+   },
+   {
+    "file": "stamp.wav",
+    "at": 2.6,
+    "gain": 0.5
+   }
+  ],
+  "drop": true
+ },
+ {
+  "id": "dummies",
+  "say": "Then they dressed up dummies in red, blue, and white. The bull hit every one, and got to the red one last.",
+  "sfx": [
+   {
+    "file": "crunch.wav",
+    "at": 3.6,
+    "gain": 0.45
+   },
+   {
+    "file": "crunch.wav",
+    "at": 4.6,
+    "gain": 0.45
+   },
+   {
+    "file": "boing.wav",
+    "at": 5.8,
+    "gain": 0.4
+   }
+  ]
+ },
+ {
+  "id": "people",
+  "say": "Then the real test. A man in red stood perfectly still, while two cowboys moved around the ring.",
+  "sfx": [
+   {
+    "file": "tick.wav",
+    "at": 2.4,
+    "gain": 0.35
+   },
+   {
+    "file": "tick.wav",
+    "at": 3.4,
+    "gain": 0.35
+   }
+  ]
+ },
+ {
+  "id": "chase",
+  "say": "The bull went after the cowboys, and left the man in red alone. Three tests. Same answer every time.",
+  "sfx": [
+   {
+    "file": "rumble.wav",
+    "at": 0.6,
+    "gain": 0.45
+   },
+   {
+    "file": "ding.wav",
+    "at": 2.9,
+    "gain": 0.45
+   }
+  ],
+  "ding": true
+ },
+ {
+  "id": "move",
+  "say": "So what makes a bull charge? Movement. A cape that swings and snaps is a moving target.",
+  "sfx": [
+   {
+    "file": "swipe.wav",
+    "at": 2.8,
+    "gain": 0.5
+   },
+   {
+    "file": "snap.wav",
+    "at": 4.2,
+    "gain": 0.5
+   }
+  ]
+ },
+ {
+  "id": "why",
+  "say": "Then why is the cape red? Mostly tradition. And red hides stains.",
+  "sfx": [
+   {
+    "file": "click.wav",
+    "at": 2.6,
+    "gain": 0.4
+   }
+  ]
+ },
+ {
+  "id": "end",
+  "say": "So the bull isn't mad at the color. It's mad at whoever is waving it.",
+  "sfx": [
+   {
+    "file": "boing.wav",
+    "at": 3.4,
+    "gain": 0.4
+   }
+  ]
+ }
+]
