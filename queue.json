@@ -1806,7 +1806,7 @@
    "status": "scheduled",
    "style": "build_up",
    "scheduled_for": "2026-12-31T20:07:00-08:00",
-   "planner": ""
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1579682386699895786"
   }
  ]
 }
