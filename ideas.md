@@ -130,3 +130,4 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] why does water climb into a glass over a candle? (hot air leaves, then cools; vapor condenses; oxygen only a small part) (2027-01-09-candle-water-climbs)
 - [x] does a fan cool your room? (it cools skin, not air; motor adds heat; turn it off when you leave; CDC line at 90 F) (2027-01-10-fan-cool-room)
 - [x] do ostriches bury their heads in the sand? (turning eggs in a ground nest; Pliny; lying flat; 43 mph; 2-inch eyes) (2027-01-11-ostrich-head-in-sand)
+- [x] is old window glass slowly melting? (1 nm in a billion years; spun crown glass came out uneven; some panes thick on top) (2027-01-12-old-glass-flow)

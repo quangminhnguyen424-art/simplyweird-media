@@ -2025,9 +2025,26 @@
         "https://www.discoverwildlife.com/animal-facts/birds/do-ostriches-really-bury-their-heads-in-the-sand",
         "https://www.guinnessworldrecords.com/world-records/516760-largest-eyes-for-a-land-animal"
       ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2027-01-11T20:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8085762479485532785"
+    },
+    {
+      "file": "videos/2027-01-12-old-glass-flow.mp4",
+      "kind": "short",
+      "episode": "2027-01-12-old-glass-flow",
+      "chapter": 0,
+      "title": "is old window glass slowly melting?",
+      "sources": [
+        "https://pure.psu.edu/en/publications/viscous-flow-of-medieval-cathedral-glass/",
+        "https://www.psu.edu/news/research/story/researcher-uses-westminster-abbey-windows-shine-light-glass-myth",
+        "https://info.cmog.org/node/631",
+        "https://spark.iop.org/dont-go-flow"
+      ],
       "status": "ready",
       "style": "classic",
-      "scheduled_for": "2027-01-11T20:07:00-08:00"
+      "scheduled_for": "2027-01-12T20:07:00-08:00"
     }
   ]
 }
