@@ -1982,6 +1982,32 @@
       "status": "scheduled",
       "style": "classic",
       "scheduled_for": "2027-01-09T14:07:00-08:00"
+    },
+    {
+      "file": "videos/2027-01-10-trillion-grandparents.mp4",
+      "kind": "short",
+      "episode": "2027-01-10-trillion-grandparents",
+      "chapter": 0,
+      "title": "Your family tree is impossible",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pedigree_collapse",
+        "https://www.eurekalert.org/news-releases/920137"
+      ],
+      "status": "ready",
+      "style": "classic"
+    },
+    {
+      "file": "videos/2027-01-11-jump-through-earth.mp4",
+      "kind": "short",
+      "episode": "2027-01-11-jump-through-earth",
+      "chapter": 0,
+      "title": "What if you jumped through the Earth?",
+      "sources": [
+        "https://www.livescience.com/50312-how-long-to-fall-through-earth.html",
+        "https://en.wikipedia.org/wiki/Kola_Superdeep_Borehole"
+      ],
+      "status": "ready",
+      "style": "classic"
     }
   ]
 }
