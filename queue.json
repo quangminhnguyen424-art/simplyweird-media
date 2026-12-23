@@ -1798,6 +1798,24 @@
    "style": "build-up",
    "scheduled_for": "2027-01-01T10:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7575609104619846401"
+  },
+  {
+   "file": "videos/2027-01-02-build-a-tunnel-boring-machine.mp4",
+   "kind": "short",
+   "episode": "2027-01-02-build-a-tunnel-boring-machine",
+   "chapter": 0,
+   "title": "If you build a tunnel boring machine, don't forget the rings",
+   "sources": [
+    "https://tunnel.ita-aites.org/en/how-to-go-underground/construction-methods/mechanized-tunnelling/epbs-shield",
+    "https://blog.master-builders-solutions.com/en/earth-pressure-balance",
+    "https://www.historylink.org/file/10685",
+    "https://repository.tudelft.nl/record/uuid:9def2b0f-b3db-4cb0-9dc1-d0a77692e53d",
+    "https://en.wikipedia.org/wiki/Tunnel_boring_machine",
+    "https://en.wikipedia.org/wiki/Channel_Tunnel"
+   ],
+   "status": "scheduled",
+   "style": "build-up",
+   "scheduled_for": "2027-01-02T10:07:00-08:00"
   }
  ]
 }
