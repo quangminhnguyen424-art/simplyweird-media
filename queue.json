@@ -1818,6 +1818,22 @@
    "style": "build-up",
    "scheduled_for": "2026-12-30T08:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2879641654773891360"
+  },
+  {
+   "file": "videos/2026-12-31-build-a-deep-sea-sub.mp4",
+   "kind": "short",
+   "episode": "2026-12-31-build-a-deep-sea-sub",
+   "chapter": 0,
+   "title": "If you build a deep-sea sub, don't forget to drop the weights",
+   "sources": [
+    "https://www.whoi.edu/what-we-do/explore/underwater-vehicles/hov-alvin/",
+    "https://divediscover.whoi.edu",
+    "https://en.wikipedia.org/wiki/DSV_Alvin"
+   ],
+   "status": "scheduled",
+   "style": "build-up",
+   "scheduled_for": "2026-12-31T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5023934905177718038"
   }
  ]
 }
