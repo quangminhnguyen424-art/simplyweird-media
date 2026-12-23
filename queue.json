@@ -1944,6 +1944,22 @@
       "style": "classic",
       "scheduled_for": "2027-01-06T20:07:00-08:00",
       "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=4613774638972617526"
+    },
+    {
+      "file": "videos/2027-01-07-metal-colder-than-wood.mp4",
+      "kind": "short",
+      "episode": "2027-01-07-metal-colder-than-wood",
+      "chapter": 0,
+      "title": "is metal really colder than wood?",
+      "sources": [
+        "https://van.physics.illinois.edu/ask/listing/1829",
+        "https://hyperphysics.gsu.edu/hbase/thermo/woodmet.html",
+        "https://spark.iop.org/thermal-conductivity-metal-v-plastic",
+        "https://en.wikipedia.org/wiki/Space_Shuttle_thermal_protection_system"
+      ],
+      "status": "ready",
+      "style": "classic",
+      "scheduled_for": "2027-01-07T20:07:00-08:00"
     }
   ]
 }
