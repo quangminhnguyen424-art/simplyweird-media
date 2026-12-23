@@ -1940,6 +1940,19 @@
       "status": "scheduled",
       "style": "classic",
       "scheduled_for": "2027-01-06T14:07:00-08:00"
+    },
+    {
+      "file": "videos/2027-01-07-spend-a-trillion.mp4",
+      "kind": "short",
+      "episode": "2027-01-07-spend-a-trillion",
+      "chapter": 0,
+      "title": "Can you spend a trillion dollars?",
+      "sources": [
+        "https://hypertextbook.com/facts/1999/DeneneWilliams.shtml",
+        "https://www.independent.org/article/2026/10/20/size-national-debt/"
+      ],
+      "status": "ready",
+      "style": "classic"
     }
   ]
 }
