@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T14:40:00-08:00",
+  "updated": "2026-12-23T19:40:00-08:00",
   "day": 13,
   "started": "2026-12-11",
   "medians": {
@@ -19,7 +19,7 @@
       "score": 85,
       "real": null,
       "test": 85,
-      "videos": 2,
+      "videos": 3,
       "status": "mới",
       "lessons": [
         "Chỉ cho ngoại lệ 4.5 s khi escalator giữ người xem ở giây 3 bằng hoặc hơn và xem TB ≥ 7 s, chênh dưới 10 điểm thì chạy thêm một cặp video things nữa."
@@ -27,7 +27,8 @@
       "brief_vi": "Phân xử bằng phép thử rẻ nhất: cho chạy cả hai cách trên hai video và nói trước con số sẽ quyết định.",
       "credits": [
         "2026-12-29-build-a-tow-truck",
-        "2026-12-30-get-a-tattoo"
+        "2026-12-30-get-a-tattoo",
+        "2026-12-30-hair-after-death"
       ]
     },
     {
@@ -67,7 +68,7 @@
       "score": 65,
       "real": 42,
       "test": 88,
-      "videos": 14,
+      "videos": 15,
       "status": "giữ ghế",
       "lessons": [
         "Hai video 22/12 đều ghi mẫu và mốc nội bộ (Towed Backward 2,18 triệu, xe rác 1.837 view Facebook) nhưng điểm thật của ghế xuống 42 vì 3 bài TikTok 21/12 chỉ 0-2 view: tách lỗi phân phối TikTok khỏi đánh giá đề tài trước khi đổi công thức.",
@@ -91,7 +92,8 @@
         "2026-12-25-build-a-school-bus",
         "2026-12-27-bulls-hate-red",
         "2026-12-29-build-a-tow-truck",
-        "2026-12-30-get-a-tattoo"
+        "2026-12-30-get-a-tattoo",
+        "2026-12-30-hair-after-death"
       ]
     },
     {
@@ -105,7 +107,7 @@
       "score": 67,
       "real": 47,
       "test": 86,
-      "videos": 13,
+      "videos": 14,
       "status": "giữ ghế",
       "lessons": [
         "Video xe buýt bỏ số \"70 lần an toàn hơn\" vì nguồn so với teen tự lái, không phải với xe hơi nói chung: mỗi số so sánh phải ghi rõ so với cái gì như trong nguồn.",
@@ -128,7 +130,8 @@
         "2026-12-25-build-a-school-bus",
         "2026-12-27-bulls-hate-red",
         "2026-12-29-build-a-tow-truck",
-        "2026-12-30-get-a-tattoo"
+        "2026-12-30-get-a-tattoo",
+        "2026-12-30-hair-after-death"
       ]
     },
     {
@@ -142,7 +145,7 @@
       "score": 67,
       "real": 43,
       "test": 90,
-      "videos": 21,
+      "videos": 22,
       "status": "mới",
       "lessons": [
         "Video xe tải lấy 22,2% và 1,2% từ bảng A1 báo cáo NHTSA 811 366, còn số do công ty tự công bố thì đọc là \"UPS says\": ghi số bảng cho số liệu nhà nước, gán người nói cho số tự công bố.",
@@ -173,7 +176,8 @@
         "2026-12-26-hold-dry-ice",
         "2026-12-26-goldfish-memory-myth",
         "2026-12-29-build-a-tow-truck",
-        "2026-12-30-get-a-tattoo"
+        "2026-12-30-get-a-tattoo",
+        "2026-12-30-hair-after-death"
       ]
     },
     {
@@ -187,7 +191,7 @@
       "score": 70,
       "real": 49,
       "test": 90,
-      "videos": 19,
+      "videos": 20,
       "status": "mới",
       "lessons": [
         "Câu mở thang cuốn đo 4,4 giây, vượt mốc 4 giây, và bị giữ lại: lượt sau đo trước khi khoá, quá 4 giây thì cắt chữ chứ không xin ngoại lệ.",
@@ -216,7 +220,8 @@
         "2026-12-25-build-a-school-bus",
         "2026-12-27-bulls-hate-red",
         "2026-12-29-build-a-tow-truck",
-        "2026-12-30-get-a-tattoo"
+        "2026-12-30-get-a-tattoo",
+        "2026-12-30-hair-after-death"
       ]
     },
     {
@@ -345,7 +350,7 @@
       "score": 67,
       "real": 46,
       "test": 88,
-      "videos": 27,
+      "videos": 28,
       "status": "giữ ghế",
       "lessons": [
         "Ngày thứ tư liền phải sửa sau ảnh tĩnh (bậc bị vách che, dép đè vách thép, camera xe buýt chui vào hàng cây, cần dừng quay ngược): chạy bảng ảnh tĩnh ngay sau bản dựng đầu, trước khi làm tiếng.",
@@ -382,7 +387,8 @@
         "2026-12-25-build-a-school-bus",
         "2026-12-27-bulls-hate-red",
         "2026-12-29-build-a-tow-truck",
-        "2026-12-30-get-a-tattoo"
+        "2026-12-30-get-a-tattoo",
+        "2026-12-30-hair-after-death"
       ]
     },
     {
@@ -664,7 +670,7 @@
       "score": 66,
       "real": 44,
       "test": 88,
-      "videos": 34,
+      "videos": 35,
       "status": "giữ ghế",
       "lessons": [
         "Bản đầu video xe buýt được duyệt với đỉnh -0,8 dB, vượt luật -1 dBTP (bản lồng tiếng lại đo -1,3 dBTP, đạt): đọc true peak trên bản cuối và trả lại mix nếu cao hơn -1, kể cả khi bảng hình sạch.",
@@ -675,7 +681,6 @@
       ],
       "brief_vi": "Chấm đậu/rớt cho bản render. Video rớt thì sửa hoặc thay bằng video dự phòng, không bao giờ đăng.",
       "credits": [
-        "2026-12-17-renter-ana-part-two",
         "2026-12-17-phone-in-rice-myth",
         "2026-12-18-waterproof-phone-myth",
         "2026-12-18-ice-melts-slower-salt-water",
@@ -704,7 +709,8 @@
         "2026-12-25-build-a-school-bus",
         "2026-12-27-bulls-hate-red",
         "2026-12-29-build-a-tow-truck",
-        "2026-12-30-get-a-tattoo"
+        "2026-12-30-get-a-tattoo",
+        "2026-12-30-hair-after-death"
       ]
     },
     {
@@ -814,48 +820,6 @@
     }
   ],
   "chat": [
-    {
-      "t": "2026-12-19T22:35:00Z",
-      "thread": "Video 2026-12-24-eleven-days-awake",
-      "frm": "motion",
-      "text": "Host Higgsfield vẫn bị chặn nên toàn bộ vẽ code: nhân vật Kid tái dùng được, cắt cảnh 1,5-3 giây, không dùng SVG blur."
-    },
-    {
-      "t": "2026-12-19T22:35:00Z",
-      "thread": "Video 2026-12-24-eleven-days-awake",
-      "frm": "qa",
-      "text": "Đã xem sheet 2 khung/giây toàn video: không lỗi lặp khung, chữ không đè phụ đề, âm -14,2 LUFS, đỉnh -1,4 dB."
-    },
-    {
-      "t": "2026-12-20T03:34:00Z",
-      "thread": "Video 2026-12-24-heat-through-your-head",
-      "frm": "trend",
-      "text": "Lượt 19:23 kiểu cũ: huyền thoại \"mất nửa thân nhiệt qua đầu\". Mùa lạnh, ai cũng từng nghe câu này."
-    },
-    {
-      "t": "2026-12-20T03:34:00Z",
-      "thread": "Video 2026-12-24-heat-through-your-head",
-      "frm": "hook",
-      "text": "Câu mở 4,3 giây: \"You lose half your body heat through your head? Nope. Not even close.\" Dấu NOPE đóng ở giây 2,4."
-    },
-    {
-      "t": "2026-12-20T03:34:00Z",
-      "thread": "Video 2026-12-24-heat-through-your-head",
-      "frm": "script",
-      "text": "12 câu, 76 giây: sổ tay quân đội 40-45%, thí nghiệm áo bông chỉ hở đầu, đầu chỉ 7% da, BMJ 2008 7-10%, câu đùa không mặc quần, rồi cú lật: ngâm đầu nước 17 °C chỉ +10% nhiệt mất nhưng thân nhiệt lõi giảm nhanh hơn 42%."
-    },
-    {
-      "t": "2026-12-20T03:34:00Z",
-      "thread": "Video 2026-12-24-heat-through-your-head",
-      "frm": "factcheck",
-      "text": "Nguồn: Live Science, grough (trích BMJ 2008), tóm tắt Pretorius 2006 trên PubMed. Giữ chữ \"likely\" cho nguồn gốc thập niên 1950; không nói cơ chế của con số 42%."
-    },
-    {
-      "t": "2026-12-20T03:34:00Z",
-      "thread": "Video 2026-12-24-heat-through-your-head",
-      "frm": "motion",
-      "text": "Toàn bộ vẽ phẳng bằng code + Huh; host Higgsfield vẫn bị chặn nên 0 credits."
-    },
     {
       "t": "2026-12-20T03:34:00Z",
       "thread": "Video 2026-12-24-heat-through-your-head",
@@ -1533,6 +1497,48 @@
       "thread": "Video 2026-12-30-get-a-tattoo",
       "frm": "qa",
       "text": "Sửa: lớp mỡ vàng làm phụ đề trắng khó đọc, cắt ngắn lớp mỡ và thêm nền tối cho nhãn; cắt 0,8 giây đuôi tối. 53,3 giây, -14,3 LUFS, đỉnh -1,3 dB."
+    },
+    {
+      "t": "2026-12-23T19:40:00-08:00",
+      "thread": "Video 2026-12-30-hair-after-death",
+      "frm": "showrunner",
+      "text": "Ca 19:23 kiểu classic: tóc và móng có mọc tiếp sau khi chết? Hẹn 17:07 PT 18/1. Higgsfield vẫn bị chặn, vẽ toàn bộ bằng code."
+    },
+    {
+      "t": "2026-12-23T19:40:00-08:00",
+      "thread": "Video 2026-12-30-hair-after-death",
+      "frm": "trend",
+      "text": "Lầm tưởng cơ thể kiểu 'myth busted' là nhóm classic có nhiều view nhất (pin 0%, nước nóng đông nhanh). Chủ đề này chưa có trong lịch."
+    },
+    {
+      "t": "2026-12-23T19:40:00-08:00",
+      "thread": "Video 2026-12-30-hair-after-death",
+      "frm": "research",
+      "text": "Nguồn: BMJ 2007 'Medical myths', Live Science (0,1 mm/ngày, cần glucose), Science Focus (có thể mọc rất ít ngay sau khi chết)."
+    },
+    {
+      "t": "2026-12-23T19:40:00-08:00",
+      "thread": "Video 2026-12-30-hair-after-death",
+      "frm": "factcheck",
+      "text": "Sửa: không nói 'tim ngừng là hết mọc ngay' vì một số tế bào sống lâu hơn chút; đổi thành 'nhiên liệu cạn dần'. Thẻ tín dụng dày 0,76 mm theo chuẩn ISO."
+    },
+    {
+      "t": "2026-12-23T19:40:00-08:00",
+      "thread": "Video 2026-12-30-hair-after-death",
+      "frm": "hook",
+      "text": "Mở bằng câu khẳng định sai rồi lật ngay: 'Creepy. And completely false.'"
+    },
+    {
+      "t": "2026-12-23T19:40:00-08:00",
+      "thread": "Video 2026-12-30-hair-after-death",
+      "frm": "motion",
+      "text": "9 cảnh: ngón tay nhìn ngang có nếp da lùi lại, nhà máy tế bào móng, máy đo tim, so sánh sống/khô với cả râu cằm, thước mm và thẻ tín dụng, danh sách BMJ."
+    },
+    {
+      "t": "2026-12-23T19:40:00-08:00",
+      "thread": "Video 2026-12-30-hair-after-death",
+      "frm": "qa",
+      "text": "Sửa: chữ 'NOTHING GROWS' bị cắt hai mép, giảm cỡ chữ; cằm đè lên ngón tay ở cảnh so sánh, dời xuống; cắt 0,75 giây đuôi tối. 65,5 giây, -14,2 LUFS."
     }
   ],
   "tryouts": [
