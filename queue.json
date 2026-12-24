@@ -1830,6 +1830,23 @@
       "voice": "kokoro (swap to Liam after Dec 27)"
     },
     {
+      "file": "videos/2026-12-30-hair-after-death.mp4",
+      "kind": "short",
+      "episode": "2026-12-30-hair-after-death",
+      "chapter": 0,
+      "title": "Do your hair and nails keep growing after you die?",
+      "sources": [
+        "https://www.livescience.com/32174-do-hair-and-nails-keep-growing-after-death.html",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC2151163/",
+        "https://www.sciencefocus.com/the-human-body/do-fingernails-and-hair-really-keep-growing-after-death/"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2027-01-18T17:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6910864715340689952",
+      "voice": "kokoro (swap to Liam after Dec 27)"
+    },
+    {
       "file": "videos/2026-12-23-fridge-never-stops.mp4",
       "kind": "short",
       "episode": "2026-12-23-fridge-never-stops",
