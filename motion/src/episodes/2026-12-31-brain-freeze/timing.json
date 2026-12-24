@@ -1,0 +1,47 @@
+[
+ {
+  "id": "hook",
+  "say": "What happens in your head when you get brain freeze?",
+  "dur": 2.705
+ },
+ {
+  "id": "cold",
+  "say": "You take a huge gulp of a slushie. It hits the roof of your mouth, ice cold.",
+  "dur": 4.648
+ },
+ {
+  "id": "squeeze",
+  "say": "Right there are tiny blood vessels. The cold makes them squeeze tight, to hold on to your heat.",
+  "dur": 5.592
+ },
+ {
+  "id": "rush",
+  "say": "Then they snap back open, and warm blood comes rushing in.",
+  "dur": 3.532
+ },
+ {
+  "id": "artery",
+  "say": "Harvard scientists had thirteen people sip ice water. Blood flow surged through an artery right behind their eyes.",
+  "dur": 7.669
+ },
+ {
+  "id": "pressure",
+  "say": "Your skull is a closed box. More blood means more pressure. And a big nerve in your face sends the alarm.",
+  "dur": 6.675
+ },
+ {
+  "id": "forehead",
+  "say": "But it reports the pain in the wrong place. Your mouth is cold, and your forehead hurts.",
+  "dur": 5.091
+ },
+ {
+  "id": "fix",
+  "say": "So press your tongue to the roof of your mouth to warm it up. It usually passes in seconds.",
+  "dur": 5.309
+ },
+ {
+  "id": "end",
+  "say": "Your brain never froze. It just got too much warm blood.",
+  "dur": 3.522
+ }
+]
