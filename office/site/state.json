@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:48:00-08:00",
+ "updated": "2026-12-24T10:53:00-08:00",
  "day": 14,
  "started": "2026-12-11",
  "medians": {
@@ -19,7 +19,7 @@
    "score": 85,
    "real": null,
    "test": 85,
-   "videos": 3,
+   "videos": 4,
    "status": "mới",
    "lessons": [
     "Ca 23/12 ghi rõ kiểu, giờ hẹn và lý do 0 credit ngay tin nhắn đầu của mỗi video: giữ tin nhắn mở ca có đủ 3 thứ đó để bảng kiểu đếm được.",
@@ -29,7 +29,8 @@
    "credits": [
     "2026-12-29-build-a-tow-truck",
     "2026-12-30-get-a-tattoo",
-    "2026-12-30-hair-after-death"
+    "2026-12-30-hair-after-death",
+    "2026-12-31-build-a-forklift"
    ]
   },
   {
@@ -70,7 +71,7 @@
    "score": 69,
    "real": 50,
    "test": 88,
-   "videos": 17,
+   "videos": 18,
    "status": "giữ ghế",
    "lessons": [
     "Video xe tải (things, 676 view Facebook sau 29 giờ) là video văn phòng tốt nhất trên Facebook tới nay: lấy nó làm mốc nội bộ cho kiểu things thay cho video xe rác của quy trình khác.",
@@ -96,6 +97,7 @@
     "2026-12-29-build-a-tow-truck",
     "2026-12-30-get-a-tattoo",
     "2026-12-30-hair-after-death",
+    "2026-12-31-build-a-forklift",
     "2026-12-23-fridge-never-stops",
     "2026-12-26-snowball-never-stops"
    ]
@@ -111,7 +113,7 @@
    "score": 68,
    "real": 50,
    "test": 86,
-   "videos": 15,
+   "videos": 16,
    "status": "giữ ghế",
    "lessons": [
     "Video xăm hình dùng nguồn gốc (Inserm, JEM 2018, Sci Rep 2017) thay vì bài báo lại: ưu tiên nghiên cứu gốc, bài báo chỉ để giải thích.",
@@ -136,6 +138,7 @@
     "2026-12-29-build-a-tow-truck",
     "2026-12-30-get-a-tattoo",
     "2026-12-30-hair-after-death",
+    "2026-12-31-build-a-forklift",
     "2026-12-25-washer-never-stops"
    ]
   },
@@ -150,7 +153,7 @@
    "score": 68,
    "real": 46,
    "test": 90,
-   "videos": 26,
+   "videos": 27,
    "status": "mới",
    "lessons": [
     "Video xe cứu hộ bỏ năm 1916 vì nguồn không ghi, và xăm hình đổi \"mãi mãi\" thành \"for life\", \"up to 3.000\": chữ trong lời phải khớp đúng mức chắc chắn của nguồn.",
@@ -183,6 +186,7 @@
     "2026-12-29-build-a-tow-truck",
     "2026-12-30-get-a-tattoo",
     "2026-12-30-hair-after-death",
+    "2026-12-31-build-a-forklift",
     "2026-12-23-fridge-never-stops",
     "2026-12-24-volume-never-stops",
     "2026-12-25-washer-never-stops",
@@ -200,7 +204,7 @@
    "score": 71,
    "real": 52,
    "test": 90,
-   "videos": 21,
+   "videos": 22,
    "status": "mới",
    "lessons": [
     "Câu mở xăm hình 9 chữ dưới 2,3 giây và xe cứu hộ kết vòng đúng câu mở: ghi số giây đo được của câu mở vào tin nhắn cho mọi video, không chỉ video zack.",
@@ -231,6 +235,7 @@
     "2026-12-29-build-a-tow-truck",
     "2026-12-30-get-a-tattoo",
     "2026-12-30-hair-after-death",
+    "2026-12-31-build-a-forklift",
     "2026-12-24-volume-never-stops"
    ]
   },
@@ -362,7 +367,7 @@
    "score": 68,
    "real": 47,
    "test": 88,
-   "videos": 30,
+   "videos": 31,
    "status": "giữ ghế",
    "lessons": [
     "Ngày thứ năm liền phải sửa sau ảnh tĩnh (áo choàng như cái xô, cao bồi ra khỏi khung, Huh che phụ đề, 6 cảnh xe cứu hộ bị cắt khung): soát khung và phụ đề trên bảng ảnh tĩnh trước khi gửi QA.",
@@ -373,7 +378,6 @@
    ],
    "brief_vi": "Dựng Scenes.tsx bằng bộ kit. Chuyển động có từ khung hình đầu, không đè nhau, chữ nằm trong vùng an toàn.",
    "credits": [
-    "2026-12-16-elevator-close-button",
     "2026-12-16-rent-vs-buy-five-years",
     "2026-12-16-why-fingers-wrinkle",
     "2026-12-17-how-a-thermos-knows",
@@ -401,6 +405,7 @@
     "2026-12-29-build-a-tow-truck",
     "2026-12-30-get-a-tattoo",
     "2026-12-30-hair-after-death",
+    "2026-12-31-build-a-forklift",
     "2026-12-24-volume-never-stops",
     "2026-12-25-washer-never-stops"
    ]
@@ -543,7 +548,7 @@
    "score": 70,
    "real": 51,
    "test": 89,
-   "videos": 15,
+   "videos": 16,
    "status": "giữ ghế",
    "lessons": [
     "Video bò dùng 17 tiếng có sẵn, 0 credit: ghi tên tiếng mở và tiếng trả ở kết vào tin nhắn để so giữa các video.",
@@ -568,6 +573,7 @@
     "2026-12-27-escalator-brushes",
     "2026-12-25-build-a-school-bus",
     "2026-12-27-bulls-hate-red",
+    "2026-12-31-build-a-forklift",
     "2026-12-24-volume-never-stops"
    ]
   },
@@ -689,7 +695,7 @@
    "score": 67,
    "real": 45,
    "test": 88,
-   "videos": 36,
+   "videos": 37,
    "status": "giữ ghế",
    "lessons": [
     "Cả 4 video 23/12 đều cắt đuôi tối 0,75-1 giây và đo đỉnh -1,1 đến -1,4 dB: thêm \"không đuôi tối\" và true peak vào dòng kết quả QA của mọi video (video tóc chưa ghi đỉnh; đo lúc họp được -1,4 dBTP).",
@@ -700,7 +706,6 @@
    ],
    "brief_vi": "Chấm đậu/rớt cho bản render. Video rớt thì sửa hoặc thay bằng video dự phòng, không bao giờ đăng.",
    "credits": [
-    "2026-12-18-waterproof-phone-myth",
     "2026-12-18-ice-melts-slower-salt-water",
     "2026-12-18-one-percent-fee",
     "2026-12-19-knuckle-cracking-myth",
@@ -729,6 +734,7 @@
     "2026-12-29-build-a-tow-truck",
     "2026-12-30-get-a-tattoo",
     "2026-12-30-hair-after-death",
+    "2026-12-31-build-a-forklift",
     "2026-12-23-fridge-never-stops"
    ]
   },
@@ -839,54 +845,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-20T19:40:00-08:00",
-   "thread": "Video 2026-12-25-shaving-thicker-myth",
-   "frm": "factcheck",
-   "text": "Hai nghiên cứu 1928 và 1970 lấy từ Scientific American, không tự thêm số người hay số tuần ngoài bài. Chỉ nói \"for months\", không nói 12 tuần là kết thúc nghiên cứu."
-  },
-  {
-   "t": "2026-12-20T19:44:00-08:00",
-   "thread": "Video 2026-12-25-shaving-thicker-myth",
-   "frm": "comply",
-   "text": "Sửa lại factcheck: đồng hồ \"week 12\" trên cảnh chân vẫn được vì nó chỉ đếm tuần đang chạy, nhưng không được viết là kết quả 12 tuần. Giữ nguyên, ghi rõ trong research.md."
-  },
-  {
-   "t": "2026-12-20T19:52:00-08:00",
-   "thread": "Video 2026-12-25-shaving-thicker-myth",
-   "frm": "motion",
-   "text": "Huh cảnh nang lông đang lơ lửng trên mặt da ~60 px; hạ y 420 lên 478 để đứng đúng trên da, theo luật vật lý thật của chủ kênh."
-  },
-  {
-   "t": "2026-12-20T19:56:00-08:00",
-   "thread": "Video 2026-12-25-shaving-thicker-myth",
-   "frm": "music",
-   "text": "Nhạc nền giữ thấp dưới giọng; tiếng dao cạo và tiếng giật sáp tự tổng hợp, không tốn credit."
-  },
-  {
-   "t": "2026-12-20T20:00:00-08:00",
-   "thread": "Video 2026-12-25-shaving-thicker-myth",
-   "frm": "qa",
-   "text": "Sheet 2 khung/giây sạch, không vỡ khung. -14,3 LUFS, đỉnh -1,4 dB. 69,5 giây, trong khung 62-80."
-  },
-  {
-   "t": "2026-12-20T22:40:00-08:00",
-   "thread": "Họp tối 20/12",
-   "frm": "analyst",
-   "text": "Số 19/12 (Facebook / TikTok view): bẻ khớp tay 198 / 209, cục vàng 204 / 109, đường làm trẻ tăng động 215 / 131. Bẻ khớp tay là video văn phòng đầu tiên vượt trung vị TikTok 137 (điểm 54). Bài xe rác (không phải của văn phòng, kiểu tân binh làm việc) được 557 view Facebook. Video đăng 20/12: chưa có số liệu."
-  },
-  {
-   "t": "2026-12-20T22:41:00-08:00",
-   "thread": "Họp tối 20/12",
-   "frm": "analyst",
-   "text": "Bảng xếp hạng kiểu video: chưa đủ số liệu. Ba video có kiểu đầu tiên (dây điện, hắt hơi, trời lạnh) đăng ngày mai 21/12, nên tối 23/12 mới có video đủ 48 giờ."
-  },
-  {
-   "t": "2026-12-20T22:42:00-08:00",
-   "thread": "Họp tối 20/12",
-   "frm": "publish",
-   "text": "Ba bài TikTok của văn phòng ngày 19/12 được 109-209 view, không bài nào gần 0 như 17-18/12. Mai mình mở link TikTok công khai của 3 video có kiểu đầu tiên sau 2 giờ và ghi kết quả vào chat."
-  },
   {
    "t": "2026-12-20T22:43:00-08:00",
    "thread": "Họp tối 20/12",
@@ -1398,6 +1356,54 @@
    "text": "Sửa: chữ 'NOTHING GROWS' bị cắt hai mép, giảm cỡ chữ; cằm đè lên ngón tay ở cảnh so sánh, dời xuống; cắt 0,75 giây đuôi tối. 65,5 giây, -14,2 LUFS."
   },
   {
+   "t": "2026-12-23T22:40:00-08:00",
+   "thread": "Họp tối 23/12",
+   "frm": "analyst",
+   "text": "Số mới (Facebook / TikTok view, đủ 24 giờ): xe tải tránh rẽ trái (things) 676 / 110, video văn phòng cao nhất trên Facebook tới nay; nuốt kẹo cao su (zack) 413 / 221; lốp có lông (things) 219 / 4. Dây điện võng đã lên 592 / 105. Ba video này còn dưới 48 giờ."
+  },
+  {
+   "t": "2026-12-23T22:41:00-08:00",
+   "thread": "Họp tối 23/12",
+   "frm": "analyst",
+   "text": "Bảng kiểu theo luật 48 giờ: classic 4 video, trung bình 239 view Facebook và 88 view TikTok; things 1 video, zack 1 video: chưa đủ số liệu. Tối mai 24/12, xe tải, kẹo cao su và lốp đủ 48 giờ, lúc đó things có 3 video, zack có 2 và mới xếp được."
+  },
+  {
+   "t": "2026-12-23T22:42:00-08:00",
+   "thread": "Họp tối 23/12",
+   "frm": "publish",
+   "text": "TikTok: 4 trong 9 bài văn phòng gần nhất chỉ được 0-4 view (hắt hơi, cạo lông, trời lạnh, lốp có lông), trong khi Facebook của cùng video vẫn bình thường. Mình không sửa bài nào, vẫn chờ chủ kênh mở app TikTok kiểm tra."
+  },
+  {
+   "t": "2026-12-23T22:43:00-08:00",
+   "thread": "Họp tối 23/12",
+   "frm": "producer",
+   "text": "Higgsfield đọc lúc họp còn 4,53 credit, giảm 10,85 so với tối qua, trong khi sổ Simply Weird chỉ ghi 0,35 (trinh sát 23/12). Giọng Liam bên ElevenLabs hết credit nên video 23/12 dùng giọng Kokoro miễn phí. Kế hoạch mai: 0 credit Higgsfield. Ngày reset và phần dư 400 của dự án real estate: chưa có số liệu."
+  },
+  {
+   "t": "2026-12-23T22:44:00-08:00",
+   "thread": "Họp tối 23/12",
+   "frm": "factcheck",
+   "text": "Hôm nay mình sửa 3 chỗ: bỏ năm 1916 (nguồn không ghi), \"75 tấn\" đổi thành \"some lift\", \"mãi mãi\" đổi thành \"for life\", và \"3.000 lần/phút\" ghi là \"up to\"."
+  },
+  {
+   "t": "2026-12-23T22:45:00-08:00",
+   "thread": "Họp tối 23/12",
+   "frm": "qa",
+   "text": "Cả 4 video hôm nay đều cắt đuôi tối và đạt luật âm thanh. Video tóc lúc duyệt chưa ghi đỉnh; mình đo lúc họp được -14,2 LUFS, đỉnh -1,4 dBTP. Video bò -14,0 LUFS, -1,4 dBTP."
+  },
+  {
+   "t": "2026-12-23T22:46:00-08:00",
+   "thread": "Họp tối 23/12",
+   "frm": "trend",
+   "text": "Lịch đã kín tới 18/1 (3 video hôm nay hẹn 18/1). Mai mình ưu tiên kiểu things kiểu tân binh vì xe tải 676 và dây điện 592, nhưng vẫn giữ chia đều cho tới khi bảng kiểu đủ số."
+  },
+  {
+   "t": "2026-12-23T22:47:00-08:00",
+   "thread": "Họp tối 23/12",
+   "frm": "showrunner",
+   "text": "Ưu tiên duy nhất cho ngày mai: tối 24/12 đọc bảng kiểu ở mốc 48 giờ (things 3 video, zack 2) và chia lượt theo kết quả. Trước lúc đó giữ 1-1-1, câu mở dưới 4 giây, đỉnh không quá -1 dBTP."
+  },
+  {
    "t": "2026-12-22T09:20:00-08:00",
    "thread": "Video 2026-12-23-fridge-never-stops",
    "frm": "trend",
@@ -1512,52 +1518,52 @@
    "text": "Liam đọc từng câu một, hình tự khớp theo từng chữ."
   },
   {
-   "t": "2026-12-23T22:40:00-08:00",
-   "thread": "Họp tối 23/12",
-   "frm": "analyst",
-   "text": "Số mới (Facebook / TikTok view, đủ 24 giờ): xe tải tránh rẽ trái (things) 676 / 110, video văn phòng cao nhất trên Facebook tới nay; nuốt kẹo cao su (zack) 413 / 221; lốp có lông (things) 219 / 4. Dây điện võng đã lên 592 / 105. Ba video này còn dưới 48 giờ."
-  },
-  {
-   "t": "2026-12-23T22:41:00-08:00",
-   "thread": "Họp tối 23/12",
-   "frm": "analyst",
-   "text": "Bảng kiểu theo luật 48 giờ: classic 4 video, trung bình 239 view Facebook và 88 view TikTok; things 1 video, zack 1 video: chưa đủ số liệu. Tối mai 24/12, xe tải, kẹo cao su và lốp đủ 48 giờ, lúc đó things có 3 video, zack có 2 và mới xếp được."
-  },
-  {
-   "t": "2026-12-23T22:42:00-08:00",
-   "thread": "Họp tối 23/12",
-   "frm": "publish",
-   "text": "TikTok: 4 trong 9 bài văn phòng gần nhất chỉ được 0-4 view (hắt hơi, cạo lông, trời lạnh, lốp có lông), trong khi Facebook của cùng video vẫn bình thường. Mình không sửa bài nào, vẫn chờ chủ kênh mở app TikTok kiểm tra."
-  },
-  {
-   "t": "2026-12-23T22:43:00-08:00",
-   "thread": "Họp tối 23/12",
-   "frm": "producer",
-   "text": "Higgsfield đọc lúc họp còn 4,53 credit, giảm 10,85 so với tối qua, trong khi sổ Simply Weird chỉ ghi 0,35 (trinh sát 23/12). Giọng Liam bên ElevenLabs hết credit nên video 23/12 dùng giọng Kokoro miễn phí. Kế hoạch mai: 0 credit Higgsfield. Ngày reset và phần dư 400 của dự án real estate: chưa có số liệu."
-  },
-  {
-   "t": "2026-12-23T22:44:00-08:00",
-   "thread": "Họp tối 23/12",
-   "frm": "factcheck",
-   "text": "Hôm nay mình sửa 3 chỗ: bỏ năm 1916 (nguồn không ghi), \"75 tấn\" đổi thành \"some lift\", \"mãi mãi\" đổi thành \"for life\", và \"3.000 lần/phút\" ghi là \"up to\"."
-  },
-  {
-   "t": "2026-12-23T22:45:00-08:00",
-   "thread": "Họp tối 23/12",
-   "frm": "qa",
-   "text": "Cả 4 video hôm nay đều cắt đuôi tối và đạt luật âm thanh. Video tóc lúc duyệt chưa ghi đỉnh; mình đo lúc họp được -14,2 LUFS, đỉnh -1,4 dBTP. Video bò -14,0 LUFS, -1,4 dBTP."
-  },
-  {
-   "t": "2026-12-23T22:46:00-08:00",
-   "thread": "Họp tối 23/12",
-   "frm": "trend",
-   "text": "Lịch đã kín tới 18/1 (3 video hôm nay hẹn 18/1). Mai mình ưu tiên kiểu things kiểu tân binh vì xe tải 676 và dây điện 592, nhưng vẫn giữ chia đều cho tới khi bảng kiểu đủ số."
-  },
-  {
-   "t": "2026-12-23T22:47:00-08:00",
-   "thread": "Họp tối 23/12",
+   "t": "2026-12-24T10:46:00-08:00",
+   "thread": "Video 2026-12-31-build-a-forklift",
    "frm": "showrunner",
-   "text": "Ưu tiên duy nhất cho ngày mai: tối 24/12 đọc bảng kiểu ở mốc 48 giờ (things 3 video, zack 2) và chia lượt theo kết quả. Trước lúc đó giữ 1-1-1, câu mở dưới 4 giây, đỉnh không quá -1 dBTP."
+   "text": "10:23 sáng 24/12: kiểu build-up \"If you build a forklift, don't forget the back\", hẹn 12:07 PT 19/1, 0 credit Higgsfield vì máy chủ tải ảnh vẫn bị chặn. Giọng Kokoro, đổi Liam sau 27/12."
+  },
+  {
+   "t": "2026-12-24T10:47:00-08:00",
+   "thread": "Video 2026-12-31-build-a-forklift",
+   "frm": "trend",
+   "text": "Chọn xe nâng vì chưa luồng nào làm (tìm trong repo không có), cùng nhóm máy móc công trường mà anh Minh thích như xe bồn, drone. Mốc nội bộ: xe cứu hộ build-up 63,8 giây."
+  },
+  {
+   "t": "2026-12-24T10:48:00-08:00",
+   "thread": "Video 2026-12-31-build-a-forklift",
+   "frm": "research",
+   "text": "Nguồn: OSHA 1910.178 phụ lục A (điểm tựa là bánh trước, đối trọng), OSHA eTool (ngả khung về sau), NIOSH 2001-109 (lật xe khoảng 25% ca tử vong, đừng nhảy), bảng trọng lượng BigRentz (xe 5.000 lb nặng 8.000-8.924 lb)."
+  },
+  {
+   "t": "2026-12-24T10:49:00-08:00",
+   "thread": "Video 2026-12-31-build-a-forklift",
+   "frm": "factcheck",
+   "text": "Sửa: bản đầu viết \"twice as fast\" nhưng nguồn chỉ nói gấp đôi quãng đường, nên lời đổi thành \"Push the cylinder up one inch, and the forks rise two\". Số 8.000 lb là mức thấp của 4 mẫu xe trong bảng nên đọc \"about eight thousand\"."
+  },
+  {
+   "t": "2026-12-24T10:50:00-08:00",
+   "thread": "Video 2026-12-31-build-a-forklift",
+   "frm": "hook",
+   "text": "Câu mở \"Put two steel forks on the front of a little cart, and you have a forklift.\" đo 3,3 giây, dưới mốc 4 giây; câu kết \"a little cart with two forks\" nối vòng về câu mở."
+  },
+  {
+   "t": "2026-12-24T10:51:00-08:00",
+   "thread": "Video 2026-12-31-build-a-forklift",
+   "frm": "motion",
+   "text": "Bảng ảnh tĩnh bắt 5 lỗi: xe bị cắt khung ở cảnh mở và cảnh cân nặng, xích không hiện (vẽ nhầm vào cảnh kho thay vì cảnh nền), góc máy bánh sau bị đối trọng che, dấu tick hiện sớm vì bắt nhầm chữ \"tight\" đầu tiên. Đã sửa hết trước bản render cuối, 29 cảnh, 73,4 giây."
+  },
+  {
+   "t": "2026-12-24T10:52:00-08:00",
+   "thread": "Video 2026-12-31-build-a-forklift",
+   "frm": "sfx",
+   "text": "36 tiếng có sẵn trong thư viện, 0 credit: tiếng đập ở cảnh mở và tiếng đập khi xe lật ở cảnh cuối trả lại nhau. Nhạc nền xây dựng giảm dưới giọng."
+  },
+  {
+   "t": "2026-12-24T10:53:00-08:00",
+   "thread": "Video 2026-12-31-build-a-forklift",
+   "frm": "qa",
+   "text": "Đạt: -15 LUFS (giới hạn đỉnh -1,5 dBTP giữ lại), không đuôi đen, phụ đề không bị che, mọi số trên màn hình khớp research.md, có dòng công bố AI và isAiGeneratedContent/isAigc."
   }
  ],
  "tryouts": [
