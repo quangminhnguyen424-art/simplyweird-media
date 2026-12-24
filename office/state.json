@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T10:50:00-08:00",
+  "updated": "2026-12-23T14:40:00-08:00",
   "day": 13,
   "started": "2026-12-11",
   "medians": {
@@ -19,14 +19,15 @@
       "score": 85,
       "real": null,
       "test": 85,
-      "videos": 1,
+      "videos": 2,
       "status": "mới",
       "lessons": [
         "Chỉ cho ngoại lệ 4.5 s khi escalator giữ người xem ở giây 3 bằng hoặc hơn và xem TB ≥ 7 s, chênh dưới 10 điểm thì chạy thêm một cặp video things nữa."
       ],
       "brief_vi": "Phân xử bằng phép thử rẻ nhất: cho chạy cả hai cách trên hai video và nói trước con số sẽ quyết định.",
       "credits": [
-        "2026-12-29-build-a-tow-truck"
+        "2026-12-29-build-a-tow-truck",
+        "2026-12-30-get-a-tattoo"
       ]
     },
     {
@@ -66,7 +67,7 @@
       "score": 65,
       "real": 42,
       "test": 88,
-      "videos": 13,
+      "videos": 14,
       "status": "giữ ghế",
       "lessons": [
         "Hai video 22/12 đều ghi mẫu và mốc nội bộ (Towed Backward 2,18 triệu, xe rác 1.837 view Facebook) nhưng điểm thật của ghế xuống 42 vì 3 bài TikTok 21/12 chỉ 0-2 view: tách lỗi phân phối TikTok khỏi đánh giá đề tài trước khi đổi công thức.",
@@ -89,7 +90,8 @@
         "2026-12-27-escalator-brushes",
         "2026-12-25-build-a-school-bus",
         "2026-12-27-bulls-hate-red",
-        "2026-12-29-build-a-tow-truck"
+        "2026-12-29-build-a-tow-truck",
+        "2026-12-30-get-a-tattoo"
       ]
     },
     {
@@ -103,7 +105,7 @@
       "score": 67,
       "real": 47,
       "test": 86,
-      "videos": 12,
+      "videos": 13,
       "status": "giữ ghế",
       "lessons": [
         "Video xe buýt bỏ số \"70 lần an toàn hơn\" vì nguồn so với teen tự lái, không phải với xe hơi nói chung: mỗi số so sánh phải ghi rõ so với cái gì như trong nguồn.",
@@ -125,7 +127,8 @@
         "2026-12-27-escalator-brushes",
         "2026-12-25-build-a-school-bus",
         "2026-12-27-bulls-hate-red",
-        "2026-12-29-build-a-tow-truck"
+        "2026-12-29-build-a-tow-truck",
+        "2026-12-30-get-a-tattoo"
       ]
     },
     {
@@ -139,7 +142,7 @@
       "score": 67,
       "real": 43,
       "test": 90,
-      "videos": 23,
+      "videos": 24,
       "status": "mới",
       "lessons": [
         "Video xe tải lấy 22,2% và 1,2% từ bảng A1 báo cáo NHTSA 811 366, còn số do công ty tự công bố thì đọc là \"UPS says\": ghi số bảng cho số liệu nhà nước, gán người nói cho số tự công bố.",
@@ -169,7 +172,8 @@
         "2026-12-26-trucks-turn-right",
         "2026-12-26-hold-dry-ice",
         "2026-12-26-goldfish-memory-myth",
-        "2026-12-29-build-a-tow-truck"
+        "2026-12-29-build-a-tow-truck",
+        "2026-12-30-get-a-tattoo"
       ]
     },
     {
@@ -183,7 +187,7 @@
       "score": 70,
       "real": 49,
       "test": 90,
-      "videos": 18,
+      "videos": 19,
       "status": "mới",
       "lessons": [
         "Câu mở thang cuốn đo 4,4 giây, vượt mốc 4 giây, và bị giữ lại: lượt sau đo trước khi khoá, quá 4 giây thì cắt chữ chứ không xin ngoại lệ.",
@@ -211,7 +215,8 @@
         "2026-12-27-escalator-brushes",
         "2026-12-25-build-a-school-bus",
         "2026-12-27-bulls-hate-red",
-        "2026-12-29-build-a-tow-truck"
+        "2026-12-29-build-a-tow-truck",
+        "2026-12-30-get-a-tattoo"
       ]
     },
     {
@@ -340,7 +345,7 @@
       "score": 67,
       "real": 46,
       "test": 88,
-      "videos": 26,
+      "videos": 27,
       "status": "giữ ghế",
       "lessons": [
         "Ngày thứ tư liền phải sửa sau ảnh tĩnh (bậc bị vách che, dép đè vách thép, camera xe buýt chui vào hàng cây, cần dừng quay ngược): chạy bảng ảnh tĩnh ngay sau bản dựng đầu, trước khi làm tiếng.",
@@ -376,7 +381,8 @@
         "2026-12-27-escalator-brushes",
         "2026-12-25-build-a-school-bus",
         "2026-12-27-bulls-hate-red",
-        "2026-12-29-build-a-tow-truck"
+        "2026-12-29-build-a-tow-truck",
+        "2026-12-30-get-a-tattoo"
       ]
     },
     {
@@ -658,7 +664,7 @@
       "score": 66,
       "real": 44,
       "test": 88,
-      "videos": 33,
+      "videos": 34,
       "status": "giữ ghế",
       "lessons": [
         "Bản đầu video xe buýt được duyệt với đỉnh -0,8 dB, vượt luật -1 dBTP (bản lồng tiếng lại đo -1,3 dBTP, đạt): đọc true peak trên bản cuối và trả lại mix nếu cao hơn -1, kể cả khi bảng hình sạch.",
@@ -669,7 +675,6 @@
       ],
       "brief_vi": "Chấm đậu/rớt cho bản render. Video rớt thì sửa hoặc thay bằng video dự phòng, không bao giờ đăng.",
       "credits": [
-        "2026-12-17-how-a-thermos-knows",
         "2026-12-17-renter-ana-part-two",
         "2026-12-17-phone-in-rice-myth",
         "2026-12-18-waterproof-phone-myth",
@@ -698,7 +703,8 @@
         "2026-12-27-escalator-brushes",
         "2026-12-25-build-a-school-bus",
         "2026-12-27-bulls-hate-red",
-        "2026-12-29-build-a-tow-truck"
+        "2026-12-29-build-a-tow-truck",
+        "2026-12-30-get-a-tattoo"
       ]
     },
     {
@@ -808,48 +814,6 @@
     }
   ],
   "chat": [
-    {
-      "t": "2026-12-19T18:38:45Z",
-      "thread": "Video 2026-12-23-train-tracks-on-rocks",
-      "frm": "type",
-      "text": "Chữ trên hình giữ ở 1 nhãn mỗi cảnh, cỡ 44-56, không đè phụ đề."
-    },
-    {
-      "t": "2026-12-19T18:38:45Z",
-      "thread": "Video 2026-12-23-train-tracks-on-rocks",
-      "frm": "qa",
-      "text": "115,2 giây, -14,3 LUFS, đỉnh -1,2 dB. Đã giảm biên độ chỗ ray cong cho đúng tỉ lệ 1-2 ft, hạ chậu xương rồng xuống đất. Bảng 2 khung/giây sạch. Video hắt hơi trên Metricool đã là bản sửa (thay file 18/12)."
-    },
-    {
-      "t": "2026-12-19T18:38:45Z",
-      "thread": "Video 2026-12-20-weird-things-explained-vol4",
-      "frm": "editor",
-      "text": "Tập tổng hợp 4 (9:28): 7 video từ 1-2/12, hẹn Chủ nhật 20/12 17:07."
-    },
-    {
-      "t": "2026-12-19T22:35:00Z",
-      "thread": "Video 2026-12-24-eleven-days-awake",
-      "frm": "trend",
-      "text": "Lượt 14:23 kiểu Zack: \"thức 11 ngày thì sao\". Chủ đề giấc ngủ + kỷ lục thật (Randy Gardner 1964) là nhóm what-if có lượt xem cao nhất ở các kênh mẫu."
-    },
-    {
-      "t": "2026-12-19T22:35:00Z",
-      "thread": "Video 2026-12-24-eleven-days-awake",
-      "frm": "hook",
-      "text": "Câu mở 9 chữ, 2,6 giây: \"What happens if you stay awake for eleven days?\" Bộ đếm ngày chạy 0 tới 11 ngay khung đầu, cắt cận mắt đỏ ở giây 1,5."
-    },
-    {
-      "t": "2026-12-19T22:35:00Z",
-      "thread": "Video 2026-12-24-eleven-days-awake",
-      "frm": "script",
-      "text": "10 câu, 57 giây, giọng \"you\" phẳng: 24 giờ = say rượu, Randy 17 tuổi, ngày 3 buồn nôn, hoang tưởng, ngày 10 thắng pinball, ngày 11 trừ 7 dừng ở 65, ngủ 14 giờ 46 phút, mất ngủ về sau, Guinness ngừng nhận 1997."
-    },
-    {
-      "t": "2026-12-19T22:35:00Z",
-      "thread": "Video 2026-12-24-eleven-days-awake",
-      "frm": "factcheck",
-      "text": "Mọi số có nguồn trong research.md (NPR 2024, NPR 2017, Wikipedia, CDC/NIOSH). Bỏ chuyện \"biển báo thành người\" vì không có nguồn chính. Câu mất ngủ nói là anh ấy đổ lỗi, không nói khoa học chứng minh."
-    },
     {
       "t": "2026-12-19T22:35:00Z",
       "thread": "Video 2026-12-24-eleven-days-awake",
@@ -1641,6 +1605,48 @@
       "thread": "Video 2026-12-29-build-a-tow-truck",
       "frm": "qa",
       "text": "Sửa: chữ '360°' hiện ra bé xíu, đổi thành 'FULL CIRCLE'; kéo camera lùi ở 6 cảnh bị cắt khung. 63,8 giây, -14,6 LUFS, đỉnh -1,1 dB, không đuôi tối. Higgsfield 0 credit."
+    },
+    {
+      "t": "2026-12-23T14:40:00-08:00",
+      "thread": "Video 2026-12-30-get-a-tattoo",
+      "frm": "showrunner",
+      "text": "Ca 14:23 kiểu Zack D Films: xăm hình xảy ra gì dưới da. Hẹn 08:07 PT 18/1. Higgsfield vẫn bị chặn (curl 000), vẽ toàn bộ bằng code."
+    },
+    {
+      "t": "2026-12-23T14:40:00-08:00",
+      "thread": "Video 2026-12-30-get-a-tattoo",
+      "frm": "trend",
+      "text": "Chủ đề cơ thể người kiểu 'what happens' là kiểu Zack mạnh nhất; xăm hình chưa có trong lịch."
+    },
+    {
+      "t": "2026-12-23T14:40:00-08:00",
+      "thread": "Video 2026-12-30-get-a-tattoo",
+      "frm": "research",
+      "text": "Nguồn chính: Inserm + JEM 2018 (đại thực bào giữ mực, thí nghiệm chuột), HowStuffWorks (3.000 lần/phút, 1 mm), ESRF + Sci Rep 2017 (hạch bạch huyết)."
+    },
+    {
+      "t": "2026-12-23T14:40:00-08:00",
+      "thread": "Video 2026-12-30-get-a-tattoo",
+      "frm": "factcheck",
+      "text": "Sửa: bỏ câu 'mãi mãi', đổi thành 'for life' theo đúng nguồn (có phai nhẹ). Con số 3.000 là mức trên, ghi 'up to'."
+    },
+    {
+      "t": "2026-12-23T14:40:00-08:00",
+      "thread": "Video 2026-12-30-get-a-tattoo",
+      "frm": "hook",
+      "text": "Câu mở 9 chữ, dưới 2,3 giây: 'What happens to your skin when you get a tattoo?'"
+    },
+    {
+      "t": "2026-12-23T14:40:00-08:00",
+      "thread": "Video 2026-12-30-get-a-tattoo",
+      "frm": "motion",
+      "text": "8 cảnh: kim vẽ ngôi sao, mặt cắt da 3 lớp, vảy da bong, đại thực bào nuốt mực, tế bào chết nhả mực, con chuột, hạch bạch huyết, ảnh X-quang hình xăm."
+    },
+    {
+      "t": "2026-12-23T14:40:00-08:00",
+      "thread": "Video 2026-12-30-get-a-tattoo",
+      "frm": "qa",
+      "text": "Sửa: lớp mỡ vàng làm phụ đề trắng khó đọc, cắt ngắn lớp mỡ và thêm nền tối cho nhãn; cắt 0,8 giây đuôi tối. 53,3 giây, -14,3 LUFS, đỉnh -1,3 dB."
     }
   ],
   "tryouts": [
