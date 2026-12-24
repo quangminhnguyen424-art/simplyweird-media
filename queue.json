@@ -1937,6 +1937,26 @@
    "scheduled_for": "2027-01-18T17:07:00-08:00",
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6910864715340689952",
    "voice": "kokoro (swap to Liam after Dec 27)"
+  },
+  {
+   "file": "videos/2026-12-31-build-a-forklift.mp4",
+   "kind": "short",
+   "episode": "2026-12-31-build-a-forklift",
+   "chapter": 0,
+   "title": "If you build a forklift, don't forget the back",
+   "sources": [
+    "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.178AppA",
+    "https://www.osha.gov/etools/powered-industrial-trucks/operating-forklift/load-handling",
+    "https://www.cdc.gov/niosh/docs/2001-109/pdfs/2001-109.pdf",
+    "https://www.bigrentz.com/blog/forklift-weight",
+    "https://fork-lift-training.co.uk/technical/forklift-masts/lift-cylinders-and-chains.html",
+    "https://engineerfix.com/why-do-forklifts-have-rear-steering/"
+   ],
+   "status": "scheduled",
+   "style": "build_up",
+   "scheduled_for": "2027-01-19T12:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8482709184503985440",
+   "voice": "kokoro (swap to Liam after Dec 27)"
   }
  ]
 }
