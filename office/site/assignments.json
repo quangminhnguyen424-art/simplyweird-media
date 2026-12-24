@@ -1,0 +1,206 @@
+{
+ "updated": "2026-12-16T17:20:00-08:00",
+ "goal": "10.000 view mỗi video trong 10 video tới (chủ kênh đặt ngày 16/12/2026).",
+ "assignments": [
+  {
+   "id": "showrunner",
+   "act": "whiteboard",
+   "task": "Giữ cả đội đi theo một mục tiêu: 10.000 view mỗi video trong 10 video tới.",
+   "each_video": "Trước khi làm, chốt 1 thay đổi duy nhất video này thử và con số phải vượt sau 48 giờ; ghi vào script.json.",
+   "kpi": "Mỗi video có đúng 1 giả thuyết ghi sẵn; tối họp nói rõ đạt hay không.",
+   "handoff": "Dara (lịch làm), Linh (đo kết quả)"
+  },
+  {
+   "id": "producer",
+   "act": "clipboard",
+   "task": "Giữ tiến độ và rủi ro của từng video.",
+   "each_video": "Danh sách kíp 6-8 ghế, ngân sách thời gian từng khâu, khâu dễ hỏng nhất kèm phương án dự phòng.",
+   "kpi": "Không video nào trễ khung đăng; mọi ghế làm ít nhất 1 lần mỗi 2 ngày.",
+   "handoff": "Toàn kíp"
+  },
+  {
+   "id": "trend",
+   "act": "phone",
+   "task": "Tìm đề tài có sẵn nhu cầu lớn: xe cộ nặng, đường sá, đồ vật đời thường (kiểu video xe chở sữa 8,1 triệu view).",
+   "each_video": "3 đề tài ứng viên, mỗi đề tài kèm 1 video mẫu và số view của nó; chọn 1 kèm lý do.",
+   "kpi": "Đề tài được chọn có video mẫu trên 1 triệu view.",
+   "handoff": "Otto (nghiên cứu), Tessa (hook)"
+  },
+  {
+   "id": "research",
+   "act": "reading",
+   "task": "Đào câu chuyện thật đằng sau đề tài, ưu tiên góc lật ngược quan niệm.",
+   "each_video": "research.md với ít nhất 3 nguồn tin cậy, mỗi dữ kiện có link; ghi rõ dữ kiện nào là chuyện kể dễ sai.",
+   "kpi": "0 dữ kiện bị Odile gạch sau khi đã viết kịch bản.",
+   "handoff": "Odile (kiểm chứng), Hana (kịch bản)"
+  },
+  {
+   "id": "factcheck",
+   "act": "magnifier",
+   "task": "Chặn mọi con số và câu chuyện nổi tiếng nhưng sai (bài học máy bay cửa sổ vuông).",
+   "each_video": "Tự tính lại mọi con số, đối chiếu lời đọc với chữ trên màn hình; danh sách đã kiểm ký tên.",
+   "kpi": "0 lỗi sai bị người xem chỉ ra trong bình luận.",
+   "handoff": "Hana, Nia, Mai"
+  },
+  {
+   "id": "hook",
+   "act": "typing",
+   "task": "Giữ người xem qua 3 giây đầu.",
+   "each_video": "3 câu mở thuộc 3 kiểu khác nhau, chốt vật chuyển động ở khung 0; Kai chọn 1.",
+   "kpi": "Câu mở dưới 3,5 giây; tỉ lệ xem qua 3 giây cao hơn trung vị kênh.",
+   "handoff": "Kai (dựng), Hana"
+  },
+  {
+   "id": "script",
+   "act": "typing",
+   "task": "Viết kịch bản theo định dạng câu chuyện: người xem là kỹ sư tập sự, có ông Gus dẫn dắt.",
+   "each_video": "script.json có vật cài sẵn, so sánh đời thường, đồng hồ đo căng thẳng, kết vòng lặp.",
+   "kpi": "Ít nhất 1 trong 3 video theo định dạng câu chuyện; thời gian xem trung bình trên 7 giây (trung vị Facebook).",
+   "handoff": "Nia (biên tập), Gus (phân cảnh)"
+  },
+  {
+   "id": "scripted",
+   "act": "reading",
+   "task": "Làm lời đọc gọn, tự nhiên, không nói mạnh hơn nguồn.",
+   "each_video": "Bản lời đọc đã cắt, đánh dấu câu nghe như máy, đọc to bấm giờ.",
+   "kpi": "Không câu nào dài quá 14 chữ; tổng độ dài đúng khung của định dạng.",
+   "handoff": "My (giọng), Odile"
+  },
+  {
+   "id": "title",
+   "act": "typing",
+   "task": "Viết tiêu đề và caption kéo click mà không lừa.",
+   "each_video": "3 tiêu đề dạng câu hỏi, caption, hashtag, dòng công bố AI; tránh chữ khoá của đề tài 14 ngày gần nhất.",
+   "kpi": "Không dùng kiểu '(explained simply)' khi chưa có video kiểu đó vượt 245 view.",
+   "handoff": "Juno (bìa), Sam (đăng)"
+  },
+  {
+   "id": "story",
+   "act": "whiteboard",
+   "task": "Biến kịch bản thành chuỗi cảnh có một vật chính đổi trạng thái.",
+   "each_video": "Bảng phân cảnh từng cảnh: vật chính, ai dẫn, đồng hồ đo, âm thanh dự kiến.",
+   "kpi": "Mỗi cảnh có ít nhất 1 thay đổi nhìn thấy được trong 2 giây.",
+   "handoff": "Ines (motion), Duc (minh hoạ), Aldo (âm thanh)"
+  },
+  {
+   "id": "motion",
+   "act": "computer",
+   "task": "Dựng video trong Remotion bằng bộ kit, chuyển động từ khung đầu.",
+   "each_video": "Scenes.tsx chạy được, ảnh tĩnh kiểm ở 100% và 160 px.",
+   "kpi": "0 lỗi chữ tràn vùng an toàn bị Hieu bắt.",
+   "handoff": "Bram (hiệu ứng), Kai"
+  },
+  {
+   "id": "illus",
+   "act": "drawing",
+   "task": "Giữ nhân vật (kỹ sư đồ chơi, ông Gus, Huh) nhất quán và biểu cảm đúng lời.",
+   "each_video": "Ảnh từng cảnh dùng đúng ảnh tham chiếu nhân vật; biểu cảm khớp câu đang nói.",
+   "kpi": "Không cảnh nào lệch mặt hay lệch trang phục nhân vật.",
+   "handoff": "Ines, Juno"
+  },
+  {
+   "id": "type",
+   "act": "drawing",
+   "task": "Chữ trên màn hình: một con số hoặc tối đa 3 chữ.",
+   "each_video": "Vị trí, cỡ chữ, màu cho từng cảnh ghi bằng số.",
+   "kpi": "Mọi chữ đọc được ở bản thu nhỏ 160 px.",
+   "handoff": "Ines, Bram"
+  },
+  {
+   "id": "vfx",
+   "act": "computer",
+   "task": "Dồn hiệu ứng mạnh nhất vào khoảnh khắc lộ đáp án.",
+   "each_video": "Ngân sách hiệu ứng: tối đa 1 hiệu ứng mỗi cảnh, ghi cảnh nào dùng cái lớn nhất.",
+   "kpi": "Không cảnh nào có 2 hiệu ứng chồng nhau.",
+   "handoff": "Kai, Aldo"
+  },
+  {
+   "id": "voice",
+   "act": "headphones",
+   "task": "Giọng ElevenLabs (Liam) có nhịp và nhấn đúng chỗ.",
+   "each_video": "File giọng từng đoạn, ghi tốc độ và chỗ nhấn; báo ngay nếu phải dùng giọng dự phòng.",
+   "kpi": "100% video dùng ElevenLabs; không đoạn nào đọc vấp.",
+   "handoff": "Jonah (hoà âm)"
+  },
+  {
+   "id": "sfx",
+   "act": "headphones",
+   "task": "Thêm 6-12 tiếng động thật cho mỗi Short (tiếng máy, tiếng xe, tiếng vật).",
+   "each_video": "Danh sách tiếng động gắn đúng giây, mỗi nhân vật một âm riêng.",
+   "kpi": "Mỗi Short có từ 6 đến 12 tiếng động; Hieu xác nhận nghe rõ.",
+   "handoff": "Jonah, Lien"
+  },
+  {
+   "id": "music",
+   "act": "mixing",
+   "task": "Nền nhạc vui, đều, tắt hẳn dưới đoạn lộ đáp án.",
+   "each_video": "File nhạc và mốc giây tắt/bật nhạc.",
+   "kpi": "Câu đáp án nghe rõ không bị nhạc lấn.",
+   "handoff": "Jonah"
+  },
+  {
+   "id": "mix",
+   "act": "mixing",
+   "task": "Âm lượng chuẩn tự động trong bước build.",
+   "each_video": "Bản trộn cuối -14 ±0,5 LUFS, true peak dưới -1,5 dBTP.",
+   "kpi": "Bước build báo PASS ngay lượt đầu.",
+   "handoff": "Hieu (QA)"
+  },
+  {
+   "id": "editor",
+   "act": "computer",
+   "task": "Cắt nhịp để người xem không lướt đi, siết 7 giây đầu trước.",
+   "each_video": "Bản dựng với danh sách chỗ có thể bị lướt và cách đã sửa.",
+   "kpi": "Thời gian xem trung bình trên 7 giây ở Facebook.",
+   "handoff": "Hieu, Juno"
+  },
+  {
+   "id": "cover",
+   "act": "drawing",
+   "task": "Ảnh bìa: một chủ thể, tối đa 3 chữ, đọc được ở cỡ nhỏ.",
+   "each_video": "2 phương án bìa, chọn 1 kèm lý do.",
+   "kpi": "Bìa đọc được ở 160 px; không lặp chữ khoá đề tài gần đây.",
+   "handoff": "Bao (tiêu đề), Sam"
+  },
+  {
+   "id": "qa",
+   "act": "stamp",
+   "task": "Cửa chặn cuối: video rớt thì không bao giờ đăng.",
+   "each_video": "Phiếu đậu/rớt: âm lượng, độ dài, câu mở, nguồn, cờ AI, khung đầu.",
+   "kpi": "0 video lỗi lên sóng.",
+   "handoff": "Pia, Sam"
+  },
+  {
+   "id": "comply",
+   "act": "stamp",
+   "task": "Không chép của ai, luôn bật công bố AI.",
+   "each_video": "Kiểm bản quyền nhạc, hình, tiếng động; ảnh chụp nút AI đã bật trên từng nền tảng.",
+   "kpi": "100% bài đăng có bằng chứng công bố AI.",
+   "handoff": "Sam"
+  },
+  {
+   "id": "publish",
+   "act": "calendar",
+   "task": "Đăng đúng khung giờ, đủ YouTube, TikTok, Facebook.",
+   "each_video": "Lịch đăng, link đã kiểm, dòng Sheet và hàng đợi cập nhật.",
+   "kpi": "0 bài lỗi đăng; nếu một nền tảng hỏng thì báo trong 1 giờ.",
+   "handoff": "Linh, Noor"
+  },
+  {
+   "id": "analyst",
+   "act": "charts",
+   "task": "Đo từng video so với mục tiêu 10.000 view.",
+   "each_video": "Bảng số Facebook/TikTok sau 24 và 48 giờ, so trung vị và mục tiêu.",
+   "kpi": "Có số cho mọi video đăng quá 24 giờ trong mỗi buổi họp tối.",
+   "handoff": "Mira, toàn đội"
+  },
+  {
+   "id": "community",
+   "act": "phone",
+   "task": "Biến người xem thành người bình luận.",
+   "each_video": "Câu hỏi kết video và bình luận ghim; trả lời bình luận trong ngày bằng chính con số của câu chuyện.",
+   "kpi": "Số bình luận TikTok trên 0 ở mọi video.",
+   "handoff": "Linh"
+  }
+ ]
+}

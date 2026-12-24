@@ -1,0 +1,1067 @@
+{
+"updated": "2026-12-16T17:30:00-08:00",
+"source": "Metricool (TikTok TKPO, Facebook Reels FBRE), lấy lúc 16/12 17:20 giờ Seattle. Số mới nhất tới video đăng 15/12 20:08; các video đăng từ 16/12 chưa có số. YouTube chưa có số từng video nên chưa tính.",
+"goal": 10000,
+"medians": {
+"facebook_views": 245,
+"tiktok_views": 137
+},
+"videos": [
+{
+"t": "2026-11-23T17:07",
+"title": "5 skyscrapers that cheat physics (long)",
+"kind": "long",
+"tt": null,
+"fb": {
+"v": 203,
+"l": 0,
+"w": 2
+},
+"total": 203
+},
+{
+"t": "2026-11-23T17:08",
+"title": "Taipei 101's 660-ton steel ball",
+"kind": "short",
+"tt": {
+"v": 171,
+"l": 0,
+"c": 0
+},
+"fb": {
+"v": 381,
+"l": 4,
+"w": 4
+},
+"total": 552
+},
+{
+"t": "2026-11-24T17:08",
+"title": "Why cats land on their feet",
+"kind": "short",
+"tt": {
+"v": 100,
+"l": 0,
+"c": 0
+},
+"fb": {
+"v": 264,
+"l": 1,
+"w": 9
+},
+"total": 364
+},
+{
+"t": "2026-11-25T08:11",
+"title": "How heavy is a cloud?",
+"kind": "short",
+"tt": {
+"v": 122,
+"l": 1,
+"c": 0
+},
+"fb": {
+"v": 241,
+"l": 0,
+"w": 65
+},
+"total": 363
+},
+{
+"t": "2026-11-25T17:08",
+"title": "Why your ears pop on a plane",
+"kind": "short",
+"tt": {
+"v": 146,
+"l": 1,
+"c": 0
+},
+"fb": {
+"v": 247,
+"l": 0,
+"w": 8
+},
+"total": 393
+},
+{
+"t": "2026-11-26T08:11",
+"title": "Does lightning strike twice?",
+"kind": "short",
+"tt": {
+"v": 164,
+"l": 4,
+"c": 0
+},
+"fb": {
+"v": 256,
+"l": 0,
+"w": 12
+},
+"total": 420
+},
+{
+"t": "2026-11-26T12:08",
+"title": "5 animals that barely age",
+"kind": "short",
+"tt": {
+"v": 163,
+"l": 1,
+"c": 0
+},
+"fb": {
+"v": 219,
+"l": 4,
+"w": 7
+},
+"total": 382
+},
+{
+"t": "2026-11-26T17:07",
+"title": "How a microwave heats food",
+"kind": "short",
+"tt": {
+"v": 103,
+"l": 1,
+"c": 0
+},
+"fb": {
+"v": 353,
+"l": 0,
+"w": 7
+},
+"total": 456
+},
+{
+"t": "2026-11-27T08:11",
+"title": "How noise-cancelling headphones work",
+"kind": "short",
+"tt": {
+"v": 115,
+"l": 0,
+"c": 0
+},
+"fb": {
+"v": 267,
+"l": 1,
+"w": 9
+},
+"total": 382
+},
+{
+"t": "2026-11-27T12:08",
+"title": "How much of Earth's water is drinkable?",
+"kind": "short",
+"tt": {
+"v": 153,
+"l": 1,
+"c": 0
+},
+"fb": {
+"v": 226,
+"l": 1,
+"w": 7
+},
+"total": 379
+},
+{
+"t": "2026-11-27T17:08",
+"title": "How a car engine works",
+"kind": "short",
+"tt": {
+"v": 87,
+"l": 0,
+"c": 0
+},
+"fb": {
+"v": 217,
+"l": 1,
+"w": 5
+},
+"total": 304
+},
+{
+"t": "2026-11-28T08:08",
+"title": "Do we only use 10% of our brain?",
+"kind": "short",
+"tt": {
+"v": 90,
+"l": 0,
+"c": 0
+},
+"fb": {
+"v": 269,
+"l": 1,
+"w": 9
+},
+"total": 359
+},
+{
+"t": "2026-11-28T12:08",
+"title": "How many times your heart beats",
+"kind": "short",
+"tt": {
+"v": 142,
+"l": 1,
+"c": 0
+},
+"fb": {
+"v": 300,
+"l": 1,
+"w": 6
+},
+"total": 442
+},
+{
+"t": "2026-11-28T17:07",
+"title": "How a drill actually works",
+"kind": "short",
+"tt": {
+"v": 202,
+"l": 6,
+"c": 0
+},
+"fb": {
+"v": 0,
+"l": 0,
+"w": 0
+},
+"total": 202
+},
+{
+"t": "2026-11-29T08:09",
+"title": "Two friends, same $100, 40 years later",
+"kind": "short",
+"tt": {
+"v": 340,
+"l": 12,
+"c": 0
+},
+"fb": {
+"v": 127,
+"l": 0,
+"w": 8
+},
+"total": 467
+},
+{
+"t": "2026-11-29T12:08",
+"title": "Why wheels spin backwards on camera",
+"kind": "short",
+"tt": {
+"v": 101,
+"l": 0,
+"c": 0
+},
+"fb": {
+"v": 190,
+"l": 0,
+"w": 5
+},
+"total": 291
+},
+{
+"t": "2026-11-29T17:07",
+"title": "3 everyday things explained (long)",
+"kind": "long",
+"tt": null,
+"fb": {
+"v": 300,
+"l": 0,
+"w": 4
+},
+"total": 300
+},
+{
+"t": "2026-11-29T17:08",
+"title": "Lightning inside your engine (spark plug)",
+"kind": "short",
+"tt": {
+"v": 76,
+"l": 0,
+"c": 0
+},
+"fb": {
+"v": 217,
+"l": 0,
+"w": 3
+},
+"total": 293
+},
+{
+"t": "2026-11-30T08:13",
+"title": "Why the sky is blue but sunsets orange",
+"kind": "short",
+"tt": {
+"v": 127,
+"l": 1,
+"c": 0
+},
+"fb": {
+"v": 218,
+"l": 1,
+"w": 5
+},
+"total": 345
+},
+{
+"t": "2026-11-30T12:08",
+"title": "Can a penny from a skyscraper kill you?",
+"kind": "short",
+"tt": {
+"v": 180,
+"l": 4,
+"c": 0
+},
+"fb": {
+"v": 251,
+"l": 1,
+"w": 10
+},
+"total": 431
+},
+{
+"t": "2026-11-30T17:08",
+"title": "Why ice floats",
+"kind": "short",
+"tt": {
+"v": 213,
+"l": 10,
+"c": 0
+},
+"fb": {
+"v": 217,
+"l": 1,
+"w": 2
+},
+"total": 430
+},
+{
+"t": "2026-12-01T08:09",
+"title": "How GPS finds you (with Einstein)",
+"kind": "short",
+"tt": {
+"v": 136,
+"l": 6,
+"c": 0
+},
+"fb": {
+"v": 222,
+"l": 2,
+"w": 4
+},
+"total": 358
+},
+{
+"t": "2026-12-01T12:08",
+"title": "Tokyo's subway started with counting beans",
+"kind": "short",
+"tt": {
+"v": 126,
+"l": 2,
+"c": 0
+},
+"fb": {
+"v": 210,
+"l": 1,
+"w": 5
+},
+"total": 336
+},
+{
+"t": "2026-12-01T17:07",
+"title": "Same $3,000 card debt: 3 years or 15",
+"kind": "short",
+"tt": {
+"v": 261,
+"l": 10,
+"c": 0
+},
+"fb": {
+"v": 180,
+"l": 0,
+"w": 8
+},
+"total": 441
+},
+{
+"t": "2026-12-02T08:13",
+"title": "Why a torn QR code still works",
+"kind": "short",
+"tt": {
+"v": 125,
+"l": 4,
+"c": 0
+},
+"fb": {
+"v": 244,
+"l": 1,
+"w": 4
+},
+"total": 369
+},
+{
+"t": "2026-12-02T12:08",
+"title": "Inventions that were happy accidents",
+"kind": "short",
+"tt": {
+"v": 128,
+"l": 3,
+"c": 0
+},
+"fb": {
+"v": 234,
+"l": 0,
+"w": 2
+},
+"total": 362
+},
+{
+"t": "2026-12-02T17:08",
+"title": "Where did grandpa's $100 go? (inflation)",
+"kind": "short",
+"tt": {
+"v": 141,
+"l": 1,
+"c": 0
+},
+"fb": {
+"v": 238,
+"l": 0,
+"w": 4
+},
+"total": 379
+},
+{
+"t": "2026-12-03T08:12",
+"title": "How planes really fly",
+"kind": "short",
+"tt": {
+"v": 91,
+"l": 1,
+"c": 0
+},
+"fb": {
+"v": 227,
+"l": 1,
+"w": 8
+},
+"total": 318
+},
+{
+"t": "2026-12-03T12:10",
+"title": "Myths you believed (bulls, goldfish, Napoleon)",
+"kind": "short",
+"tt": {
+"v": 171,
+"l": 4,
+"c": 0
+},
+"fb": {
+"v": 284,
+"l": 1,
+"w": 7
+},
+"total": 455
+},
+{
+"t": "2026-12-03T17:08",
+"title": "Is your latte costing you a house?",
+"kind": "short",
+"tt": {
+"v": 163,
+"l": 5,
+"c": 0
+},
+"fb": {
+"v": 193,
+"l": 0,
+"w": 5
+},
+"total": 356
+},
+{
+"t": "2026-12-04T08:14",
+"title": "Why onions make you cry",
+"kind": "short",
+"tt": {
+"v": 110,
+"l": 2,
+"c": 0
+},
+"fb": {
+"v": 258,
+"l": 1,
+"w": 11
+},
+"total": 368
+},
+{
+"t": "2026-12-04T12:08",
+"title": "Weird geography facts",
+"kind": "short",
+"tt": {
+"v": 91,
+"l": 1,
+"c": 0
+},
+"fb": {
+"v": 233,
+"l": 0,
+"w": 3
+},
+"total": 324
+},
+{
+"t": "2026-12-04T17:08",
+"title": "House poor vs house hacking (same approval)",
+"kind": "short",
+"tt": {
+"v": 317,
+"l": 21,
+"c": 0
+},
+"fb": {
+"v": 379,
+"l": 0,
+"w": 10
+},
+"total": 696
+},
+{
+"t": "2026-12-05T08:10",
+"title": "Napoleon wasn't actually short",
+"kind": "short",
+"tt": {
+"v": 176,
+"l": 8,
+"c": 0
+},
+"fb": {
+"v": 278,
+"l": 1,
+"w": 11
+},
+"total": 454
+},
+{
+"t": "2026-12-05T12:08",
+"title": "Why you can't tickle yourself",
+"kind": "short",
+"tt": {
+"v": 170,
+"l": 2,
+"c": 0
+},
+"fb": {
+"v": 246,
+"l": 0,
+"w": 5
+},
+"total": 416
+},
+{
+"t": "2026-12-05T17:08",
+"title": "5 weird sounds in nature",
+"kind": "short",
+"tt": {
+"v": 105,
+"l": 0,
+"c": 0
+},
+"fb": {
+"v": 250,
+"l": 0,
+"w": 6
+},
+"total": 355
+},
+{
+"t": "2026-12-06T08:09",
+"title": "How a seed knows which way is up",
+"kind": "short",
+"tt": {
+"v": 117,
+"l": 4,
+"c": 0
+},
+"fb": {
+"v": 4963,
+"l": 9,
+"w": 9
+},
+"total": 5080
+},
+{
+"t": "2026-12-06T12:08",
+"title": "6 numbers that secretly run your body",
+"kind": "short",
+"tt": {
+"v": 130,
+"l": 1,
+"c": 0
+},
+"fb": {
+"v": 255,
+"l": 1,
+"w": 6
+},
+"total": 385
+},
+{
+"t": "2026-12-06T17:07",
+"title": "Every Weird Thing Explained (Vol. 2)",
+"kind": "long",
+"tt": null,
+"fb": {
+"v": 204,
+"l": 0,
+"w": 5
+},
+"total": 204
+},
+{
+"t": "2026-12-06T17:08",
+"title": "Why do prices end in 99?",
+"kind": "short",
+"tt": {
+"v": 148,
+"l": 4,
+"c": 0
+},
+"fb": {
+"v": 512,
+"l": 0,
+"w": 10
+},
+"total": 660
+},
+{
+"t": "2026-12-07T08:53",
+"title": "Does hot water freeze faster than cold?",
+"kind": "short",
+"tt": {
+"v": 160,
+"l": 9,
+"c": 0
+},
+"fb": {
+"v": 4819,
+"l": 16,
+"w": 16
+},
+"total": 4979
+},
+{
+"t": "2026-12-11T20:08",
+"title": "How big is a billion dollars? (it reaches space)",
+"kind": "short",
+"tt": {
+"v": 159,
+"l": 6,
+"c": 0
+},
+"fb": {
+"v": 5148,
+"l": 17,
+"w": 11
+},
+"total": 5307
+},
+{
+"t": "2026-12-12T08:08",
+"title": "How does a key open a lock?",
+"kind": "short",
+"tt": {
+"v": 159,
+"l": 6,
+"c": 0
+},
+"fb": {
+"v": 213,
+"l": 0,
+"w": 2
+},
+"total": 372
+},
+{
+"t": "2026-12-12T10:09",
+"title": "How does your phone feel your finger?",
+"kind": "short",
+"tt": {
+"v": 110,
+"l": 1,
+"c": 0
+},
+"fb": {
+"v": 353,
+"l": 0,
+"w": 4
+},
+"total": 463
+},
+{
+"t": "2026-12-12T12:08",
+"title": "Can your phone really crash a plane?",
+"kind": "short",
+"tt": {
+"v": 239,
+"l": 14,
+"c": 0
+},
+"fb": {
+"v": 4914,
+"l": 23,
+"w": 17
+},
+"total": 5153
+},
+{
+"t": "2026-12-12T17:07",
+"title": "5 things that are secretly radioactive",
+"kind": "short",
+"tt": {
+"v": 131,
+"l": 5,
+"c": 0
+},
+"fb": null,
+"total": 131
+},
+{
+"t": "2026-12-12T20:07",
+"title": "3 phone battery myths you still believe",
+"kind": "short",
+"tt": {
+"v": 114,
+"l": 2,
+"c": 0
+},
+"fb": {
+"v": 5130,
+"l": 19,
+"w": 14
+},
+"total": 5244
+},
+{
+"t": "2026-12-13T08:08",
+"title": "How a vending machine spots a fake coin",
+"kind": "short",
+"tt": {
+"v": 265,
+"l": 12,
+"c": 0
+},
+"fb": {
+"v": 417,
+"l": 2,
+"w": 11
+},
+"total": 682
+},
+{
+"t": "2026-12-13T10:08",
+"title": "Why is the ocean salty? (but rivers aren't)",
+"kind": "short",
+"tt": {
+"v": 341,
+"l": 10,
+"c": 0
+},
+"fb": {
+"v": 678,
+"l": 1,
+"w": 12
+},
+"total": 1019
+},
+{
+"t": "2026-12-13T12:08",
+"title": "There are 20 quadrillion ants on Earth",
+"kind": "short",
+"tt": {
+"v": 124,
+"l": 2,
+"c": 0
+},
+"fb": {
+"v": 320,
+"l": 1,
+"w": 9
+},
+"total": 444
+},
+{
+"t": "2026-12-13T17:07",
+"title": "Every Weird Thing Explained (Vol. 3)",
+"kind": "long",
+"tt": null,
+"fb": {
+"v": 210,
+"l": 0,
+"w": 3
+},
+"total": 210
+},
+{
+"t": "2026-12-13T17:08",
+"title": "One grain of wheat almost broke a king",
+"kind": "short",
+"tt": {
+"v": 187,
+"l": 4,
+"c": 1
+},
+"fb": {
+"v": 377,
+"l": 1,
+"w": 13
+},
+"total": 564
+},
+{
+"t": "2026-12-13T20:10",
+"title": "5 animal superpowers that sound fake",
+"kind": "short",
+"tt": {
+"v": 141,
+"l": 6,
+"c": 0
+},
+"fb": null,
+"total": 141
+},
+{
+"t": "2026-12-14T08:10",
+"title": "Is incognito mode really private? (4 myths)",
+"kind": "short",
+"tt": {
+"v": 94,
+"l": 0,
+"c": 0
+},
+"fb": {
+"v": 209,
+"l": 0,
+"w": 6
+},
+"total": 303
+},
+{
+"t": "2026-12-14T10:11",
+"title": "How does a card pay with no battery?",
+"kind": "short",
+"tt": {
+"v": 98,
+"l": 0,
+"c": 0
+},
+"fb": {
+"v": 0,
+"l": 0,
+"w": 0
+},
+"total": 98
+},
+{
+"t": "2026-12-14T12:08",
+"title": "How does a zipper work?",
+"kind": "short",
+"tt": {
+"v": 91,
+"l": 2,
+"c": 0
+},
+"fb": {
+"v": 10,
+"l": 0,
+"w": 3
+},
+"total": 101
+},
+{
+"t": "2026-12-14T17:08",
+"title": "5 everyday things with a secret feature",
+"kind": "short",
+"tt": {
+"v": 131,
+"l": 6,
+"c": 0
+},
+"fb": {
+"v": 373,
+"l": 2,
+"w": 14
+},
+"total": 504
+},
+{
+"t": "2026-12-14T20:08",
+"title": "Why leap years exist (and the 11 lost days)",
+"kind": "short",
+"tt": {
+"v": 162,
+"l": 4,
+"c": 0
+},
+"fb": {
+"v": 194,
+"l": 0,
+"w": 14
+},
+"total": 356
+},
+{
+"t": "2026-12-15T08:12",
+"title": "Why mints make diet soda erupt",
+"kind": "short",
+"tt": {
+"v": 86,
+"l": 2,
+"c": 0
+},
+"fb": {
+"v": 212,
+"l": 0,
+"w": 3
+},
+"total": 298
+},
+{
+"t": "2026-12-15T10:11",
+"title": "5 things way older than you think",
+"kind": "short",
+"tt": {
+"v": 120,
+"l": 5,
+"c": 0
+},
+"fb": {
+"v": 258,
+"l": 0,
+"w": 4
+},
+"total": 378
+},
+{
+"t": "2026-12-15T12:08",
+"title": "New car or 3 years old? one friend keeps $19,500",
+"kind": "short",
+"tt": {
+"v": 167,
+"l": 2,
+"c": 0
+},
+"fb": {
+"v": 307,
+"l": 4,
+"w": 12
+},
+"total": 474
+},
+{
+"t": "2026-12-15T17:08",
+"title": "Why elevators don't fall even if every cable snaps",
+"kind": "short",
+"tt": {
+"v": 112,
+"l": 0,
+"c": 0
+},
+"fb": {
+"v": 360,
+"l": 0,
+"w": 16
+},
+"total": 472
+},
+{
+"t": "2026-12-15T20:08",
+"title": "Your fridge never makes cold (it's a heat thief)",
+"kind": "short",
+"tt": {
+"v": 117,
+"l": 1,
+"c": 0
+},
+"fb": {
+"v": 198,
+"l": 0,
+"w": 9
+},
+"total": 315
+}
+],
+"challenge": [
+{
+"n": 1,
+"title": "does sugar really make kids hyper?",
+"when": "2026-12-19T17:07",
+"status": "đã lên lịch",
+"total": null
+},
+{
+"n": 2,
+"title": "a $1,000 surprise cost him $1,788",
+"when": "2026-12-20T08:07",
+"status": "đã lên lịch",
+"total": null
+},
+{
+"n": 3,
+"title": "sidewalk lines are cracks someone planned",
+"when": "2026-12-20T12:07",
+"status": "đã lên lịch",
+"total": null
+},
+{
+"n": 4,
+"title": null,
+"when": null,
+"status": "chưa làm",
+"total": null
+},
+{
+"n": 5,
+"title": null,
+"when": null,
+"status": "chưa làm",
+"total": null
+},
+{
+"n": 6,
+"title": null,
+"when": null,
+"status": "chưa làm",
+"total": null
+},
+{
+"n": 7,
+"title": null,
+"when": null,
+"status": "chưa làm",
+"total": null
+},
+{
+"n": 8,
+"title": null,
+"when": null,
+"status": "chưa làm",
+"total": null
+},
+{
+"n": 9,
+"title": null,
+"when": null,
+"status": "chưa làm",
+"total": null
+},
+{
+"n": 10,
+"title": null,
+"when": null,
+"status": "chưa làm",
+"total": null
+}
+]
+}
