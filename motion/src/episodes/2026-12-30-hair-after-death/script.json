@@ -1,0 +1,126 @@
+[
+ {
+  "id": "hook",
+  "say": "Your hair and nails keep growing after you die. Creepy. And completely false.",
+  "sfx": [
+   {
+    "file": "creak.wav",
+    "at": 0.3,
+    "gain": 0.45
+   },
+   {
+    "file": "sting.wav",
+    "at": 3.2,
+    "gain": 0.5
+   }
+  ]
+ },
+ {
+  "id": "myth",
+  "say": "The idea is old. A famous war novel even imagines a dead soldier's nails growing in corkscrews.",
+  "sfx": [
+   {
+    "file": "flip.wav",
+    "at": 0.6,
+    "gain": 0.5
+   },
+   {
+    "file": "boing.wav",
+    "at": 4.2,
+    "gain": 0.4
+   }
+  ]
+ },
+ {
+  "id": "grow",
+  "say": "But growing takes work. Every new bit of nail is built by living cells that keep dividing. And that needs fuel, glucose, plus the body's hormone signals.",
+  "sfx": [
+   {
+    "file": "pops.wav",
+    "at": 2.2,
+    "gain": 0.45
+   },
+   {
+    "file": "coin.wav",
+    "at": 6.2,
+    "gain": 0.4
+   }
+  ]
+ },
+ {
+  "id": "stop",
+  "say": "Once your heart stops, the fuel runs out. No glucose, no new cells. The factory shuts down.",
+  "sfx": [
+   {
+    "file": "flatline.wav",
+    "at": 0.2,
+    "gain": 0.35
+   },
+   {
+    "file": "powerdown.wav",
+    "at": 3.8,
+    "gain": 0.55
+   }
+  ],
+  "drop": true
+ },
+ {
+  "id": "dry",
+  "say": "So why do people swear they saw it? Because the body dries out. As skin loses water, it shrinks and pulls back.",
+  "sfx": [
+   {
+    "file": "sizzle.wav",
+    "at": 3.0,
+    "gain": 0.35
+   }
+  ]
+ },
+ {
+  "id": "pull",
+  "say": "Pull skin back from a nail or a whisker, and more of it shows. Nothing grew. The skin just moved.",
+  "sfx": [
+   {
+    "file": "slide.wav",
+    "at": 1.0,
+    "gain": 0.5
+   },
+   {
+    "file": "ding.wav",
+    "at": 4.6,
+    "gain": 0.5
+   }
+  ]
+ },
+ {
+  "id": "rate",
+  "say": "And even alive, nails are slow. About a tenth of a millimeter a day. Three days is thinner than a credit card.",
+  "sfx": [
+   {
+    "file": "tick.wav",
+    "at": 2.4,
+    "gain": 0.45
+   },
+   {
+    "file": "swipe.wav",
+    "at": 5.0,
+    "gain": 0.45
+   }
+  ]
+ },
+ {
+  "id": "bmj",
+  "say": "Doctors even put it on a list of famous medical myths in the British Medical Journal, right next to using only ten percent of your brain.",
+  "sfx": [
+   {
+    "file": "stamp.wav",
+    "at": 1.6,
+    "gain": 0.5
+   }
+  ]
+ },
+ {
+  "id": "end",
+  "say": "So no, you won't need a haircut in your coffin. Nothing grows. The skin just backs off.",
+  "ding": true
+ }
+]
