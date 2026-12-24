@@ -1,0 +1,11 @@
+[
+ {"id": "hook", "say": "What happens in your head when you get brain freeze?", "sfx": [{"file": "gulp.wav", "at": 0.2, "gain": 0.55}]},
+ {"id": "cold", "say": "You take a huge gulp of a slushie. It hits the roof of your mouth, ice cold.", "sfx": [{"file": "pour.wav", "at": 0.4, "gain": 0.45}, {"file": "crack.wav", "at": 2.6, "gain": 0.45}]},
+ {"id": "squeeze", "say": "Right there are tiny blood vessels. The cold makes them squeeze tight, to hold on to your heat.", "sfx": [{"file": "squish.wav", "at": 2.4, "gain": 0.55}]},
+ {"id": "rush", "say": "Then they snap back open, and warm blood comes rushing in.", "sfx": [{"file": "whoosh.wav", "at": 0.9, "gain": 0.6}], "drop": true},
+ {"id": "artery", "say": "Harvard scientists had thirteen people sip ice water. Blood flow surged through an artery right behind their eyes.", "sfx": [{"file": "tick.wav", "at": 1.2, "gain": 0.4}, {"file": "beep.wav", "at": 3.8, "gain": 0.4}]},
+ {"id": "pressure", "say": "Your skull is a closed box. More blood means more pressure. And a big nerve in your face sends the alarm.", "sfx": [{"file": "groan.wav", "at": 1.6, "gain": 0.45}, {"file": "alarm.wav", "at": 4.6, "gain": 0.35}]},
+ {"id": "forehead", "say": "But it reports the pain in the wrong place. Your mouth is cold, and your forehead hurts.", "sfx": [{"file": "zap.wav", "at": 2.4, "gain": 0.5}]},
+ {"id": "fix", "say": "So press your tongue to the roof of your mouth to warm it up. It usually passes in seconds.", "sfx": [{"file": "pop.wav", "at": 1.6, "gain": 0.5}]},
+ {"id": "end", "say": "Your brain never froze. It just got too much warm blood.", "ding": true}
+]
