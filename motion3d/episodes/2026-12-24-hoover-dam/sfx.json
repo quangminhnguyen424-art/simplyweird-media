@@ -1,0 +1,3 @@
+{"drill":{"from":"drill","a":1,"d":1.0,"out":0.12,"at":0},"boom":{"from":"boom","a":0,"d":3.9,"out":0.8},"motorlow":{"from":"motorlow","a":2,"d":2.4,"in":0.2,"out":0.6,"at":0},
+"gravel":{"from":"gravel","a":0,"d":1.6,"out":0.4,"at":0},"thud":{"from":"thud","a":0,"d":0.6},"whoosh":{"from":"whoosh","a":0,"d":2.0,"out":0.2},"slosh":{"from":"water","a":5,"d":2.4,"in":0.25,"out":0.7,"at":0},"trickle":{"from":"water","a":40,"d":1.8,"in":0.2,"out":0.5,"rate":1.35,"at":0},
+"splash":{"from":"water","a":20,"d":1.2,"in":0.02,"out":0.6,"at":0},"ding":{"from":"ding"},"wind":{"from":"wind","at":0},"splat":{"from":"splat"},"clunk":{"from":"clunk"}}
