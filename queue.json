@@ -1681,6 +1681,64 @@
    "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=9052238867644566983"
   },
   {
+   "file": "videos/2026-12-31-build-an-excavator.mp4",
+   "kind": "short",
+   "episode": "2026-12-31-build-an-excavator",
+   "chapter": 0,
+   "title": "If you build an excavator, don't forget the swivel",
+   "sources": [
+    "https://www.barloworld-equipment.com/media/inliqs05/cat-320gc.pdf",
+    "https://manualmachine.com/cat/320hydraulicexcavator/17917554-user-manual",
+    "https://en.wikipedia.org/wiki/Ground_pressure",
+    "https://www.fridayparts.com/blog/excavator-swivel-joints-everything-you-need-to-know",
+    "https://call811.com/Start-Here/Excavators",
+    "https://ngridsafety.com/?p=705",
+    "https://811beforeyoudig.com/for-professionals/"
+   ],
+   "status": "scheduled",
+   "style": "build-up",
+   "scheduled_for": "2026-12-31T10:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-4367038870629494980"
+  },
+  {
+   "file": "videos/2027-01-01-build-a-concrete-pump.mp4",
+   "kind": "short",
+   "episode": "2027-01-01-build-a-concrete-pump",
+   "chapter": 0,
+   "title": "If you build a concrete pump, don't forget the sponge ball",
+   "sources": [
+    "https://www.conconow.com/services/concrete-pumping/pumps-belts/concos-schwing-38sx-pump-specifications/",
+    "https://patents.google.com/patent/US6821097",
+    "https://www.forconstructionpros.com/article/10884367/safe-pump-setup",
+    "https://constructionequipment.com/home/news/21546233/acpa-puts-emphasis-on-safety",
+    "https://patents.google.com/patent/US7946750",
+    "https://webarchive.library.unt.edu/web/20121017091702/http:/www.usbr.gov/ssle/safety/RSHS/appI.pdf"
+   ],
+   "status": "scheduled",
+   "style": "build-up",
+   "scheduled_for": "2027-01-01T10:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7575609104619846401"
+  },
+  {
+   "file": "videos/2027-01-02-build-a-tunnel-boring-machine.mp4",
+   "kind": "short",
+   "episode": "2027-01-02-build-a-tunnel-boring-machine",
+   "chapter": 0,
+   "title": "If you build a tunnel boring machine, don't forget the rings",
+   "sources": [
+    "https://tunnel.ita-aites.org/en/how-to-go-underground/construction-methods/mechanized-tunnelling/epbs-shield",
+    "https://blog.master-builders-solutions.com/en/earth-pressure-balance",
+    "https://www.historylink.org/file/10685",
+    "https://repository.tudelft.nl/record/uuid:9def2b0f-b3db-4cb0-9dc1-d0a77692e53d",
+    "https://en.wikipedia.org/wiki/Tunnel_boring_machine",
+    "https://en.wikipedia.org/wiki/Channel_Tunnel"
+   ],
+   "status": "scheduled",
+   "style": "build-up",
+   "scheduled_for": "2027-01-02T10:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=5918590774487698399"
+  },
+  {
    "file": "videos/2026-12-25-shaving-thicker-myth.mp4",
    "kind": "short",
    "episode": "2026-12-25-shaving-thicker-myth",
@@ -1867,62 +1925,21 @@
    "voice": "kokoro (swap to Liam after Dec 27)"
   },
   {
-   "file": "videos/2026-12-31-build-an-excavator.mp4",
+   "file": "videos/2026-12-31-brain-freeze.mp4",
    "kind": "short",
-   "episode": "2026-12-31-build-an-excavator",
+   "episode": "2026-12-31-brain-freeze",
    "chapter": 0,
-   "title": "If you build an excavator, don't forget the swivel",
+   "title": "What happens in your head when you get brain freeze?",
    "sources": [
-    "https://www.barloworld-equipment.com/media/inliqs05/cat-320gc.pdf",
-    "https://manualmachine.com/cat/320hydraulicexcavator/17917554-user-manual",
-    "https://en.wikipedia.org/wiki/Ground_pressure",
-    "https://www.fridayparts.com/blog/excavator-swivel-joints-everything-you-need-to-know",
-    "https://call811.com/Start-Here/Excavators",
-    "https://ngridsafety.com/?p=705",
-    "https://811beforeyoudig.com/for-professionals/"
+    "https://www.hopkinsmedicine.org/health/expert-qa/how-to-ease-brain-freeze",
+    "https://my.clevelandclinic.org/health/symptoms/21478-brain-freeze",
+    "https://www.livescience.com/19834-brain-freeze-blood-flow-migraines.html"
    ],
    "status": "scheduled",
-   "style": "build-up",
-   "scheduled_for": "2026-12-31T10:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-4367038870629494980"
-  },
-  {
-   "file": "videos/2027-01-01-build-a-concrete-pump.mp4",
-   "kind": "short",
-   "episode": "2027-01-01-build-a-concrete-pump",
-   "chapter": 0,
-   "title": "If you build a concrete pump, don't forget the sponge ball",
-   "sources": [
-    "https://www.conconow.com/services/concrete-pumping/pumps-belts/concos-schwing-38sx-pump-specifications/",
-    "https://patents.google.com/patent/US6821097",
-    "https://www.forconstructionpros.com/article/10884367/safe-pump-setup",
-    "https://constructionequipment.com/home/news/21546233/acpa-puts-emphasis-on-safety",
-    "https://patents.google.com/patent/US7946750",
-    "https://webarchive.library.unt.edu/web/20121017091702/http:/www.usbr.gov/ssle/safety/RSHS/appI.pdf"
-   ],
-   "status": "scheduled",
-   "style": "build-up",
-   "scheduled_for": "2027-01-01T10:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7575609104619846401"
-  },
-  {
-   "file": "videos/2027-01-02-build-a-tunnel-boring-machine.mp4",
-   "kind": "short",
-   "episode": "2027-01-02-build-a-tunnel-boring-machine",
-   "chapter": 0,
-   "title": "If you build a tunnel boring machine, don't forget the rings",
-   "sources": [
-    "https://tunnel.ita-aites.org/en/how-to-go-underground/construction-methods/mechanized-tunnelling/epbs-shield",
-    "https://blog.master-builders-solutions.com/en/earth-pressure-balance",
-    "https://www.historylink.org/file/10685",
-    "https://repository.tudelft.nl/record/uuid:9def2b0f-b3db-4cb0-9dc1-d0a77692e53d",
-    "https://en.wikipedia.org/wiki/Tunnel_boring_machine",
-    "https://en.wikipedia.org/wiki/Channel_Tunnel"
-   ],
-   "status": "scheduled",
-   "style": "build-up",
-   "scheduled_for": "2027-01-02T10:07:00-08:00",
-   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=5918590774487698399"
+   "style": "zack",
+   "scheduled_for": "2027-01-19T08:07:00-08:00",
+   "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=25027087067464726",
+   "voice": "kokoro (swap to Liam after Dec 27)"
   }
  ]
 }
