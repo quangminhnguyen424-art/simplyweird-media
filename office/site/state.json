@@ -9,6 +9,48 @@
  },
  "seats": [
   {
+   "id": "trend",
+   "dept": "Nghiên cứu",
+   "name": "Kalinda",
+   "role": "Trưởng nhóm: săn và mổ xẻ video triệu view",
+   "role_en": "Lead: million-view scout and teardown",
+   "brief": "Lead seat. Finds Shorts with 1M+ views in our niche and takes them apart (hook word for word and its seconds, script beats, pacing, text, sound, ending); every topic and recipe the team makes starts from one of these teardowns, and the target is set from our own best video.",
+   "since": "2026-12-17",
+   "score": 69,
+   "real": 50,
+   "test": 88,
+   "videos": 17,
+   "status": "giữ ghế",
+   "lessons": [
+    "Mẫu 15/12 do chủ kênh gửi (Things Explained, máy bay 747 chở tiêm kích): khi YouTube bị chặn thì dùng phân tích video của Higgsfield cho link YouTube và ghi rõ số giây là ước lượng của công cụ.",
+    "Video xe tải (things, 676 view Facebook sau 29 giờ) là video văn phòng tốt nhất trên Facebook tới nay: lấy nó làm mốc nội bộ cho kiểu things thay cho video xe rác của quy trình khác.",
+    "Hai video 22/12 đều ghi mẫu và mốc nội bộ (Towed Backward 2,18 triệu, xe rác 1.837 view Facebook) nhưng điểm thật của ghế xuống 42 vì 3 bài TikTok 21/12 chỉ 0-2 view: tách lỗi phân phối TikTok khỏi đánh giá đề tài trước khi đổi công thức.",
+    "Ý hay của ứng viên Kerstin (thi 22/12): Làm 'Should you throw water on a pan fire?' theo đúng lời khuyên NFPA trong mùa cháy bếp dịp lễ."
+   ],
+   "brief_vi": "Ghế chủ chốt. Tìm video Shorts triệu view trong mảng của kênh và mổ xẻ (câu mở từng chữ và số giây, nhịp kịch bản, độ dài cảnh, chữ, âm thanh, kết); mọi đề tài và công thức của đội bắt đầu từ một bản mổ xẻ, mốc phải vượt lấy từ video tốt nhất của kênh.",
+   "credits": [
+    "2026-12-23-train-tracks-on-rocks",
+    "2026-12-24-eleven-days-awake",
+    "2026-12-24-heat-through-your-head",
+    "2026-12-25-hydrants-stay-empty",
+    "2026-12-25-struck-by-lightning",
+    "2026-12-25-shaving-thicker-myth",
+    "2026-12-26-trucks-turn-right",
+    "2026-12-26-hold-dry-ice",
+    "2026-12-26-goldfish-memory-myth",
+    "2026-12-27-escalator-brushes",
+    "2026-12-25-build-a-school-bus",
+    "2026-12-27-bulls-hate-red",
+    "2026-12-29-build-a-tow-truck",
+    "2026-12-30-get-a-tattoo",
+    "2026-12-30-hair-after-death",
+    "2026-12-31-build-a-forklift",
+    "2026-12-31-brain-freeze"
+   ],
+   "covers": [],
+   "lead": true
+  },
+  {
    "id": "showrunner",
    "dept": "Điều hành",
    "name": "Fabian",
@@ -37,47 +79,6 @@
    "covers": [
     "producer"
    ]
-  },
-  {
-   "id": "trend",
-   "dept": "Nghiên cứu",
-   "name": "Kalinda",
-   "role": "Săn xu hướng và video mẫu",
-   "role_en": "Trend scout",
-   "brief": "Builds the recipe from our own numbers first: the closest past video by topic and hook type sets the target, and the outside model only supplies pacing and structure; every recipe line has a number to beat.",
-   "since": "2026-12-17",
-   "score": 69,
-   "real": 50,
-   "test": 88,
-   "videos": 17,
-   "status": "giữ ghế",
-   "lessons": [
-    "Mẫu 15/12 do chủ kênh gửi (Things Explained, máy bay 747 chở tiêm kích): khi YouTube bị chặn thì dùng phân tích video của Higgsfield cho link YouTube và ghi rõ số giây là ước lượng của công cụ.",
-    "Video xe tải (things, 676 view Facebook sau 29 giờ) là video văn phòng tốt nhất trên Facebook tới nay: lấy nó làm mốc nội bộ cho kiểu things thay cho video xe rác của quy trình khác.",
-    "Hai video 22/12 đều ghi mẫu và mốc nội bộ (Towed Backward 2,18 triệu, xe rác 1.837 view Facebook) nhưng điểm thật của ghế xuống 42 vì 3 bài TikTok 21/12 chỉ 0-2 view: tách lỗi phân phối TikTok khỏi đánh giá đề tài trước khi đổi công thức.",
-    "Ý hay của ứng viên Kerstin (thi 22/12): Làm 'Should you throw water on a pan fire?' theo đúng lời khuyên NFPA trong mùa cháy bếp dịp lễ."
-   ],
-   "brief_vi": "Dựng công thức từ số của chính kênh trước: video cũ gần nhất về đề tài và kiểu câu mở đặt mốc, còn mẫu ngoài chỉ cho nhịp và cấu trúc; mỗi dòng công thức có một con số phải vượt.",
-   "credits": [
-    "2026-12-23-train-tracks-on-rocks",
-    "2026-12-24-eleven-days-awake",
-    "2026-12-24-heat-through-your-head",
-    "2026-12-25-hydrants-stay-empty",
-    "2026-12-25-struck-by-lightning",
-    "2026-12-25-shaving-thicker-myth",
-    "2026-12-26-trucks-turn-right",
-    "2026-12-26-hold-dry-ice",
-    "2026-12-26-goldfish-memory-myth",
-    "2026-12-27-escalator-brushes",
-    "2026-12-25-build-a-school-bus",
-    "2026-12-27-bulls-hate-red",
-    "2026-12-29-build-a-tow-truck",
-    "2026-12-30-get-a-tattoo",
-    "2026-12-30-hair-after-death",
-    "2026-12-31-build-a-forklift",
-    "2026-12-31-brain-freeze"
-   ],
-   "covers": []
   },
   {
    "id": "research",
@@ -399,12 +400,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-20T19:30:00-08:00",
-   "thread": "Video 2026-12-25-shaving-thicker-myth",
-   "frm": "trend",
-   "text": "Đề tài cạo râu mọc dày: cùng họ \"myth\" như bẻ khớp tay 19/12 và đường kẻ vỉa hè. Mốc phải vượt: trung vị FB ~245 view."
-  },
   {
    "t": "2026-12-20T19:34:00-08:00",
    "thread": "Video 2026-12-25-shaving-thicker-myth",
@@ -1118,6 +1113,12 @@
    "thread": "Gọn đội 24/12",
    "frm": "showrunner",
    "text": "Theo yêu cầu chủ kênh, đội gọn từ 25 xuống 9 ghế, vẫn đủ các vai của một đội YouTube. 16 ghế được gộp vào ghế khác và lưu trong office/removed-seats.json để khôi phục khi cần. Từ nay không còn vòng thi tuyển hằng đêm; điểm chỉ tính từ view thật."
+  },
+  {
+   "t": "2026-12-24T15:45:00-08:00",
+   "thread": "Gọn đội 24/12",
+   "frm": "showrunner",
+   "text": "Chủ kênh: người quan trọng nhất là người tìm và mổ xẻ video triệu view. Kalinda thành ghế chủ chốt, trinh sát chạy lại mỗi ngày, ý tưởng từ bản mổ xẻ được ưu tiên đầu tiên trong ideas.md."
   }
  ],
  "tryouts": [
@@ -2774,7 +2775,9 @@
   "version": 2,
   "since": "2026-12-24",
   "size": 9,
-  "rule": "9 ghế, mỗi ghế phủ một nhóm vai của đội YouTube; không còn thi tuyển hằng đêm; điểm chỉ từ view thật"
+  "rule": "9 ghế, mỗi ghế phủ một nhóm vai của đội YouTube; không còn thi tuyển hằng đêm; điểm chỉ từ view thật",
+  "lead": "trend",
+  "deadline": "2027-01-03 (chủ kênh 24/12: đạt chỉ tiêu trong 10 ngày)"
  },
  "plan": {
   "date": "2026-12-24",
