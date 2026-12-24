@@ -50,6 +50,30 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] 5 things that are secretly radioactive (banana K-40, Brazil nuts radium x1000, smoke alarm americium, tritium exit signs, your body + partner in bed) (2026-12-12-secretly-radioactive-things)
 - [x] 5 everyday things with a secret feature (fuel gauge arrow: Ford 1986 memo -> 1989; jeans watch pocket; F/J homing bumps; plane window bleed hole in middle pane; pen cap hole ISO 11540, UK 9 deaths 1970-84 then none) (2026-12-14-secret-features-everyday-objects)
 
+## Odd facts and numbers, Dec 22 push
+- [x] Has your card shuffle ever existed before? 52! (2026-12-26-shuffle-never-existed)
+- [x] Why do 23 people share a birthday? (2026-12-27-birthday-twenty-three)
+- [x] Why do your veins look blue? (2026-12-28-veins-look-blue)
+
+## Classic myths, Dec 22 push
+- [x] how many times can you fold paper? (7 folds = 128 layers, half an inch; Britney Gallivan 12 folds in 2002 on 4,000 ft of toilet paper; 23 folds beats Burj Khalifa, 30 = space, 42 = past the Moon, strip needed about 107,000 light-years; loop ending) (2026-12-23-fold-paper-eight-times)
+- [x] does water drain backwards in Australia? (Coriolis real for hurricanes, about ten million times weaker than gravity in a sink; toilet jets decide; Shapiro MIT 1962 24 h wait = counterclockwise, Sydney 1965 = clockwise) (2026-12-24-water-drains-backwards)
+- [x] do you really need 10,000 steps a day? (Manpo-kei step counter, Japan 1965; Harvard 2019: 16,741 women, 4,400 vs 2,700 steps = 41% lower death rate, levels off near 7,500; Lancet Public Health 2025, 57 studies, about 7,000) (2026-12-25-ten-thousand-steps)
+
+## Phone, flying and tech myths, Dec 23 push
+- [x] can you open a plane door mid-flight? (8 psi, about 20,000 lb = 4 pickups; plug doors; Korea 2023 at 700 ft, court bill about $500k) (2027-01-04-open-plane-door)
+- [x] can your phone blow up a gas station? (no documented case; static from sliding off the car seat, almost 200 fires) (2027-01-05-phone-gas-station)
+- [x] is your phone listening to you? (17,260 apps tested, no secret audio; screen recordings; FTC 2026 Active Listening; mic dots) (2027-01-06-phone-listening)
+
+## Everyday myths, Dec 23 push
+- [x] is metal really colder than wood? (same temperature; metal pulls heat out faster; ice melts faster on metal; shuttle tiles) (2027-01-07-metal-colder-than-wood)
+- [x] do dogs really see in black and white? (two cones: blue and yellow; red ball on green grass looks similar; meat box test, 8 of 8 dogs favored color) (2027-01-08-dogs-black-and-white)
+- [x] why does water climb into a glass over a candle? (hot air leaves, then cools; vapor condenses; oxygen only a small part) (2027-01-09-candle-water-climbs)
+- [x] does a fan cool your room? (it cools skin, not air; motor adds heat; turn it off when you leave; CDC line at 90 F) (2027-01-10-fan-cool-room)
+- [x] do ostriches bury their heads in the sand? (turning eggs in a ground nest; Pliny; lying flat; 43 mph; 2-inch eyes) (2027-01-11-ostrich-head-in-sand)
+- [x] is old window glass slowly melting? (1 nm in a billion years; spun crown glass came out uneven; some panes thick on top) (2027-01-12-old-glass-flow)
+- [x] what's really in a camel's hump? (fat, not water; hump flops when empty; up to 30 gallons in one go; heats up about 10 F before heavy sweating) (2027-01-13-camel-hump)
+
 ## Myth vs fact (use `SwapCards`: the myth gets crossed out, the real answer pops in)
 - [x] 7 "facts" everyone learned that are wrong (bulls & red, goldfish memory, ...) (2026-12-03-facts-you-learned-wrong)
 - [x] do we really use only 10% of our brain? (2026-11-28-ten-percent-brain-myth)
@@ -116,25 +140,6 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [ ] Why would a snowblower break its own bolt? Gus story, paradox opening: same pin snaps again -> rookie fits the hardest bolt in the shop -> gearbox breaks instead -> eureka from a planted fuse or kite string -> right shear pin, two-minute swap; engine off before clearing a jam (format: Things Explained railroad-derail 711K, read Dec 21; facts to verify) (scout 2026-12-23)
 - [ ] If you build a treadmill, don't forget the red clip: build-up, rug on two rolling pins -> motor -> speed control -> slick deck -> cushioning -> belt tracking -> side rails -> safety clip; opens on the fall and calls back to it (format: homie.engineer Dodge Demon 368K, opens on a loss, read Dec 21; facts to verify) (scout 2026-12-23)
 - [ ] If you build a claw machine, don't forget the weak grip: build-up, salad tong on a string -> two-axis rails -> electromagnet coil -> cable guide -> soft fingertips -> timer -> grip strength is an owner setting; cite maker manuals, never say every machine is rigged (format: TimeTalkk build-ups, VR 486K, read Dec 21; facts to verify) (scout 2026-12-23)
-- [x] Has your card shuffle ever existed before? 52! (2026-12-26-shuffle-never-existed)
-- [x] Why do 23 people share a birthday? (2026-12-27-birthday-twenty-three)
-- [x] Why do your veins look blue? (2026-12-28-veins-look-blue)
-
-## Classic myths, Dec 22 push
-- [x] how many times can you fold paper? (7 folds = 128 layers, half an inch; Britney Gallivan 12 folds in 2002 on 4,000 ft of toilet paper; 23 folds beats Burj Khalifa, 30 = space, 42 = past the Moon, strip needed about 107,000 light-years; loop ending) (2026-12-23-fold-paper-eight-times)
-- [x] does water drain backwards in Australia? (Coriolis real for hurricanes, about ten million times weaker than gravity in a sink; toilet jets decide; Shapiro MIT 1962 24 h wait = counterclockwise, Sydney 1965 = clockwise) (2026-12-24-water-drains-backwards)
-- [x] do you really need 10,000 steps a day? (Manpo-kei step counter, Japan 1965; Harvard 2019: 16,741 women, 4,400 vs 2,700 steps = 41% lower death rate, levels off near 7,500; Lancet Public Health 2025, 57 studies, about 7,000) (2026-12-25-ten-thousand-steps)
-
-## Phone, flying and tech myths, Dec 23 push
-- [x] can you open a plane door mid-flight? (8 psi, about 20,000 lb = 4 pickups; plug doors; Korea 2023 at 700 ft, court bill about $500k) (2027-01-04-open-plane-door)
-- [x] can your phone blow up a gas station? (no documented case; static from sliding off the car seat, almost 200 fires) (2027-01-05-phone-gas-station)
-- [x] is your phone listening to you? (17,260 apps tested, no secret audio; screen recordings; FTC 2026 Active Listening; mic dots) (2027-01-06-phone-listening)
-
-## Everyday myths, Dec 23 push
-- [x] is metal really colder than wood? (same temperature; metal pulls heat out faster; ice melts faster on metal; shuttle tiles) (2027-01-07-metal-colder-than-wood)
-- [x] do dogs really see in black and white? (two cones: blue and yellow; red ball on green grass looks similar; meat box test, 8 of 8 dogs favored color) (2027-01-08-dogs-black-and-white)
-- [x] why does water climb into a glass over a candle? (hot air leaves, then cools; vapor condenses; oxygen only a small part) (2027-01-09-candle-water-climbs)
-- [x] does a fan cool your room? (it cools skin, not air; motor adds heat; turn it off when you leave; CDC line at 90 F) (2027-01-10-fan-cool-room)
-- [x] do ostriches bury their heads in the sand? (turning eggs in a ground nest; Pliny; lying flat; 43 mph; 2-inch eyes) (2027-01-11-ostrich-head-in-sand)
-- [x] is old window glass slowly melting? (1 nm in a billion years; spun crown glass came out uneven; some panes thick on top) (2027-01-12-old-glass-flow)
-- [x] what's really in a camel's hump? (fat, not water; hump flops when empty; up to 30 gallons in one go; heats up about 10 F before heavy sweating) (2027-01-13-camel-hump)
+- [ ] If you build a rescue boat, don't forget the flip: build-up with one enemy (waves), motor on a bathtub -> self-draining deck -> watertight cabin -> shock seats -> heavy engines low + air up high = self-righting -> harnesses -> engine air intake that keeps water out -> low rescue spot; sources disagree on righting time (5, 10 or 30 s), read the operator handbook first (format: homie.engineer Tornado Interceptor 1.28M, read Dec 20; facts to verify) (scout 2026-12-24)
+- [ ] If you build a snow gun, don't forget the seeds: build-up for winter, garden hose = ice rink -> fine nozzles -> compressed-air ice seeds -> fan -> tower -> humidity (wet bulb) -> swivel base -> drained pipes; pairs with the ski lift video (format: homie.engineer Tornado Interceptor 1.28M, read Dec 20, and seasonal New Year Bosozoku 283K, read Dec 21; facts to verify) (scout 2026-12-24)
+- [ ] If you build a pinball machine, don't forget the tilt: build-up, nails in a tilted board -> spring plunger -> flippers -> electric bumpers -> scoring switches -> strong hit / weak hold coil -> pendulum tilt; real fact near 0:50 is the New York ban lifted in 1976 (format: TimeTalkk Rubik's Cube 343K, read Dec 20; facts to verify) (scout 2026-12-24)
