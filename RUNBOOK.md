@@ -72,9 +72,9 @@ Models: `motion/src/episodes/2026-12-23-fridge-never-stops` and `2026-12-24-volu
 - Code-only variant (0 Higgsfield credits for pictures): `motion3d/episodes/2026-12-25-washer-never-stops` and `2026-12-26-snowball-never-stops`. Everything is keyed to script lines with `L(line, 'word')`, so a new voice re-times it. Order: `python3 lib/fake_words.py SLUG`, `node render.mjs SLUG shots 0.6`, 6 fps draft, then one Liam take per script line, `python3 lib/join_voice.py SLUG DIR status.json`, `lib/words.py`, `cues`, full render, `lib/mix.py SLUG OUT voice.wav ladder`. Sound names starting `x_` land their loudest moment on the cue, `up_` start on it, `dn_` play the `up_` file backwards.
 - Run the script past GPT Astra before recording: on the snowball it caught two numbers that did not follow from each other (density changed between steps).
 
-## 2O. The virtual office (owner rule, Dec 11, 2026: a 25-agent editing team that talks while it works)
+## 2O. The virtual office (owner rule, Dec 11, 2026; team cut to 9 seats on Dec 24, 2026)
 
-Read `office/OFFICE.md` part A before step 2F and follow it for every video: pick the crew of 6 to 8 seats from `office/state.json`, do each step through that seat's brief and lessons, and append each seat's 1-2 sentence message (Vietnamese) to `chat`. Update `videos`, `credits`, `updated`, copy to `office/site/state.json`, and commit it with the video. In the run report, name the crew in one line. The daily meeting and tryout (part B) is a separate evening task: do not run it here.
+Read `office/OFFICE.md` part A before step 2F and follow it for every video: read `plan` in `office/state.json`, play all 9 seats through their briefs and lessons, and write at most 6 short messages (Vietnamese) to `chat`, only for real decisions, measurements or fixes. Update `videos`, `credits`, `updated`, copy to `office/site/state.json`, and commit it with the video. The nightly meeting (part B) is a separate evening task: do not run it here.
 
 ## 2F. Feedback loop and reference video (owner rule, Dec 11, 2026: every video learns from the ones before it and from a better-liked model)
 
