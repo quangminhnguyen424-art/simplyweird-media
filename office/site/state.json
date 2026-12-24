@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:53:00-08:00",
+ "updated": "2026-12-24T14:40:00-08:00",
  "day": 14,
  "started": "2026-12-11",
  "medians": {
@@ -19,7 +19,7 @@
    "score": 85,
    "real": null,
    "test": 85,
-   "videos": 4,
+   "videos": 5,
    "status": "mới",
    "lessons": [
     "Ca 23/12 ghi rõ kiểu, giờ hẹn và lý do 0 credit ngay tin nhắn đầu của mỗi video: giữ tin nhắn mở ca có đủ 3 thứ đó để bảng kiểu đếm được.",
@@ -30,7 +30,8 @@
     "2026-12-29-build-a-tow-truck",
     "2026-12-30-get-a-tattoo",
     "2026-12-30-hair-after-death",
-    "2026-12-31-build-a-forklift"
+    "2026-12-31-build-a-forklift",
+    "2026-12-31-brain-freeze"
    ]
   },
   {
@@ -70,7 +71,7 @@
    "score": 69,
    "real": 50,
    "test": 88,
-   "videos": 16,
+   "videos": 17,
    "status": "giữ ghế",
    "lessons": [
     "Video xe tải (things, 676 view Facebook sau 29 giờ) là video văn phòng tốt nhất trên Facebook tới nay: lấy nó làm mốc nội bộ cho kiểu things thay cho video xe rác của quy trình khác.",
@@ -96,7 +97,8 @@
     "2026-12-29-build-a-tow-truck",
     "2026-12-30-get-a-tattoo",
     "2026-12-30-hair-after-death",
-    "2026-12-31-build-a-forklift"
+    "2026-12-31-build-a-forklift",
+    "2026-12-31-brain-freeze"
    ]
   },
   {
@@ -110,7 +112,7 @@
    "score": 68,
    "real": 50,
    "test": 86,
-   "videos": 15,
+   "videos": 16,
    "status": "giữ ghế",
    "lessons": [
     "Video xăm hình dùng nguồn gốc (Inserm, JEM 2018, Sci Rep 2017) thay vì bài báo lại: ưu tiên nghiên cứu gốc, bài báo chỉ để giải thích.",
@@ -135,7 +137,8 @@
     "2026-12-29-build-a-tow-truck",
     "2026-12-30-get-a-tattoo",
     "2026-12-30-hair-after-death",
-    "2026-12-31-build-a-forklift"
+    "2026-12-31-build-a-forklift",
+    "2026-12-31-brain-freeze"
    ]
   },
   {
@@ -149,7 +152,7 @@
    "score": 68,
    "real": 46,
    "test": 90,
-   "videos": 26,
+   "videos": 27,
    "status": "mới",
    "lessons": [
     "Video xe cứu hộ bỏ năm 1916 vì nguồn không ghi, và xăm hình đổi \"mãi mãi\" thành \"for life\", \"up to 3.000\": chữ trong lời phải khớp đúng mức chắc chắn của nguồn.",
@@ -182,7 +185,8 @@
     "2026-12-29-build-a-tow-truck",
     "2026-12-30-get-a-tattoo",
     "2026-12-30-hair-after-death",
-    "2026-12-31-build-a-forklift"
+    "2026-12-31-build-a-forklift",
+    "2026-12-31-brain-freeze"
    ]
   },
   {
@@ -196,7 +200,7 @@
    "score": 71,
    "real": 52,
    "test": 90,
-   "videos": 21,
+   "videos": 22,
    "status": "mới",
    "lessons": [
     "Câu mở xăm hình 9 chữ dưới 2,3 giây và xe cứu hộ kết vòng đúng câu mở: ghi số giây đo được của câu mở vào tin nhắn cho mọi video, không chỉ video zack.",
@@ -227,7 +231,8 @@
     "2026-12-29-build-a-tow-truck",
     "2026-12-30-get-a-tattoo",
     "2026-12-30-hair-after-death",
-    "2026-12-31-build-a-forklift"
+    "2026-12-31-build-a-forklift",
+    "2026-12-31-brain-freeze"
    ]
   },
   {
@@ -409,7 +414,7 @@
    "score": 67,
    "real": 44,
    "test": 89,
-   "videos": 14,
+   "videos": 15,
    "status": "giữ ghế",
    "lessons": [
     "Cảnh \"bò thấy gì\" được ghi rõ là minh hoạ đơn giản: hình nào không mô phỏng chính xác thì ghi nhãn ngay trên hình.",
@@ -433,7 +438,8 @@
     "2026-12-25-struck-by-lightning",
     "2026-12-26-hold-dry-ice",
     "2026-12-27-escalator-brushes",
-    "2026-12-27-bulls-hate-red"
+    "2026-12-27-bulls-hate-red",
+    "2026-12-31-brain-freeze"
    ]
   },
   {
@@ -532,7 +538,7 @@
    "score": 70,
    "real": 51,
    "test": 89,
-   "videos": 15,
+   "videos": 16,
    "status": "giữ ghế",
    "lessons": [
     "Video bò dùng 17 tiếng có sẵn, 0 credit: ghi tên tiếng mở và tiếng trả ở kết vào tin nhắn để so giữa các video.",
@@ -557,7 +563,8 @@
     "2026-12-27-escalator-brushes",
     "2026-12-25-build-a-school-bus",
     "2026-12-27-bulls-hate-red",
-    "2026-12-31-build-a-forklift"
+    "2026-12-31-build-a-forklift",
+    "2026-12-31-brain-freeze"
    ]
   },
   {
@@ -678,7 +685,7 @@
    "score": 67,
    "real": 45,
    "test": 88,
-   "videos": 36,
+   "videos": 37,
    "status": "giữ ghế",
    "lessons": [
     "Cả 4 video 23/12 đều cắt đuôi tối 0,75-1 giây và đo đỉnh -1,1 đến -1,4 dB: thêm \"không đuôi tối\" và true peak vào dòng kết quả QA của mọi video (video tóc chưa ghi đỉnh; đo lúc họp được -1,4 dBTP).",
@@ -689,7 +696,6 @@
    ],
    "brief_vi": "Chấm đậu/rớt cho bản render. Video rớt thì sửa hoặc thay bằng video dự phòng, không bao giờ đăng.",
    "credits": [
-    "2026-12-18-waterproof-phone-myth",
     "2026-12-18-ice-melts-slower-salt-water",
     "2026-12-18-one-percent-fee",
     "2026-12-19-knuckle-cracking-myth",
@@ -718,7 +724,8 @@
     "2026-12-29-build-a-tow-truck",
     "2026-12-30-get-a-tattoo",
     "2026-12-30-hair-after-death",
-    "2026-12-31-build-a-forklift"
+    "2026-12-31-build-a-forklift",
+    "2026-12-31-brain-freeze"
    ]
   },
   {
@@ -828,54 +835,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-20T10:36:00-08:00",
-   "thread": "Video 2026-12-25-hydrants-stay-empty",
-   "frm": "qa",
-   "text": "Sheet 2 khung/giây sạch. Đã sửa nhãn MAIN VALVE bị cắt ở mép phải. Âm -14,2 LUFS, đỉnh -1,4 dB."
-  },
-  {
-   "t": "2026-12-20T15:48:00-08:00",
-   "thread": "Video 2026-12-25-struck-by-lightning",
-   "frm": "trend",
-   "text": "Lượt kiểu Zack (chạy trễ ~80 phút vì lỗi hệ thống): bị sét đánh thì sao. Chủ đề cơ thể và nguy hiểm, cùng nhóm với hắt hơi, kẹo cao su, thức 11 ngày."
-  },
-  {
-   "t": "2026-12-20T15:48:00-08:00",
-   "thread": "Video 2026-12-25-struck-by-lightning",
-   "frm": "hook",
-   "text": "Câu mở 8 chữ, 2,1 giây: \"What happens if you get struck by lightning?\" Chớp sáng ngay ở khung 8."
-  },
-  {
-   "t": "2026-12-20T15:48:00-08:00",
-   "thread": "Video 2026-12-25-struck-by-lightning",
-   "frm": "research",
-   "text": "Nguồn chính: NWS (cách sét đánh người, tỉ lệ ~10% tử vong) và Live Science (ngừng tim, màng nhĩ, hình Lichtenberg mất sau 2 ngày theo ca NEJM 2020)."
-  },
-  {
-   "t": "2026-12-20T15:48:00-08:00",
-   "thread": "Video 2026-12-25-struck-by-lightning",
-   "frm": "factcheck",
-   "text": "Mình bỏ câu \"sét nóng gấp 5 lần mặt trời\" mà script đề xuất, vì trang NWS mở ra không ghi con số đó. Câu \"sống sót\" nói 9/10, đúng số NWS."
-  },
-  {
-   "t": "2026-12-20T15:48:00-08:00",
-   "thread": "Video 2026-12-25-struck-by-lightning",
-   "frm": "illus",
-   "text": "Hình Lichtenberg vẽ bằng nhánh đệ quy màu đỏ, mờ dần ở cuối để khớp câu \"gone in two days\"."
-  },
-  {
-   "t": "2026-12-20T15:48:00-08:00",
-   "thread": "Video 2026-12-25-struck-by-lightning",
-   "frm": "motion",
-   "text": "Mọi cảnh vẽ code, tia sét là 3 lớp nét chồng nhau, không dùng SVG blur. Đã hạ người xuống chạm đất (trước đó lơ lửng ~40 px)."
-  },
-  {
-   "t": "2026-12-20T15:48:00-08:00",
-   "thread": "Video 2026-12-25-struck-by-lightning",
-   "frm": "cover",
-   "text": "Khung bìa đề xuất: người đứng dưới cây đúng lúc tia sét nhánh đánh sang (giây ~3,2)."
-  },
   {
    "t": "2026-12-20T15:48:00-08:00",
    "thread": "Video 2026-12-25-struck-by-lightning",
@@ -1661,6 +1620,54 @@
    "thread": "Video 2026-12-31-build-a-forklift",
    "frm": "qa",
    "text": "Đạt: -15 LUFS (giới hạn đỉnh -1,5 dBTP giữ lại), không đuôi đen, phụ đề không bị che, mọi số trên màn hình khớp research.md, có dòng công bố AI và isAiGeneratedContent/isAigc."
+  },
+  {
+   "t": "2026-12-24T14:33:00-08:00",
+   "thread": "Video 2026-12-31-brain-freeze",
+   "frm": "showrunner",
+   "text": "14:23 chiều 24/12: kiểu zack \"What happens in your head when you get brain freeze?\", hẹn 08:07 PT 19/1, 0 credit Higgsfield vì máy chủ tải ảnh vẫn bị chặn. Giọng Kokoro, đổi Liam sau 27/12."
+  },
+  {
+   "t": "2026-12-24T14:34:00-08:00",
+   "thread": "Video 2026-12-31-brain-freeze",
+   "frm": "trend",
+   "text": "Chủ đề cơ thể người kiểu xăm hình (cùng kiểu zack), vật ai cũng gặp: ly slushie. Tìm trong repo không có video nào về brain freeze."
+  },
+  {
+   "t": "2026-12-24T14:35:00-08:00",
+   "thread": "Video 2026-12-31-brain-freeze",
+   "frm": "research",
+   "text": "Nguồn: Johns Hopkins (co mạch rồi giãn bật lại, dây thần kinh sinh ba, đau quy chiếu lên trán), Cleveland Clinic (vài giây tới 2 phút, ép lưỡi lên vòm miệng), Live Science về nghiên cứu Serrador, Harvard, Experimental Biology 2012 (13 người, động mạch não trước)."
+  },
+  {
+   "t": "2026-12-24T14:36:00-08:00",
+   "thread": "Video 2026-12-31-brain-freeze",
+   "frm": "factcheck",
+   "text": "Sửa: bản đầu viết \"almost at freezing\" nhưng nhiệt độ slushie không cố định, thường dưới 0 độ C, nên đổi thành \"ice cold\". \"Harvard scientists\" khớp nơi làm việc của trưởng nhóm trong nguồn."
+  },
+  {
+   "t": "2026-12-24T14:37:00-08:00",
+   "thread": "Video 2026-12-31-brain-freeze",
+   "frm": "hook",
+   "text": "Câu mở 10 chữ, đo 2,7 giây, dưới mốc 3 giây của kiểu zack; khung 0 là cái đầu cầm ly slushie, trán đỏ lên ở giây 1,5."
+  },
+  {
+   "t": "2026-12-24T14:38:00-08:00",
+   "thread": "Video 2026-12-31-brain-freeze",
+   "frm": "illus",
+   "text": "Vẽ mặt cắt đầu: mạch vòm miệng xanh và mảnh khi co, đỏ và dày khi giãn; ống hút lúc đầu chạm mũi, đã sửa xuống đúng miệng sau bảng ảnh tĩnh. Nhóm 13 người được dời ra lớp phủ cho khỏi lệch khung."
+  },
+  {
+   "t": "2026-12-24T14:39:00-08:00",
+   "thread": "Video 2026-12-31-brain-freeze",
+   "frm": "sfx",
+   "text": "15 tiếng có sẵn, 0 credit: tiếng nuốt ở câu mở, tiếng vút khi mạch bật mở, tiếng ding ở câu kết."
+  },
+  {
+   "t": "2026-12-24T14:40:00-08:00",
+   "thread": "Video 2026-12-31-brain-freeze",
+   "frm": "qa",
+   "text": "Đạt: 48,2 giây, -14,2 LUFS, đỉnh -1,3 dBFS, đã cắt đuôi tối 0,7 giây, phụ đề không bị che, caption có dòng \"Narration is AI-generated. Images are AI-generated.\""
   }
  ],
  "tryouts": [
