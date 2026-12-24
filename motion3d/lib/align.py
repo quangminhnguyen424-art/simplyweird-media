@@ -3,7 +3,7 @@ Usage: python3 lib/align.py SLUG voice.mp3   -> writes episodes/SLUG/words.json
 Each script line is found between pauses, then its words are aligned inside it. pip install pocketsphinx"""
 import json, re, subprocess, sys
 from pocketsphinx import Decoder
-EXTRA = {'rumbler': 'R AH M B L ER',   # words missing from the dictionary
+EXTRA = {"chesbrough": "CH EH Z B ER OW", "jackscrews": "JH AE K S K R UW Z", 'rumbler': 'R AH M B L ER',   # words missing from the dictionary
  "admixture": "AE D M IH K S CH ER", "archimedes": "AA R K AH M IY D IY Z", "jackhammer": "JH AE K HH AE M ER", "gps": "JH IY P IY EH S", "rudder": "R AH D ER",
   "lidar": "L AY D AA R", "springy": "S P R IH NG IY", "bedsheet": "B EH D SH IY T",  "drifting": "D R IH F T IH NG", "satellites": "S AE T AH L AY T S", "spinner": "S P IH N ER", "props": "P R AA P S",
 }
