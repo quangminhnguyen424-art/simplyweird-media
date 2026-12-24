@@ -12,7 +12,7 @@ What an "agent" is here: a seat in `office/state.json` with a name, a role, a br
 | Seat id | Covers | Role |
 |---|---|---|
 | showrunner | producer | final call, run plan, time budget, riskiest step |
-| trend | | topic and model-video choice, using our own numbers first |
+| trend (LEAD) | | finds 1M+ view Shorts and tears them down (hook, script, pacing, sound); every topic starts from a teardown |
 | research | factcheck | sources and fact check |
 | story | script, scripted | script (at least 61 s) and storyboard |
 | hook | title, cover | first 3 s, title, caption with AI line, cover frame |
@@ -22,6 +22,8 @@ What an "agent" is here: a seat in `office/state.json` with a name, a role, a br
 | publish | community, analyst | scheduling on 3 platforms, post check, pinned comment, numbers |
 
 Old seat ids that a run may still write (for example `factcheck`) count for the seat in the Covers column.
+
+Owner rule (Dec 24, 2026): the most important seat is the one that finds million-view videos and takes them apart; the channel must hit its targets within 10 days (by Jan 3, 2027). The scout task runs daily and puts its ideas at the top of ideas.md.
 
 ## A. During every video run (keep it short: tokens cost money)
 
