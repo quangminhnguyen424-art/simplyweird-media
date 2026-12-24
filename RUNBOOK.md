@@ -59,9 +59,9 @@ Account: Creator tier, ~131,000 credits a month (~1 credit per character on `ele
 - Before generating, test the domain for free: `curl -sS -o /dev/null -w "%{http_code}" https://elevenlabsusercontent.com/` (a proxy 403 / `CONNECT tunnel failed` means blocked: skip ElevenLabs and use Kokoro, so no credits are wasted).
 - If `elevenlabsusercontent.com` is blocked (403 from the proxy), the run cannot fetch the audio: fall back to Kokoro for that video and tell the owner the domain must be allowed in Settings. Never save voice files to the owner's computer; they are working files only.
 
-## 2O. The virtual office (owner rule, Dec 11, 2026: a 25-agent editing team that talks while it works)
+## 2O. The virtual office (owner rule, Dec 11, 2026; team cut to 9 seats on Dec 24, 2026)
 
-Read `office/OFFICE.md` part A before step 2F and follow it for every video: pick the crew of 6 to 8 seats from `office/state.json`, do each step through that seat's brief and lessons, and append each seat's 1-2 sentence message (Vietnamese) to `chat`. Update `videos`, `credits`, `updated`, copy to `office/site/state.json`, and commit it with the video. In the run report, name the crew in one line. The daily meeting and tryout (part B) is a separate evening task: do not run it here.
+Read `office/OFFICE.md` part A before step 2F and follow it for every video: read `plan` in `office/state.json`, play all 9 seats through their briefs and lessons, and write at most 6 short messages (Vietnamese) to `chat`, only for real decisions, measurements or fixes. Update `videos`, `credits`, `updated`, copy to `office/site/state.json`, and commit it with the video. The nightly meeting (part B) is a separate evening task: do not run it here.
 
 ## 2F. Feedback loop and reference video (owner rule, Dec 11, 2026: every video learns from the ones before it and from a better-liked model)
 
