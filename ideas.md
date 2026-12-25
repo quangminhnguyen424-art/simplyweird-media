@@ -131,3 +131,16 @@ Shared recipe: one fixed cutaway view for the whole video, one enemy that adapts
 - [ ] If you dig a tunnel out of a prison camp, don't forget the milk cans: true story (Stalag Luft III, 1944), one place under the hut, one enemy (guards): sand caves in -> bunk boards -> dig deep -> milk-can air pipe + hand pump -> rail trolley -> hide the sand -> hidden entrance -> tunnel comes up short; many were recaptured and killed, keep that part respectful (format: youmadeit3d hide/escape builds, 14 of 40 over 1M, read Dec 24; facts to verify) (scout 2026-12-24)
 - [ ] If you build a secret room, don't forget the empty stomach: true story of English priest holes and Nicholas Owen, one house, search party as the enemy: hollow wall -> thick wall -> measuring gives it away -> under the stairs -> food and air for days -> decoy room (format: YouBuildAndFix well hideout 11.7M, read Dec 24; facts to verify) (scout 2026-12-24)
 - [ ] What if your bathtub never stopped getting deeper? depth ladder with one bather and a rubber duck: ears hurt -> duck crushed -> dark -> past divers -> Titanic depth -> Mariana Trench -> pull the plug (format: train never stopped 6.3M, phone thinner 2.3M in 2 days, read Dec 24; facts to verify) (scout 2026-12-24)
+- [x] Has your card shuffle ever existed before? 52! (2026-12-26-shuffle-never-existed)
+- [x] Why do 23 people share a birthday? (2026-12-27-birthday-twenty-three)
+- [x] Why do your veins look blue? (2026-12-28-veins-look-blue)
+
+## Classic myths, Dec 22 push
+- [x] how many times can you fold paper? (7 folds = 128 layers, half an inch; Britney Gallivan 12 folds in 2002 on 4,000 ft of toilet paper; 23 folds beats Burj Khalifa, 30 = space, 42 = past the Moon, strip needed about 107,000 light-years; loop ending) (2026-12-23-fold-paper-eight-times)
+- [x] does water drain backwards in Australia? (Coriolis real for hurricanes, about ten million times weaker than gravity in a sink; toilet jets decide; Shapiro MIT 1962 24 h wait = counterclockwise, Sydney 1965 = clockwise) (2026-12-24-water-drains-backwards)
+- [x] do you really need 10,000 steps a day? (Manpo-kei step counter, Japan 1965; Harvard 2019: 16,741 women, 4,400 vs 2,700 steps = 41% lower death rate, levels off near 7,500; Lancet Public Health 2025, 57 studies, about 7,000) (2026-12-25-ten-thousand-steps)
+
+## Phone, flying and tech myths, Dec 23 push
+- [x] can you open a plane door mid-flight? (8 psi, about 20,000 lb = 4 pickups; plug doors; Korea 2023 at 700 ft, court bill about $500k) (2027-01-04-open-plane-door)
+- [x] can your phone blow up a gas station? (no documented case; static from sliding off the car seat, almost 200 fires) (2027-01-05-phone-gas-station)
+- [x] is your phone listening to you? (17,260 apps tested, no secret audio; screen recordings; FTC 2026 Active Listening; mic dots) (2027-01-06-phone-listening)

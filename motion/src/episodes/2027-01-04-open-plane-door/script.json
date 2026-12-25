@@ -1,0 +1,12 @@
+[
+ {"id": "hook", "say": "Nobody on this plane can open that door. Not up here.", "sfx": [{"file": "rattle.mp3", "gain": 0.7, "at": 0}, {"file": "gruntcut.wav", "gain": 0.5, "at": 1.2}]},
+ {"id": "chips", "say": "The air outside is super thin. Inside? You're basically sitting in a puffed up bag of chips.", "sfx": [{"file": "windcut.wav", "gain": 0.35, "at": 0}, {"file": "chips.mp3", "gain": 0.8, "cue": "bag"}]},
+ {"id": "push", "say": "All that air pushes out. About eight pounds, on every single square inch. Sounds tiny, right?", "sfx": [{"file": "hisscut.wav", "gain": 0.4, "at": 0}, {"file": "rattle.mp3", "gain": 0.3, "cue": "tiny"}]},
+ {"id": "trucks", "say": "But a door is big. Add it all up, and you get about twenty thousand pounds. That's four pickup trucks, leaning on one door.", "ding": true, "sfx": [{"file": "thud1.wav", "gain": 0.8, "cue": "four"}, {"file": "thud1.wav", "gain": 0.7, "cue": "pickup"}, {"file": "thud1.wav", "gain": 0.8, "cue": "leaning"}, {"file": "thud1.wav", "gain": 0.8, "cue": "one"}]},
+ {"id": "plug", "say": "So why doesn't it pop out? Because most plane doors work like a bathtub plug. They sit against the frame, from the inside.", "sfx": [{"file": "plug.mp3", "gain": 0.8, "cue": "plug"}, {"file": "thud1.wav", "gain": 0.5, "cue": "against"}]},
+ {"id": "pull", "say": "To open one, you first have to pull it in. Against four trucks. Good luck.", "sfx": [{"file": "gruntcut.wav", "gain": 0.6, "cue": "pull"}, {"file": "rattle.mp3", "gain": 0.6, "cue": "trucks"}]},
+ {"id": "catch", "say": "But there's a catch. Close to the ground, that push almost disappears. And in twenty twenty three, a passenger in South Korea really did it.", "drop": true, "sfx": [{"file": "hisscut.wav", "gain": 0.5, "cue": "push"}]},
+ {"id": "korea", "say": "Seven hundred feet up, just before landing, the door swung open. And the wind came screaming in.", "sfx": [{"file": "rattle.mp3", "gain": 0.7, "cue": "door"}, {"file": "windcut.wav", "gain": 0.9, "cue": "swung"}]},
+ {"id": "bill", "say": "The plane landed safely. Then a court handed him the bill. About half a million dollars.", "sfx": [{"file": "thud1.wav", "gain": 0.4, "cue": "landed"}, {"file": "cash.mp3", "gain": 0.8, "cue": "bill"}]},
+ {"id": "end", "say": "But way up here? That door has locks. And on top of the locks, four pickup trucks made of air.", "sfx": [{"file": "rattle.mp3", "gain": 0.5, "cue": "locks"}, {"file": "thud1.wav", "gain": 0.8, "cue": "four"}]}
+]
