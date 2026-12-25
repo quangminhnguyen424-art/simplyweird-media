@@ -1,0 +1,238 @@
+[
+ {
+  "id": "hook",
+  "say": "A million dollars a day. Since the year one. And you still haven't spent a trillion.",
+  "sfx": [
+   {
+    "file": "bills.wav",
+    "gain": 0.7,
+    "at": 0
+   },
+   {
+    "file": "whoosh.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "Since"
+   },
+   {
+    "file": "slam.wav",
+    "gain": 0.9,
+    "at": -0.05,
+    "cue": "trillion"
+   }
+  ]
+ },
+ {
+  "id": "shop",
+  "say": "You shopped through gladiators, knights, and the Moon landing. And you've got two hundred and sixty billion left.",
+  "sfx": [
+   {
+    "file": "slam.wav",
+    "gain": 0.5,
+    "at": -0.1,
+    "cue": "gladiators"
+   },
+   {
+    "file": "slam.wav",
+    "gain": 0.5,
+    "at": -0.1,
+    "cue": "knights"
+   },
+   {
+    "file": "slam.wav",
+    "gain": 0.5,
+    "at": -0.1,
+    "cue": "Moon"
+   },
+   {
+    "file": "coins.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "two"
+   }
+  ]
+ },
+ {
+  "id": "pools",
+  "say": "So what does a trillion look like? In hundred dollar bills, it fills about four and a half Olympic pools.",
+  "sfx": [
+   {
+    "file": "whoosh.wav",
+    "gain": 0.4,
+    "at": 0
+   },
+   {
+    "file": "bills.wav",
+    "gain": 0.7,
+    "at": 0,
+    "cue": "fills"
+   },
+   {
+    "file": "splash.wav",
+    "gain": 0.8,
+    "at": 0.05,
+    "cue": "Olympic"
+   }
+  ]
+ },
+ {
+  "id": "trucks",
+  "say": "Want to move it? That's five hundred big trucks. Just for the money.",
+  "sfx": [
+   {
+    "file": "truck.wav",
+    "gain": 0.7,
+    "at": 0
+   },
+   {
+    "file": "horn.wav",
+    "gain": 0.7,
+    "at": 0.1,
+    "cue": "trucks"
+   }
+  ]
+ },
+ {
+  "id": "sun",
+  "say": "Now swap it for one dollar bills, and lay them end to end. They reach the sun. With four million miles to spare.",
+  "sfx": [
+   {
+    "file": "bills.wav",
+    "gain": 0.7,
+    "at": 0,
+    "cue": "lay"
+   },
+   {
+    "file": "zoom.wav",
+    "gain": 0.8,
+    "at": -0.5,
+    "cue": "They"
+   },
+   {
+    "file": "sparkle.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "sun"
+   },
+   {
+    "file": "ding.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "spare"
+   }
+  ]
+ },
+ {
+  "id": "give",
+  "say": "Okay, so give it away. Everyone on Earth gets about a hundred and twenty dollars.",
+  "sfx": [
+   {
+    "file": "bills.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "give"
+   },
+   {
+    "file": "register.wav",
+    "gain": 0.7,
+    "at": 0,
+    "cue": "hundred"
+   }
+  ]
+ },
+ {
+  "id": "debt",
+  "say": "Now imagine owing more than forty of these. Hello, Washington.",
+  "sfx": [
+   {
+    "file": "thud.wav",
+    "gain": 0.8,
+    "at": 0,
+    "cue": "owing"
+   },
+   {
+    "file": "coins.wav",
+    "gain": 0.4,
+    "at": 0,
+    "cue": "forty"
+   },
+   {
+    "file": "boing.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "Hello"
+   }
+  ]
+ },
+ {
+  "id": "bank",
+  "say": "But here's the weird part. Put a trillion in the bank at four percent, and it makes over twelve hundred dollars every second.",
+  "sfx": [
+   {
+    "file": "whoosh.wav",
+    "gain": 0.4,
+    "at": 0
+   },
+   {
+    "file": "thud.wav",
+    "gain": 0.8,
+    "at": -0.05,
+    "cue": "bank"
+   },
+   {
+    "file": "register.wav",
+    "gain": 0.8,
+    "at": 0,
+    "cue": "twelve"
+   },
+   {
+    "file": "register.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "second"
+   }
+  ]
+ },
+ {
+  "id": "asleep",
+  "say": "That's four and a half million an hour. While you're asleep.",
+  "sfx": [
+   {
+    "file": "coins.wav",
+    "gain": 0.7,
+    "at": 0
+   },
+   {
+    "file": "snore.wav",
+    "gain": 0.8,
+    "at": -0.1,
+    "cue": "asleep"
+   }
+  ]
+ },
+ {
+  "id": "end",
+  "say": "So go on, spend your million today. Tomorrow, you'll wake up about a hundred and nine million richer.",
+  "sfx": [
+   {
+    "file": "bills.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "spend"
+   },
+   {
+    "file": "register.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "Tomorrow"
+   },
+   {
+    "file": "coins.wav",
+    "gain": 0.7,
+    "at": 0,
+    "cue": "hundred"
+   }
+  ],
+  "tail": 12
+ }
+]

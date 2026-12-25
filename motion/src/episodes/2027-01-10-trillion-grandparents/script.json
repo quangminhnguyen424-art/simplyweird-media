@@ -1,0 +1,254 @@
+[
+ {
+  "id": "hook",
+  "say": "Your family tree needs a trillion grandparents. That's impossible. So where did they all go?",
+  "sfx": [
+   {
+    "file": "zoom.wav",
+    "gain": 0.7,
+    "at": 0
+   },
+   {
+    "file": "ding.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "trillion"
+   },
+   {
+    "file": "slam.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "impossible"
+   }
+  ]
+ },
+ {
+  "id": "double",
+  "say": "Two parents. Four grandparents. Eight great-grandparents. Every step back, the number of spots doubles.",
+  "sfx": [
+   {
+    "file": "pop.wav",
+    "gain": 0.7,
+    "at": 0,
+    "cue": "Two"
+   },
+   {
+    "file": "pop.wav",
+    "gain": 0.7,
+    "at": 0,
+    "cue": "Four"
+   },
+   {
+    "file": "pop.wav",
+    "gain": 0.7,
+    "at": 0,
+    "cue": "Eight"
+   },
+   {
+    "file": "sparkle.wav",
+    "gain": 0.4,
+    "at": 0,
+    "cue": "doubles"
+   }
+  ]
+ },
+ {
+  "id": "ten",
+  "say": "Ten steps back, that's a thousand and twenty-four people. A whole high school, just to make you.",
+  "sfx": [
+   {
+    "file": "whoosh.wav",
+    "gain": 0.5,
+    "at": 0
+   },
+   {
+    "file": "ding.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "thousand"
+   },
+   {
+    "file": "boing.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "you"
+   }
+  ]
+ },
+ {
+  "id": "twenty",
+  "say": "Twenty steps back, it's over a million. They'd fill about fourteen giant stadiums.",
+  "sfx": [
+   {
+    "file": "whoosh.wav",
+    "gain": 0.5,
+    "at": 0
+   },
+   {
+    "file": "slam.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "million"
+   },
+   {
+    "file": "tick.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "fourteen"
+   }
+  ]
+ },
+ {
+  "id": "thirty",
+  "say": "Thirty steps back, around the year twelve fifty, you need a billion people. But Earth only had about four hundred million.",
+  "sfx": [
+   {
+    "file": "whoosh.wav",
+    "gain": 0.5,
+    "at": 0
+   },
+   {
+    "file": "slam.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "billion"
+   },
+   {
+    "file": "spring.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "But"
+   }
+  ]
+ },
+ {
+  "id": "forty",
+  "say": "Forty steps. About a thousand years ago. One trillion. That's nine times every human who has ever lived.",
+  "sfx": [
+   {
+    "file": "whoosh.wav",
+    "gain": 0.5,
+    "at": 0
+   },
+   {
+    "file": "slam.wav",
+    "gain": 0.8,
+    "at": 0,
+    "cue": "trillion"
+   },
+   {
+    "file": "ding.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "nine"
+   }
+  ]
+ },
+ {
+  "id": "seats",
+  "say": "So who's sitting in all those seats? The same people. Over and over.",
+  "sfx": [
+   {
+    "file": "hum.wav",
+    "gain": 0.4,
+    "at": 0
+   },
+   {
+    "file": "pop.wav",
+    "gain": 0.7,
+    "at": 0,
+    "cue": "same"
+   },
+   {
+    "file": "pop.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "Over"
+   },
+   {
+    "file": "pop.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "over"
+   }
+  ]
+ },
+ {
+  "id": "fold",
+  "say": "Distant cousins had kids together, usually with no idea they were related. So the branches of your tree start growing back into each other.",
+  "sfx": [
+   {
+    "file": "pop.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "cousins"
+   },
+   {
+    "file": "boing.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "idea"
+   },
+   {
+    "file": "stretch.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "growing"
+   }
+  ]
+ },
+ {
+  "id": "king",
+  "say": "It gets so tangled that if your family is from Europe, almost anyone there a thousand years ago who still has descendants is probably your ancestor. Kings. Farmers. And the guy who cleaned the king's toilet.",
+  "sfx": [
+   {
+    "file": "stretch.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "tangled"
+   },
+   {
+    "file": "ding.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "ancestor"
+   },
+   {
+    "file": "horn.wav",
+    "gain": 0.4,
+    "at": 0,
+    "cue": "Kings"
+   },
+   {
+    "file": "splash.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "toilet"
+   }
+  ]
+ },
+ {
+  "id": "bus",
+  "say": "And that stranger on the bus? Go back far enough, and you share a grandma. So say hi. It's family.",
+  "sfx": [
+   {
+    "file": "truck.wav",
+    "gain": 0.5,
+    "at": 0
+   },
+   {
+    "file": "ding.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "grandma"
+   },
+   {
+    "file": "sparkle.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "family"
+   }
+  ],
+  "tail": 12
+ }
+]
