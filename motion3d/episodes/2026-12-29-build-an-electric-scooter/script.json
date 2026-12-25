@@ -1,0 +1,18 @@
+[
+{"say":"Strap a cordless drill to a kick scooter, so it spins the back tire, and you have an electric scooter."},
+{"say":"But get that tire wet, and the roller just slips. So you hide the motor inside the wheel. No chain. No belt. That's the hub motor."},
+{"say":"But a switch is all or nothing. You flip it, and it takes off. Not you. Just the scooter."},
+{"say":"So you add a thumb lever, and a little computer that feeds the power in gently. That's the controller."},
+{"say":"But bump that lever at a red light, and it's gone again. So the motor sleeps until you kick off with your foot. That's kick to start."},
+{"say":"But your wheels are tiny. A pothole a bike rolls right over can throw you over the handlebars, like a shopping cart hitting one pebble."},
+{"say":"So you make the wheels bigger, and fill them with air. Those are pneumatic tires."},
+{"say":"But your battery is dozens of little cells. Overcharge one badly enough, and it can catch fire. And a lithium fire feeds itself."},
+{"say":"So a tiny board watches the voltage, and stops the charging before it gets dangerous. That's the battery management system."},
+{"say":"Now you're doing fifteen miles an hour, standing up, on a plank. So how do you stop?"},
+{"say":"You let the wheel spin the motor. Now your motor is a generator. It drags you slower, and pushes power back into the battery. That's regenerative braking."},
+{"say":"A brake that pays you! But remember that tiny board? A full battery can't take any more. So right after charging, on your first hill, that brake can just disappear."},
+{"say":"So you bolt on a second brake, one that squeezes a steel disc. That's the disc brake. In Germany, two independent brakes are mandatory."},
+{"say":"But it won't fit under your desk. So you add a hinge. But a hinge that folds can fold mid-ride. In twenty twenty-five, over two hundred thousand scooters were recalled for exactly that."},
+{"say":"So you add a second lock. That's the safety latch."},
+{"say":"A motor in the wheel. A brake that makes power. A battery that knows when to stop. And it's still afraid of a pothole. And it all starts when you..."}
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "say": "Shrink a phone, strap it to your wrist, and you have a smartwatch."
+ },
+ {
+  "say": "But the battery is tiny now, and a bright screen drains it fast. So the screen sleeps until a tiny motion sensor feels you raise your wrist. That's the accelerometer."
+ },
+ {
+  "say": "But how does it tell walking from waving goodbye? You teach the chip the rhythm of a step, and now it counts yours."
+ },
+ {
+  "say": "But you want your heartbeat too, and nobody wears a chest strap to dinner. So you put a light on the back. A green one."
+ },
+ {
+  "say": "With every heartbeat, tiny blood vessels under your skin fill with more blood. Blood absorbs green light, so less of it bounces back."
+ },
+ {
+  "say": "Next to the light, you add a tiny light detector. That's the photodiode. It counts the dips, and that's your pulse."
+ },
+ {
+  "say": "Which means some tattoos can make your watch lose your pulse. You're fine. It just lost the signal."
+ },
+ {
+  "say": "But a charging port is a hole, and holes leak. So you hide a coil in the watch and another in the charger, and power jumps across through a magnetic field. That's wireless charging."
+ },
+ {
+  "say": "But the speaker still needs an opening for sound. And after a swim, water gets trapped in it."
+ },
+ {
+  "say": "So how do you get water out of a speaker?"
+ },
+ {
+  "say": "With the speaker! You play a special tone, and it shakes hard enough to spit the water out. Not a pump. A sound!"
+ },
+ {
+  "say": "But what if the motion sensor feels one huge jolt, and then nothing? You pair it with a sensor that measures rotation. That's the gyroscope. Together, they can spot a hard fall."
+ },
+ {
+  "say": "If you don't answer the alarm, some watches call for help and share your location."
+ },
+ {
+  "say": "A screen that sleeps. A light that reads your pulse. A speaker that spits."
+ },
+ {
+  "say": "And its most popular job? Finding the phone you just shrank."
+ },
+ {
+  "say": "And it all starts when you..."
+ }
+]
