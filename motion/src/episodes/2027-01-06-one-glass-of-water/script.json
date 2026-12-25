@@ -1,0 +1,190 @@
+[
+ {
+  "id": "hook",
+  "say": "One glass of water has more molecules than all the oceans have glasses of water.",
+  "sfx": [
+   {
+    "file": "pour.mp3",
+    "gain": 0.6,
+    "at": 0
+   },
+   {
+    "file": "waves.mp3",
+    "gain": 0.5,
+    "cue": "oceans",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "id": "ratio",
+  "say": "And not just a few more. About fourteen hundred times as many.",
+  "sfx": [
+   {
+    "file": "marbles.mp3",
+    "gain": 0.6,
+    "cue": "fourteen",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "id": "zeros",
+  "say": "One glass holds almost eight septillion molecules. That's roughly an eight, with twenty-four zeros.",
+  "sfx": [
+   {
+    "file": "bubbles.mp3",
+    "gain": 0.5,
+    "at": 0
+   },
+   {
+    "file": "count.mp3",
+    "gain": 0.6,
+    "cue": "twenty-four",
+    "at": -0.2
+   }
+  ]
+ },
+ {
+  "id": "dinos",
+  "say": "Count a billion every second, and to finish today, you'd have to start before the first dinosaurs.",
+  "sfx": [
+   {
+    "file": "count.mp3",
+    "gain": 0.45,
+    "at": 0
+   },
+   {
+    "file": "roar.mp3",
+    "gain": 0.8,
+    "cue": "dinosaurs",
+    "at": 0.1
+   }
+  ]
+ },
+ {
+  "id": "red",
+  "say": "So try this. Tag every molecule in your glass red, and pour it in the sea.",
+  "sfx": [
+   {
+    "file": "shing.mp3",
+    "gain": 0.8,
+    "cue": "red",
+    "at": 0
+   },
+   {
+    "file": "splash.mp3",
+    "gain": 0.6,
+    "cue": "pour",
+    "at": 0.5
+   }
+  ]
+ },
+ {
+  "id": "stir",
+  "say": "Now stir every ocean, top to bottom. Then scoop up one glass, anywhere at sea.",
+  "sfx": [
+   {
+    "file": "swirl.mp3",
+    "gain": 0.8,
+    "at": 0
+   },
+   {
+    "file": "splash.mp3",
+    "gain": 0.5,
+    "cue": "scoop",
+    "at": 0.2
+   }
+  ]
+ },
+ {
+  "id": "found",
+  "say": "On average, about fourteen hundred of your red ones are in it.",
+  "sfx": [
+   {
+    "file": "bubbles.mp3",
+    "gain": 0.5,
+    "at": 0
+   },
+   {
+    "file": "shing.mp3",
+    "gain": 0.8,
+    "cue": "red",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "id": "catch",
+  "say": "One catch. Water molecules keep swapping hydrogen atoms with their neighbors. So let's follow the atoms instead.",
+  "sfx": [
+   {
+    "file": "clink.mp3",
+    "gain": 0.4,
+    "cue": "swapping",
+    "at": 0
+   },
+   {
+    "file": "clink.mp3",
+    "gain": 0.35,
+    "cue": "atoms",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "id": "cleo",
+  "say": "Could your glass hold atoms that once went through Cleopatra? Almost certainly. Yes. Through.",
+  "sfx": [
+   {
+    "file": "gong.mp3",
+    "gain": 0.6,
+    "cue": "Cleopatra",
+    "at": 0
+   },
+   {
+    "file": "gulp.mp3",
+    "gain": 0.7,
+    "cue": "Cleopatra",
+    "at": 0.7
+   },
+   {
+    "file": "splash.mp3",
+    "gain": 0.5,
+    "cue": "Through",
+    "at": 0.1,
+    "nth": 1
+   }
+  ]
+ },
+ {
+  "id": "old",
+  "say": "And most of that hydrogen has been around since the first moments after the Big Bang.",
+  "sfx": [
+   {
+    "file": "boom.mp3",
+    "gain": 1,
+    "cue": "first",
+    "at": -0.2
+   }
+  ],
+  "drop": true
+ },
+ {
+  "id": "end",
+  "say": "So part of your next sip is almost fourteen billion years old. Cheers.",
+  "sfx": [
+   {
+    "file": "bubbles.mp3",
+    "gain": 0.4,
+    "at": 0
+   },
+   {
+    "file": "clink.mp3",
+    "gain": 1,
+    "cue": "Cheers",
+    "at": -0.05
+   }
+  ]
+ }
+]

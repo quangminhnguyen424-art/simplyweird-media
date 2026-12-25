@@ -114,6 +114,21 @@ Shared recipe: one fixed cutaway view for the whole video, one enemy that adapts
 - [x] Things Explained: why new tires have hairs (vent spews: air escapes through tiny mold vents, rubber follows and cures; plugging vents traps air -> missing tread; no grip effect, not an age sign, tread hairs wear off fast; Gus's pan lid steam hole = eureka) (2026-12-22-hairy-new-tires)
 - [x] Things Explained: why are train tracks on rocks? (ballast spreads load, holds ties sideways, drains; angular stone interlocks, round pebbles roll; hot welded rail buckles where ballast is missing, 12-28 in on straight track, ~38 buckling derailments/yr US, Volpe; Gus's cactus in gravel = drainage) (2026-12-23-train-tracks-on-rocks)
 
+## Number and body facts, Dec 22 push
+- [x] Has your card shuffle ever existed before? 52! (2026-12-26-shuffle-never-existed)
+- [x] Why do 23 people share a birthday? (2026-12-27-birthday-twenty-three)
+- [x] Why do your veins look blue? (2026-12-28-veins-look-blue)
+
+## Classic myths, Dec 22 push
+- [x] how many times can you fold paper? (7 folds = 128 layers, half an inch; Britney Gallivan 12 folds in 2002 on 4,000 ft of toilet paper; 23 folds beats Burj Khalifa, 30 = space, 42 = past the Moon, strip needed about 107,000 light-years; loop ending) (2026-12-23-fold-paper-eight-times)
+- [x] does water drain backwards in Australia? (Coriolis real for hurricanes, about ten million times weaker than gravity in a sink; toilet jets decide; Shapiro MIT 1962 24 h wait = counterclockwise, Sydney 1965 = clockwise) (2026-12-24-water-drains-backwards)
+- [x] do you really need 10,000 steps a day? (Manpo-kei step counter, Japan 1965; Harvard 2019: 16,741 women, 4,400 vs 2,700 steps = 41% lower death rate, levels off near 7,500; Lancet Public Health 2025, 57 studies, about 7,000) (2026-12-25-ten-thousand-steps)
+
+## Big numbers, Dec 23 push
+- [x] every human alive in one box (half-mile cube, shorter than Burj Khalifa, 8,000 fill the Grand Canyon, sea rises 1/50 of a hair, 260 years to load at 1 per second, squeezed to nuclear density = one sugar cube of 400 million tons) (2027-01-04-everyone-in-one-box)
+- [x] driving to the next star at 65 mph (Moon 5 months, Sun 163 years, Neptune 5,000 years, Proxima 44 million years, a trillion gallons of gas = 7 years of US gasoline, Voyager 1 still 70,000+ years, light 4.2 years; are we there yet gag) (2027-01-05-drive-to-the-next-star)
+- [x] one glass of water has 1,400x more molecules than the oceans have glasses (8 septillion; 250 million years to count at a billion a second; tag, stir, scoop thought experiment; catch: hydrogen atoms swap; Cleopatra; hydrogen from the Big Bang) (2027-01-06-one-glass-of-water)
+
 ## Scout picks (formats with 100k+ proof)
 - [ ] If you build a drone, don't forget the spin: build-up, 4 fans on a plate -> counter-rotating props -> gyro -> GPS -> downward camera indoors -> return home -> obstacle sensors; callback "remember the spinning plate?" (format: TimeTalkk VR 486K in 1 day; facts to verify) (scout 2026-12-21)
 - [ ] What if your fridge never stopped getting colder? number ladder 4 °C -> 0 -> -18 -> -40 (C = F) -> -78 dry ice -> -183 liquid oxygen -> -196 nitrogen -> -269 helium -> absolute zero; real ending: thermostat stops at ~3-4 °C (format: homie.engineer e-bike ladder 358K; facts to verify) (scout 2026-12-21)
