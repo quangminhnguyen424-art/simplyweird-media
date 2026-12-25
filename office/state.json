@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T15:55:00-08:00",
-  "day": 14,
+  "updated": "2026-12-24T22:45:00-08:00",
+  "day": 15,
   "started": "2026-12-11",
   "medians": {
     "facebook_views": 245,
@@ -16,7 +16,7 @@
       "role_en": "Lead: million-view scout and teardown",
       "brief": "Lead seat. Finds Shorts with 1M+ views in our niche and takes them apart (hook word for word and its seconds, script beats, pacing, text, sound, ending); every topic and recipe the team makes starts from one of these teardowns, and the target is set from our own best video.",
       "since": "2026-12-17",
-      "score": 69,
+      "score": 50,
       "real": 50,
       "test": 88,
       "videos": 17,
@@ -87,7 +87,7 @@
       "role_en": "Research and fact check",
       "brief": "Finds primary sources for every fact, writes research.md, and strikes or softens any line the sources do not support word for word.",
       "since": "2026-12-11",
-      "score": 68,
+      "score": 50,
       "real": 50,
       "test": 86,
       "videos": 16,
@@ -129,8 +129,8 @@
       "role_en": "Scriptwriter and storyboard",
       "brief": "Writes the script in the style the plan asks for (at least 61 s), with the twist before second 7, a running gag that pays off, and a shot list where every shot matches a line.",
       "since": "2026-12-14",
-      "score": 71,
-      "real": 60,
+      "score": 61,
+      "real": 61,
       "test": 82,
       "videos": 4,
       "status": "giữ ghế (gộp 24/12)",
@@ -161,8 +161,8 @@
       "role_en": "Hook, title and thumbnail",
       "brief": "Owns the first 3 seconds and the packaging: hook under 12 words and under 4 s (measured), the title as a testable question, the caption with the AI line, and the cover frame.",
       "since": "2026-12-13",
-      "score": 71,
-      "real": 52,
+      "score": 54,
+      "real": 54,
       "test": 90,
       "videos": 22,
       "status": "giữ ghế (gộp 24/12)",
@@ -211,7 +211,7 @@
       "role_en": "Visuals, motion and edit",
       "brief": "Draws and animates every scene in code, cuts to the narration, keeps text out of the unsafe zones, and runs the stills sheet for physics and framing before QA.",
       "since": "2026-12-11",
-      "score": 68,
+      "score": 47,
       "real": 47,
       "test": 88,
       "videos": 29,
@@ -270,7 +270,7 @@
       "role_en": "Voice, music and sound",
       "brief": "Records or picks the voice (Liam when ElevenLabs has credits, Kokoro otherwise), places the music bed and sound cues, and mixes to about -14 LUFS with true peak at or below -1 dBTP.",
       "since": "2026-12-11",
-      "score": 70,
+      "score": 51,
       "real": 51,
       "test": 89,
       "videos": 16,
@@ -315,8 +315,8 @@
       "role_en": "QA and compliance",
       "brief": "Fails any video that breaks a rule: physics, facts, brand names, unsafe dares, AI disclosure, length, hook timing, loudness and true peak; writes the measured numbers in its message.",
       "since": "2026-12-11",
-      "score": 67,
-      "real": 45,
+      "score": 48,
+      "real": 48,
       "test": 88,
       "videos": 37,
       "status": "giữ ghế (gộp 24/12)",
@@ -395,36 +395,6 @@
     }
   ],
   "chat": [
-    {
-      "t": "2026-12-20T19:34:00-08:00",
-      "thread": "Video 2026-12-25-shaving-thicker-myth",
-      "frm": "hook",
-      "text": "Câu mở \"Shave it, and it grows back thicker?\" 3,6 giây, dưới 4 giây đúng yêu cầu họp 19/12. Chữ THICKER? đập vào ngay khung 1."
-    },
-    {
-      "t": "2026-12-20T19:40:00-08:00",
-      "thread": "Video 2026-12-25-shaving-thicker-myth",
-      "frm": "factcheck",
-      "text": "Hai nghiên cứu 1928 và 1970 lấy từ Scientific American, không tự thêm số người hay số tuần ngoài bài. Chỉ nói \"for months\", không nói 12 tuần là kết thúc nghiên cứu."
-    },
-    {
-      "t": "2026-12-20T19:44:00-08:00",
-      "thread": "Video 2026-12-25-shaving-thicker-myth",
-      "frm": "comply",
-      "text": "Sửa lại factcheck: đồng hồ \"week 12\" trên cảnh chân vẫn được vì nó chỉ đếm tuần đang chạy, nhưng không được viết là kết quả 12 tuần. Giữ nguyên, ghi rõ trong research.md."
-    },
-    {
-      "t": "2026-12-20T19:52:00-08:00",
-      "thread": "Video 2026-12-25-shaving-thicker-myth",
-      "frm": "motion",
-      "text": "Huh cảnh nang lông đang lơ lửng trên mặt da ~60 px; hạ y 420 lên 478 để đứng đúng trên da, theo luật vật lý thật của chủ kênh."
-    },
-    {
-      "t": "2026-12-20T19:56:00-08:00",
-      "thread": "Video 2026-12-25-shaving-thicker-myth",
-      "frm": "music",
-      "text": "Nhạc nền giữ thấp dưới giọng; tiếng dao cạo và tiếng giật sáp tự tổng hợp, không tốn credit."
-    },
     {
       "t": "2026-12-20T20:00:00-08:00",
       "thread": "Video 2026-12-25-shaving-thicker-myth",
@@ -1114,6 +1084,36 @@
       "thread": "Gọn đội 24/12",
       "frm": "showrunner",
       "text": "Chủ kênh: người quan trọng nhất là người tìm và mổ xẻ video triệu view. Kalinda thành ghế chủ chốt, trinh sát chạy lại mỗi ngày, ý tưởng từ bản mổ xẻ được ưu tiên đầu tiên trong ideas.md."
+    },
+    {
+      "t": "2026-12-24T22:40:00-08:00",
+      "thread": "Họp tối 24/12",
+      "frm": "publish",
+      "text": "Số mới (Facebook / TikTok view): drone 1.692 / 121, xem TB 33 giây; xe tải tránh rẽ trái 680 / 114; đá khô 249 / 124. Bốn bài 21-22/12 vẫn chỉ 0-6 view TikTok; các bài mới từ 23/12 về lại 85-124."
+    },
+    {
+      "t": "2026-12-24T22:41:00-08:00",
+      "thread": "Họp tối 24/12",
+      "frm": "publish",
+      "text": "Tiền: YouTube 49/1.000 sub, 31.905/10 triệu view Shorts; TikTok 39/10.000 follower, 12.826/100.000 view; Facebook 65 follower, chỉ theo lời mời. Bài tàu lượn 22/12 không có dòng AI trong caption."
+    },
+    {
+      "t": "2026-12-24T22:42:00-08:00",
+      "thread": "Họp tối 24/12",
+      "frm": "trend",
+      "text": "Đến mốc 48 giờ: things trung bình 497 view Facebook, zack 368, classic 240; build-up chưa đủ số nhưng drone là video cao nhất của đội. Mai làm build-up."
+    },
+    {
+      "t": "2026-12-24T22:43:00-08:00",
+      "thread": "Họp tối 24/12",
+      "frm": "hook",
+      "text": "Xem TB còn quá thấp: đường ray và lốp 6 giây, vỉa hè 2 giây. Mai câu mở hứa một kết quả cụ thể, có \"nhưng\" trong 3-6 giây, không tiêu đề to ở đầu."
+    },
+    {
+      "t": "2026-12-24T22:44:00-08:00",
+      "thread": "Họp tối 24/12",
+      "frm": "showrunner",
+      "text": "Ưu tiên duy nhất cho ngày mai: một build-up đạt đủ 7 điểm cổng triệu view (có người chịu sự cố, một chỗ). Mỗi ngày 1 video mới cho tới khi hàng chờ còn 7 ngày; hiện còn chạy tới ít nhất 10/1."
     }
   ],
   "tryouts": [
@@ -2777,13 +2777,45 @@
   "plan": {
     "date": "2026-12-24",
     "for": "2026-12-25",
-    "style_split": {
-      "things": 1,
-      "zack": 1,
-      "classic": 1
-    },
-    "note": "Giữ 1-1-1 cho tới khi bảng kiểu 48 giờ đủ số liệu (tối 24/12).",
     "videos_per_day": 1,
-    "videos_per_day_note": "1 video mới mỗi ngày tới khi hàng chờ còn 7 ngày, sau đó quay lại 3 (lựa chọn của điều phối viên 24/12, không phải chủ kênh; đảo lại dễ). Vẫn đăng 3 bài/ngày từ hàng chờ."
+    "videos_per_day_note": "1 video mới mỗi ngày tới khi hàng chờ còn 7 ngày, sau đó quay lại 3 (lựa chọn của điều phối viên 24/12, không phải chủ kênh; đảo lại dễ). Vẫn đăng 3 bài/ngày từ hàng chờ.",
+    "style_split": {
+      "build_up": 1
+    },
+    "rotation_next_days": [
+      "build_up",
+      "things",
+      "zack"
+    ],
+    "scoreboard_48h": {
+      "things": {
+        "n": 3,
+        "fb": 497,
+        "tiktok": 75
+      },
+      "zack": {
+        "n": 2,
+        "fb": 368,
+        "tiktok": 116
+      },
+      "classic": {
+        "n": 4,
+        "fb": 240,
+        "tiktok": 90
+      },
+      "build_up": {
+        "n": 0,
+        "note": "chưa đủ số liệu"
+      }
+    },
+    "do_more": [
+      "build-up \"If you build X\" có một người chịu từng sự cố, một chỗ duy nhất, vòng mới khoảng 10 giây (cổng 7 điểm): drone 1.692 view Facebook, xem TB 33 giây, cao nhất của đội",
+      "things kiểu người mới vào nghề + một vấn đề: xe tải tránh rẽ trái 680 view, xem TB 19 giây"
+    ],
+    "do_less": [
+      "classic \"myth\" và câu hỏi khô: trung bình 240 view Facebook, ba video 90-95% ở quanh trung vị",
+      "mở đầu khiến người xem rời sớm: đường ray (6 giây), lốp có lông (6 giây)"
+    ],
+    "note": "Chia theo luân phiên build_up, things, zack; classic tạm dừng vì đã có 4 video đã chấm và thấp nhất."
   }
 }
