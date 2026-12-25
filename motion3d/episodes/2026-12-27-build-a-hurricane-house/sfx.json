@@ -1,0 +1,6 @@
+{
+ "storm": {"from": "storm", "a": 4, "d": 24}, "gust": {"from": "storm", "a": 9.0, "d": 1.8, "in": 0.3, "out": 0.7, "at": 0.25}, "glass": {"from": "glass", "d": 2.2}, "crumple": {"from": "garage", "d": 0.9, "rate": 0.85}, "rattle": {"from": "metal", "d": 0.9, "rate": 1.2},
+ "clank": {"from": "metal", "d": 0.35, "rate": 1.6}, "boom": {"from": "garage", "a": 7.0, "d": 0.8, "rate": 0.55}, "hammer": {"from": "hammer", "d": 0.35}, "woodsnap": {"from": "woodsnap", "a": 0.9, "d": 1.0}, "wave": {"from": "wave", "a": 8.8, "d": 24},
+ "wrench": {"from": "wrench", "d": 0.7}, "tape": {"from": "tape", "d": 0.7}, "rewind": {"from": "rewind", "a": 0.05, "d": 1.0}, "car": {"from": "car", "a": 4.0, "d": 2.6, "in": 0.1, "out": 0.6}, "musicA": {"from": "musicA"}, "rain": {"from": "rain", "a": 1.5, "d": 24},
+ "thud": {"from": "hammer", "d": 0.4, "rate": 0.5}, "ding": {"from": "ding", "a": 0.05, "d": 1.4}, "whoosh": {"from": "whoosh"}, "flapt": {"from": "flap", "a": 1.6, "d": 0.4, "rate": 1.4}, "splash": {"from": "wave", "a": 9.6, "d": 1.0, "in": 0.05, "out": 0.5, "at": 0.05}
+}

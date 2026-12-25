@@ -1902,6 +1902,54 @@
       "scheduled_for": "2026-12-29T14:07:00-08:00",
       "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-784681828201969297",
       "voice": "kokoro (swap to Liam after Dec 27)"
+    },
+    {
+      "file": "videos/2026-12-29-build-a-go-kart.mp4",
+      "kind": "short",
+      "episode": "2026-12-29-build-a-go-kart",
+      "chapter": 0,
+      "title": "If you build a go-kart, don't forget to lift a wheel",
+      "sources": [
+        "https://www.paradigmshiftracing.com/racing-basics/race-kart-setup-guide-1-a-three-wheeled-vehicle",
+        "https://flowracers.com/blog/go-kart-differential/",
+        "https://kartclass.com/blogs/news/chassis-flex-guide-meaning-impact-and-how-to-setup"
+      ],
+      "status": "scheduled",
+      "style": "build_up",
+      "scheduled_for": "2026-12-29T20:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8508661069665682065"
+    },
+    {
+      "file": "videos/2026-12-30-build-a-jet-ski.mp4",
+      "kind": "short",
+      "episode": "2026-12-30-build-a-jet-ski",
+      "chapter": 0,
+      "title": "If you build a jet ski, don't forget it needs gas to turn",
+      "sources": [
+        "https://webarchive.library.unt.edu/web/20121014054218/http:/www.ntsb.gov/news/events/1998/SS-98-01/index.html",
+        "https://sbt.com/blogs/technical/a-quick-guide-to-jet-ski-braking-systems",
+        "https://patents.google.com/patent/US6893303"
+      ],
+      "status": "scheduled",
+      "style": "build_up",
+      "scheduled_for": "2026-12-30T20:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=6373594059412684947"
+    },
+    {
+      "file": "videos/2026-12-31-build-a-race-car.mp4",
+      "kind": "short",
+      "episode": "2026-12-31-build-a-race-car",
+      "chapter": 0,
+      "title": "If you build a race car, don't forget the plank",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Skid_block",
+        "https://www.formula1.com/en/latest/article/f1-halo-strength-bus.51zS5jAngIIy6okOkUKmso",
+        "https://www.autosport.com/f1/news/the-ultra-light-material-behind-a-remarkable-f1-attribute/10432823/"
+      ],
+      "status": "scheduled",
+      "style": "build_up",
+      "scheduled_for": "2026-12-31T20:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1579682386699895786"
     }
   ]
 }
