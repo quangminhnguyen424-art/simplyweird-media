@@ -1,0 +1,7 @@
+{
+ "_": "name: {from: file in sfx/SLUG/, a/d: cut start/length in s, rate: speed, rev: reversed, in/out: fades, at: seconds to the hit}",
+ "ding": {"from": "ding", "d": 1.2, "out": 0.3}, "whoosh": {"from": "whoosh", "a": 0.45, "d": 0.6, "at": 0.15}, "thud": {"from": "bodyfall", "a": 3.6, "d": 1.0, "at": 0.15},
+ "scuff": {"from": "scuff", "a": 0.25, "d": 0.4}, "chargeup": {"from": "powerup", "d": 1.4, "out": 0.3}, "splash": {"from": "splash", "a": 1.9, "d": 2.2, "out": 0.5, "at": 0.4},
+ "hearthum": {"from": "heart", "a": 0.1, "d": 9.8}, "steps": {"from": "gravel", "a": 10, "d": 14}, "poolhum": {"from": "pool", "a": 12, "d": 10},
+ "ringhum": {"from": "ring", "a": 0, "d": 3.3}, "alarmhum": {"from": "alarm", "d": 5.4}, "tonehum": {"from": "tone", "a": 10, "d": 12}, "fieldhum": {"from": "field", "a": 1, "d": 3}
+}

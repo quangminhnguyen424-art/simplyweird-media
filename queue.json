@@ -1649,6 +1649,137 @@
       "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7207584971053577593"
     },
     {
+      "file": "videos/2026-12-25-build-a-robot-vacuum.mp4",
+      "kind": "short",
+      "episode": "2026-12-25-build-a-robot-vacuum",
+      "chapter": 0,
+      "title": "If you build a robot vacuum, don't forget the dog",
+      "sources": [
+        "https://www.techradar.com/home/robot-vacuums/how-do-robot-vacuums-navigate",
+        "https://www.eufy.com/uk/blogs/robovac/how-does-a-robot-vacuum-cleaner-work",
+        "https://www.mi.com/global/support/article/KA-07748/",
+        "https://www.tp-link.com/mx/support/faq/3464",
+        "https://patents.justia.com/patent/20200031226",
+        "https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8255081",
+        "https://homesupport.irobot.com/articles/en_US/Knowledge/10224",
+        "https://www.syfy.com/syfy-wire/robot-vacuum-ai-avoids-dog-poop",
+        "https://www.apartmenttherapy.com/roomba-dog-poop-36981089"
+      ],
+      "status": "scheduled",
+      "style": "build-up",
+      "scheduled_for": "2026-12-25T10:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=6414657333674919094"
+    },
+    {
+      "file": "videos/2026-12-26-build-a-tent.mp4",
+      "kind": "short",
+      "episode": "2026-12-26-build-a-tent",
+      "chapter": 0,
+      "title": "If you build a tent, don't forget that you leak",
+      "sources": [
+        "https://med.libretexts.org/Bookshelves/Anatomy_and_Physiology/Fluid_Physiology_(Brandis)/03%3A_Water_Balance/3.02%3A_Insensible_Water_Loss",
+        "https://sectionhiker.com",
+        "https://www.rei.com/learn/expert-advice/sleeping-pads.htm",
+        "https://www.outdoorlife.com/gear/what-is-r-value/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5451829",
+        "https://www.rei.com/learn/expert-advice/tent-set-up"
+      ],
+      "status": "scheduled",
+      "style": "build-up",
+      "scheduled_for": "2026-12-26T10:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2945670272284246422"
+    },
+    {
+      "file": "videos/2026-12-29-build-an-electric-scooter.mp4",
+      "kind": "short",
+      "episode": "2026-12-29-build-an-electric-scooter",
+      "chapter": 0,
+      "title": "If you build an electric scooter, don't forget the second brake",
+      "sources": [
+        "https://www.imperial.ac.uk/news/233378",
+        "https://www.manualslib.com/manual/2215473",
+        "https://lexmea.de/gesetz/ekfv/4",
+        "https://www.nbcnews.com/news/rcna197687",
+        "https://far-mat42.github.io/custom-escooter/Battery-and-BMS.html"
+      ],
+      "status": "scheduled",
+      "style": "build-up",
+      "scheduled_for": "2026-12-29T14:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7997635222345986151"
+    },
+    {
+      "file": "videos/2026-12-30-build-a-game-controller.mp4",
+      "kind": "short",
+      "episode": "2026-12-30-build-a-game-controller",
+      "chapter": 0,
+      "title": "If you build a game controller, don't forget the dead zone",
+      "sources": [
+        "https://www.ifixit.com/Wiki/Hall-Effect_Joysticks",
+        "https://www.ifixit.com/News/60702",
+        "https://www.allaboutcircuits.com/technical-articles/switch-bounce-how-to-deal-with-it",
+        "https://patents.justia.com/patent/6585595",
+        "https://www.dexerto.com/tech/what-is-the-hall-effect-and-why-does-it-matter-2436200"
+      ],
+      "status": "scheduled",
+      "style": "build-up",
+      "scheduled_for": "2026-12-30T14:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=4030615255472686379"
+    },
+    {
+      "file": "videos/2026-12-31-build-a-smartwatch.mp4",
+      "kind": "short",
+      "episode": "2026-12-31-build-a-smartwatch",
+      "chapter": 0,
+      "title": "If you build a smartwatch, don't forget the green light",
+      "sources": [
+        "https://www.macworld.com/article/225341",
+        "https://www.livescience.com/health/heart-circulation/how-do-fitness-trackers-measure-your-heart-rate",
+        "https://techcrunch.com/2015/05/01/apple-confirms-tattoos-can-affect-apple-watchs-heart-rate-sensor-readings",
+        "https://www.macrumors.com/2020/06/18/apple-watch-water-ejecting-slow-motion/",
+        "https://www.optus.com.au/connected/tech/the-smartwatch-that-doubles-as-a-fall-detector"
+      ],
+      "status": "scheduled",
+      "style": "build-up",
+      "scheduled_for": "2026-12-31T14:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6361352834014163157"
+    },
+    {
+      "file": "videos/2027-01-01-build-a-helicopter.mp4",
+      "kind": "short",
+      "episode": "2027-01-01-build-a-helicopter",
+      "chapter": 0,
+      "title": "If you build a helicopter, don't forget how to fall",
+      "sources": [
+        "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/helicopter_flying_handbook",
+        "https://en.wikipedia.org/wiki/Autorotation",
+        "https://en.wikipedia.org/wiki/Cierva_C.4",
+        "https://en.wikipedia.org/wiki/Westland_Lynx"
+      ],
+      "status": "scheduled",
+      "style": "build-up",
+      "scheduled_for": "2027-01-01T14:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=6728117359647277903"
+    },
+    {
+      "file": "videos/2027-01-02-build-a-ski-lift.mp4",
+      "kind": "short",
+      "episode": "2027-01-02-build-a-ski-lift",
+      "chapter": 0,
+      "title": "If you build a ski lift, don't forget it wants to go backwards",
+      "sources": [
+        "ANSI B77.1 (blog.ansi.org)",
+        "Maine Board of Elevator and Tramway Safety, King Pine report 2015",
+        "bangordailynews.com 2015-03-22",
+        "strmtg.developpement-durable.gouv.fr",
+        "sundayriver.com haul rope splice",
+        "en.wikipedia.org/wiki/Chairlift"
+      ],
+      "status": "scheduled",
+      "style": "build-up",
+      "scheduled_for": "2027-01-02T14:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=4980696437944632763"
+    },
+    {
       "file": "videos/2026-12-25-hydrants-stay-empty.mp4",
       "kind": "short",
       "episode": "2026-12-25-hydrants-stay-empty",
