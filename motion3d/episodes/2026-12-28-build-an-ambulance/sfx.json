@@ -1,0 +1,7 @@
+{
+ "cotroll": {"from": "gurney", "a": 14.0, "d": 1.3, "in": 0.08, "out": 0.4, "at": 0.05}, "doorslam": {"from": "door"}, "churchbell": {"from": "bell", "d": 2.6, "out": 1.2}, "whoosh": {"from": "whoosh", "a": 0.9, "d": 0.7, "out": 0.2, "at": 0.12}, "bonk": {"from": "bonk", "d": 0.6, "out": 0.2},
+ "clang": {"from": "clang", "a": 5.7, "d": 1.0, "rate": 0.85}, "clank": {"from": "clang", "a": 5.7, "d": 0.4, "rate": 1.5}, "clunkm": {"from": "latch", "a": 1.8, "d": 0.7, "out": 0.2}, "ding": {"from": "ding", "d": 1.6}, "skid": {"from": "skid", "a": 0.05, "d": 1.0, "out": 0.3},
+ "charge": {"from": "charge", "a": 0.5, "d": 1.2, "in": 0.1, "out": 0.1}, "zap": {"from": "zap", "d": 0.5, "out": 0.2}, "heartbeat": {"from": "heart", "a": 0.0, "d": 1.8}, "rewind": {"from": "rewind", "d": 1.1, "out": 0.3}, "lowhorn": {"from": "siren", "a": 9.0, "d": 0.65, "rate": 0.3, "in": 0.05, "out": 0.15},
+ "boom": {"from": "boom", "d": 1.6, "out": 0.6}, "carpass": {"from": "carpass", "a": 4.4, "d": 1.6, "in": 0.05, "out": 0.4}, "cheer": {"from": "cheer", "d": 2.4, "out": 0.6},
+ "siren": {"from": "siren", "a": 3, "d": 15}, "oldsiren": {"from": "siren", "a": 3, "d": 12, "rate": 0.7}, "engine": {"from": "engine", "a": 40, "d": 20}, "musicA": {"from": "musicA"}
+}

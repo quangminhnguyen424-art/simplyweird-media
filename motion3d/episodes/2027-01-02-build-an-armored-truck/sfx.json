@@ -1,0 +1,21 @@
+{
+ "ding": {"from": "ding", "d": 1.6, "out": 0.5},
+ "whoosh": {"from": "whoosh", "a": 0.3},
+ "thud": {"from": "thud", "d": 1.0, "out": 0.3},
+ "clank": {"from": "clank", "a": 0.05, "d": 0.8, "out": 0.3},
+ "clunk": {"from": "clank", "a": 1.05, "d": 0.7, "out": 0.3},
+ "ricochet": {"from": "ricochet"},
+ "glass": {"from": "glass"},
+ "boom": {"from": "boom", "d": 2.0, "out": 0.6},
+ "airout": {"from": "airout", "a": 6.8, "d": 1.4, "in": 0.05, "out": 0.4},
+ "slam": {"from": "slam", "a": 0.5, "d": 1.6, "out": 0.5},
+ "lock": {"from": "lock", "a": 0.4, "d": 0.5},
+ "kaching": {"from": "kaching", "d": 1.6, "out": 0.4},
+ "rewind": {"from": "rewind", "d": 1.3, "out": 0.2},
+ "steps": {"from": "steps", "a": 0.9, "d": 2.2, "out": 0.3},
+ "boing": {"from": "boing", "d": 0.5},
+ "beep": {"from": "beep"},
+ "splat": {"from": "splat", "d": 0.6},
+ "engine": {"from": "engine", "a": 4, "d": 8},
+ "musicA": {"from": "musicA"}
+}
