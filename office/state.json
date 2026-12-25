@@ -2782,6 +2782,8 @@
       "zack": 1,
       "classic": 1
     },
-    "note": "Giữ 1-1-1 cho tới khi bảng kiểu 48 giờ đủ số liệu (tối 24/12)."
+    "note": "Giữ 1-1-1 cho tới khi bảng kiểu 48 giờ đủ số liệu (tối 24/12).",
+    "videos_per_day": 1,
+    "videos_per_day_note": "1 video mới mỗi ngày tới khi hàng chờ còn 7 ngày, sau đó quay lại 3 (lựa chọn của điều phối viên 24/12, không phải chủ kênh; đảo lại dễ). Vẫn đăng 3 bài/ngày từ hàng chờ."
   }
 }
