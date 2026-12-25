@@ -1793,6 +1793,277 @@
       "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-5506911310324742924"
     },
     {
+      "file": "videos/2026-12-26-shuffle-never-existed.mp4",
+      "kind": "short",
+      "episode": "2026-12-26-shuffle-never-existed",
+      "chapter": 0,
+      "title": "Has your card shuffle ever existed before?",
+      "sources": [
+        "https://www.esquireme.com/news/card-shuffling",
+        "https://chrispiech.github.io/probabilityForComputerScientists/en/examples/random_shuffles",
+        "https://education.jlab.org/qa/mathatom_05.html",
+        "https://www.fnal.gov/pub/science/inquiring/questions/atoms.html",
+        "https://www.projecteuclid.org/euclid.aoap/1177005705",
+        "https://math.hmc.edu/funfacts/seven-shuffles/"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2026-12-26T14:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-2064006803764592299"
+    },
+    {
+      "file": "videos/2026-12-27-birthday-twenty-three.mp4",
+      "kind": "short",
+      "episode": "2026-12-27-birthday-twenty-three",
+      "chapter": 0,
+      "title": "Why do 23 people share a birthday?",
+      "sources": [
+        "https://pi.math.cornell.edu/%7Emec/2008-2009/TianyiZheng/Birthday.html",
+        "https://longreads.com/2014/06/16/why-so-many-teams-at-the-world-cup-have-players-who-share-a-birthday/",
+        "https://www.thejournal.ie/article.php?id=1520495"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2026-12-27T14:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7025904686535098611"
+    },
+    {
+      "file": "videos/2026-12-28-veins-look-blue.mp4",
+      "kind": "short",
+      "episode": "2026-12-28-veins-look-blue",
+      "chapter": 0,
+      "title": "Why do your veins look blue?",
+      "sources": [
+        "https://www.livescience.com/32212-if-blood-is-red-why-are-veins-blue.html",
+        "https://experts.mcmaster.ca/display/publication276400",
+        "https://www.spiedigitallibrary.org/journals/Journal-of-Biomedical-Optics/volume-23/issue-2/025001/Elucidating-the-contribution-of-Rayleigh-scattering-to-the-bluish-appearance/10.1117/1.JBO.23.2.025001.full",
+        "https://www.psy.ritsumei.ac.jp/akitaoka/ECVP2015.html",
+        "https://www.psy.ritsumei.ac.jp/akitaoka/veinillusion-explanation.html",
+        "https://www.nationalgeographic.com/animals/article/animal-blood-comes-in-a-rainbow-of-colors"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2026-12-28T14:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=4075837965384896194"
+    },
+    {
+      "file": "videos/2026-12-23-fold-paper-eight-times.mp4",
+      "kind": "short",
+      "episode": "2026-12-23-fold-paper-eight-times",
+      "chapter": 0,
+      "title": "How many times can you fold paper?",
+      "sources": [
+        "https://guinnessworldrecords.com/world-records/494571-most-times-to-fold-a-piece-of-paper",
+        "https://www.guinnessworldrecords.com/news/2025/10/how-many-times-can-you-actually-fold-a-piece-of-paper-student-busts-myth",
+        "https://www.mentalfloss.com/fun/how-many-times-can-you-fold-piece-paper"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2026-12-23T14:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2390291119194128925"
+    },
+    {
+      "file": "videos/2026-12-24-water-drains-backwards.mp4",
+      "kind": "short",
+      "episode": "2026-12-24-water-drains-backwards",
+      "chapter": 0,
+      "title": "Does water drain backwards in Australia?",
+      "sources": [
+        "https://www.technologyreview.com/2012/10/24/183079/verifying-a-vortex/",
+        "https://www.nature.com/articles/2071084a0.pdf",
+        "https://theconversation.com/does-the-direction-water-rotates-down-the-drain-depend-on-which-hemisphere-youre-in-debunking-the-coriolis-effect-in-your-sink-208761",
+        "https://www.scientificamerican.com/article/can-somebody-finally-sett/"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2026-12-24T14:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=4839740327392854374"
+    },
+    {
+      "file": "videos/2026-12-25-ten-thousand-steps.mp4",
+      "kind": "short",
+      "episode": "2026-12-25-ten-thousand-steps",
+      "chapter": 0,
+      "title": "Do you really need 10,000 steps a day?",
+      "sources": [
+        "https://www.health.harvard.edu/blog/10000-steps-a-day-or-fewer-2019071117305",
+        "https://jamanetwork.com/journals/jamainternalmedicine/article-abstract/2734709",
+        "https://pubmed.ncbi.nlm.nih.gov/40713949/"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2026-12-25T14:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8176411425814168990"
+    },
+    {
+      "file": "videos/2027-01-04-open-plane-door.mp4",
+      "kind": "short",
+      "episode": "2027-01-04-open-plane-door",
+      "chapter": 0,
+      "title": "Can you open a plane door mid-flight?",
+      "sources": [
+        "https://news.yahoo.com/happens-open-plane-door-during-113301455.html",
+        "https://en.wikipedia.org/wiki/Plug_door",
+        "https://www.pbs.org/newshour/amp/world/passenger-who-opened-door-on-south-korea-flight-told-police-he-felt-suffocated",
+        "https://en.koreadaily.com/asiana-passenger-who-opened-plane-door-during-landing-ordered-to-pay-523k/"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2027-01-04T20:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8735471522575567578"
+    },
+    {
+      "file": "videos/2027-01-05-phone-gas-station.mp4",
+      "kind": "short",
+      "episode": "2027-01-05-phone-gas-station",
+      "chapter": 0,
+      "title": "Can your phone blow up a gas station?",
+      "sources": [
+        "https://webarchive.library.unt.edu/web/20120925030301/http://www.fcc.gov/guides/wireless-phones-gas-stations",
+        "https://pei.org/?p=5605",
+        "https://ops.colorado.gov/Petroleum/TankCompliance/FAQs"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2027-01-05T20:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8214745075508752920"
+    },
+    {
+      "file": "videos/2027-01-06-phone-listening.mp4",
+      "kind": "short",
+      "episode": "2027-01-06-phone-listening",
+      "chapter": 0,
+      "title": "Is your phone listening to you?",
+      "sources": [
+        "https://gizmodo.com/these-academics-spent-the-last-year-testing-whether-you-1826961188",
+        "https://ftc.gov/news-events/news/press-releases/2026/05/ftc-require-cox-media-group-two-other-firms-pay-nearly-1-million-settle-charges-they-deceived",
+        "https://support.apple.com/en-us/108331",
+        "https://source.android.com/docs/core/permissions/privacy-indicators"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2027-01-06T20:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=4613774638972617526"
+    },
+    {
+      "file": "videos/2027-01-07-metal-colder-than-wood.mp4",
+      "kind": "short",
+      "episode": "2027-01-07-metal-colder-than-wood",
+      "chapter": 0,
+      "title": "is metal really colder than wood?",
+      "sources": [
+        "https://van.physics.illinois.edu/ask/listing/1829",
+        "https://hyperphysics.gsu.edu/hbase/thermo/woodmet.html",
+        "https://spark.iop.org/thermal-conductivity-metal-v-plastic",
+        "https://en.wikipedia.org/wiki/Space_Shuttle_thermal_protection_system"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2027-01-07T20:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=4463533722627162719"
+    },
+    {
+      "file": "videos/2027-01-08-dogs-black-and-white.mp4",
+      "kind": "short",
+      "episode": "2027-01-08-dogs-black-and-white",
+      "chapter": 0,
+      "title": "do dogs really see in black and white?",
+      "sources": [
+        "https://www.akc.org/expert-advice/health/can-dogs-see-color/",
+        "https://phys.org/news/2013-07-dogs-differentiate.html",
+        "https://www.smithsonianmag.com/science-nature/new-study-shows-that-dogs-use-color-vision-after-all-13168563/",
+        "https://psychologytoday.com/us/blog/canine-corner/201307/do-dogs-actually-use-color-vision"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2027-01-08T20:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=3425984895693965097"
+    },
+    {
+      "file": "videos/2027-01-09-candle-water-climbs.mp4",
+      "kind": "short",
+      "episode": "2027-01-09-candle-water-climbs",
+      "chapter": 0,
+      "title": "why does the water climb? (candle under a glass)",
+      "sources": [
+        "https://indianapublicmedia.org/amomentofscience/the-rising-water-mystery.php",
+        "https://edu.rsc.org/resources/the-candle-in-the-bell-jar/605.article",
+        "https://interactivetextbooks.tudelft.nl/showthephysics/demos/demo27/demo27.html",
+        "https://www.explora.us/wp-content/uploads/2021/12/Thirsty-candle.pdf"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2027-01-09T20:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=602156221365830470"
+    },
+    {
+      "file": "videos/2027-01-10-fan-cool-room.mp4",
+      "kind": "short",
+      "episode": "2027-01-10-fan-cool-room",
+      "chapter": 0,
+      "title": "does a fan cool your room?",
+      "sources": [
+        "https://webarchive.library.unt.edu/web/20161227070401/https://energy.gov/energysaver/fans-cooling",
+        "https://mn.gov/commerce-stat/pdfs/fans-the-first-line-of-cooling.pdf",
+        "https://www.abc10.com/article/news/local/california/ceiling-fans-only-save-energy-if-used-the-right-way/103-456105915",
+        "https://www.nbcdfw.com/news/national-international/extreme-heat-fans-indoors-temperature-experts-warn/4043877/"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2027-01-10T20:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6151967764931525456"
+    },
+    {
+      "file": "videos/2027-01-11-ostrich-head-in-sand.mp4",
+      "kind": "short",
+      "episode": "2027-01-11-ostrich-head-in-sand",
+      "chapter": 0,
+      "title": "do ostriches bury their heads in the sand?",
+      "sources": [
+        "https://livescience.com/animals/birds/do-ostriches-really-bury-their-heads-in-the-sand",
+        "https://ripleys.com/stories/ostriches-bury-head",
+        "https://www.discoverwildlife.com/animal-facts/birds/do-ostriches-really-bury-their-heads-in-the-sand",
+        "https://www.guinnessworldrecords.com/world-records/516760-largest-eyes-for-a-land-animal"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2027-01-11T20:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8085762479485532785"
+    },
+    {
+      "file": "videos/2027-01-12-old-glass-flow.mp4",
+      "kind": "short",
+      "episode": "2027-01-12-old-glass-flow",
+      "chapter": 0,
+      "title": "is old window glass slowly melting?",
+      "sources": [
+        "https://pure.psu.edu/en/publications/viscous-flow-of-medieval-cathedral-glass/",
+        "https://www.psu.edu/news/research/story/researcher-uses-westminster-abbey-windows-shine-light-glass-myth",
+        "https://info.cmog.org/node/631",
+        "https://spark.iop.org/dont-go-flow"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2027-01-12T20:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2701723634771839078"
+    },
+    {
+      "file": "videos/2027-01-13-camel-hump.mp4",
+      "kind": "short",
+      "episode": "2027-01-13-camel-hump",
+      "chapter": 0,
+      "title": "what's really in a camel's hump?",
+      "sources": [
+        "https://www.livescience.com/32366-why-do-camels-have-humps.html",
+        "https://animals.howstuffworks.com/mammals/camel-go-without-water1.htm",
+        "https://www.ksl.com/article/20657666/curious-things-about-camels"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2027-01-13T20:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-3327177784001411352"
+    },
+    {
       "file": "videos/2026-12-29-build-a-tow-truck.mp4",
       "kind": "short",
       "episode": "2026-12-29-build-a-tow-truck",
