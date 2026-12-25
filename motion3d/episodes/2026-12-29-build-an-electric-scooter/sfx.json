@@ -1,0 +1,16 @@
+{
+ "_": "name: {from: file in sfx/SLUG/, a/d: cut start/length in s, rate: speed, rev: reversed, in/out: fades, at: seconds to the hit}",
+ "clunk": {"from": "latch", "a": 7.15, "d": 0.6}, "thud": {"from": "bodyfall", "a": 0, "d": 0.7}, "ding": {"from": "ding", "d": 1.4},
+ "drill": {"from": "drill", "a": 0, "d": 1.5, "out": 0.3, "at": 0}, "drillhum": {"from": "drill", "a": 0.2, "d": 1.6, "in": 0.1, "out": 0.1},
+ "motorup": {"from": "motor", "a": 5, "d": 1.8, "glide": [0.5, 1.3], "in": 0.08, "out": 0.4, "at": 0},
+ "motordown": {"from": "motor", "a": 5, "d": 1.6, "glide": [1.2, 0.4], "in": 0.05, "out": 0.5, "at": 0},
+ "zoom": {"from": "motor", "a": 8, "d": 1.3, "glide": [0.8, 2.1], "in": 0.03, "out": 0.5, "at": 0},
+ "motorhum": {"from": "motor", "a": 5, "d": 14},
+ "zip": {"from": "whoosh", "a": 1.0, "d": 0.9, "rate": 1.4}, "whoosh": {"from": "whoosh", "a": 0.9, "d": 1.3},
+ "splash": {"from": "splash"}, "whee": {"from": "woo"}, "snore": {"from": "snore", "a": 3.1, "d": 1.7, "in": 0.05, "out": 0.3, "at": 0.1},
+ "scuff": {"from": "scuff", "a": 0.1, "d": 0.6}, "scatter": {"from": "scatter", "a": 1.8, "d": 1.6}, "rattle": {"from": "cart"},
+ "inflate1": {"from": "pump", "a": 0, "d": 2.4, "out": 0.2, "at": 0.1}, "ignite": {"from": "ignite"}, "firehum": {"from": "fire", "a": 10, "d": 14},
+ "chargeup": {"from": "levelup"}, "quack": {"from": "quack"}, "zap": {"from": "zap", "a": 0.2}, "coins": {"from": "coins", "a": 6.2, "d": 1.5, "out": 0.3},
+ "stamp": {"from": "stamp"}, "click": {"from": "click", "d": 0.25}, "squeak": {"from": "squeak", "a": 1.4, "d": 1.0}, "brake": {"from": "skid", "d": 1.1, "out": 0.3},
+ "rewind": {"from": "rewind", "d": 1.0, "out": 0.2}, "creak": {"from": "fold", "a": 0, "d": 0.9}, "wind": {"from": "wind", "a": 60, "d": 12, "in": 0.35, "out": 0.6, "at": 0.3}
+}

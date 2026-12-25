@@ -1,0 +1,125 @@
+{
+ "_": "name: {from: file in sfx/SLUG/, a/d: cut start/length in s, rate: speed, in/out: fades, at: seconds to the hit}",
+ "ding": {
+  "from": "ding",
+  "d": 1.2,
+  "out": 0.3
+ },
+ "thud": {
+  "from": "thud",
+  "d": 0.8,
+  "at": 0.05
+ },
+ "whoosh": {
+  "from": "whoosh",
+  "a": 0.1,
+  "d": 0.8,
+  "at": 0.2
+ },
+ "fill": {
+  "from": "fill",
+  "a": 2,
+  "d": 1.3,
+  "out": 0.3,
+  "at": 0
+ },
+ "ignite": {
+  "from": "ignite",
+  "d": 1.6,
+  "out": 0.4,
+  "at": 0.1
+ },
+ "squeak": {
+  "from": "squeak",
+  "d": 0.9,
+  "out": 0.2
+ },
+ "ouch": {
+  "from": "ouch",
+  "d": 0.55
+ },
+ "cough": {
+  "from": "cough",
+  "d": 1.2,
+  "out": 0.2
+ },
+ "pipe": {
+  "from": "pipe",
+  "d": 0.9,
+  "out": 0.3
+ },
+ "sparkle": {
+  "from": "sparkle",
+  "d": 1.8,
+  "out": 0.5
+ },
+ "crunch": {
+  "from": "crunch",
+  "d": 0.6
+ },
+ "crash": {
+  "from": "crash",
+  "d": 2.6,
+  "out": 0.8,
+  "at": 0.05
+ },
+ "rocket": {
+  "from": "rocket",
+  "d": 1.7,
+  "out": 0.3
+ },
+ "hiss": {
+  "from": "hiss",
+  "d": 2.4,
+  "out": 0.6,
+  "at": 0
+ },
+ "grit": {
+  "from": "grit",
+  "d": 2.2,
+  "out": 0.5,
+  "at": 0
+ },
+ "bubblepop": {
+  "from": "bubblepop",
+  "d": 0.35
+ },
+ "spray": {
+  "from": "spray",
+  "a": 0.3,
+  "d": 1.3,
+  "out": 0.3,
+  "at": 0
+ },
+ "ratchet": {
+  "from": "ratchet",
+  "a": 0.3,
+  "d": 1.2,
+  "out": 0.2,
+  "at": 0
+ },
+ "click": {
+  "from": "click",
+  "d": 0.4
+ },
+ "buzz": {
+  "from": "buzzer",
+  "d": 0.7,
+  "out": 0.15
+ },
+ "flamehum": {
+  "from": "flame",
+  "a": 5,
+  "d": 12
+ },
+ "boilhum": {
+  "from": "boil",
+  "a": 4,
+  "d": 10
+ },
+ "showerhum": {
+  "from": "shower",
+  "a": 3,
+  "d": 10
+ }
+}
