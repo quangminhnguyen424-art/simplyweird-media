@@ -1902,6 +1902,75 @@
       "scheduled_for": "2026-12-29T14:07:00-08:00",
       "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-784681828201969297",
       "voice": "kokoro (swap to Liam after Dec 27)"
+    },
+    {
+      "file": "videos/2026-12-23-fridge-never-stops.mp4",
+      "kind": "short",
+      "episode": "2026-12-23-fridge-never-stops",
+      "chapter": 0,
+      "title": "What if your fridge never stopped getting colder?",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Liquid_air",
+        "https://en.wikipedia.org/wiki/Lowest_temperature_recorded_on_Earth",
+        "https://trc.nist.gov/cryogenics/aboutCryogenicsII.pdf",
+        "https://en.wikipedia.org/wiki/Rollin_film",
+        "https://phys.org/news/2017-03-absolute-zero-mathematically-impossible.html",
+        "https://van.physics.illinois.edu/ask/listing/1606"
+      ],
+      "status": "scheduled",
+      "style": "ladder",
+      "scheduled_for": "2026-12-23T20:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-1442196870320406092"
+    },
+    {
+      "file": "videos/2026-12-24-volume-never-stops.mp4",
+      "kind": "short",
+      "episode": "2026-12-24-volume-never-stops",
+      "chapter": 0,
+      "title": "What if your phone's volume never stopped going up?",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5928569",
+        "https://www.chem.purdue.edu/chemsafety/Training/PPETrain/dblevels",
+        "https://response.restoration.noaa.gov/node/371",
+        "https://nautil.us/the-sound-so-loud-that-it-circled-the-earth-four-times-235101/",
+        "https://apps.dtic.mil/sti/pdfs/AD0653129.pdf"
+      ],
+      "status": "scheduled",
+      "style": "ladder",
+      "scheduled_for": "2026-12-24T20:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6125860764774546870"
+    },
+    {
+      "file": "videos/2026-12-25-washer-never-stops.mp4",
+      "kind": "short",
+      "episode": "2026-12-25-washer-never-stops",
+      "chapter": 0,
+      "title": "What if your washing machine never stopped spinning faster?",
+      "sources": [
+        "https://physbio.sitehost.iu.edu/equip/Tabletop-ultracentrifuge.html",
+        "https://www.npr.org/sections/thetwo-way/2016/11/04/500685316/samsung-recalls-top-load-washers-over-disloding-lids",
+        "https://www.foxnews.com/tech/washing-machines-can-be-30-percent-lighter-thanks-to-new-innovation"
+      ],
+      "status": "scheduled",
+      "style": "ladder",
+      "scheduled_for": "2026-12-25T20:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-4998732483203952831"
+    },
+    {
+      "file": "videos/2026-12-26-snowball-never-stops.mp4",
+      "kind": "short",
+      "episode": "2026-12-26-snowball-never-stops",
+      "chapter": 0,
+      "title": "What if a snowball never stopped growing?",
+      "sources": [
+        "https://www.reed.edu/reed-magazine/articles/2014/big-snowball-crash.html",
+        "https://www.mtu.edu/news/stories/2013/september/story97310.html",
+        "https://en.wikipedia.org/wiki/Mimas"
+      ],
+      "status": "scheduled",
+      "style": "ladder",
+      "scheduled_for": "2026-12-26T20:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=3849293188750393979"
     }
   ]
 }

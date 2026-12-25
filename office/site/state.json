@@ -19,7 +19,7 @@
       "score": 50,
       "real": 50,
       "test": 88,
-      "videos": 18,
+      "videos": 20,
       "status": "giữ ghế",
       "lessons": [
         "Video xe tải (things, 676 view Facebook sau 29 giờ) là video văn phòng tốt nhất trên Facebook tới nay: lấy nó làm mốc nội bộ cho kiểu things thay cho video xe rác của quy trình khác.",
@@ -45,7 +45,9 @@
         "2026-12-30-hair-after-death",
         "2026-12-31-build-a-forklift",
         "2026-12-31-brain-freeze",
-        "2026-12-31-build-a-safe"
+        "2026-12-31-build-a-safe",
+        "2026-12-23-fridge-never-stops",
+        "2026-12-26-snowball-never-stops"
       ],
       "covers": [],
       "lead": true
@@ -91,7 +93,7 @@
       "score": 50,
       "real": 50,
       "test": 86,
-      "videos": 17,
+      "videos": 18,
       "status": "giữ ghế (gộp 24/12)",
       "lessons": [
         "Video xăm hình dùng nguồn gốc (Inserm, JEM 2018, Sci Rep 2017) thay vì bài báo lại: ưu tiên nghiên cứu gốc, bài báo chỉ để giải thích.",
@@ -117,7 +119,8 @@
         "2026-12-30-hair-after-death",
         "2026-12-31-build-a-forklift",
         "2026-12-31-brain-freeze",
-        "2026-12-31-build-a-safe"
+        "2026-12-31-build-a-safe",
+        "2026-12-25-washer-never-stops"
       ],
       "covers": [
         "factcheck"
@@ -134,7 +137,7 @@
       "score": 61,
       "real": 61,
       "test": 82,
-      "videos": 5,
+      "videos": 6,
       "status": "giữ ghế (gộp 24/12)",
       "lessons": [
         "Mảng miếng Gus rẽ phải 3 lần để tới máy cà phê cũng chính là lời giải \"3 rights = 1 left\": mảng miếng tốt nhất là mảng miếng chứa sẵn đáp án.",
@@ -149,7 +152,8 @@
         "2026-12-20-sidewalk-lines-planned-cracks",
         "2026-12-25-hydrants-stay-empty",
         "2026-12-26-trucks-turn-right",
-        "2026-12-31-build-a-safe"
+        "2026-12-31-build-a-safe",
+        "2026-12-25-washer-never-stops"
       ],
       "covers": [
         "script",
@@ -167,7 +171,7 @@
       "score": 54,
       "real": 54,
       "test": 90,
-      "videos": 23,
+      "videos": 24,
       "status": "giữ ghế (gộp 24/12)",
       "lessons": [
         "Câu mở xăm hình 9 chữ dưới 2,3 giây và xe cứu hộ kết vòng đúng câu mở: ghi số giây đo được của câu mở vào tin nhắn cho mọi video, không chỉ video zack.",
@@ -200,7 +204,8 @@
         "2026-12-30-hair-after-death",
         "2026-12-31-build-a-forklift",
         "2026-12-31-brain-freeze",
-        "2026-12-31-build-a-safe"
+        "2026-12-31-build-a-safe",
+        "2026-12-24-volume-never-stops"
       ],
       "covers": [
         "title",
@@ -218,7 +223,7 @@
       "score": 47,
       "real": 47,
       "test": 88,
-      "videos": 30,
+      "videos": 32,
       "status": "giữ ghế (gộp 24/12)",
       "lessons": [
         "Ngày thứ năm liền phải sửa sau ảnh tĩnh (áo choàng như cái xô, cao bồi ra khỏi khung, Huh che phụ đề, 6 cảnh xe cứu hộ bị cắt khung): soát khung và phụ đề trên bảng ảnh tĩnh trước khi gửi QA.",
@@ -229,8 +234,6 @@
       ],
       "brief_vi": "Vẽ và làm chuyển động mọi cảnh bằng code, cắt theo lời, giữ chữ ngoài vùng cấm, và chạy bảng ảnh tĩnh để soát vật lý và khung hình trước QA.",
       "credits": [
-        "2026-12-16-elevator-close-button",
-        "2026-12-16-rent-vs-buy-five-years",
         "2026-12-16-why-fingers-wrinkle",
         "2026-12-17-how-a-thermos-knows",
         "2026-12-17-renter-ana-part-two",
@@ -258,7 +261,9 @@
         "2026-12-30-get-a-tattoo",
         "2026-12-30-hair-after-death",
         "2026-12-31-build-a-forklift",
-        "2026-12-31-build-a-safe"
+        "2026-12-31-build-a-safe",
+        "2026-12-24-volume-never-stops",
+        "2026-12-25-washer-never-stops"
       ],
       "covers": [
         "illus",
@@ -278,7 +283,7 @@
       "score": 51,
       "real": 51,
       "test": 89,
-      "videos": 17,
+      "videos": 18,
       "status": "giữ ghế (gộp 24/12)",
       "lessons": [
         "Video bò dùng 17 tiếng có sẵn, 0 credit: ghi tên tiếng mở và tiếng trả ở kết vào tin nhắn để so giữa các video.",
@@ -305,7 +310,8 @@
         "2026-12-27-bulls-hate-red",
         "2026-12-31-build-a-forklift",
         "2026-12-31-brain-freeze",
-        "2026-12-31-build-a-safe"
+        "2026-12-31-build-a-safe",
+        "2026-12-24-volume-never-stops"
       ],
       "covers": [
         "voice",
@@ -324,7 +330,7 @@
       "score": 48,
       "real": 48,
       "test": 88,
-      "videos": 38,
+      "videos": 39,
       "status": "giữ ghế (gộp 24/12)",
       "lessons": [
         "Cả 4 video 23/12 đều cắt đuôi tối 0,75-1 giây và đo đỉnh -1,1 đến -1,4 dB: thêm \"không đuôi tối\" và true peak vào dòng kết quả QA của mọi video (video tóc chưa ghi đỉnh; đo lúc họp được -1,4 dBTP).",
@@ -334,7 +340,6 @@
       ],
       "brief_vi": "Đánh trượt mọi video sai luật: vật lý, dữ kiện, thương hiệu, trò nguy hiểm, dòng AI, độ dài, thời gian câu mở, độ to và đỉnh âm; ghi số đo vào tin nhắn.",
       "credits": [
-        "2026-12-18-one-percent-fee",
         "2026-12-19-knuckle-cracking-myth",
         "2026-12-19-all-the-gold-cube",
         "2026-12-19-sugar-hyper-myth",
@@ -363,7 +368,8 @@
         "2026-12-30-hair-after-death",
         "2026-12-31-build-a-forklift",
         "2026-12-31-brain-freeze",
-        "2026-12-31-build-a-safe"
+        "2026-12-31-build-a-safe",
+        "2026-12-23-fridge-never-stops"
       ],
       "covers": [
         "comply"

@@ -1,0 +1,279 @@
+[
+ {
+  "id": "hook",
+  "say": "What if your phone's volume never stopped going up?",
+  "sfx": [
+   {
+    "file": "tone.mp3",
+    "off": 0,
+    "gain": 0.5,
+    "len": 2,
+    "at": 0
+   },
+   {
+    "file": "click.mp3",
+    "off": 0,
+    "gain": 0.7,
+    "on": "never",
+    "at": 1.27
+   },
+   {
+    "file": "click.mp3",
+    "off": 0,
+    "gain": 0.7,
+    "on": "stopped",
+    "at": 1.78
+   },
+   {
+    "file": "click.mp3",
+    "off": 0,
+    "gain": 0.7,
+    "on": "going",
+    "at": 2.17
+   },
+   {
+    "file": "click.mp3",
+    "off": 0,
+    "gain": 0.7,
+    "on": "up",
+    "at": 2.45
+   }
+  ]
+ },
+ {
+  "id": "start",
+  "say": "Sixty decibels. Normal talking. But every ten clicks from here, the sound gets ten times more powerful.",
+  "sfx": [
+   {
+    "file": "click.mp3",
+    "off": 0,
+    "gain": 0.8,
+    "on": "every",
+    "at": 2.61
+   },
+   {
+    "file": "click.mp3",
+    "off": 0,
+    "gain": 0.8,
+    "on": "ten",
+    "at": 2.91
+   },
+   {
+    "file": "click.mp3",
+    "off": 0,
+    "gain": 0.8,
+    "on": "clicks",
+    "at": 3.23
+   }
+  ]
+ },
+ {
+  "id": "eightyfive",
+  "say": "Eighty-five. Your ears can take this for eight hours a day.",
+  "sfx": [
+   {
+    "file": "tone.mp3",
+    "off": 0,
+    "gain": 0.7,
+    "len": 2,
+    "at": 0
+   }
+  ]
+ },
+ {
+  "id": "onefive",
+  "say": "One-oh-five. Now you get five minutes. And this is about where real phones give up. Yours doesn't.",
+  "sfx": [
+   {
+    "file": "click.mp3",
+    "off": -0.15,
+    "gain": 1,
+    "on": "Yours",
+    "at": 5.35
+   }
+  ]
+ },
+ {
+  "id": "pain",
+  "say": "One twenty-five. It stops being loud, and starts being pain.",
+  "sfx": [
+   {
+    "file": "ring.mp3",
+    "off": 0,
+    "gain": 0.55,
+    "len": 3,
+    "on": "stops",
+    "at": 1.45
+   }
+  ]
+ },
+ {
+  "id": "battery",
+  "say": "One fifty. That's a jet taking off, eighty feet from your face. Your battery lasts four seconds. So, plug it in.",
+  "sfx": [
+   {
+    "file": "jet.mp3",
+    "off": 0,
+    "gain": 0.9,
+    "len": 5.2,
+    "from": 9,
+    "at": 0
+   },
+   {
+    "file": "off.mp3",
+    "off": 0.2,
+    "gain": 0.8,
+    "on": "seconds",
+    "at": 5.6
+   }
+  ]
+ },
+ {
+  "id": "windows",
+  "say": "One sixty-five. The windows shatter. Sorry, neighbors.",
+  "sfx": [
+   {
+    "file": "glass.mp3",
+    "off": 0,
+    "gain": 1,
+    "on": "shatter",
+    "at": 1.99,
+    "from": 0.35,
+    "len": 1.8
+   }
+  ]
+ },
+ {
+  "id": "krakatoa",
+  "say": "One seventy-two. The volcano Krakatoa was this loud. From a hundred miles away.",
+  "sfx": [
+   {
+    "file": "boom2.mp3",
+    "off": 0,
+    "gain": 0.9,
+    "at": 0
+   },
+   {
+    "file": "boom.mp3",
+    "off": 0,
+    "gain": 0.6,
+    "len": 2,
+    "on": "hundred",
+    "at": 4.52
+   }
+  ]
+ },
+ {
+  "id": "eardrum",
+  "say": "One eighty-five. Eardrums start to burst. The good news: you can't hear your ringtone anymore.",
+  "sfx": [
+   {
+    "file": "pop.mp3",
+    "off": 0,
+    "gain": 0.9,
+    "on": "burst",
+    "at": 2.37
+   },
+   {
+    "file": "tone.mp3",
+    "off": 0,
+    "gain": 0.12,
+    "len": 2,
+    "on": "hear",
+    "at": 4.55
+   }
+  ]
+ },
+ {
+  "id": "limit",
+  "say": "One ninety-four. And here, sound itself breaks. Every sound squeezes the air, then stretches it. At this volume, the stretch is a perfect vacuum. Air can't get any emptier than empty.",
+  "sfx": [
+   {
+    "file": "boom.mp3",
+    "off": 0,
+    "gain": 0.5,
+    "len": 1.5,
+    "on": "breaks",
+    "at": 3.29
+   }
+  ],
+  "drop": true
+ },
+ {
+  "id": "shock",
+  "say": "One more click, and it isn't a sound anymore. It's a shock wave.",
+  "sfx": [
+   {
+    "file": "click.mp3",
+    "off": 0,
+    "gain": 1,
+    "on": "click",
+    "at": 0.39
+   },
+   {
+    "file": "boom.mp3",
+    "off": 0,
+    "gain": 1,
+    "on": "shock",
+    "at": 3.14
+   },
+   {
+    "file": "glass.mp3",
+    "off": 0.1,
+    "gain": 0.5,
+    "on": "shock",
+    "at": 3.24,
+    "from": 0.35,
+    "len": 1.8
+   }
+  ]
+ },
+ {
+  "id": "blackhole",
+  "say": "But keep the math going anyway. At eleven hundred, that's enough energy to make a black hole. Bigger than the visible universe.",
+  "sfx": [
+   {
+    "file": "drone.mp3",
+    "off": 0,
+    "gain": 0.8,
+    "len": 7,
+    "at": 0,
+    "from": 0.33
+   }
+  ]
+ },
+ {
+  "id": "real",
+  "say": "Real life? At one hundred, your ears get fifteen minutes a day. So maybe, just this once, a few clicks down.",
+  "sfx": [
+   {
+    "file": "tone.mp3",
+    "off": 0,
+    "gain": 0.35,
+    "len": 2,
+    "at": 0
+   },
+   {
+    "file": "click.mp3",
+    "off": 0,
+    "gain": 0.9,
+    "on": "few",
+    "at": 6.21
+   },
+   {
+    "file": "click.mp3",
+    "off": 0,
+    "gain": 0.9,
+    "on": "clicks",
+    "at": 6.57
+   },
+   {
+    "file": "click.mp3",
+    "off": 0,
+    "gain": 0.9,
+    "on": "down",
+    "at": 6.87
+   }
+  ]
+ }
+]

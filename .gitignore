@@ -1,3 +1,5 @@
 work/
 out/
 __pycache__/
+motion3d/sfx/
+motion3d/node_modules/

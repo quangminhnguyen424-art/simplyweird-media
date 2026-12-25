@@ -1,0 +1,1218 @@
+[
+ {
+  "id": "hook",
+  "say": "What if your fridge never stopped getting colder?",
+  "dur": 2.49,
+  "words": [
+   {
+    "w": "What",
+    "s": 0.0,
+    "e": 0.17
+   },
+   {
+    "w": "if",
+    "s": 0.17,
+    "e": 0.28
+   },
+   {
+    "w": "your",
+    "s": 0.28,
+    "e": 0.38
+   },
+   {
+    "w": "fridge",
+    "s": 0.38,
+    "e": 0.88
+   },
+   {
+    "w": "never",
+    "s": 0.88,
+    "e": 1.36
+   },
+   {
+    "w": "stopped",
+    "s": 1.36,
+    "e": 1.71
+   },
+   {
+    "w": "getting",
+    "s": 1.71,
+    "e": 1.93
+   },
+   {
+    "w": "colder?",
+    "s": 1.93,
+    "e": 2.49
+   }
+  ]
+ },
+ {
+  "id": "start",
+  "say": "You close the door on the milk, the pickles, and one leftover birthday balloon. Then the thermostat breaks.",
+  "dur": 6.041,
+  "words": [
+   {
+    "w": "You",
+    "s": 0.0,
+    "e": 0.08
+   },
+   {
+    "w": "close",
+    "s": 0.08,
+    "e": 0.35
+   },
+   {
+    "w": "the",
+    "s": 0.35,
+    "e": 0.44
+   },
+   {
+    "w": "door",
+    "s": 0.44,
+    "e": 0.73
+   },
+   {
+    "w": "on",
+    "s": 0.73,
+    "e": 0.85
+   },
+   {
+    "w": "the",
+    "s": 0.85,
+    "e": 0.92
+   },
+   {
+    "w": "milk,",
+    "s": 0.92,
+    "e": 1.49
+   },
+   {
+    "w": "the",
+    "s": 1.49,
+    "e": 1.59
+   },
+   {
+    "w": "pickles,",
+    "s": 1.59,
+    "e": 2.19
+   },
+   {
+    "w": "and",
+    "s": 2.19,
+    "e": 2.52
+   },
+   {
+    "w": "one",
+    "s": 2.52,
+    "e": 2.82
+   },
+   {
+    "w": "leftover",
+    "s": 2.82,
+    "e": 3.29
+   },
+   {
+    "w": "birthday",
+    "s": 3.29,
+    "e": 3.65
+   },
+   {
+    "w": "balloon.",
+    "s": 3.65,
+    "e": 4.05
+   },
+   {
+    "w": "Then",
+    "s": 4.48,
+    "e": 4.86
+   },
+   {
+    "w": "the",
+    "s": 4.86,
+    "e": 5.01
+   },
+   {
+    "w": "thermostat",
+    "s": 5.01,
+    "e": 5.58
+   },
+   {
+    "w": "breaks.",
+    "s": 5.58,
+    "e": 6.04
+   }
+  ]
+ },
+ {
+  "id": "milk",
+  "say": "Thirty-one. The milk freezes, swells up, and pops its cap.",
+  "dur": 3.97,
+  "words": [
+   {
+    "w": "Thirty-one.",
+    "s": 0.0,
+    "e": 0.56
+   },
+   {
+    "w": "The",
+    "s": 1.01,
+    "e": 1.11
+   },
+   {
+    "w": "milk",
+    "s": 1.11,
+    "e": 1.36
+   },
+   {
+    "w": "freezes,",
+    "s": 1.36,
+    "e": 2.12
+   },
+   {
+    "w": "swells",
+    "s": 2.12,
+    "e": 2.59
+   },
+   {
+    "w": "up,",
+    "s": 2.59,
+    "e": 2.94
+   },
+   {
+    "w": "and",
+    "s": 2.94,
+    "e": 3.12
+   },
+   {
+    "w": "pops",
+    "s": 3.12,
+    "e": 3.48
+   },
+   {
+    "w": "its",
+    "s": 3.48,
+    "e": 3.61
+   },
+   {
+    "w": "cap.",
+    "s": 3.61,
+    "e": 3.97
+   }
+  ]
+ },
+ {
+  "id": "zero",
+  "say": "Zero. Congratulations. You own two freezers.",
+  "dur": 3.357,
+  "words": [
+   {
+    "w": "Zero.",
+    "s": 0.0,
+    "e": 0.75
+   },
+   {
+    "w": "Congratulations.",
+    "s": 0.75,
+    "e": 1.75
+   },
+   {
+    "w": "You",
+    "s": 1.85,
+    "e": 2.06
+   },
+   {
+    "w": "own",
+    "s": 2.06,
+    "e": 2.32
+   },
+   {
+    "w": "two",
+    "s": 2.32,
+    "e": 2.65
+   },
+   {
+    "w": "freezers.",
+    "s": 2.65,
+    "e": 3.36
+   }
+  ]
+ },
+ {
+  "id": "forty",
+  "say": "Minus forty. Fahrenheit and Celsius finally agree on something. And the mercury thermometer just froze solid.",
+  "dur": 6.719,
+  "words": [
+   {
+    "w": "Minus",
+    "s": 0.0,
+    "e": 0.4
+   },
+   {
+    "w": "forty.",
+    "s": 0.4,
+    "e": 0.98
+   },
+   {
+    "w": "Fahrenheit",
+    "s": 1.33,
+    "e": 1.79
+   },
+   {
+    "w": "and",
+    "s": 1.79,
+    "e": 1.88
+   },
+   {
+    "w": "Celsius",
+    "s": 1.88,
+    "e": 2.4
+   },
+   {
+    "w": "finally",
+    "s": 2.4,
+    "e": 2.89
+   },
+   {
+    "w": "agree",
+    "s": 2.89,
+    "e": 3.23
+   },
+   {
+    "w": "on",
+    "s": 3.23,
+    "e": 3.38
+   },
+   {
+    "w": "something.",
+    "s": 3.38,
+    "e": 3.79
+   },
+   {
+    "w": "And",
+    "s": 4.27,
+    "e": 4.38
+   },
+   {
+    "w": "the",
+    "s": 4.38,
+    "e": 4.44
+   },
+   {
+    "w": "mercury",
+    "s": 4.44,
+    "e": 4.87
+   },
+   {
+    "w": "thermometer",
+    "s": 4.87,
+    "e": 5.37
+   },
+   {
+    "w": "just",
+    "s": 5.37,
+    "e": 5.62
+   },
+   {
+    "w": "froze",
+    "s": 5.62,
+    "e": 6.04
+   },
+   {
+    "w": "solid.",
+    "s": 6.04,
+    "e": 6.64
+   }
+  ]
+ },
+ {
+  "id": "antarctica",
+  "say": "Minus one twenty-nine. Your lasagna is now colder than the coldest air ever measured on Earth.",
+  "dur": 5.423,
+  "words": [
+   {
+    "w": "Minus",
+    "s": 0.0,
+    "e": 0.36
+   },
+   {
+    "w": "one",
+    "s": 0.36,
+    "e": 0.65
+   },
+   {
+    "w": "twenty-nine.",
+    "s": 0.65,
+    "e": 1.28
+   },
+   {
+    "w": "Your",
+    "s": 1.71,
+    "e": 1.83
+   },
+   {
+    "w": "lasagna",
+    "s": 1.83,
+    "e": 2.36
+   },
+   {
+    "w": "is",
+    "s": 2.36,
+    "e": 2.48
+   },
+   {
+    "w": "now",
+    "s": 2.48,
+    "e": 2.65
+   },
+   {
+    "w": "colder",
+    "s": 2.65,
+    "e": 3.13
+   },
+   {
+    "w": "than",
+    "s": 3.13,
+    "e": 3.27
+   },
+   {
+    "w": "the",
+    "s": 3.27,
+    "e": 3.34
+   },
+   {
+    "w": "coldest",
+    "s": 3.34,
+    "e": 3.94
+   },
+   {
+    "w": "air",
+    "s": 3.94,
+    "e": 4.31
+   },
+   {
+    "w": "ever",
+    "s": 4.31,
+    "e": 4.56
+   },
+   {
+    "w": "measured",
+    "s": 4.56,
+    "e": 4.91
+   },
+   {
+    "w": "on",
+    "s": 4.91,
+    "e": 5.07
+   },
+   {
+    "w": "Earth.",
+    "s": 5.07,
+    "e": 5.42
+   }
+  ]
+ },
+ {
+  "id": "snow",
+  "say": "Minus two twenty-two. It starts snowing in there. That's carbon dioxide, freezing right out of the air.",
+  "dur": 5.781,
+  "words": [
+   {
+    "w": "Minus",
+    "s": 0.0,
+    "e": 0.41
+   },
+   {
+    "w": "two",
+    "s": 0.41,
+    "e": 0.65
+   },
+   {
+    "w": "twenty-two.",
+    "s": 0.65,
+    "e": 1.36
+   },
+   {
+    "w": "It",
+    "s": 1.66,
+    "e": 1.76
+   },
+   {
+    "w": "starts",
+    "s": 1.76,
+    "e": 2.09
+   },
+   {
+    "w": "snowing",
+    "s": 2.09,
+    "e": 2.43
+   },
+   {
+    "w": "in",
+    "s": 2.43,
+    "e": 2.55
+   },
+   {
+    "w": "there.",
+    "s": 2.55,
+    "e": 2.82
+   },
+   {
+    "w": "That's",
+    "s": 3.12,
+    "e": 3.32
+   },
+   {
+    "w": "carbon",
+    "s": 3.32,
+    "e": 3.63
+   },
+   {
+    "w": "dioxide,",
+    "s": 3.63,
+    "e": 4.37
+   },
+   {
+    "w": "freezing",
+    "s": 4.37,
+    "e": 4.97
+   },
+   {
+    "w": "right",
+    "s": 4.97,
+    "e": 5.18
+   },
+   {
+    "w": "out",
+    "s": 5.18,
+    "e": 5.3
+   },
+   {
+    "w": "of",
+    "s": 5.3,
+    "e": 5.36
+   },
+   {
+    "w": "the",
+    "s": 5.36,
+    "e": 5.51
+   },
+   {
+    "w": "air.",
+    "s": 5.51,
+    "e": 5.78
+   }
+  ]
+ },
+ {
+  "id": "liquid",
+  "say": "Minus three eighteen. Now the air itself is a liquid. A pale blue puddle, next to the pickles. And your fridge starts sucking in the kitchen to replace it.",
+  "dur": 8.899,
+  "words": [
+   {
+    "w": "Minus",
+    "s": 0.0,
+    "e": 0.37
+   },
+   {
+    "w": "three",
+    "s": 0.37,
+    "e": 0.62
+   },
+   {
+    "w": "eighteen.",
+    "s": 0.62,
+    "e": 1.17
+   },
+   {
+    "w": "Now",
+    "s": 1.65,
+    "e": 1.8
+   },
+   {
+    "w": "the",
+    "s": 1.8,
+    "e": 1.94
+   },
+   {
+    "w": "air",
+    "s": 1.94,
+    "e": 2.17
+   },
+   {
+    "w": "itself",
+    "s": 2.17,
+    "e": 2.78
+   },
+   {
+    "w": "is",
+    "s": 2.78,
+    "e": 2.92
+   },
+   {
+    "w": "a",
+    "s": 2.92,
+    "e": 2.96
+   },
+   {
+    "w": "liquid.",
+    "s": 2.96,
+    "e": 3.43
+   },
+   {
+    "w": "A",
+    "s": 3.79,
+    "e": 3.86
+   },
+   {
+    "w": "pale",
+    "s": 3.86,
+    "e": 4.27
+   },
+   {
+    "w": "blue",
+    "s": 4.27,
+    "e": 4.51
+   },
+   {
+    "w": "puddle,",
+    "s": 4.51,
+    "e": 5.18
+   },
+   {
+    "w": "next",
+    "s": 5.18,
+    "e": 5.4
+   },
+   {
+    "w": "to",
+    "s": 5.4,
+    "e": 5.49
+   },
+   {
+    "w": "the",
+    "s": 5.49,
+    "e": 5.56
+   },
+   {
+    "w": "pickles.",
+    "s": 5.56,
+    "e": 6.05
+   },
+   {
+    "w": "And",
+    "s": 6.37,
+    "e": 6.5
+   },
+   {
+    "w": "your",
+    "s": 6.5,
+    "e": 6.59
+   },
+   {
+    "w": "fridge",
+    "s": 6.59,
+    "e": 6.98
+   },
+   {
+    "w": "starts",
+    "s": 6.98,
+    "e": 7.41
+   },
+   {
+    "w": "sucking",
+    "s": 7.41,
+    "e": 7.7
+   },
+   {
+    "w": "in",
+    "s": 7.7,
+    "e": 7.79
+   },
+   {
+    "w": "the",
+    "s": 7.79,
+    "e": 7.85
+   },
+   {
+    "w": "kitchen",
+    "s": 7.85,
+    "e": 8.26
+   },
+   {
+    "w": "to",
+    "s": 8.26,
+    "e": 8.36
+   },
+   {
+    "w": "replace",
+    "s": 8.36,
+    "e": 8.77
+   },
+   {
+    "w": "it.",
+    "s": 8.77,
+    "e": 8.9
+   }
+  ]
+ },
+ {
+  "id": "door",
+  "say": "Minus three seventy. The puddle freezes and seals every gap. Inside, almost nothing. Outside, the air shoves on that door with about fourteen tons. So, no midnight snack.",
+  "dur": 11.33,
+  "words": [
+   {
+    "w": "Minus",
+    "s": 0.0,
+    "e": 0.44
+   },
+   {
+    "w": "three",
+    "s": 0.44,
+    "e": 0.69
+   },
+   {
+    "w": "seventy.",
+    "s": 0.69,
+    "e": 1.23
+   },
+   {
+    "w": "The",
+    "s": 1.62,
+    "e": 1.71
+   },
+   {
+    "w": "puddle",
+    "s": 1.71,
+    "e": 1.97
+   },
+   {
+    "w": "freezes",
+    "s": 1.97,
+    "e": 2.57
+   },
+   {
+    "w": "and",
+    "s": 2.57,
+    "e": 2.68
+   },
+   {
+    "w": "seals",
+    "s": 2.68,
+    "e": 3.17
+   },
+   {
+    "w": "every",
+    "s": 3.17,
+    "e": 3.51
+   },
+   {
+    "w": "gap.",
+    "s": 3.51,
+    "e": 3.94
+   },
+   {
+    "w": "Inside,",
+    "s": 4.22,
+    "e": 4.89
+   },
+   {
+    "w": "almost",
+    "s": 4.89,
+    "e": 5.22
+   },
+   {
+    "w": "nothing.",
+    "s": 5.22,
+    "e": 5.7
+   },
+   {
+    "w": "Outside,",
+    "s": 6.07,
+    "e": 6.79
+   },
+   {
+    "w": "the",
+    "s": 6.79,
+    "e": 6.97
+   },
+   {
+    "w": "air",
+    "s": 6.97,
+    "e": 7.09
+   },
+   {
+    "w": "shoves",
+    "s": 7.09,
+    "e": 7.53
+   },
+   {
+    "w": "on",
+    "s": 7.53,
+    "e": 7.65
+   },
+   {
+    "w": "that",
+    "s": 7.65,
+    "e": 7.82
+   },
+   {
+    "w": "door",
+    "s": 7.82,
+    "e": 8.02
+   },
+   {
+    "w": "with",
+    "s": 8.02,
+    "e": 8.14
+   },
+   {
+    "w": "about",
+    "s": 8.14,
+    "e": 8.33
+   },
+   {
+    "w": "fourteen",
+    "s": 8.33,
+    "e": 8.96
+   },
+   {
+    "w": "tons.",
+    "s": 8.96,
+    "e": 9.71
+   },
+   {
+    "w": "So,",
+    "s": 9.71,
+    "e": 10.14
+   },
+   {
+    "w": "no",
+    "s": 10.33,
+    "e": 10.51
+   },
+   {
+    "w": "midnight",
+    "s": 10.51,
+    "e": 10.87
+   },
+   {
+    "w": "snack.",
+    "s": 10.87,
+    "e": 11.33
+   }
+  ]
+ },
+ {
+  "id": "balloon",
+  "say": "Minus four fifty-two. Remember the birthday balloon? Its helium just turned liquid.",
+  "dur": 4.95,
+  "words": [
+   {
+    "w": "Minus",
+    "s": 0.0,
+    "e": 0.43
+   },
+   {
+    "w": "four",
+    "s": 0.43,
+    "e": 0.71
+   },
+   {
+    "w": "fifty-two.",
+    "s": 0.71,
+    "e": 1.46
+   },
+   {
+    "w": "Remember",
+    "s": 1.88,
+    "e": 2.17
+   },
+   {
+    "w": "the",
+    "s": 2.17,
+    "e": 2.26
+   },
+   {
+    "w": "birthday",
+    "s": 2.26,
+    "e": 2.58
+   },
+   {
+    "w": "balloon?",
+    "s": 2.58,
+    "e": 2.95
+   },
+   {
+    "w": "Its",
+    "s": 3.34,
+    "e": 3.47
+   },
+   {
+    "w": "helium",
+    "s": 3.47,
+    "e": 3.96
+   },
+   {
+    "w": "just",
+    "s": 3.96,
+    "e": 4.23
+   },
+   {
+    "w": "turned",
+    "s": 4.23,
+    "e": 4.43
+   },
+   {
+    "w": "liquid.",
+    "s": 4.43,
+    "e": 4.95
+   }
+  ]
+ },
+ {
+  "id": "climb",
+  "say": "Minus four fifty-six. Colder than outer space. And that helium climbs up the walls of the bowl, and escapes.",
+  "dur": 7.09,
+  "words": [
+   {
+    "w": "Minus",
+    "s": 0.0,
+    "e": 0.39
+   },
+   {
+    "w": "four",
+    "s": 0.39,
+    "e": 0.67
+   },
+   {
+    "w": "fifty-six.",
+    "s": 0.67,
+    "e": 1.63
+   },
+   {
+    "w": "Colder",
+    "s": 1.96,
+    "e": 2.34
+   },
+   {
+    "w": "than",
+    "s": 2.34,
+    "e": 2.5
+   },
+   {
+    "w": "outer",
+    "s": 2.5,
+    "e": 2.75
+   },
+   {
+    "w": "space.",
+    "s": 2.75,
+    "e": 3.45
+   },
+   {
+    "w": "And",
+    "s": 3.9,
+    "e": 4.0
+   },
+   {
+    "w": "that",
+    "s": 4.0,
+    "e": 4.14
+   },
+   {
+    "w": "helium",
+    "s": 4.14,
+    "e": 4.65
+   },
+   {
+    "w": "climbs",
+    "s": 4.65,
+    "e": 5.09
+   },
+   {
+    "w": "up",
+    "s": 5.09,
+    "e": 5.17
+   },
+   {
+    "w": "the",
+    "s": 5.17,
+    "e": 5.25
+   },
+   {
+    "w": "walls",
+    "s": 5.25,
+    "e": 5.62
+   },
+   {
+    "w": "of",
+    "s": 5.62,
+    "e": 5.7
+   },
+   {
+    "w": "the",
+    "s": 5.7,
+    "e": 5.77
+   },
+   {
+    "w": "bowl,",
+    "s": 5.77,
+    "e": 6.29
+   },
+   {
+    "w": "and",
+    "s": 6.29,
+    "e": 6.44
+   },
+   {
+    "w": "escapes.",
+    "s": 6.44,
+    "e": 7.09
+   }
+  ]
+ },
+ {
+  "id": "abszero",
+  "say": "Minus four fifty-nine point six seven. Absolute zero. And here, physics says no. You can get closer forever. You never arrive.",
+  "dur": 9.254,
+  "words": [
+   {
+    "w": "Minus",
+    "s": 0.0,
+    "e": 0.38
+   },
+   {
+    "w": "four",
+    "s": 0.38,
+    "e": 0.64
+   },
+   {
+    "w": "fifty-nine",
+    "s": 0.64,
+    "e": 1.22
+   },
+   {
+    "w": "point",
+    "s": 1.22,
+    "e": 1.49
+   },
+   {
+    "w": "six",
+    "s": 1.49,
+    "e": 1.83
+   },
+   {
+    "w": "seven.",
+    "s": 1.83,
+    "e": 2.25
+   },
+   {
+    "w": "Absolute",
+    "s": 2.63,
+    "e": 3.21
+   },
+   {
+    "w": "zero.",
+    "s": 3.21,
+    "e": 3.74
+   },
+   {
+    "w": "And",
+    "s": 4.16,
+    "e": 4.3
+   },
+   {
+    "w": "here,",
+    "s": 4.3,
+    "e": 4.76
+   },
+   {
+    "w": "physics",
+    "s": 4.91,
+    "e": 5.34
+   },
+   {
+    "w": "says",
+    "s": 5.34,
+    "e": 5.62
+   },
+   {
+    "w": "no.",
+    "s": 5.62,
+    "e": 6.06
+   },
+   {
+    "w": "You",
+    "s": 6.41,
+    "e": 6.52
+   },
+   {
+    "w": "can",
+    "s": 6.52,
+    "e": 6.66
+   },
+   {
+    "w": "get",
+    "s": 6.66,
+    "e": 6.8
+   },
+   {
+    "w": "closer",
+    "s": 6.8,
+    "e": 7.22
+   },
+   {
+    "w": "forever.",
+    "s": 7.22,
+    "e": 7.93
+   },
+   {
+    "w": "You",
+    "s": 8.2,
+    "e": 8.32
+   },
+   {
+    "w": "never",
+    "s": 8.32,
+    "e": 8.79
+   },
+   {
+    "w": "arrive.",
+    "s": 8.79,
+    "e": 9.25
+   }
+  ]
+ },
+ {
+  "id": "real",
+  "say": "Real life? At about thirty-seven, a switch shuts the cooling off. That click you hear at night? That's your fridge deciding not to do this.",
+  "dur": 7.415,
+  "words": [
+   {
+    "w": "Real",
+    "s": 0.0,
+    "e": 0.22
+   },
+   {
+    "w": "life?",
+    "s": 0.22,
+    "e": 0.7
+   },
+   {
+    "w": "At",
+    "s": 0.98,
+    "e": 1.06
+   },
+   {
+    "w": "about",
+    "s": 1.06,
+    "e": 1.28
+   },
+   {
+    "w": "thirty-seven,",
+    "s": 1.28,
+    "e": 2.29
+   },
+   {
+    "w": "a",
+    "s": 2.29,
+    "e": 2.34
+   },
+   {
+    "w": "switch",
+    "s": 2.34,
+    "e": 2.71
+   },
+   {
+    "w": "shuts",
+    "s": 2.71,
+    "e": 3.02
+   },
+   {
+    "w": "the",
+    "s": 3.02,
+    "e": 3.09
+   },
+   {
+    "w": "cooling",
+    "s": 3.09,
+    "e": 3.51
+   },
+   {
+    "w": "off.",
+    "s": 3.51,
+    "e": 3.85
+   },
+   {
+    "w": "That",
+    "s": 4.13,
+    "e": 4.31
+   },
+   {
+    "w": "click",
+    "s": 4.31,
+    "e": 4.56
+   },
+   {
+    "w": "you",
+    "s": 4.56,
+    "e": 4.66
+   },
+   {
+    "w": "hear",
+    "s": 4.66,
+    "e": 4.83
+   },
+   {
+    "w": "at",
+    "s": 4.83,
+    "e": 4.89
+   },
+   {
+    "w": "night?",
+    "s": 4.89,
+    "e": 5.22
+   },
+   {
+    "w": "That's",
+    "s": 5.46,
+    "e": 5.65
+   },
+   {
+    "w": "your",
+    "s": 5.65,
+    "e": 5.74
+   },
+   {
+    "w": "fridge",
+    "s": 5.74,
+    "e": 6.08
+   },
+   {
+    "w": "deciding",
+    "s": 6.08,
+    "e": 6.51
+   },
+   {
+    "w": "not",
+    "s": 6.51,
+    "e": 6.82
+   },
+   {
+    "w": "to",
+    "s": 6.82,
+    "e": 6.92
+   },
+   {
+    "w": "do",
+    "s": 6.92,
+    "e": 7.1
+   },
+   {
+    "w": "this.",
+    "s": 7.1,
+    "e": 7.41
+   }
+  ]
+ }
+]
