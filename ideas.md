@@ -3,6 +3,12 @@
 Each idea = one surprising question + a clear "how it works" that can be drawn as flat vector animation.
 Mark `[x]` when used, with the slug. Facts must still be checked against sources on the day.
 
+## Scout picks (formats with 1M+ proof)
+Shared recipe: one fixed cutaway view for the whole video, one enemy that adapts, each fix causes the next problem, part name pops when finished.
+- [ ] If you keep water out of your basement, don't forget the blackout: enemy = rain, one house cutaway: bucket overflows -> waterproof paint peels from water pressure -> under-floor drain -> sump pit + float pump -> water falls back -> check valve -> discharge too close to the wall -> long outlet -> storm cuts the power -> battery backup; ends on the neighbour borrowing the bucket (format: YouBuildAndFix well hideout 11.73M, read Dec 25; facts to verify) (scout 2026-12-25)
+- [ ] If you guard a trash can from a raccoon, don't forget the garbage truck: enemy = one raccoon that keeps learning: brick on lid -> bungee cord -> whole can tipped -> tied to a post -> locking lid -> truck can't empty it -> lock that opens only when the can is turned over -> raccoon brings the family (format: SneakyBuildz lawn trap 2.98M on a 12.4K-sub channel, read Dec 25; facts to verify) (scout 2026-12-25)
+- [ ] If you protect your mailbox, don't forget the car: enemy = snowplow, then a mail thief: stick snaps -> steel post in concrete is deadly for a sliding car -> breakaway post -> swing arm -> locking box with a slot -> carrier can't reach -> right height and distance; follow official USPS and US road-safety guidance (format: YouBuildAndFix well hideout 11.73M, read Dec 25; facts to verify) (scout 2026-12-25)
+
 ## How it works (one question, step by step, like the cat video)
 - [x] why cats land on their feet (2026-11-24-cats-land-on-feet)
 - [x] why your ears pop on a plane (2026-11-25-ears-pop-on-planes)
@@ -39,6 +45,7 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] If you build a school bus, don't forget to stop and listen (build-up 3D: 1939 yellow, stop arm, crossview mirrors, crossing arm, compartmentalization, rail crossing 15-50 ft + door/window open + radio off, ~8x safer than a car per NHTSA) (2026-12-25-build-a-school-bus)
 - [x] If you build a tow truck, don't forget to move over (build-up 3D: Holmes' Cadillac with poles/pulley/chain, sling scratches -> wheel lift, AWD drivetrain -> flatbed + winch, rotator 360 + outriggers up to 75 t, roadside deaths -> Slow Down Move Over in all 50 states) (2026-12-29-build-a-tow-truck)
 - [x] If you build a forklift, don't forget the back (build-up 3D: cart with forks tips onto its nose -> counterweight, 5,000 lb truck weighs ~8,000 lb; mast + hydraulic cylinder; chain over a pulley doubles the lift; rear-wheel steering in a narrow aisle; tilt the mast back; tip-overs #1 cause of deaths -> cage, seat belt, don't jump) (2026-12-31-build-a-forklift)
+- [x] If you build a safe, don't forget the glass (build-up 3D, million-view gate: one thief, one room; carried off -> anchor bolts; crowbar -> thick door + locking bolts; key under the mat -> combination dial; listening -> false gates; drill -> hardplate with steel balls; drilled through -> glass relocker; kitchen fire -> gypsum fire lining; parts strip with blurred slots) (2026-12-31-build-a-safe)
 
 ## Countdown lists (use the `Counter` "n/N" bar, one item per scene)
 - [x] 5 animals with superpowers that sound fake (2026-12-08-animal-superpowers-sound-fake)
