@@ -16,11 +16,11 @@ export const clamp = {extrapolateLeft: 'clamp' as const, extrapolateRight: 'clam
 export const ease = Easing.bezier(0.22, 1, 0.36, 1);
 export const OUTLINE = (w = 3) => `0 ${w * 2 + 1}px 0 ${INK}, ${w}px ${w}px 0 ${INK}, -${w}px ${w}px 0 ${INK}, ${w}px -${w}px 0 ${INK}, -${w}px -${w}px 0 ${INK}`;
 
-export type Seg = {id: string; say: string; dur: number};
+export type Seg = {id: string; say: string; dur: number; words?: number[][]; tail?: number}; // tail (last scene only): frames held after it, default TAIL; small for loop endings
 export const layout = (segs: Seg[]) => {
   const lens = segs.map((s) => Math.round((s.dur + PAD) * FPS));
   const starts = lens.map((_, i) => lens.slice(0, i).reduce((a, b) => a + b, 0) + LEAD);
-  const total = starts[starts.length - 1] + lens[lens.length - 1] + TAIL;
+  const total = starts[starts.length - 1] + lens[lens.length - 1] + (segs[segs.length - 1].tail ?? TAIL);
   return {lens, starts, total};
 };
 
@@ -49,10 +49,33 @@ export const Background: React.FC<{hue: string}> = ({hue}) => {
   );
 };
 
+/** Captions on real word times (timing.json "words"): 1 to 4 words per card, a new card after punctuation, spoken word yellow. */
+const SyncedCaptions: React.FC<{words: string[]; times: number[][]; top: number; t: number}> = ({words, times, top, t}) => {
+  const cards: number[][] = [];
+  words.forEach((w, i) => {
+    const c = cards[cards.length - 1];
+    const len = c ? c.reduce((a, k) => a + words[k].length + 1, 0) : 0;
+    if (!c || c.length >= 4 || len + w.length > 21 || /[.,?!:]$/.test(words[i - 1])) cards.push([i]); else c.push(i);
+  });
+  let n = 0;
+  cards.forEach((c, k) => { if (t >= times[c[0]][0] - 0.04) n = k; });
+  const card = cards[n];
+  const p = spring({frame: Math.round((t - times[card[0]][0] + 0.04) * FPS), fps: FPS, config: {damping: 14, stiffness: 240}});
+  return (
+    <div style={{position: 'absolute', left: 50, right: 50, top, textAlign: 'center', fontFamily: 'B8', fontSize: 88, lineHeight: 1.08, color: '#fff', transform: `scale(${0.86 + 0.14 * p})`}}>
+      {card.map((i) => {
+        const cur = t >= times[i][0] - 0.02 && (i === card[card.length - 1] || t < times[i + 1][0] - 0.02);
+        return <span key={i} style={{display: 'inline-block', margin: '0 15px', color: cur ? YEL : '#fff', transform: `scale(${cur ? 1.07 : 1})`, textShadow: OUTLINE(4)}}>{words[i]}</span>;
+      })}
+    </div>
+  );
+};
+
 /** Kinetic subtitles: 5 words at a time, words pop in as spoken, current word yellow. */
-export const Captions: React.FC<{text: string; dur: number; top?: number}> = ({text, dur, top = 1480}) => {
+export const Captions: React.FC<{text: string; dur: number; top?: number; at?: number[][]}> = ({text, dur, top = 1480, at: given}) => {
   const f = useCurrentFrame();
   const words = text.split(' ');
+  if (given && given.length === words.length) return <SyncedCaptions words={words} times={given} top={top} t={f / FPS} />;
   const total = words.reduce((a, w) => a + w.length + 1, 0);
   const t = f / FPS;
   let acc = 0;
@@ -168,10 +191,10 @@ export const SwapCards: React.FC<{before: string; after: string; label?: string;
 };
 
 /** Zoom-blur in, slight push, quick blur out. */
-export const Transition: React.FC<{len: number; children: React.ReactNode; noIn?: boolean}> = ({len, children, noIn}) => {
+export const Transition: React.FC<{len: number; children: React.ReactNode; noIn?: boolean; noOut?: boolean}> = ({len, children, noIn, noOut}) => {
   const f = useCurrentFrame();
   const inP = noIn ? 0 : interpolate(f, [0, 9], [1, 0], clamp);
-  const outP = interpolate(f, [len - 7, len], [0, 1], clamp);
+  const outP = noOut ? 0 : interpolate(f, [len - 7, len], [0, 1], clamp);
   const z = 1 + 0.35 * inP * inP + 0.03 * (f / len) + 0.25 * outP * outP;
   return <AbsoluteFill style={{transform: `scale(${z})`, filter: `blur(${12 * inP + 14 * outP}px)`, opacity: 1 - outP * 0.5}}>{children}</AbsoluteFill>;
 };
@@ -212,11 +235,14 @@ export const Episode: React.FC<{segs: Seg[]; scenes: SceneMap; title: string}> =
         // First scene starts at frame 0 (no empty lead-in, no blur-in): the subject is on screen from the first frame.
         // Its animation runs LEAD frames ahead of the voice; captions still follow the voice.
         const first = i === 0;
+        // Last scene stays up (sharp) to the final frame: no black tail, clean loop.
+        const last = i === segs.length - 1;
+        const len = (last ? total - starts[i] : lens[i]) + (first ? starts[i] : 0);
         return (
-          <Sequence key={s.id} from={first ? 0 : starts[i]} durationInFrames={first ? lens[i] + starts[i] : lens[i]}>
+          <Sequence key={s.id} from={first ? 0 : starts[i]} durationInFrames={len}>
             <Background hue={sc.hue} />
-            <Transition len={first ? lens[i] + starts[i] : lens[i]} noIn={first}><sc.C /></Transition>
-            <Sequence from={first ? starts[i] : 0}><Captions text={s.say} dur={s.dur} /></Sequence>
+            <Transition len={len} noIn={first} noOut={last}><sc.C /></Transition>
+            <Sequence from={first ? starts[i] : 0}><Captions text={s.say} dur={s.dur} at={s.words} /></Sequence>
           </Sequence>
         );
       })}
