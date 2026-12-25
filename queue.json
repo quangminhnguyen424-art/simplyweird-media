@@ -2084,6 +2084,23 @@
       "scheduled_for": "2027-01-19T12:07:00-08:00",
       "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8482709184503985440",
       "voice": "kokoro (swap to Liam after Dec 27)"
+    },
+    {
+      "file": "videos/2026-12-31-brain-freeze.mp4",
+      "kind": "short",
+      "episode": "2026-12-31-brain-freeze",
+      "chapter": 0,
+      "title": "What happens in your head when you get brain freeze?",
+      "sources": [
+        "https://www.hopkinsmedicine.org/health/expert-qa/how-to-ease-brain-freeze",
+        "https://my.clevelandclinic.org/health/symptoms/21478-brain-freeze",
+        "https://www.livescience.com/19834-brain-freeze-blood-flow-migraines.html"
+      ],
+      "status": "scheduled",
+      "style": "zack",
+      "scheduled_for": "2027-01-19T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=25027087067464726",
+      "voice": "kokoro (swap to Liam after Dec 27)"
     }
   ]
 }
