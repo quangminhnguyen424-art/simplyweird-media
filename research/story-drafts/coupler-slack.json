@@ -1,0 +1,29 @@
+{
+ "title": "why are train cars hooked together loosely on purpose?",
+ "format": "story (RUNBOOK 2S; derail-model twists)",
+ "status": "draft: re-check facts on the day",
+ "meter": "a locomotive 'wheel slip' warning light top-left, flashing faster at each failure",
+ "planted_object": "a jangly box of loose couplers marked 'old style' in the yard office, used as a paperweight",
+ "everyday_thread": "a line of kids holding hands at the park trying to start running all at once and falling over",
+ "scenes": [
+  {"id": "hook", "say": "Freight cars are hooked together loosely, and the railroad wants it that way.", "sfx_plan": ["coupler clank chain reaction"]},
+  {"id": "proof", "say": "Each coupler wiggles before it pulls the next car. You can hear it: clank, clank, clank down the whole train. Why not lock them tight?", "sfx_plan": ["rolling clank-clank-clank"]},
+  {"id": "role", "say": "Your first week as a yard engineer. On the office desk, a box of old wobbly couplers holds down the paperwork.", "sfx_plan": ["box rattle", "papers flutter"]},
+  {"id": "job", "say": "Your boss has one rule: no more clanking. The grain train leaves at six sharp.", "sfx_plan": ["boss desk thump", "clock tick"]},
+  {"id": "kids", "say": "Out the window, a school group holds hands in a long line and tries to start running all at the same moment.", "sfx_plan": ["kids chatter"]},
+  {"id": "tight", "say": "So you fit tight couplers with no wiggle. Quiet. You open the throttle on a hundred loaded cars.", "sfx_plan": ["diesel engine revving"]},
+  {"id": "slip", "say": "Nothing moves. The engine has to drag the whole train at once. The wheels just spin on the rails.", "sfx_plan": ["wheels spinning screech", "alarm beep"]},
+  {"id": "fall", "say": "Outside, the kids all lunge together, nobody moves, and the whole line falls over.", "sfx_plan": ["kids tumble", "laughter"]},
+  {"id": "more", "say": "Boss says: \"Add another engine.\" Now it pulls so hard on the first coupler that it groans. And it's five forty five.", "sfx_plan": ["second diesel joins", "metal groan", "tick speeding up"]},
+  {"id": "walk", "say": "The teacher tries again. First kid starts, then the next, then the next. One by one, the whole line is running.", "sfx_plan": ["footsteps building", "kids cheer"]},
+  {"id": "look", "say": "You look at the kids. You look at the box of wobbly couplers.", "drop": true, "sfx_plan": ["lightbulb ding after half a second of silence"]},
+  {"id": "answer", "say": "That little wiggle is called slack. The engine starts the first car alone, then the second, then the third. Never all of them at once.", "sfx_plan": ["clank-clank-clank rolling", "engine pulling steady"]},
+  {"id": "today", "say": "Railroads still use it on long freight trains today. Slack also lets the train bend around curves.", "sfx_plan": ["long train rolling"]},
+  {"id": "punch", "say": "A heavy train doesn't start by pulling everything at once. It starts by pulling one car at a time.", "sfx_plan": ["final sting"]}
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Slack_action (free movement before motion passes to the next car; power 'utilized to start only one car at a time'; loose coupling lets the train bend round curves)",
+  "https://trains.com/trn/train-basics/ask-trains/draft-gear-slack ('slack is as useful in starting and handling long trains with diesel locomotives as it was in steam days')"
+ ],
+ "check_on_the_day": ["avoid claiming a tight-coupled heavy train can never start; say 'the wheels just spin' as the story beat and keep the claim to 'slack makes starting easier'", "one more source on wheel slip when starting heavy trains"]
+}

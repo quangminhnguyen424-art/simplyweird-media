@@ -200,7 +200,7 @@ export const CTA: React.FC = () => {
 export type SceneMap = Record<string, {C: React.FC; hue: string}>;
 
 /** Full vertical episode: scenes in order of timing.json, captions, header line, progress bar. */
-export const Episode: React.FC<{segs: Seg[]; scenes: SceneMap; title: string}> = ({segs, scenes, title}) => {
+export const Episode: React.FC<{segs: Seg[]; scenes: SceneMap; title: string; Overlay?: React.FC}> = ({segs, scenes, title, Overlay}) => {
   const f = useCurrentFrame();
   const {lens, starts, total} = layout(segs);
   return (
@@ -220,7 +220,7 @@ export const Episode: React.FC<{segs: Seg[]; scenes: SceneMap; title: string}> =
           </Sequence>
         );
       })}
-      <div style={{position: 'absolute', top: 60, width: '100%', textAlign: 'center', fontFamily: 'B6', fontSize: 38, color: '#ffffffaa'}}>{title}</div>
+      {Overlay ? <Overlay /> : <div style={{position: 'absolute', top: 60, width: '100%', textAlign: 'center', fontFamily: 'B6', fontSize: 38, color: '#ffffffaa'}}>{title}</div>}
       <div style={{position: 'absolute', bottom: 0, left: 0, height: 12, width: `${(f / total) * 100}%`, background: PINK}} />
     </AbsoluteFill>
   );

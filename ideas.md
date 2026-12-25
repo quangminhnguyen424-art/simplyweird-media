@@ -3,6 +3,14 @@
 Each idea = one surprising question + a clear "how it works" that can be drawn as flat vector animation.
 Mark `[x]` when used, with the slug. Facts must still be checked against sources on the day.
 
+## Story format ("you're the engineer", RUNBOOK 2S): drafts in research/story-drafts/
+- [ ] how does a train turn with no steering wheel? (train-wheels-steer.json)
+- [ ] why do bridges have gaps in the road? (bridge-gaps.json)
+- [ ] why do power lines droop on purpose? (power-lines-sag.json)
+- [ ] why do railways stretch their rails before bolting them down? (rail-stretched-before-laying.json)
+- [ ] why are train cars hooked together loosely on purpose? (coupler-slack.json)
+- [-] dropped: why do trains pour sand on their own rails? (duplicates a Things Explained video)
+
 ## Scout picks (formats with 1M+ proof)
 Shared recipe: one fixed cutaway view for the whole video, one enemy that adapts, each fix causes the next problem, part name pops when finished.
 - [ ] If you keep water out of your basement, don't forget the blackout: enemy = rain, one house cutaway: bucket overflows -> waterproof paint peels from water pressure -> under-floor drain -> sump pit + float pump -> water falls back -> check valve -> discharge too close to the wall -> long outlet -> storm cuts the power -> battery backup; ends on the neighbour borrowing the bucket (format: YouBuildAndFix well hideout 11.73M, read Dec 25; facts to verify) (scout 2026-12-25)
@@ -98,6 +106,8 @@ Shared recipe: one fixed cutaway view for the whole video, one enemy that adapts
 - [x] PART 2: what Ana's $52,000 became (7% assumed vs S&P ~10% since 1928 -> $72,933; Ben's real monthly $2,959 = P&I + 0.9% tax (ATTOM) + $2,490/yr insurance (NerdWallet); Ana rent $2,300 (Zillow SFR $2,266) +3.3%/yr (ZORI Oct 2026); gap $659 -> $36,478; Ana $109,411: flat prices 3x Ben's $36k, +4% Ben wins by $8,357; repairs not counted; comment-your-rent ending) (2026-12-17-renter-ana-part-two)
 - [x] two friends, same stock fund: 0.09% vs 1% fee over 40 years ($10k at 7%: Zoe $144,447 vs Max $100,175; Max paid $16,271 in fees but ended $44,272 behind; SEC bulletin Jul 2025; Morningstar 2026 study: avg 0.80% in 2006 -> 0.32% in 2025, index 0.09%; catch: adviser vs panic selling; comment-your-fee ending) (2026-12-18-one-percent-fee)
 - [x] same $1,000 surprise bill (water heater): Mia's emergency fund vs Leo's card minimum (Fed G.19 Q3 2026 22.36%; min 1% + interest, $25 floor: first $28.63 = $18.63 interest + $10; 71 months, $1,788 total; Mia saves the same each month -> $1,788; Bankrate Jan 2026: 30% would pay from savings, 17% card; catch: pay in full = no interest; A/B ending) (2026-12-20-thousand-dollar-surprise)
+
+- USED Dec 17 (Things Explained format, scheduled Dec 17 15:07 and Dec 18 15:07 PT): road brine before snow; truck lift axles (wheels in the air). Do not repeat.
 - [x] Things Explained: why power lines droop (rookie cranks wire tight; H = wS²/8D so half the sag = double the pull, USDA RUS 1724E-152; cold shrinks wire -> more pull; heat + current -> more sag (FERC); Aug 14 2003 Ohio lines hit untrimmed trees, ~50M without power (FERC, CBC); Gus's hammock = eureka; engineers pick sag for coldest night + hottest day, trim trees). Story draft research/story-drafts power-lines-sag now used. (2026-12-21-power-lines-droop)
 - [x] Zack D Films style: what happens if you hold in a sneeze (pinch nose + closed mouth -> airway pressure can pass 20x a normal sneeze; 2023 Dundee driver with hay fever: ~2 mm windpipe tear, healed in 5 weeks without surgery; 2018 Leicester man, 34: tore the back of his throat; BMJ Case Reports; "let it out, into your elbow") (2026-12-22-hold-in-a-sneeze)
 - [x] Zack D Films style: what happens if you swallow your gum (7-year myth; gum base is an indigestible polymer, leaves ~40 h later whole; Ohio boy swallowed 40 pieces from one pack -> bezoar 25% of stomach, pulled out through the throat; Pediatrics 1998 Milov: kids swallowing gum daily -> taffy-like plug; "one piece fine, don't make it a habit") (2026-12-23-swallow-your-gum)

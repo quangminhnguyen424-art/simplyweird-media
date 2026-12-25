@@ -1,0 +1,72 @@
+[
+ {
+  "id": "hook",
+  "say": "Your first day driving a dump truck. Two of your wheels are floating.",
+  "dur": 4.073
+ },
+ {
+  "id": "gus",
+  "say": "This is Gus. Twenty years hauling gravel, and he wears snowshoes everywhere. Even in July. His one rule: never let one tire carry too much.",
+  "dur": 10.389
+ },
+ {
+  "id": "empty",
+  "say": "The truck is empty this morning. So Gus flips a switch, and a whole axle lifts off the road.",
+  "dur": 5.918
+ },
+ {
+  "id": "whyup",
+  "say": "Empty, those extra tires are just along for the ride. Lifting them means less rubber dragging on the road, and less tire wear.",
+  "dur": 7.273
+ },
+ {
+  "id": "turn",
+  "say": "And in a tight turn, a fixed extra axle can't steer. Its tires get dragged sideways, scrubbing rubber and tearing at the asphalt.",
+  "dur": 8.282
+ },
+ {
+  "id": "load",
+  "say": "Then you reach the quarry. Twenty tons of gravel crash into the back.",
+  "dur": 4.346
+ },
+ {
+  "id": "instinct",
+  "say": "Gus says, lower the axle. You ask why. The engine has plenty of power to pull it.",
+  "dur": 5.484
+ },
+ {
+  "id": "law",
+  "say": "Power isn't the problem. The road is. Federal law lets a single axle carry twenty thousand pounds. The whole truck, eighty thousand.",
+  "dur": 8.556
+ },
+ {
+  "id": "fourth",
+  "say": "Because road damage grows with the fourth power of the weight on each axle. Put twice the weight on one axle, and it does sixteen times the damage.",
+  "dur": 8.782
+ },
+ {
+  "id": "lower",
+  "say": "So you drop the axle. The same load spreads over more tires, and each one presses lighter.",
+  "dur": 5.846
+ },
+ {
+  "id": "scale",
+  "say": "Down the road, a weigh station. Every axle under the limit. You roll right through.",
+  "dur": 5.601
+ },
+ {
+  "id": "cheat",
+  "say": "Some drivers keep the axle up to save their tires. That overloads the other axles, and the road pays for it.",
+  "dur": 6.223
+ },
+ {
+  "id": "payoff",
+  "say": "Back at the yard, it rained. You sink to your ankles in mud. Gus walks right over it in his snowshoes. Spread the load, rookie.",
+  "dur": 8.434
+ },
+ {
+  "id": "end",
+  "say": "Empty, fewer wheels save the tires. Full, more wheels save the road. Ever spotted a truck with its wheels in the air?",
+  "dur": 8.36
+ }
+]
