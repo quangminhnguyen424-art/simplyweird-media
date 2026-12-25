@@ -1882,6 +1882,26 @@
       "scheduled_for": "2027-01-19T08:07:00-08:00",
       "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=25027087067464726",
       "voice": "kokoro (swap to Liam after Dec 27)"
+    },
+    {
+      "file": "videos/2026-12-31-build-a-safe.mp4",
+      "kind": "short",
+      "episode": "2026-12-31-build-a-safe",
+      "chapter": 0,
+      "title": "If you build a safe, don't forget the glass",
+      "sources": [
+        "https://brownsafe.com/estate-safes/protection-levels.html",
+        "https://deansafe.com/blogs/news/how-to-bolt-safe-to-floor",
+        "https://home.howstuffworks.com/home-improvement/household-safety/safecracking4.htm",
+        "https://patents.google.com/patent/US4901546",
+        "https://www.safeandvaultstore.com/blogs/news/glass-plate-relockers",
+        "https://gypsum.org/?p=11986"
+      ],
+      "status": "scheduled",
+      "style": "buildup",
+      "scheduled_for": "2026-12-29T14:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-784681828201969297",
+      "voice": "kokoro (swap to Liam after Dec 27)"
     }
   ]
 }

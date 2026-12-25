@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:45:00-08:00",
+ "updated": "2026-12-25T10:57:00-08:00",
  "day": 15,
  "started": "2026-12-11",
  "medians": {
@@ -19,7 +19,7 @@
    "score": 50,
    "real": 50,
    "test": 88,
-   "videos": 17,
+   "videos": 18,
    "status": "giữ ghế",
    "lessons": [
     "Mẫu 15/12 do chủ kênh gửi (Things Explained, máy bay 747 chở tiêm kích): khi YouTube bị chặn thì dùng phân tích video của Higgsfield cho link YouTube và ghi rõ số giây là ước lượng của công cụ.",
@@ -45,7 +45,8 @@
     "2026-12-30-get-a-tattoo",
     "2026-12-30-hair-after-death",
     "2026-12-31-build-a-forklift",
-    "2026-12-31-brain-freeze"
+    "2026-12-31-brain-freeze",
+    "2026-12-31-build-a-safe"
    ],
    "covers": [],
    "lead": true
@@ -91,7 +92,7 @@
    "score": 50,
    "real": 50,
    "test": 86,
-   "videos": 16,
+   "videos": 17,
    "status": "giữ ghế (gộp 24/12)",
    "lessons": [
     "Video xăm hình dùng nguồn gốc (Inserm, JEM 2018, Sci Rep 2017) thay vì bài báo lại: ưu tiên nghiên cứu gốc, bài báo chỉ để giải thích.",
@@ -116,7 +117,8 @@
     "2026-12-30-get-a-tattoo",
     "2026-12-30-hair-after-death",
     "2026-12-31-build-a-forklift",
-    "2026-12-31-brain-freeze"
+    "2026-12-31-brain-freeze",
+    "2026-12-31-build-a-safe"
    ],
    "covers": [
     "factcheck"
@@ -133,7 +135,7 @@
    "score": 61,
    "real": 61,
    "test": 82,
-   "videos": 4,
+   "videos": 5,
    "status": "giữ ghế (gộp 24/12)",
    "lessons": [
     "Mẫu tàu chở khí (16/12): giữ một đồng hồ căng thẳng trên màn hình suốt video (kim áp suất có vạch đỏ), kim lên mỗi lần thất bại và hạ xuống ở đáp án.",
@@ -149,7 +151,8 @@
     "2026-12-19-knuckle-cracking-myth",
     "2026-12-20-sidewalk-lines-planned-cracks",
     "2026-12-25-hydrants-stay-empty",
-    "2026-12-26-trucks-turn-right"
+    "2026-12-26-trucks-turn-right",
+    "2026-12-31-build-a-safe"
    ],
    "covers": [
     "script",
@@ -167,7 +170,7 @@
    "score": 54,
    "real": 54,
    "test": 90,
-   "videos": 22,
+   "videos": 23,
    "status": "giữ ghế (gộp 24/12)",
    "lessons": [
     "Câu mở có thể là bức tranh vô lý nói như sự thật ('This 747 has ten fighter jets in its belly'), câu 2 chứng minh là thật rồi mới hỏi 'vậy sao chưa ai thấy?'.",
@@ -200,7 +203,8 @@
     "2026-12-30-get-a-tattoo",
     "2026-12-30-hair-after-death",
     "2026-12-31-build-a-forklift",
-    "2026-12-31-brain-freeze"
+    "2026-12-31-brain-freeze",
+    "2026-12-31-build-a-safe"
    ],
    "covers": [
     "title",
@@ -218,7 +222,7 @@
    "score": 47,
    "real": 47,
    "test": 88,
-   "videos": 29,
+   "videos": 30,
    "status": "giữ ghế (gộp 24/12)",
    "lessons": [
     "Ngày thứ năm liền phải sửa sau ảnh tĩnh (áo choàng như cái xô, cao bồi ra khỏi khung, Huh che phụ đề, 6 cảnh xe cứu hộ bị cắt khung): soát khung và phụ đề trên bảng ảnh tĩnh trước khi gửi QA.",
@@ -257,7 +261,8 @@
     "2026-12-29-build-a-tow-truck",
     "2026-12-30-get-a-tattoo",
     "2026-12-30-hair-after-death",
-    "2026-12-31-build-a-forklift"
+    "2026-12-31-build-a-forklift",
+    "2026-12-31-build-a-safe"
    ],
    "covers": [
     "illus",
@@ -277,7 +282,7 @@
    "score": 51,
    "real": 51,
    "test": 89,
-   "videos": 16,
+   "videos": 17,
    "status": "giữ ghế (gộp 24/12)",
    "lessons": [
     "Video tàu chở khí có khoảng 18 tiếng trong 2 phút, tiếng tích tắc của đồng hồ nhanh dần theo độ nguy hiểm; cảnh đời thường (bếp nấu súp) để tiếng động của chính nó dẫn dắt.",
@@ -304,7 +309,8 @@
     "2026-12-25-build-a-school-bus",
     "2026-12-27-bulls-hate-red",
     "2026-12-31-build-a-forklift",
-    "2026-12-31-brain-freeze"
+    "2026-12-31-brain-freeze",
+    "2026-12-31-build-a-safe"
    ],
    "covers": [
     "voice",
@@ -323,7 +329,7 @@
    "score": 48,
    "real": 48,
    "test": 88,
-   "videos": 37,
+   "videos": 38,
    "status": "giữ ghế (gộp 24/12)",
    "lessons": [
     "Cả 4 video 23/12 đều cắt đuôi tối 0,75-1 giây và đo đỉnh -1,1 đến -1,4 dB: thêm \"không đuôi tối\" và true peak vào dòng kết quả QA của mọi video (video tóc chưa ghi đỉnh; đo lúc họp được -1,4 dBTP).",
@@ -333,7 +339,6 @@
    ],
    "brief_vi": "Đánh trượt mọi video sai luật: vật lý, dữ kiện, thương hiệu, trò nguy hiểm, dòng AI, độ dài, thời gian câu mở, độ to và đỉnh âm; ghi số đo vào tin nhắn.",
    "credits": [
-    "2026-12-18-ice-melts-slower-salt-water",
     "2026-12-18-one-percent-fee",
     "2026-12-19-knuckle-cracking-myth",
     "2026-12-19-all-the-gold-cube",
@@ -362,7 +367,8 @@
     "2026-12-30-get-a-tattoo",
     "2026-12-30-hair-after-death",
     "2026-12-31-build-a-forklift",
-    "2026-12-31-brain-freeze"
+    "2026-12-31-brain-freeze",
+    "2026-12-31-build-a-safe"
    ],
    "covers": [
     "comply"
@@ -400,48 +406,6 @@
   }
  ],
  "chat": [
-  {
-   "t": "2026-12-20T20:00:00-08:00",
-   "thread": "Video 2026-12-25-shaving-thicker-myth",
-   "frm": "qa",
-   "text": "Sheet 2 khung/giây sạch, không vỡ khung. -14,3 LUFS, đỉnh -1,4 dB. 69,5 giây, trong khung 62-80."
-  },
-  {
-   "t": "2026-12-20T22:40:00-08:00",
-   "thread": "Họp tối 20/12",
-   "frm": "analyst",
-   "text": "Số 19/12 (Facebook / TikTok view): bẻ khớp tay 198 / 209, cục vàng 204 / 109, đường làm trẻ tăng động 215 / 131. Bẻ khớp tay là video văn phòng đầu tiên vượt trung vị TikTok 137 (điểm 54). Bài xe rác (không phải của văn phòng, kiểu tân binh làm việc) được 557 view Facebook. Video đăng 20/12: chưa có số liệu."
-  },
-  {
-   "t": "2026-12-20T22:41:00-08:00",
-   "thread": "Họp tối 20/12",
-   "frm": "analyst",
-   "text": "Bảng xếp hạng kiểu video: chưa đủ số liệu. Ba video có kiểu đầu tiên (dây điện, hắt hơi, trời lạnh) đăng ngày mai 21/12, nên tối 23/12 mới có video đủ 48 giờ."
-  },
-  {
-   "t": "2026-12-20T22:42:00-08:00",
-   "thread": "Họp tối 20/12",
-   "frm": "publish",
-   "text": "Ba bài TikTok của văn phòng ngày 19/12 được 109-209 view, không bài nào gần 0 như 17-18/12. Mai mình mở link TikTok công khai của 3 video có kiểu đầu tiên sau 2 giờ và ghi kết quả vào chat."
-  },
-  {
-   "t": "2026-12-20T22:43:00-08:00",
-   "thread": "Họp tối 20/12",
-   "frm": "producer",
-   "text": "Hôm nay lần đầu cả 3 video được commit có đủ credits của kíp và trường style; kíp nào cũng có trend, hook, motion, qa. Mai giữ đúng cách này."
-  },
-  {
-   "t": "2026-12-20T22:44:00-08:00",
-   "thread": "Họp tối 20/12",
-   "frm": "producer",
-   "text": "Higgsfield: số dư 424,36 credits, giảm 4,30 so với 428,66 tối qua, nhưng sổ Simply Weird không ghi khoản nào và 3 video hôm nay đều 0 credit; khoản giảm 306,25 ngày 17-18/12 cũng chưa rõ do đâu. Host tải vẫn bị chặn. Ngày reset và phần dư 400 của dự án real estate: chưa có số liệu. Mai không tạo gì cho tới khi tải thử một ảnh rẻ nhất được."
-  },
-  {
-   "t": "2026-12-20T22:45:00-08:00",
-   "thread": "Họp tối 20/12",
-   "frm": "factcheck",
-   "text": "Hôm nay bỏ 3 chi tiết vì trang nguồn không ghi: \"nóng gấp 5 lần mặt trời\", nước chảy về ống chính, và năm vụ ở Florida."
-  },
   {
    "t": "2026-12-20T22:46:00-08:00",
    "thread": "Họp tối 20/12",
@@ -1119,6 +1083,48 @@
    "thread": "Họp tối 24/12",
    "frm": "showrunner",
    "text": "Ưu tiên duy nhất cho ngày mai: một build-up đạt đủ 7 điểm cổng triệu view (có người chịu sự cố, một chỗ). Mỗi ngày 1 video mới cho tới khi hàng chờ còn 7 ngày; hiện còn chạy tới ít nhất 10/1."
+  },
+  {
+   "t": "2026-12-25T10:50:00-08:00",
+   "thread": "Video 2026-12-31-build-a-safe",
+   "frm": "trend",
+   "text": "Két sắt theo đúng công thức triệu view: một tên trộm, một căn phòng, 8 vòng, vòng sau do cách sửa vòng trước gây ra."
+  },
+  {
+   "t": "2026-12-25T10:51:00-08:00",
+   "thread": "Video 2026-12-31-build-a-safe",
+   "frm": "research",
+   "text": "Đã mở từng nguồn: bu lông neo (Dean Safe), thanh chốt và tấm bi thép 58Rc (Brown Safe), rãnh giả (patent US4901546), kính tự khóa (HowStuffWorks), thạch cao 21% nước (Gypsum Association)."
+  },
+  {
+   "t": "2026-12-25T10:52:00-08:00",
+   "thread": "Video 2026-12-31-build-a-safe",
+   "frm": "story",
+   "text": "Sửa câu kính: không nói 'chốt lò xo' vì nguồn chỉ nói chốt bật ra; đổi thành 'Hidden pins snap out'."
+  },
+  {
+   "t": "2026-12-25T10:53:00-08:00",
+   "thread": "Video 2026-12-31-build-a-safe",
+   "frm": "hook",
+   "text": "Không để tiêu đề to trong 3 giây đầu, chỉ phụ đề; dải 7 ô bộ phận mờ ở trên cùng, mở dần từng ô."
+  },
+  {
+   "t": "2026-12-25T10:54:00-08:00",
+   "thread": "Video 2026-12-31-build-a-safe",
+   "frm": "motion",
+   "text": "Lần dựng đầu tên trộm che máy quay ở 6 cảnh và cảnh mặt sau cửa quay nhầm mặt trước; đã dời người sang trái và đặt máy theo cửa. 42 cảnh, 87,7 giây."
+  },
+  {
+   "t": "2026-12-25T10:55:00-08:00",
+   "thread": "Video 2026-12-31-build-a-safe",
+   "frm": "sfx",
+   "text": "Mỗi hành động một tiếng: tiếng tạch số khóa, cưa khoan, kính vỡ, lửa, hơi nước; -14,7 LUFS."
+  },
+  {
+   "t": "2026-12-25T10:56:00-08:00",
+   "thread": "Video 2026-12-31-build-a-safe",
+   "frm": "qa",
+   "text": "Đạt: vật lý đúng nguồn, trên 61 giây, khai báo AI trên YouTube và TikTok. Giọng Kokoro, phải thay Liam trước 14:07 ngày 29/12."
   }
  ],
  "tryouts": [
