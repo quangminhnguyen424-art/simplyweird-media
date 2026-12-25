@@ -11,6 +11,12 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [ ] why are train cars hooked together loosely on purpose? (coupler-slack.json)
 - [-] dropped: why do trains pour sand on their own rails? (duplicates a Things Explained video)
 
+## Scout picks (formats with 1M+ proof)
+Shared recipe: one fixed cutaway view for the whole video, one enemy that adapts, each fix causes the next problem, part name pops when finished.
+- [ ] If you keep water out of your basement, don't forget the blackout: enemy = rain, one house cutaway: bucket overflows -> waterproof paint peels from water pressure -> under-floor drain -> sump pit + float pump -> water falls back -> check valve -> discharge too close to the wall -> long outlet -> storm cuts the power -> battery backup; ends on the neighbour borrowing the bucket (format: YouBuildAndFix well hideout 11.73M, read Dec 25; facts to verify) (scout 2026-12-25)
+- [ ] If you guard a trash can from a raccoon, don't forget the garbage truck: enemy = one raccoon that keeps learning: brick on lid -> bungee cord -> whole can tipped -> tied to a post -> locking lid -> truck can't empty it -> lock that opens only when the can is turned over -> raccoon brings the family (format: SneakyBuildz lawn trap 2.98M on a 12.4K-sub channel, read Dec 25; facts to verify) (scout 2026-12-25)
+- [ ] If you protect your mailbox, don't forget the car: enemy = snowplow, then a mail thief: stick snaps -> steel post in concrete is deadly for a sliding car -> breakaway post -> swing arm -> locking box with a slot -> carrier can't reach -> right height and distance; follow official USPS and US road-safety guidance (format: YouBuildAndFix well hideout 11.73M, read Dec 25; facts to verify) (scout 2026-12-25)
+
 ## How it works (one question, step by step, like the cat video)
 - [x] why cats land on their feet (2026-11-24-cats-land-on-feet)
 - [x] why your ears pop on a plane (2026-11-25-ears-pop-on-planes)
