@@ -1,0 +1,41 @@
+[
+ {
+  "say": "Spin a giant steel wheel against the dirt, and you have a tunnel boring machine."
+ },
+ {
+  "say": "But a smooth wheel won't cut much. So you fit it with cutting tools, and leave openings for the dirt. That's the cutterhead."
+ },
+ {
+  "say": "But now the loose dirt has nowhere to go. So it falls through the openings into a chamber, and a giant screw carries it out. That's the screw conveyor."
+ },
+ {
+  "say": "But soft, wet ground doesn't wait to be dug. It pours in like soup. So you keep that chamber full of dirt, and control how fast the screw lets it out. That holds pressure on the face. That's earth pressure balance."
+ },
+ {
+  "say": "But what's holding up the ground behind the wheel? Nothing. And there goes the ceiling. So you put a steel shell around the front of the machine. That's the shield."
+ },
+ {
+  "say": "But spinning isn't enough. You have to force the wheel into the ground. And down here, there's nothing to push against. So what do you push on?"
+ },
+ {
+  "say": "You build the tunnel as you go. Inside the shield, a mechanical arm fits curved concrete segments into a ring. That's the segment erector."
+ },
+ {
+  "say": "Then hydraulic cylinders press on that brand new ring, and the machine pushes itself forward, against its own tunnel. Those are the thrust cylinders."
+ },
+ {
+  "say": "But the ring is smaller than the hole you dug. As the shield moves on, it leaves a gap, and the street above can sink. So you fill the gap with grout. That's tail void grouting."
+ },
+ {
+  "say": "But the cutting tools wear out, and they're inside that pressurized chamber. So sometimes, workers go in through an airlock, and change them under compressed air. That's a real job."
+ },
+ {
+  "say": "Perfect. Until the tunnel is done. Because the cutterhead is wider than the tunnel it built. You can't just back it out."
+ },
+ {
+  "say": "So you lift it out through a shaft, or take it apart underground. Or, like some Channel Tunnel crews, you steer it down, and bury it."
+ },
+ {
+  "say": "And without those rings, all you can do is..."
+ }
+]

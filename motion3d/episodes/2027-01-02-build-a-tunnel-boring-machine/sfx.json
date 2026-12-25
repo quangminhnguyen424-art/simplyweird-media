@@ -1,0 +1,8 @@
+{
+ "whoosh": {"from": "whoosh"}, "clang": {"from": "clang"}, "ratchet": {"from": "ratchet", "a": 0.1, "d": 1.6, "out": 0.2},
+ "engine": {"from": "idle", "a": 2.0, "d": 2.2, "in": 0.1, "out": 0.5, "at": 0},
+ "hyd": {"from": "hyd", "a": 0.3, "d": 2.0, "in": 0.1, "out": 0.5, "at": 0.1}, "ding": {"from": "ding", "d": 1.2},
+ "question": {"from": "question", "d": 1.3, "out": 0.15}, "rewind": {"from": "rewind", "a": 0.05, "d": 1.2, "out": 0.1},
+ "scrape": {"from": "scrape", "a": 0.2, "d": 1.8, "in": 0.05, "out": 0.3, "at": 0.2}, "crash": {"from": "crash", "d": 2.2, "out": 0.5},
+ "musicA": {"from": "musicA"}
+}

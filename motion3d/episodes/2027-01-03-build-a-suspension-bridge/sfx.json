@@ -1,0 +1,8 @@
+{
+ "whoosh": {"from": "whoosh", "a": 0.3, "d": 0.7}, "wind": {"from": "wind", "a": 3.2, "d": 3.2, "in": 0.3, "out": 0.9, "at": 0.3},
+ "clang": {"from": "clang", "a": 0.1, "d": 1.8, "out": 0.4}, "groan": {"from": "groan", "a": 2.4, "d": 2.4, "in": 0.1, "out": 0.6, "at": 0.15},
+ "bigsplash": {"from": "bigsplash", "a": 0.0, "d": 1.8, "out": 0.5}, "ding": {"from": "ding", "a": 1.35, "d": 1.2}, "ratchet": {"from": "ratchet", "a": 1.2, "d": 1.9, "in": 0.02, "out": 0.2, "at": 0},
+ "rewind": {"from": "rewind", "a": 0.0, "d": 1.9, "out": 0.15, "at": 0}, "rope": {"from": "rope", "a": 3.2, "d": 2.2, "in": 0.1, "out": 0.5, "at": 0.1},
+ "fan": {"from": "fan", "a": 0.3, "d": 2.4, "in": 0.1, "out": 0.6, "at": 0}, "crash": {"from": "crash", "a": 0.1, "d": 2.2, "out": 0.5}, "shiphorn": {"from": "shiphorn", "a": 0.1, "d": 1.6, "out": 0.3, "at": 0},
+ "musicA": {"from": "musicA"}
+}
