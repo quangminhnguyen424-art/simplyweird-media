@@ -1,0 +1,10 @@
+[{"id":"star","x":-60,"at":0.05,"s":"numbers","k":"driving to a star takes","t":["44 MILLION","YEARS"]},
+{"id":"garage","at":0.82,"s":"build","k":"if you build a","t":["GARAGE","DOOR"]},
+{"id":"crane","at":0.68,"s":"build","k":"if you build a","t":["TOWER","CRANE"]},
+{"id":"train","at":0.03,"s":"how","k":"this train has","t":["NO STEERING","WHEEL"]},
+{"id":"toilet","at":0.06,"s":"build","k":"if you build a","t":["TOILET"]},
+{"id":"pan","at":0.12,"s":"now","k":"your pan is","t":["ON FIRE"]},
+{"id":"earth","at":0.04,"s":"whatif","k":"you jumped","t":["THROUGH","THE EARTH"]},
+{"id":"garbage","at":0.97,"s":"build","k":"if you build a","t":["GARBAGE","TRUCK"]},
+{"id":"ski","at":0.74,"s":"build","k":"if you build a","t":["SKI LIFT"]},
+{"id":"scooter","at":0.22,"s":"build","k":"if you build an","t":["ELECTRIC","SCOOTER"]}]
