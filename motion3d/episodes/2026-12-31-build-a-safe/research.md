@@ -19,4 +19,4 @@ Script idea and the 9 lines come from the team teardown doc (https://claude.ai/a
 Higgsfield download host (d8j0ntlcm91z4.cloudfront.net) still blocked (proxy 403), so every picture is code (motion3d kit). 0 credits.
 
 ## Voice
-Temporary Kokoro am_michael (ElevenLabs out of credits until ~Dec 27 10 AM PT). Re-voice with Liam before Dec 29 14:07 PT, script in project file voice/safe/script.txt.
+Liam (ElevenLabs eleven_v4, one take, Dec 30), 83.8 s, -14.7 LUFS. Earlier Kokoro version replaced.

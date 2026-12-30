@@ -1904,6 +1904,29 @@
       "voice": "kokoro (swap to Liam after Dec 27)"
     },
     {
+      "file": "videos/2027-01-01-build-a-shopping-cart.mp4",
+      "kind": "short",
+      "episode": "2027-01-01-build-a-shopping-cart",
+      "chapter": 0,
+      "title": "If you build a shopping cart, don't forget the quarter",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sylvan_Goldman",
+        "https://en.wikipedia.org/wiki/Shopping_cart",
+        "https://si.edu/object/telescoping-shopping-cart:nmah_1194184",
+        "https://patents.google.com/patent/US2662775A/en",
+        "https://www.cpsc.gov/s3fs-public/5075_0.pdf",
+        "https://wweek.com/news/dr-know/2022/05/15/how-do-anti-theft-wheel-locks-on-shopping-carts-know-to-trip-at-the-edge-of-the-parking-lot",
+        "https://www.foodrepublic.com/1513106/why-aldi-quarter-unlock-carts/"
+      ],
+      "status": "scheduled",
+      "style": "buildup",
+      "scheduled_for": "2027-01-01T14:07:00-08:00",
+      "youtube_scheduled_for": "2027-01-01T07:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2182382117195827212",
+      "planner_youtube": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8773421687053635460",
+      "voice": "liam"
+    },
+    {
       "file": "videos/2026-12-23-fridge-never-stops.mp4",
       "kind": "short",
       "episode": "2026-12-23-fridge-never-stops",
