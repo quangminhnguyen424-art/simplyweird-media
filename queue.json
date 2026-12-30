@@ -2012,6 +2012,21 @@
       "scheduled_for": "2027-01-11T14:07:00-08:00"
     },
     {
+      "file": "videos/2027-01-12-stars-or-sand.mp4",
+      "kind": "short",
+      "episode": "2027-01-12-stars-or-sand",
+      "chapter": 0,
+      "title": "More stars or more grains of sand?",
+      "sources": [
+        "https://skyandtelescope.org/astronomy-resources/how-many-stars-night-sky-09172014/",
+        "https://www.npr.org/sections/krulwich/2012/09/17/161096233/which-is-greater-the-number-of-sand-grains-on-earth-or-stars-in-the-sky",
+        "https://www.universetoday.com/106725/are-there-more-grains-of-sand-than-stars/"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2027-01-16T08:07:00-08:00"
+    },
+    {
       "file": "videos/2026-12-29-build-a-tow-truck.mp4",
       "kind": "short",
       "episode": "2026-12-29-build-a-tow-truck",

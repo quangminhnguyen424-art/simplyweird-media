@@ -133,6 +133,7 @@ Shared recipe: one fixed cutaway view for the whole video, one enemy that adapts
 - [x] your DNA end to end reaches Pluto (6.5 ft per cell, 14 miles of thread in a tennis ball, spools, catch: red cells have none, 3 trillion cells = 3.7 billion miles, light 5.5 hours, lighter than 4 quarters, differences = a nickel's thickness) (2027-01-09-dna-to-pluto)
 - [x] your family tree needs a trillion ancestors (doubling: 1,024 = a high school, 1M = 14 stadiums, 1B in 1250 but only 400M alive, 1T = 9x everyone ever; the same people fill the spots; anyone in Europe 1,000 years ago with descendants is probably yours) (2027-01-10-trillion-grandparents)
 - [x] jump into a hole through the Earth (deepest hole 7.5 miles; no air, heat or spin; faster than a bullet in 2 min; weightless; 22,000 mph at the center at 19 min; stop at the other side at 38 min; lower 48 = Indian Ocean) (2027-01-11-jump-through-earth)
+- [x] every star or every grain of sand (4,500 stars vs 50,000 grains in a teaspoon; galaxy = one dump truck; beaches = 7.5 quintillion; stars win, maybe 2 to 1, maybe 1,000 to 1; one gulp of water beats both) (2027-01-12-stars-or-sand)
 
 ## Scout picks (formats with 100k+ proof)
 - [ ] If you build a drone, don't forget the spin: build-up, 4 fans on a plate -> counter-rotating props -> gyro -> GPS -> downward camera indoors -> return home -> obstacle sensors; callback "remember the spinning plate?" (format: TimeTalkk VR 486K in 1 day; facts to verify) (scout 2026-12-21)
