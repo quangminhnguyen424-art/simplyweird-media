@@ -67,7 +67,7 @@ export const build = (st, words) => {
   /* ---------- 1 snow buries it, legs ---------- */
   const tIt1 = L(1, 'it'), tSoon = L(1, 'soon'), tAnd1 = L(1, 'and'), tSo1 = L(1, 'so');
   shot('snow', L(1) - 0.05, (t) => { U(out, 0, 0, 0); at(stk, out).position.set(-3.2, 0, 1.2); snowfall(out, t, 0); SN(0.25 * prog(t, L(1), tIt1 - L(1))); const p = P(out, pg, 3.4, 1.8, -0.7); p.head.rotation.x = -0.4;
-    mv(orb([0, 2.2, 0], 16, 0.35, 0.1), orb([0, 2.4, 0], 15, 0.15, 0.08), smooth(prog(t, L(1), tIt1 - L(1)))); end(out); badge('THE SNOW NEVER MELTS', 540, 320, 76, L(1, 'never') - 0.1, t); });
+    mv(orb([0, 2.2, 0], 16, 0.35, 0.1), orb([0, 2.4, 0], 15, 0.15, 0.08), smooth(prog(t, L(1), tIt1 - L(1)))); end(out); badge('THE SNOW STAYS', 540, 320, 96, L(1, 'hardly') - 0.1, t); });
   shot('piles', tIt1 - 0.05, (t) => { U(out, 0, 0, 0); at(stk, out).position.set(-3.2, 0, 1.2); snowfall(out, t * 2, 0); const k = prog(t, tIt1, tSoon - tIt1); SN(0.25 + 0.75 * k);
     mv(orb([-1.4, 1.2, 0.6], 11, 0.2, 0.08), orb([-1.4, 1.4, 0.6], 10.2, 0.05, 0.06), smooth(k)); end(out); badge('3 FEET A YEAR', 540, 320, 104, L(1, 'three') - 0.1, t, {color: '#9fe3ff'}); year(1); });
   for (let i = 0; i < 3; i++) fx(tIt1 + 0.2 + i * 0.5, 'plop', 0.45);
@@ -91,10 +91,10 @@ export const build = (st, words) => {
   shot('hydro', tSo2 - 0.05, (t) => { mood('teal'); const c = U(lab, 0, 0, 2); c.pose(2.3); const k = pop(t, L(2, 'hydraulic') - 0.2); c.legs.forEach((l) => { l.sleeve.visible = k > 0.02; l.sleeve.scale.set(1, clamp(k), 1); });
     mv(orb([0.9, 1.5, 0.6], 10.5, 0.75, 0.04), orb([1.1, 1.5, 0.8], 9.4, 0.5, 0.03), smooth(prog(t, tSo2, tEvery - tSo2))); end(lab); label('HYDRAULIC', L(2, 'hydraulic') - 0.1, t, 330, c.legs[1].sleeve, [0, 0, 0.2], 76); });
   fx(L(2, 'hydraulic') - 0.2, 'hiss', 0.6); fx(L(2, 'hydraulic'), 'ding', 0.5);
-  shot('climbs', tEvery - 0.05, (t) => { const c = U(out, 0, 0, 2); at(stk, out).position.set(-3.4, 0, 1.4); SN(1.55); const a = L(2, 'climbs') - 0.5, feet = [0, 1, 2, 3].map((i) => { const k = ease(t, a + i * 0.22, 0.3); return 1.55 * k + 0.35 * Math.sin(PI * k); }), kb = ease(t, a + 1.1, 0.8);
+  shot('climbs', tEvery - 0.05, (t) => { const c = U(out, 0, 0, 2); at(stk, out).position.set(-3.4, 0, 1.4); SN(1.55); const a = L(2, 'jack') - 0.5, feet = [0, 1, 2, 3].map((i) => { const k = ease(t, a + i * 0.22, 0.3); return 1.55 * k + 0.35 * Math.sin(PI * k); }), kb = ease(t, a + 1.1, 0.8);
     c.pose(1.7 + 1.55 * kb, feet); const p = P(out, pg, 3.6, 1.8, -0.7); p.b.position.y = 1.55; p.head.rotation.x = -0.4 * kb; p.wings(0.15 + 0.7 * kb);
-    mv(orb([0, 3.0, 0], 17.5, 0.4, 0.06), orb([0, 3.4, 0], 16.5, 0.2, 0.04), smooth(prog(t, tEvery, tThose - tEvery))); end(out); badge('IT CLIMBS OUT', 540, 320, 100, L(2, 'climbs') - 0.1, t, {color: '#9BE564'}); });
-  for (let i = 0; i < 4; i++) fx(L(2, 'climbs') - 0.5 + i * 0.22, 'click', 0.6); fx(L(2, 'climbs') + 0.6, 'bendup', 0.6);
+    mv(orb([0, 3.0, 0], 17.5, 0.4, 0.06), orb([0, 3.4, 0], 16.5, 0.2, 0.04), smooth(prog(t, tEvery, tThose - tEvery))); end(out); badge('JACK IT BACK UP', 540, 320, 100, L(2, 'jack') - 0.1, t, {color: '#9BE564'}); });
+  for (let i = 0; i < 4; i++) fx(L(2, 'jack') - 0.5 + i * 0.22, 'click', 0.6); fx(L(2, 'jack') + 0.6, 'bendup', 0.6);
   shot('jack', tThose - 0.05, (t) => { const c = U(out, 0, 0, 2); SN(1.55); c.pose(3.25, [1.55, 1.55, 1.55, 1.55]); const b = 0.06 * Math.sin((t - tThose) * 7) * Math.exp(-(t - tThose) * 2); c.body.position.y += b;
     mv(orb([0.6, 2.6, 0.5], 10.5, 0.75, 0.02), orb([0.6, 2.7, 0.5], 9.6, 0.55, 0.0), smooth(prog(t, tThose, L(3) - tThose))); end(out); label('JACKING LEGS', L(2, 'jacking') - 0.1, t, 330, c.legs[1].sleeve, [0, -0.2, 0.2], 72); });
   fx(L(2, 'jacking'), 'ding', 0.6);
@@ -105,9 +105,9 @@ export const build = (st, words) => {
     const p = P(out, pg, 3.9, 2.4, -0.9); p.b.rotation.z = -0.25; p.wings(1.4, 0.3);
     mv(orb([0.6, 1.6, 0], 17.5, 0.1, 0.1), orb([0.8, 1.6, 0], 16.5, -0.05, 0.08), smooth(prog(t, L(3), tSo3 - L(3)))); end(out); badge('SNOW DRIFTS', 540, 320, 104, L(3, 'piles') - 0.1, t, {color: '#ff8a8a'}); });
   hum.push({name: 'wind', a: L(3), b: L(4), gain: 0.35});
-  shot('open', tSo3 - 0.05, (t) => { const c = U(out, 0, 0, 2); c.pose(2.3); at(grnA, out); grnA.position.set(-5.6 + 0.4 * Math.sin(t * 6), 1.15, 1.2); grnA.rotation.z = -PI / 2; grnA.visible = t > L(3, 'bottom') - 0.2;
-    mv(orb([0, 1.9, 0], 16.5, 0.15, 0.03), orb([0, 1.9, 0], 15.5, 0.0, 0.02), smooth(prog(t, tSo3, tAnd3 - tSo3))); end(out); badge('OPEN UNDERNEATH', 540, 320, 88, L(3, 'bottom') - 0.15, t, {color: '#9BE564'}); });
-  fx(L(3, 'bottom'), 'pop', 0.6);
+  shot('open', tSo3 - 0.05, (t) => { const c = U(out, 0, 0, 2); c.pose(2.3); at(grnA, out); grnA.position.set(-5.6 + 0.4 * Math.sin(t * 6), 1.15, 1.2); grnA.rotation.z = -PI / 2; grnA.visible = t > L(3, 'gap') - 0.2;
+    mv(orb([0, 1.9, 0], 16.5, 0.15, 0.03), orb([0, 1.9, 0], 15.5, 0.0, 0.02), smooth(prog(t, tSo3, tAnd3 - tSo3))); end(out); badge('A GAP UNDERNEATH', 540, 320, 88, L(3, 'gap') - 0.15, t, {color: '#9BE564'}); });
+  fx(L(3, 'gap'), 'pop', 0.6);
   shot('sweep', tAnd3 - 0.05, (t) => { const c = U(out, 0, 0, 2); c.pose(2.3); windy(out, t * 1.3, 0.25, 2.0, -9, 9, -1.2, 1.2); lumps.forEach((m, i) => { at(m, out); const ph = (t * 0.8 + i / 8) % 1; m.position.set(lerp(-8, 8, ph), 0.3 + 0.5 * Math.abs(Math.sin(ph * 9 + i)), (rnd(i) - 0.5) * 1.6); m.scale.setScalar(0.6); });
     const p = P(out, pg, 4.6, 2.6, -1.0); p.wings(0.5);
     mv(orb([0, 1.3, 0], 12, 0.55, 0.0), orb([0, 1.4, 0], 11, 0.35, 0.0), smooth(prog(t, tAnd3, L(4) - tAnd3))); end(out); badge('RIGHT UNDER THE FLOOR', 540, 320, 76, L(3, 'under') - 0.2, t); O.mark(true, 540, 440, 54, pop(t, L(3, 'floor'))); });
@@ -130,10 +130,10 @@ export const build = (st, words) => {
   shot('nopipe', L(5) - 0.05, (t) => { U(out, 0, 0, 4).pose(2.3); const p = P(out, pg, 3.9, 2.0, -0.4); p.head.rotation.y = 0.6 * Math.sin(t * 3);
     mv(orb([0, 3, 0], 30, 0.3, 0.12), orb([0, 3.5, 0], 42, 0.15, 0.16), smooth(prog(t, L(5), tSo5 - L(5)))); end(out); badge('NO WATER PIPE', 540, 320, 96, L(5, 'no') - 0.1, t, {color: '#ff8a8a'}); O.mark(false, 540, 445, 56, pop(t, L(5, 'pipe'))); });
   fx(L(5, 'pipe'), 'buzz', 0.5);
-  shot('shovel', tSo5 - 0.05, (t) => { U(out, 0, -4.6, 4).pose(2.3); at(tk, out).position.set(1.6, 0, 1.6); tk.userData.set(0.25, t); const a = L(5, 'shovel') - 0.2, k = ease(t, a, 0.8), tip = ease(t, a + 0.8, 0.35); at(tr, out); tr.root.position.set(-4.4 + 2.9 * k, 0, 1.6); tr.bucket.position.y = 0.5 + 1.75 * k; tr.bucket.rotation.z = -1.0 * tip;
+  shot('shovel', tSo5 - 0.05, (t) => { U(out, 0, -4.6, 4).pose(2.3); at(tk, out).position.set(1.6, 0, 1.6); tk.userData.set(0.25, t); const a = L(5, 'scoop') - 0.2, k = ease(t, a, 0.8), tip = ease(t, a + 0.8, 0.35); at(tr, out); tr.root.position.set(-4.4 + 2.9 * k, 0, 1.6); tr.bucket.position.y = 0.5 + 1.75 * k; tr.bucket.rotation.z = -1.0 * tip;
     lumps.forEach((m, i) => { at(m, out); const f = clamp((t - a - 0.95 - i * 0.05) / 0.4); m.scale.setScalar(1); m.position.set(lerp(tr.root.position.x + 1.9, 1.6 + (rnd(i) - 0.5) * 1.0, f), lerp(tr.bucket.position.y + 0.55 + (i % 3) * 0.14, 0.5, f * f), 1.6 + (rnd(i + 3) - 0.5) * 1.0); m.visible = f < 1; });
     mv(orb([-0.9, 1.6, 1.6], 15, 0.35, 0.14), orb([-0.5, 1.5, 1.6], 14, 0.15, 0.12), smooth(prog(t, tSo5, tTh5a - tSo5))); end(out); badge('SNOW IN', 540, 320, 110, L(5, 'snow') - 0.1, t); });
-  fx(tSo5, 'motor', 0.5); fx(L(5, 'shovel') + 0.75, 'gravel', 0.6); fx(L(5, 'shovel') + 1.2, 'plop', 0.6);
+  fx(tSo5, 'motor', 0.5); fx(L(5, 'scoop') + 0.75, 'gravel', 0.6); fx(L(5, 'scoop') + 1.2, 'plop', 0.6);
   shot('melt', tTh5a - 0.05, (t) => { at(tk, out).position.set(0, 0, 0); const k = prog(t, tTh5a, tTh5b - tTh5a); tk.userData.set(0.25 + 0.6 * k, t); lumps.forEach((m, i) => { at(m, out); const s = 1 - clamp(k * 1.5 - i * 0.08); m.visible = s > 0.05; m.scale.setScalar(s); m.position.set((rnd(i) - 0.5) * 1.3, 0.42 + 0.9 * k + 0.05 * Math.sin(t * 4 + i), (rnd(i + 3) - 0.5) * 1.1); });
     mv(orb([0, 1.1, 0], 12, 0.45, 0.2), orb([0, 1.1, 0], 10.8, 0.25, 0.16), smooth(k)); end(out); label('MELT TANK', L(5, 'melt') - 0.1, t, 330, tk, [0, 1.5, 1.0], 80); });
   fx(tTh5a, 'hiss', 0.5); fx(L(5, 'melt'), 'ding', 0.6); fx(tTh5a + 0.3, 'trickle', 0.5);
@@ -155,7 +155,7 @@ export const build = (st, words) => {
     mv(orb([0, 3.0, 0], 30, 0.75, 0.16), orb([0, 3.0, 0], 28, 0.55, 0.13), smooth(prog(t, tSo6, tSo6b - tSo6))); end(out); badge('SEPARATE MODULES', 540, 320, 84, L(6, 'separate') - 0.1, t, {color: '#9BE564'}); });
   fx(L(6, 'split') - 0.1, 'slide', 0.7); fx(L(6, 'split') + 0.7, 'click', 0.7); fx(L(6, 'separate'), 'ding', 0.5);
   shot('onefire', tSo6b - 0.05, (t) => { const xs = STN(out, 4, 2.3, 1, false); burn(out, t, xs[2], 4.9, 1.7); windy(out, t, 3, 6, -6, 12);
-    mv(orb([-1.5, 3.0, 0], 27, -0.55, 0.12), orb([-1.5, 3.0, 0], 25.5, -0.4, 0.1), smooth(prog(t, tSo6b, L(7) - tSo6b))); end(out); badge("ONE FIRE CAN'T", 540, 300, 88, L(6, 'one') - 0.1, t); badge('TAKE THEM ALL', 540, 400, 88, L(6, 'take') - 0.1, t); O.mark(true, 540, 520, 54, pop(t, L(6, 'all'))); });
+    mv(orb([-1.5, 3.0, 0], 27, -0.55, 0.12), orb([-1.5, 3.0, 0], 25.5, -0.4, 0.1), smooth(prog(t, tSo6b, L(7) - tSo6b))); end(out); badge('HARDER FOR ONE FIRE', 540, 300, 76, L(6, 'one') - 0.1, t); badge('TO TAKE THEM ALL', 540, 395, 76, L(6, 'take') - 0.1, t); O.mark(true, 540, 520, 54, pop(t, L(6, 'all'))); });
   hum.push({name: 'fire', a: tSo6b, b: L(7), gain: 0.3});
 
   /* ---------- 7 the dark: the red module ---------- */
@@ -163,9 +163,9 @@ export const build = (st, words) => {
   shot('dark', L(7) - 0.05, (t) => { const xs = STN(night, 4, 2.3, 1, false);
     mv(orb([-2, 4, 0], 30, 0.5, 0.06), orb([-2, 4.6, 0], 28.5, 0.35, 0.05), smooth(prog(t, L(7), tSo7 - L(7)))); end(night); badge('105 DAYS', 540, 300, 130, L(7, 'hundred') - 0.15, t, {color: '#9fe3ff'}); badge('NO SUNRISE', 540, 425, 88, L(7, 'days') - 0.1, t); });
   fx(L(7), 'cricket', 0.25); fx(L(7, 'hundred'), 'thump', 0.6);
-  shot('red', tSo7 - 0.05, (t) => { const a = L(7, 'bright') - 0.25, k = pop(t, a), e = ease(t, a - 0.5, 0.4), xs = STN(night, 4, 2.3, 1); u[3].root.position.x = lerp(xs[2], xs[3], e); u[2].root.visible = k > 0.02; u[2].root.scale.setScalar(Math.max(0.01, 1.18 * k)); links[1].visible = links[2].visible = t > a + 0.3;
-    mv(orb([1.5, 3.2, 0], 26, -0.35, 0.08), orb([2.5, 3.2, 0], 22, -0.2, 0.06), smooth(prog(t, tSo7, tThe7 - tSo7))); end(night); badge('BRIGHT RED', 540, 320, 110, a + 0.1, t, {color: '#ff6b5e'}); });
-  fx(L(7, 'bright') - 0.25, 'pop', 0.7); fx(L(7, 'bright'), 'ding', 0.5);
+  shot('red', tSo7 - 0.05, (t) => { const a = L(7, 'place') - 0.25, k = pop(t, a), e = ease(t, a - 0.5, 0.4), xs = STN(night, 4, 2.3, 1); u[3].root.position.x = lerp(xs[2], xs[3], e); u[2].root.visible = k > 0.02; u[2].root.scale.setScalar(Math.max(0.01, 1.18 * k)); links[1].visible = links[2].visible = t > a + 0.3;
+    mv(orb([1.5, 3.2, 0], 26, -0.35, 0.08), orb([2.5, 3.2, 0], 22, -0.2, 0.06), smooth(prog(t, tSo7, tThe7 - tSo7))); end(night); badge('A PLACE TO GATHER', 540, 300, 84, a + 0.1, t); badge('BRIGHT RED', 540, 405, 110, L(7, 'bright') - 0.1, t, {color: '#ff6b5e'}); });
+  fx(L(7, 'place') - 0.25, 'pop', 0.7); fx(L(7, 'bright'), 'ding', 0.5);
   shot('living', tThe7 - 0.05, (t) => { STN(night, 4, 2.3, 1); P(night, pg, 2.2, 4.2, PI + 0.2).head.rotation.x = -0.4; const q = P(night, pg2, 4.4, 4.6, PI - 0.2); q.head.rotation.x = -0.4; q.wings(0.15 + 0.5 * Math.abs(Math.sin(t * 5)));
     mv(orb([3.3, 2.6, 0], 21, 0.25, 0.02), orb([3.3, 2.8, 0], 19.5, 0.1, 0.02), smooth(prog(t, tThe7, L(8) - tThe7))); end(night); label('THE LIVING ROOM', L(7, 'living') - 0.1, t, 330, u[2].hull, [0, 0.4, 1.7], 70); });
   fx(L(7, 'living'), 'ding', 0.6);
@@ -204,9 +204,9 @@ export const build = (st, words) => {
   shot('quarter', tAbout - 0.05, (t) => { SH(slideAt(t), 0); at(seaA, lab); seaA.position.set(-2 + slideAt(t), 2.6, 2.6); seaA.rotation.z = -PI / 2;
     mv(orb([-4, 0, 0], 33, 0.0, 0.05), orb([-2, 0.2, 0], 28, 0.05, 0.05), smooth(prog(t, tAbout, tAnd10b - tAbout))); end(lab); badge('¼ MILE', 540, 300, 140, L(10, 'quarter') - 0.1, t, {color: '#FFD23F'}); badge('EVERY YEAR', 540, 425, 88, L(10, 'every') - 0.1, t); });
   fx(L(10, 'quarter'), 'thump', 0.6);
-  shot('cracks', tAnd10b - 0.05, (t) => { const a = L(10, 'cracks') - 0.2, k = ease(t, a, 0.5); SH(2.2, 0.16 * k, 1.6, false, 1);
+  shot('cracks', tAnd10b - 0.05, (t) => { const a = L(10, 'crack') - 0.2, k = ease(t, a, 0.5); SH(2.2, 0.16 * k, 1.6, false, 1);
     mv(orb([4.6, 0.4, 0], 15, 0.1, 0.1), orb([4.9, 0.4, 0], 13.5, 0.2, 0.1), smooth(prog(t, tAnd10b, L(11) - tAnd10b)), t > a && t < a + 0.5 ? 0.1 : 0, t); end(lab); badge('CRACK!', 540, 320, 140, a + 0.05, t, {color: '#ff8a8a', rot: -0.04}); });
-  fx(L(10, 'cracks') - 0.2, 'crack', 1.0); fx(L(10, 'cracks') - 0.1, 'thunder', 0.5);
+  fx(L(10, 'crack') - 0.2, 'crack', 0.8); fx(L(10, 'crack') - 0.2, 'icecrack', 0.9); fx(L(10, 'crack') - 0.1, 'thunder', 0.5);
 
   /* ---------- 11 tie it down? ---------- */
   const tTo = L(11, 'to'), tThe11 = L(11, 'the', 2);
@@ -224,7 +224,7 @@ export const build = (st, words) => {
   fx(tThe11, 'splash', 0.6); fx(L(11, 'leaving'), 'slide', 0.6);
 
   /* ---------- 12 the skis, the tow ---------- */
-  const tIn = L(12, 'in'), tMod = L(12, 'module'), tFour = L(12, 'fourteen'), tIts = L(12, "it's");
+  const tIn = L(12, 'by'), tMod = L(12, 'module'), tFour = L(12, 'fourteen'), tIts = L(12, "it's");
   shot('ski', L(12) - 0.05, (t) => { const c = U(out, 0, 0, 8); c.pose(2.3); const a = L(12, 'bolt') - 0.25; c.legs.forEach((l, i) => { const k = ease(t, a + i * 0.08, 0.4); l.ski.position.x = -5 * (1 - k); l.ski.visible = t > a - 0.3; }); c.pose(2.3 + 0.4 * (1 - ease(t, a + 0.35, 0.3)));
     mv(orb([0.6, 1.2, 0.6], 13, 0.8, 0.14), orb([0.5, 1.2, 0.6], 12, 0.55, 0.12), smooth(prog(t, L(12), tIn - L(12)))); end(out); label('GIANT SKI', L(12, 'giant') - 0.1, t, 330, c.legs[1].ski, [0.4, 0.15, 0.3], 84); });
   fx(L(12, 'bolt') - 0.2, 'slide', 0.7); fx(L(12, 'bolt') + 0.4, 'click', 0.8); fx(L(12, 'giant'), 'ding', 0.6);
@@ -232,7 +232,7 @@ export const build = (st, words) => {
   shot('towed', tIn - 0.05, (t) => { const c = U(out, 0, 0, 8); c.pose(2.3); const x = -6 + 3.2 * (t - tIn); tow(out, tr, bar, c, x); st.sunAt(out, x, 0, 0); lumps.forEach((m, i) => { at(m, out); const ph = (t * 2 + i / 8) % 1; m.position.set(x - 2.6 - ph * 2.5, 0.2 + 0.7 * Math.sin(ph * PI), (i % 2 ? 1.05 : -1.05) + (rnd(i) - 0.5) * 0.5); m.scale.setScalar(0.7 * (1 - ph)); });
     const p = P(out, pg, x - 0.3, 0, 0.6); p.b.position.y = c.lift + 2.85; p.wings(1.5); p.b.rotation.z = 0.1 * Math.sin(t * 8);
     mv(orb([x + 3.4, 2.4, 0], 22, 0.55, 0.1), orb([x + 3.4, 2.4, 0], 21, 0.35, 0.08), smooth(prog(t, tIn, tMod - tIn))); end(out); badge('2017', 540, 300, 140, tIn + 0.15, t, {color: '#FFD23F'}); badge('A REAL STATION', 540, 425, 84, L(12, 'real') - 0.1, t); });
-  hum.push({name: 'motor', a: tIn, b: tFour, gain: 0.35});
+  hum.push({name: 'tractor', a: tIn, b: tFour, gain: 0.35});
   shot('bymodule', tMod - 0.05, (t) => { const x = -4 + 2.6 * (t - tMod), c = U(out, 2, 0, 8, 2.6), c2 = U(out, 1, 0, 8, -3.4); c.pose(1.75); c2.pose(2.3); tow(out, tr, bar, c, x + 5); tow(out, tr2, bar2, c2, x - 8); tr.root.position.x += 0.6; st.sunAt(out, x, 0, 0);
     mv(orb([x + 1, 2.6, 0], 30, 0.95, 0.16), orb([x + 1, 2.6, 0], 28, 0.8, 0.14), smooth(prog(t, tMod, tFour - tMod))); end(out); badge('MODULE BY MODULE', 540, 320, 84, tMod + 0.05, t); });
   shot('miles', tFour - 0.05, (t) => { const k = smooth(prog(t, tFour + 0.2, tIts - tFour - 0.5)), s = SH(2.2, 0.3, lerp(1.9, -9.5, k)); at(flag, s.A).position.set(1.9, 0.6, 0.6);
@@ -248,7 +248,7 @@ export const build = (st, words) => {
   const berg = (t, k) => { const s = SH(2.2, 0.3 + 2.4 * k, -9.5); at(flag, s.B).position.set(-1.6, 0.6, 0.6); s.B.rotation.z = -0.05 - 0.06 * Math.sin(t * 2) * k; return s; };
   shot('later', L(13) - 0.05, (t) => { const a = L(13, 'break') - 0.2, k = ease(t, a, 1.2) * 0.45; berg(t, k);
     mv(orb([3, 0.3, 0], 28, 0.0, 0.07), orb([5, 0.3, 0], 26, 0.05, 0.07), smooth(prog(t, L(13), tA13 - L(13))), t > a && t < a + 0.4 ? 0.1 : 0, t); end(lab); badge('YEARS LATER', 540, 320, 100, L(13, 'years') - 0.1, t); });
-  fx(L(13, 'break') - 0.2, 'crack', 1.0); fx(L(13, 'break') + 0.1, 'splash', 0.8);
+  fx(L(13, 'break') - 0.2, 'crack', 0.8); fx(L(13, 'break') - 0.2, 'icecrack', 0.9); fx(L(13, 'break') + 0.1, 'splash', 0.8);
   shot('berg', tA13 - 0.05, (t) => { const k = 0.45 + 0.4 * prog(t, tA13, tThe13 - tA13), s = berg(t, k); const p = at(pg, s.B); p.position.set(0.6, 0.6, 1.0); p.scale.setScalar(0.55); p.rotation.y = 0.5; p.userData.wings(1.3 + 0.3 * Math.sin(t * 10));
     const x = s.B.position.x; mv(orb([x, 0.4, 0], 13, 0.15, 0.1), orb([x, 0.4, 0], 12, 0.05, 0.1), 0.5); end(lab); badge('A GIANT ICEBERG', 540, 320, 96, L(13, 'giant') - 0.1, t, {color: '#9fe3ff'}); });
   fx(tA13, 'slosh', 0.7);

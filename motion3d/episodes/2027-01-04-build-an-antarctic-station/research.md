@@ -1,17 +1,16 @@
 # If you build an Antarctic station, don't forget the skis
 
-Status (Dec 23, 2026): script and pictures are ready. NOT voiced, NOT checked by Astra, NOT scheduled.
-ElevenLabs credits ran out for the whole workspace; they reset Dec 27 at about 9:56 AM PT.
-Planned slot: Sunday 2027-01-17 12:07 PT, YouTube + TikTok + Facebook (moved from Jan 4 08:07 on Dec 23, when the owner went back to 3 videos a day; the calendar thread assigned the new slot). Check the slot is free before scheduling.
+Status (Dec 30, 2026): finished. Astra-checked, voiced by Liam (eleven_v4, 110 s), rendered, mixed to -14.4 LUFS, scheduled.
+Slot: Sunday 2027-01-17 12:07 PT, YouTube + TikTok + Facebook (assigned by the calendar thread; was Jan 4 08:07).
+Cost: Astra critique 24.6 ElevenLabs credits, voice 925 credits, 0 Higgsfield credits (6 Epidemic sound effects at 0 credits).
 
-## Still to do after the credit reset
+## What Astra changed (Dec 30)
 
-1. Astra (GPT Astra 6.3 through ElevenLabs) critique of script.json; fix what it finds. Two claims below are marked "check".
-2. Record Liam (eleven_v4) to out/motion3d/SLUG/voice.mp3, then `python3 lib/align.py SLUG ../out/motion3d/SLUG/voice.mp3`
-   (words.json in this folder is only an estimate from lib/fake_words.py). "2017" needs an entry in SPOKEN in lib/align.py.
-3. Download sound effects (Epidemic Sound through Higgsfield, 0 credits) into motion3d/sfx/SLUG/ and write sfx.json.
-   Cue names used that are not built-in synth sounds: ding, whoosh, motor, wind (loop), fire (loop). Music: build-up-assets/music-construction-bed.mp3 as musicA.mp3.
-4. `node render.mjs SLUG shots 0.6` + `bash lib/sheet.sh SLUG` to re-check the cut, then cues, video, mix, crf 23, queue.json, Metricool, Sheet.
+Softer, more defensible wording: "the snow hardly ever melts", "more than three feet a year", "in time the weight crushes it",
+"let the wind blow most of the snow right under the floor", "scoop snow into a heated tank" (not shovel),
+"so one fire is less likely to take them all" (the module layout is not claimed as a pure fire measure),
+"By early 2017, tractors had towed a real station like this" (the move ran late 2016 to early 2017),
+"a huge crack starts growing". The table below still lists the sources for each line.
 
 ## Claims and sources
 
@@ -27,5 +26,3 @@ Planned slot: Sunday 2027-01-17 12:07 PT, YouTube + TikTok + Facebook (moved fro
 | 10 | Brunt Ice Shelf is floating ice, about 150 m thick, moving about 400 m (a quarter mile) a year toward the sea | AECOM; ESA "Halley VI" image notes |
 | 12 | Giant skis under the legs; in the 2016-17 summer the eight modules were towed 23 km (14 miles) | Wikipedia; SCAR news Feb 14, 2017; Live Science 2017; Dezeen Dec 2016 |
 | 13 | January 2023: iceberg A-81 broke off along Chasm-1, taking the part of the shelf the station used to stand on; the station was about 20 km away | Phys.org Jan 2023; EGU cryosphere blog |
-
-The script says "In 2017"; the move ran from late 2016 to early 2017. Astra should confirm the wording.

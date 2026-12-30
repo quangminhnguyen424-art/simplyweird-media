@@ -2050,6 +2050,21 @@
       "style": "build-up",
       "scheduled_for": "2027-01-03T08:07:00-08:00",
       "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6996853245851582236"
+    },
+    {
+      "file": "videos/2027-01-04-build-an-antarctic-station.mp4",
+      "kind": "short",
+      "episode": "2027-01-04-build-an-antarctic-station",
+      "chapter": 0,
+      "title": "If you build an Antarctic station, don't forget the skis",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Halley_Research_Station",
+        "https://en.wikipedia.org/wiki/Brunt_Ice_Shelf",
+        "https://en.wikipedia.org/wiki/Firefighting_in_Antarctica"
+      ],
+      "status": "scheduled",
+      "style": "build-up",
+      "scheduled_for": "2027-01-17T12:07:00-08:00"
     }
   ]
 }
