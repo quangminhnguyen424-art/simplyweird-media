@@ -32,7 +32,7 @@ Owner rule (Dec 24, 2026): the most important seat is the one that finds million
 2. **Crew = all 9 seats.** Do each step through that seat's brief and lessons. A seat writes ONE `chat` message (`{"t","thread":"Video <slug>","frm","text"}`, 1-2 sentences in Vietnamese) only when it decided, measured or fixed something real; at most 6 messages per video. No greetings or filler.
 3. **Bookkeeping.** For each seat that worked: `videos += 1`, add the slug to `credits` (keep the last 30). Keep `chat` to the newest 120. Set `updated`. Copy to `office/site/state.json`. Commit with the video.
 4. **Style and physics.** Write `"style": "<classic|zack|things_explained|build_up>"` on the queue item. Copy recipes only, never scripts, footage, characters, music or voice (RUNBOOK 2F). Every physical effect shown must be realistic.
-5. **Higgsfield.** Only with a written shot plan in `chat` and only when the download host works and the balance allows; log every spend in `higgsfield-credits.md`.
+5. **Higgsfield: stopped (owner, Dec 30, 2026: "ngừng sử dụng higgfields ... chỉ dùng code").** No Higgsfield generation, analysis or spend for any seat; every picture is drawn in code.
 
 ## B. Nightly meeting (22:17 America/Los_Angeles; no sub-agents, no tryout)
 
