@@ -1,6 +1,6 @@
 # Every star in the universe, or every grain of sand on every beach?
 
-STATUS: done Dec 30, 2026 with one Liam take (ElevenLabs). Posting slot: Sat Jan 16, 2027, 08:07 PT.
+STATUS: done Dec 30, 2026 with one Liam take (ElevenLabs). Posting slot: Tue Jan 5, 2027, 10:07 PT.
 
 ## Lessons from our last videos
 - A fight with two characters and three rounds gives a reason to stay; the score changes hands late.
