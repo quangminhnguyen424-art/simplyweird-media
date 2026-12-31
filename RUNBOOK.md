@@ -51,7 +51,7 @@ Account: Creator tier, ~131,000 credits a month (~1 credit per character on `ele
 - Write `say` in script.json as clean text (it becomes the captions). The ElevenLabs prompt is the same line plus 1-2 audio tags where they fit the meaning: `[curious]`, `[surprised]`, `[excited]`, `[warmly]`, `[softly]`, `[laughs]`, `[short pause]`. Do not overuse tags.
 - Voice per format (voice ids from creative_list_voices):
   - Daily how-it-works / science explainers: **Liam** `TX3LPaxmHKxFdv7VOQHJ` (energetic social-media narrator).
-  - Higgsfield cinematic premium Shorts and the weekly compilation: **Warm, Grounded Storyteller** `MFZUKuGQUsGJPQjTS4wC` (documentary feel).
+  - Weekly compilation: **Warm, Grounded Storyteller** `MFZUKuGQUsGJPQjTS4wC` (documentary feel).
   - Money parables: **George** `JBFqnCBsd6RMkjVDRZzb` (warm storyteller).
   - Brainrot / funny formats: **Jessica** `cgSgspJ2msm6clMCkdW9` (playful).
   Keep one voice per format so the channel sounds consistent.
@@ -92,19 +92,12 @@ Copy the recipe of @zackdfilms, never its scripts, titles, characters or visuals
 - 35-60 s, 8-10 scenes. First line is the question itself: "what happens if / what happens to your body when / how does X really work", at most 10 words, under 3 s.
 - Second-person narration ("you"), calm deadpan, short sentences. Escalating stakes, then the real-world answer from a primary source (case report, agency, paper). Ends on a short surprising last line; CTA at most one short line.
 - Look: realistic glossy 3D render (close-ups, cutaway or x-ray views inside the body or machine). A new picture or camera cut every 1.5-3 s with a slow push-in. Few words on screen: captions plus 1-2 small labels per scene.
-- Pictures: Higgsfield stills for hero shots when the result host (d8j0ntlcm91z4.cloudfront.net) can be downloaded; code (Remotion/SVG cutaways) for anatomy, diagrams and numbers. Test the host with `curl -sI` before generating; if blocked, draw everything in code and say so in the report.
-- Sound: 2S rules (8-12 foley cues, music drop on the turn). Caption disclosure: "Narration is AI-generated. Images are AI-generated." Sheet note: "Zack D Films format".
+- Pictures: all in code (motion3d three.js kit for glossy 3D, Remotion/SVG for anatomy, diagrams and numbers). No Higgsfield (owner, Dec 30, 2026).
+- Sound: 2S rules (8-12 foley cues, music drop on the turn). Caption disclosure: "Narration is AI-generated." Sheet note: "Zack D Films format".
 
-## 2H. Higgsfield premium clips (owner rule, Nov 27, 2026)
+## 2H. Higgsfield: STOPPED (owner, Dec 30, 2026)
 
-**Budget: 900 Higgsfield credits per calendar month for this project (owner, Dec 17, 2026; was 800).** The owner wants the whole budget used before the month resets, spread across video ideas, and will raise it if videos get views. In the last 3 days before the month resets, also use whatever is left of the real estate video edit project's 400-credit allowance (owner, Dec 17, 2026); log those spends in `higgsfield-credits.md` marked "(từ hạn mức real estate)". Plan the shots with the crew before generating (office/OFFICE.md part A step 5). Track every spend in `higgsfield-credits.md` (date, video, model, credits). Never exceed it; stop generating at 880 used and say so in the report. Also stop if the Higgsfield balance is under 150.
-Plan per month (~750 credits): **2 premium Shorts a week, 2 clips each** (seedance_2_5, 5 s, 9:16, 720p, `generate_audio: false` = 35 credits a clip) + 1 clip a week for the compilation intro. The other daily Shorts stay pure motion graphics.
-- **Approved look (owner, Nov 27, 2026):** like `2026-11-27-car-engine-cinematic`, `2026-11-30-wheels-spin-backwards`, `2026-11-30-spark-plug-lightning`: a Higgsfield clip as the full-frame hook with the Slam title on top, optional one cinematic insert mid-video, everything else motion graphics. Caption disclosure for these: `Some visuals and the narration are AI-generated.`
-- Use clips for what AI video does best: the 3-5 second cinematic hook (Clip component in kit, full frame, title on top) and one dramatic insert (e.g. the "bang"). Never to explain a mechanism (keep diagrams for that).
-- Prompts: photoreal, no logos, no brands, no real or famous people, no text in the clip.
-- Always `estimate_video_cost` first, then generate with the quote ref; never resubmit a job to retry.
-- Clips are served from `d8j0ntlcm91z4.cloudfront.net`. If `curl -sI <result_url>` is blocked (403 allowlist), do NOT generate more clips; make the video without them and tell the owner the domain must be allowed.
-- Save clips to `motion/public/hf/<slug>-<n>.mp4` (gitignored) and reference them by name in `<Clip name=...>`.
+Owner, Dec 30, 2026: "Bạn hãy ngừng sử dụng higgfields nhé không dùng nữa chỉ dùng code" = stop using Higgsfield, code only. Do not generate, analyse, upscale or spend Higgsfield credits for anything (no stills, clips, video analysis or budget planning). Every picture is drawn in code. Where any other section, the office notes or an older episode mention Higgsfield, ignore that part and build the scene in code. research.md keeps a "## Picture plan" line: "all code, 0 Higgsfield credits". The old 2H budget rules are in git history if the owner ever turns it back on.
 
 ## 2W. Weekly compilation (every Saturday run, in addition to the daily Short)
 
