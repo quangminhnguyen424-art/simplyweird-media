@@ -97,7 +97,7 @@ export const build = (st, words) => {
   fx(L(3) + 0.1, 'burner', 0.9); fx(L(3, 'nylon'), 'buzz', 0.6);
   shot('ring', tSo3, (t, a) => { B.parts(3); put(fd, 0, 5); const tr = L(3, 'ring') - 0.05; B.skirt.scale.setScalar(pop(t, tr)); B.skirt.visible = t > tr; B.lay(1, 0); burn(t, tr + 0.5, tFf + 1, 1.5); ride(); R.head.gaze(0, 1); R.head.mood(0.8); mouthCam(t, a, 5); end(fd); tickm(540, 420, spring(t, tr + 0.6, 2.6, 8)); });
   fx(L(3, 'ring') - 0.05, 'pop', 0.8); fx(L(3, 'ring') + 0.5, 'burner', 0.7);
-  shot('ffighter', tFf, (t, a) => { stand(F, 0.5, 0, -0.25, 1.9, sOrange); F.arms(0.5, 0.5, 1.2, 1.2); F.head.mood(0.9); blinky(F, t); F.head.gaze(-0.6, 0); FL.visible = true; FL.position.set(-2.4, 0.2, 0.8); FL.rotation.z = -0.5; FL.userData.set(1.2 + 0.15 * Math.sin(t * 8), t); st.sunAt(sOrange, 0, 3, 0); cw([-0.3, 2.7, 0], [0.8, 0.5, 13.5], [0.4, 0.3, 12.5], prog(t, a, 2.5)); end(sOrange); badge('FIREFIGHTER FABRIC', 540, 300, 80, a + 0.3, t, {color: Y}); tickm(840, 700, spring(t, a + 0.9, 2.6, 8), 50); });
+  shot('ffighter', tFf, (t, a) => { stand(F, 0.5, 0, -0.25, 1.9, sOrange); F.arms(0.5, 0.5, 1.2, 1.2); F.head.mood(0.9); blinky(F, t); F.head.gaze(-0.6, 0); FL.visible = true; FL.position.set(-2.4, 0.2, 0.8); FL.rotation.z = -0.5; FL.userData.set(1.2 + 0.15 * Math.sin(t * 8), t); st.sunAt(sOrange, 0, 3, 0); cw([-0.3, 2.7, 0], [0.8, 0.5, 13.5], [0.4, 0.3, 12.5], prog(t, a, 2.5)); end(sOrange); badge('FIREFIGHTER FABRIC', 540, 300, 80, a + 0.3, t, {color: Y}); tickm(540, 430, spring(t, a + 0.9, 2.6, 8), 50); });
   fx(tFf + 0.2, 'burner', 0.5); fx(tFf + 0.9, 'ding', 0.5);
   shot('skirtname', tThat3, (t, a) => { B.parts(3); put(fd, 0, 5); burn(t, a + 0.2, a + 1.4, 1.4); ride(); R.head.mood(1, 0.3); R.arms(2.5, 0.3); cw([0, 8.3, 0], [3, -0.6, 13], [2.4, -0.4, 12], prog(t, a, 2.5)); end(fd); label('SKIRT', L(3, 'skirt') - 0.05, t, 300, B.skirt, [0, -0.45, 1.05], 104); });
   fx(L(3, 'skirt'), 'ding', 0.55);
@@ -189,7 +189,7 @@ export const build = (st, words) => {
 
   /* ================= 11 chase crew ================= */
   const tSo11 = L(11, 'so') - 0.05, tTo11 = L(11, 'to') - 0.05, tCrew = L(11, "that's") - 0.05, tJob = L(11, "that's", 2) - 0.05;
-  shot('noback', L(11) - 0.05, (t, a) => { B.parts(4); const x = 4 + (t - a) * 1.6; put(fd, x, 9); ride(); R.head.gaze(-1, -0.4); R.head.mood(-0.4); PIN.visible = true; PIN.position.set(-13, 0, 0); PIN.scale.setScalar(1.6); cw([-3, 6.5, 0], [0, 2, 52], [0, 1.6, 50], prog(t, a, 3)); end(fd); label('START', a + 0.2, t, 300, PIN, [0, 3.7, 0], 80); lines(t, 0.4, 0, 1); badge("CAN'T FLY BACK", 540, 520, 80, L(11, 'flying') - 0.05, t, {color: RD}); });
+  shot('noback', L(11) - 0.05, (t, a) => { B.parts(4); const x = 0.5 + (t - a) * 1.6; put(fd, x, 9); ride(); R.head.gaze(-1, -0.4); R.head.mood(-0.4); PIN.visible = true; PIN.position.set(-8, 0, 0); PIN.scale.setScalar(1.6); cw([-2.5, 6.5, 0], [0, 2, 60], [0, 1.6, 58], prog(t, a, 3)); end(fd); label('START', a + 0.2, t, 300, PIN, [0, 3.7, 0], 80); lines(t, 0.4, 0, 1); badge("CAN'T FLY BACK", 540, 520, 80, L(11, 'flying') - 0.05, t, {color: RD}); });
   fx(L(11, 'flying'), 'buzz', 0.6);
   const trX = (t) => -8 + (t - tSo11) * 6.5;
   const trk = (x, t) => { TR.visible = true; TR.position.set(x, 0, 5.2); TR.userData.roll(x / 0.36); TR.position.y = 0.03 * Math.sin(t * 30); };
@@ -210,8 +210,8 @@ export const build = (st, words) => {
   hum.push({name: 'wind', a: L(12) - 0.05, b: tSo12, gain: 0.6});
   shot('hit', tIn, (t, a) => { B.parts(4); const x = lx(t), k = ease(t, tTip - 0.1, 0.5), y = t < tHit ? lerp(3.2, 0, prog(t, L(12) - 0.05, tHit - L(12) + 0.05)) : Math.abs(squash(t, tHit, 0.5)); put(fd, x, y + 0.42 * k, -0.06 - 0.5 * k); B.basket.rotation.z = -0.35 * k; ride(); R.head.mood(-1, 0.8); R.arms(2.7, 2.7); R.body.rotation.z = 0.2 * k; if (t > tDrag - 0.1) cloudOf(dust, fd, t, [x - 0.6, 0.2, 0.6], 2.4, 1.2, 1.2, 1.3); cw([x + 1, 2.6, 0], [1, 1.6, 18], [0.6, 1.3, 17], prog(t, a, 3), t > tHit && t < tHit + 0.3 ? 0.12 : 0, t); end(fd); badge('HIT', 300, 300, 100, tHit - 0.05, t, {color: RD, rot: -0.08}); badge('TIP', 540, 300, 100, tTip - 0.05, t, {color: RD}); badge('DRAG', 800, 300, 100, tDrag - 0.05, t, {color: RD, rot: 0.08}); });
   fx(tHit, 'thud', 0.9); fx(tTip, 'creak', 0.8); hum.push({name: 'scrape', a: tDrag - 0.05, b: tSo12 + 0.1, gain: 0.8});
-  shot('wicker', tSo12, (t, a) => { BB.position.y = 0.6 + 0.1 * Math.sin(t * 2); BB.rotation.y = -0.5 + 0.25 * ease(t, a, 3); st.sunAt(sGreen, 0, 2, 0); cw([0, 3.2, 0], [1, 2.2, 22], [0.6, 1.8, 21], prog(t, a, 2.5)); end(sGreen); label('WICKER', L(12, 'wicker') - 0.05, t, 300, BB.userData.b, [0, 0.4, 1.7], 110); });
-  fx(tSo12 + 0.2, 'creak', 0.7); fx(L(12, 'wicker'), 'ding', 0.55);
+  shot('wicker', tSo12, (t, a) => { BB.position.y = 0.6 + 0.1 * Math.sin(t * 2); BB.rotation.y = -0.5 + 0.25 * ease(t, a, 3); st.sunAt(sGreen, 0, 2, 0); cw([0, 3.2, 0], [1, 2.2, 22], [0.6, 1.8, 21], prog(t, a, 2.5)); end(sGreen); label('WICKER', a + 0.35, t, 300, BB.userData.b, [0, 0.4, 1.7], 110); });
+  fx(tSo12 + 0.2, 'creak', 0.7); fx(tSo12 + 0.4, 'ding', 0.55);
   const bump = (t, ts) => ts.reduce((s, x) => s + squash(t, x, 0.22), 0);
   shot('flexes', tWhich, (t, a) => { const t1 = L(12, 'flexes'), t2 = L(12, 'bumps'), s = bump(t, [t1, t2]); const y = t < t1 ? lerp(3, 0, prog(t, a, t1 - a) ** 2) : t < t2 ? 1.6 * Math.sin(PI * prog(t, t1, t2 - t1)) : 0; BB.position.y = y; BB.rotation.y = -0.25; BB.scale.set(1 + s, 1 - s, 1 + s); BB.rotation.z = 0.2 * s; st.sunAt(sGreen, 0, 2, 0); cw([0, 3.6, 0], [-1, 1.8, 23], [-0.6, 1.5, 22], prog(t, a, 2.5)); end(sGreen); badge('IT FLEXES', 540, 300, 110, t1 - 0.05, t, {color: G}); tickm(540, 450, spring(t, t2 + 0.1, 2.6, 8)); });
   fx(L(12, 'flexes'), 'thud', 0.7); fx(L(12, 'flexes') + 0.05, 'creak', 0.8); fx(L(12, 'bumps'), 'thud', 0.6); fx(L(12, 'bumps') + 0.05, 'boing', 0.5);
@@ -222,7 +222,7 @@ export const build = (st, words) => {
   fx(L(13) + 0.55, 'thud', 0.6); fx(tPull13, 'rope', 0.9);
   shot('opens', tThe13, (t, a) => { B.parts(4); put(fd, 0, 0); B.vent(1 + 0.8 * ease(t, a, 0.6)); hotOut(fd, t, 1.6); cw([0, 13.8, 0], [5, 19, 17], [4, 18, 15.5], prog(t, a, 3)); end(fd); badge('OPENS WIDE', 540, 300, 100, L(13, 'opens') - 0.05, t, {color: Y}); });
   hum.push({name: 'hissout', a: tThe13, b: tAnd13 + 1.2, gain: 0.8});
-  shot('liesdown', tAnd13, (t, a) => { B.parts(4); const tl = L(13, 'lies') - 0.2, k = ease(t, tl, 1.4); put(fd, -3, 0.75 * k, -HALF * k); B.vent(1.8); B.lay(lerp(1, 0.14, ease(t, tl + 0.5, 1.4)), k); stand(R, -5.4, 1.6, 0.5, 0.8); R.arms(2.6, 2.6); R.head.mood(1, 0.5); const x = lerp(-22, -9.5, ease(t, a, 1.6)); trk(x, t); TR.position.z = 4; cw([1, 2.5, 0], [1, 8, 37], [0.5, 7, 35.5], prog(t, a, 3)); end(fd); tickm(540, 380, spring(t, tl + 1.5, 2.6, 8)); });
+  shot('liesdown', tAnd13, (t, a) => { B.parts(4); const tl = L(13, 'lies') - 0.2, k = ease(t, tl, 1.4); put(fd, -6, 0.75 * k, -HALF * k); B.vent(1.8); B.lay(lerp(1, 0.14, ease(t, tl + 0.5, 1.4)), k); stand(R, -5, 3, 0.5, 0.9); R.arms(2.6, 2.6); R.head.mood(1, 0.5); const x = lerp(-24, -11, ease(t, a, 1.6)); trk(x, t); TR.position.z = 4; cw([1, 2.5, 0], [1, 8, 37], [0.5, 7, 35.5], prog(t, a, 3)); end(fd); tickm(540, 380, spring(t, tl + 1.5, 2.6, 8)); });
   fx(L(13, 'lies') - 0.1, 'flap', 0.8); fx(L(13, 'lies') + 1.1, 'thud', 0.5); fx(L(13, 'lies') + 1.4, 'ding', 0.5);
 
   /* ================= 14 recap + loop ================= */

@@ -2,7 +2,7 @@
 
 Checked Dec 23, 2026. Script critiqued by GPT Astra 6.3 before recording; its corrections are applied (see the end).
 
-STATUS Dec 23: script, model, 61 shots and sound files are ready; words.json holds DRAFT timings from lib/fake_words.py. Still to do after the ElevenLabs credits reset (Dec 27, about 9:56 AM PT): record Liam, run lib/align.py, review stills, full render, mix, schedule Jan 3 14:07 PT.
+STATUS Dec 31: finished. Liam voice recorded (116.0 s), words.json aligned to it, 61 shots reviewed, full render and mix done (-14.4 LUFS). Posting slot: Saturday Jan 16 2027, 12:07 PT (moved from Jan 3 by the calendar thread).
 
 | Line | Claim | Source |
 |---|---|---|
