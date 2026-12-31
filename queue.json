@@ -1927,6 +1927,26 @@
       "voice": "liam"
     },
     {
+      "file": "videos/2027-01-02-build-a-treadmill.mp4",
+      "kind": "short",
+      "episode": "2027-01-02-build-a-treadmill",
+      "chapter": 0,
+      "title": "If you build a treadmill, don't forget the red clip",
+      "sources": [
+        "https://krdo.com/news/2024/02/22/treadmills-cause-thousands-of-injuries-each-year-heres-how-to-use-one-safely/",
+        "https://en.wikipedia.org/wiki/Treadmill",
+        "https://www.manualslib.com/manual/740939/Spirit-1612275.html?page=29",
+        "https://www.johnsonfitness.com/blog/reviews-buying-guides/how-to-lubricate-a-treadmill/"
+      ],
+      "status": "scheduled",
+      "style": "buildup",
+      "scheduled_for": "2027-01-02T14:07:00-08:00",
+      "youtube_scheduled_for": "2027-01-02T07:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7352778091836883163",
+      "planner_youtube": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=59274405136845476",
+      "voice": "liam"
+    },
+    {
       "file": "videos/2026-12-23-fridge-never-stops.mp4",
       "kind": "short",
       "episode": "2026-12-23-fridge-never-stops",
