@@ -1976,6 +1976,106 @@
       "scheduled_for": "2027-01-18T17:07:00-08:00",
       "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-6910864715340689952",
       "voice": "kokoro (swap to Liam after Dec 27)"
+    },
+    {
+      "file": "videos/2026-12-31-build-a-forklift.mp4",
+      "kind": "short",
+      "episode": "2026-12-31-build-a-forklift",
+      "chapter": 0,
+      "title": "If you build a forklift, don't forget the back",
+      "sources": [
+        "https://www.osha.gov/laws-regs/regulations/standardnumber/1910/1910.178AppA",
+        "https://www.osha.gov/etools/powered-industrial-trucks/operating-forklift/load-handling",
+        "https://www.cdc.gov/niosh/docs/2001-109/pdfs/2001-109.pdf",
+        "https://www.bigrentz.com/blog/forklift-weight",
+        "https://fork-lift-training.co.uk/technical/forklift-masts/lift-cylinders-and-chains.html",
+        "https://engineerfix.com/why-do-forklifts-have-rear-steering/"
+      ],
+      "status": "scheduled",
+      "style": "build_up",
+      "scheduled_for": "2027-01-19T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-8482709184503985440",
+      "voice": "kokoro (swap to Liam after Dec 27)"
+    },
+    {
+      "file": "videos/2026-12-31-brain-freeze.mp4",
+      "kind": "short",
+      "episode": "2026-12-31-brain-freeze",
+      "chapter": 0,
+      "title": "What happens in your head when you get brain freeze?",
+      "sources": [
+        "https://www.hopkinsmedicine.org/health/expert-qa/how-to-ease-brain-freeze",
+        "https://my.clevelandclinic.org/health/symptoms/21478-brain-freeze",
+        "https://www.livescience.com/19834-brain-freeze-blood-flow-migraines.html"
+      ],
+      "status": "scheduled",
+      "style": "zack",
+      "scheduled_for": "2027-01-19T08:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=25027087067464726",
+      "voice": "kokoro (swap to Liam after Dec 27)"
+    },
+    {
+      "file": "videos/2026-12-31-build-a-safe.mp4",
+      "kind": "short",
+      "episode": "2026-12-31-build-a-safe",
+      "chapter": 0,
+      "title": "If you build a safe, don't forget the glass",
+      "sources": [
+        "https://brownsafe.com/estate-safes/protection-levels.html",
+        "https://deansafe.com/blogs/news/how-to-bolt-safe-to-floor",
+        "https://home.howstuffworks.com/home-improvement/household-safety/safecracking4.htm",
+        "https://patents.google.com/patent/US4901546",
+        "https://www.safeandvaultstore.com/blogs/news/glass-plate-relockers",
+        "https://gypsum.org/?p=11986"
+      ],
+      "status": "scheduled",
+      "style": "buildup",
+      "scheduled_for": "2026-12-29T14:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-784681828201969297",
+      "voice": "kokoro (swap to Liam after Dec 27)"
+    },
+    {
+      "file": "videos/2027-01-01-build-a-shopping-cart.mp4",
+      "kind": "short",
+      "episode": "2027-01-01-build-a-shopping-cart",
+      "chapter": 0,
+      "title": "If you build a shopping cart, don't forget the quarter",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sylvan_Goldman",
+        "https://en.wikipedia.org/wiki/Shopping_cart",
+        "https://si.edu/object/telescoping-shopping-cart:nmah_1194184",
+        "https://patents.google.com/patent/US2662775A/en",
+        "https://www.cpsc.gov/s3fs-public/5075_0.pdf",
+        "https://wweek.com/news/dr-know/2022/05/15/how-do-anti-theft-wheel-locks-on-shopping-carts-know-to-trip-at-the-edge-of-the-parking-lot",
+        "https://www.foodrepublic.com/1513106/why-aldi-quarter-unlock-carts/"
+      ],
+      "status": "scheduled",
+      "style": "buildup",
+      "scheduled_for": "2027-01-01T14:07:00-08:00",
+      "youtube_scheduled_for": "2027-01-01T07:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2182382117195827212",
+      "planner_youtube": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8773421687053635460",
+      "voice": "liam"
+    },
+    {
+      "file": "videos/2027-01-02-build-a-treadmill.mp4",
+      "kind": "short",
+      "episode": "2027-01-02-build-a-treadmill",
+      "chapter": 0,
+      "title": "If you build a treadmill, don't forget the red clip",
+      "sources": [
+        "https://krdo.com/news/2024/02/22/treadmills-cause-thousands-of-injuries-each-year-heres-how-to-use-one-safely/",
+        "https://en.wikipedia.org/wiki/Treadmill",
+        "https://www.manualslib.com/manual/740939/Spirit-1612275.html?page=29",
+        "https://www.johnsonfitness.com/blog/reviews-buying-guides/how-to-lubricate-a-treadmill/"
+      ],
+      "status": "scheduled",
+      "style": "buildup",
+      "scheduled_for": "2027-01-02T14:07:00-08:00",
+      "youtube_scheduled_for": "2027-01-02T07:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7352778091836883163",
+      "planner_youtube": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=59274405136845476",
+      "voice": "liam"
     }
   ]
 }
