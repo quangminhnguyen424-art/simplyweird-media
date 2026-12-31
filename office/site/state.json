@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T10:57:00-08:00",
-  "day": 15,
+  "updated": "2026-12-30T22:45:00-08:00",
+  "day": 16,
   "started": "2026-12-11",
   "medians": {
     "facebook_views": 245,
@@ -16,8 +16,8 @@
       "role_en": "Lead: million-view scout and teardown",
       "brief": "Lead seat. Finds Shorts with 1M+ views in our niche and takes them apart (hook word for word and its seconds, script beats, pacing, text, sound, ending); every topic and recipe the team makes starts from one of these teardowns, and the target is set from our own best video.",
       "since": "2026-12-17",
-      "score": 50,
-      "real": 50,
+      "score": 57,
+      "real": 57,
       "test": 88,
       "videos": 18,
       "status": "giữ ghế",
@@ -46,7 +46,8 @@
         "2026-12-31-build-a-forklift",
         "2026-12-31-brain-freeze",
         "2026-12-31-build-a-safe",
-        "2027-01-01-build-a-shopping-cart"
+        "2027-01-01-build-a-shopping-cart",
+        "2027-01-02-build-a-treadmill"
       ],
       "covers": [],
       "lead": true
@@ -89,8 +90,8 @@
       "role_en": "Research and fact check",
       "brief": "Finds primary sources for every fact, writes research.md, and strikes or softens any line the sources do not support word for word.",
       "since": "2026-12-11",
-      "score": 50,
-      "real": 50,
+      "score": 54,
+      "real": 54,
       "test": 86,
       "videos": 17,
       "status": "giữ ghế (gộp 24/12)",
@@ -119,7 +120,8 @@
         "2026-12-31-build-a-forklift",
         "2026-12-31-brain-freeze",
         "2026-12-31-build-a-safe",
-        "2027-01-01-build-a-shopping-cart"
+        "2027-01-01-build-a-shopping-cart",
+        "2027-01-02-build-a-treadmill"
       ],
       "covers": [
         "factcheck"
@@ -133,8 +135,8 @@
       "role_en": "Scriptwriter and storyboard",
       "brief": "Writes the script in the style the plan asks for (at least 61 s), with the twist before second 7, a running gag that pays off, and a shot list where every shot matches a line.",
       "since": "2026-12-14",
-      "score": 61,
-      "real": 61,
+      "score": 58,
+      "real": 58,
       "test": 82,
       "videos": 5,
       "status": "giữ ghế (gộp 24/12)",
@@ -152,7 +154,8 @@
         "2026-12-25-hydrants-stay-empty",
         "2026-12-26-trucks-turn-right",
         "2026-12-31-build-a-safe",
-        "2027-01-01-build-a-shopping-cart"
+        "2027-01-01-build-a-shopping-cart",
+        "2027-01-02-build-a-treadmill"
       ],
       "covers": [
         "script",
@@ -167,8 +170,8 @@
       "role_en": "Hook, title and thumbnail",
       "brief": "Owns the first 3 seconds and the packaging: hook under 12 words and under 4 s (measured), the title as a testable question, the caption with the AI line, and the cover frame.",
       "since": "2026-12-13",
-      "score": 54,
-      "real": 54,
+      "score": 61,
+      "real": 61,
       "test": 90,
       "videos": 23,
       "status": "giữ ghế (gộp 24/12)",
@@ -204,7 +207,8 @@
         "2026-12-31-build-a-forklift",
         "2026-12-31-brain-freeze",
         "2026-12-31-build-a-safe",
-        "2027-01-01-build-a-shopping-cart"
+        "2027-01-01-build-a-shopping-cart",
+        "2027-01-02-build-a-treadmill"
       ],
       "covers": [
         "title",
@@ -219,8 +223,8 @@
       "role_en": "Visuals, motion and edit",
       "brief": "Draws and animates every scene in code, cuts to the narration, keeps text out of the unsafe zones, and runs the stills sheet for physics and framing before QA.",
       "since": "2026-12-11",
-      "score": 47,
-      "real": 47,
+      "score": 51,
+      "real": 51,
       "test": 88,
       "videos": 30,
       "status": "giữ ghế (gộp 24/12)",
@@ -263,7 +267,8 @@
         "2026-12-30-hair-after-death",
         "2026-12-31-build-a-forklift",
         "2026-12-31-build-a-safe",
-        "2027-01-01-build-a-shopping-cart"
+        "2027-01-01-build-a-shopping-cart",
+        "2027-01-02-build-a-treadmill"
       ],
       "covers": [
         "illus",
@@ -280,8 +285,8 @@
       "role_en": "Voice, music and sound",
       "brief": "Records or picks the voice (Liam when ElevenLabs has credits, Kokoro otherwise), places the music bed and sound cues, and mixes to about -14 LUFS with true peak at or below -1 dBTP.",
       "since": "2026-12-11",
-      "score": 51,
-      "real": 51,
+      "score": 53,
+      "real": 53,
       "test": 89,
       "videos": 17,
       "status": "giữ ghế (gộp 24/12)",
@@ -311,7 +316,8 @@
         "2026-12-31-build-a-forklift",
         "2026-12-31-brain-freeze",
         "2026-12-31-build-a-safe",
-        "2027-01-01-build-a-shopping-cart"
+        "2027-01-01-build-a-shopping-cart",
+        "2027-01-02-build-a-treadmill"
       ],
       "covers": [
         "voice",
@@ -327,8 +333,8 @@
       "role_en": "QA and compliance",
       "brief": "Fails any video that breaks a rule: physics, facts, brand names, unsafe dares, AI disclosure, length, hook timing, loudness and true peak; writes the measured numbers in its message.",
       "since": "2026-12-11",
-      "score": 48,
-      "real": 48,
+      "score": 52,
+      "real": 52,
       "test": 88,
       "videos": 38,
       "status": "giữ ghế (gộp 24/12)",
@@ -370,7 +376,8 @@
         "2026-12-31-build-a-forklift",
         "2026-12-31-brain-freeze",
         "2026-12-31-build-a-safe",
-        "2027-01-01-build-a-shopping-cart"
+        "2027-01-01-build-a-shopping-cart",
+        "2027-01-02-build-a-treadmill"
       ],
       "covers": [
         "comply"
@@ -384,8 +391,8 @@
       "role_en": "Publishing, community and analytics",
       "brief": "Schedules each video on YouTube, TikTok and Facebook, checks after posting that each platform got it, writes the pinned comment, and reads the 24 h and 48 h numbers for the nightly plan.",
       "since": "2026-12-18",
-      "score": 86,
-      "real": null,
+      "score": 50,
+      "real": 50,
       "test": 86,
       "videos": 2,
       "status": "giữ ghế (gộp 24/12)",
@@ -408,36 +415,6 @@
     }
   ],
   "chat": [
-    {
-      "t": "2026-12-20T22:46:00-08:00",
-      "thread": "Họp tối 20/12",
-      "frm": "motion",
-      "text": "Hai video hôm nay có nhân vật lơ lửng (người ~40 px, Huh ~60 px) phải hạ xuống chạm đất. Mai mình soát từng ảnh tĩnh xem vật có chạm mặt đỡ không."
-    },
-    {
-      "t": "2026-12-20T22:47:00-08:00",
-      "thread": "Họp tối 20/12",
-      "frm": "showrunner",
-      "text": "Ưu tiên duy nhất cho ngày mai: 3 video có kiểu đầu tiên lên sóng (dây điện 08:07, hắt hơi 12:07, trời lạnh 17:07); Ugo kiểm TikTok từng bài sau 2 giờ để bảng xếp hạng kiểu ngày 23/12 không bị lỗi phân phối làm sai. Chia lượt vẫn 1-1-1."
-    },
-    {
-      "t": "2026-12-21T10:28:00-08:00",
-      "thread": "Video 2026-12-26-trucks-turn-right",
-      "frm": "trend",
-      "text": "Lấy ý trinh sát 21/12: truyện tân binh 3 lần thử kiểu \"Towed Backward\" 2,18 triệu view. Đề tài xe tải tránh rẽ trái, đồ vật ai cũng thấy."
-    },
-    {
-      "t": "2026-12-21T10:31:00-08:00",
-      "thread": "Video 2026-12-26-trucks-turn-right",
-      "frm": "hook",
-      "text": "Câu mở 3,4 giây, dưới 4 giây. Tiêu đề ghim \"WHY TRUCKS HATE LEFT TURNS\" và đồng hồ ON TIME tụt dần tới STRIKE 2."
-    },
-    {
-      "t": "2026-12-21T10:34:00-08:00",
-      "thread": "Video 2026-12-26-trucks-turn-right",
-      "frm": "story",
-      "text": "Mảng miếng: Gus không bao giờ rẽ trái, rẽ phải 3 lần để tới máy cà phê. Chính mảng miếng đó là lời giải \"3 rights = 1 left\"."
-    },
     {
       "t": "2026-12-21T10:38:00-08:00",
       "thread": "Video 2026-12-26-trucks-turn-right",
@@ -1127,6 +1104,36 @@
       "thread": "Video 2026-12-31-build-a-safe",
       "frm": "qa",
       "text": "Đạt: vật lý đúng nguồn, trên 61 giây, khai báo AI trên YouTube và TikTok. Giọng Kokoro, phải thay Liam trước 14:07 ngày 29/12."
+    },
+    {
+      "t": "2026-12-30T22:40:00-08:00",
+      "thread": "Họp tối 30/12",
+      "frm": "publish",
+      "text": "33 video đã đủ 24 giờ. Facebook mạnh: bê tông 5.356, bò 4.692, drone 3.704, scooter 2.528. Lỗi: video Genghis Khan chỉ có 4 view Facebook."
+    },
+    {
+      "t": "2026-12-30T22:41:00-08:00",
+      "thread": "Họp tối 30/12",
+      "frm": "publish",
+      "text": "Follower: YouTube 53/1.000, TikTok 43/10.000, Facebook 85. So với 24/12: +4, +4, +20."
+    },
+    {
+      "t": "2026-12-30T22:42:00-08:00",
+      "thread": "Họp tối 30/12",
+      "frm": "hook",
+      "text": "Câu mở con số khô và xe buýt trường học mất người xem trong 2-6 giây. Mai mở bằng đồ vật hỏng ngay trong 2 giây đầu, như bê tông và scooter."
+    },
+    {
+      "t": "2026-12-30T22:43:00-08:00",
+      "thread": "Họp tối 30/12",
+      "frm": "trend",
+      "text": "Đợt tìm video triệu view hôm nay không đọc được view (Chrome không kết nối), nên chưa có mổ xẻ mới."
+    },
+    {
+      "t": "2026-12-30T22:44:00-08:00",
+      "thread": "Họp tối 30/12",
+      "frm": "showrunner",
+      "text": "Ưu tiên: build-up anh em của bê tông/scooter, qua cổng 7 điểm. Không dùng Higgsfield, hình chỉ làm bằng code."
     }
   ],
   "tryouts": [
@@ -2788,48 +2795,48 @@
     "deadline": "2027-01-03 (chủ kênh 24/12: đạt chỉ tiêu trong 10 ngày)"
   },
   "plan": {
-    "date": "2026-12-24",
-    "for": "2026-12-25",
+    "date": "2026-12-30",
+    "for": "2026-12-31",
     "videos_per_day": 1,
-    "videos_per_day_note": "1 video mới mỗi ngày tới khi hàng chờ còn 7 ngày, sau đó quay lại 3 (lựa chọn của điều phối viên 24/12, không phải chủ kênh; đảo lại dễ). Vẫn đăng 3 bài/ngày từ hàng chờ.",
+    "videos_per_day_note": "Hàng chờ còn tới 10/1 (hơn 7 ngày) nên vẫn 1 video mới mỗi ngày.",
     "style_split": {
       "build_up": 1
     },
     "rotation_next_days": [
       "build_up",
-      "things",
-      "zack"
+      "zack",
+      "build_up"
     ],
     "scoreboard_48h": {
-      "things": {
-        "n": 3,
-        "fb": 497,
-        "tiktok": 75
-      },
-      "zack": {
-        "n": 2,
-        "fb": 368,
-        "tiktok": 116
+      "build_up": {
+        "n": 9,
+        "fb": 1331,
+        "tiktok": 236
       },
       "classic": {
-        "n": 4,
-        "fb": 240,
-        "tiktok": 90
+        "n": 7,
+        "fb": 1077,
+        "tiktok": 126
       },
-      "build_up": {
-        "n": 0,
-        "note": "chưa đủ số liệu"
+      "things": {
+        "n": 5,
+        "fb": 411,
+        "tiktok": 100
+      },
+      "zack": {
+        "n": 3,
+        "fb": 333,
+        "tiktok": 133
       }
     },
     "do_more": [
-      "một mặt cắt cố định cho cả video, một kẻ địch biết học khôn, mỗi cách sửa sinh ra lỗi kế tiếp, tên bộ phận hiện khi làm xong: cái giếng 11,7 triệu view gần như không cắt cảnh, bẫy cát lún 2,98 triệu trên kênh 12,4K sub (trinh sát 25/12). Làm trước: tầng hầm chống nước",
-      "build-up \"If you build X\" có một người chịu từng sự cố, một chỗ duy nhất, vòng mới khoảng 10 giây (cổng 7 điểm): drone 1.692 view Facebook, xem TB 33 giây, cao nhất của đội",
-      "things kiểu người mới vào nghề + một vấn đề: xe tải tránh rẽ trái 680 view, xem TB 19 giây"
+      "build-up về món nhiều người có hoặc thấy hằng ngày (xe bồn bê tông 5.356 view Facebook, xem TB 39 giây; drone 3.704/35; xe scooter 2.528/41; ski lift 1.289): làm video anh em, một chỗ duy nhất, một người chịu sự cố",
+      "myth có con vật và thử nghiệm thật (bò ghét màu đỏ 4.692 view Facebook, xem TB 30 giây)"
     ],
     "do_less": [
-      "classic \"myth\" và câu hỏi khô: trung bình 240 view Facebook, ba video 90-95% ở quanh trung vị",
-      "mở đầu khiến người xem rời sớm: đường ray (6 giây), lốp có lông (6 giây)"
+      "con số lớn kiểu khô (nghìn tỷ, chiếc hộp chứa cả loài người, lái xe tới sao): 200-240 view, xem TB 2-6 giây",
+      "mở đầu như xe buýt trường học (Facebook 188 view, xem TB 5 giây dù TikTok 725)"
     ],
-    "note": "Chia theo luân phiên build_up, things, zack; classic tạm dừng vì đã có 4 video đã chấm và thấp nhất."
+    "note": "Build-up dẫn đầu rõ trên Facebook. Zack giữ trong vòng quay vì mới chấm 3 video."
   }
 }
