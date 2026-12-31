@@ -1861,6 +1861,22 @@
       "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-2061155753271669104"
     },
     {
+      "file": "videos/2027-01-03-build-a-hot-air-balloon.mp4",
+      "kind": "short",
+      "episode": "2027-01-03-build-a-hot-air-balloon",
+      "chapter": 0,
+      "title": "If you build a hot-air balloon, don't forget the hole in the top",
+      "sources": [
+        "FAA Balloon Flying Handbook (FAA-H-8083-11A)",
+        "US patents 4280674 and 5653405 (parachute valve)",
+        "Balloon maker flight manuals (Cameron, Lindstrand, Schroeder)"
+      ],
+      "status": "scheduled",
+      "style": "build-up",
+      "scheduled_for": "2027-01-16T12:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=4573819701599814940"
+    },
+    {
       "file": "videos/2026-12-26-goldfish-memory-myth.mp4",
       "kind": "short",
       "episode": "2026-12-26-goldfish-memory-myth",
