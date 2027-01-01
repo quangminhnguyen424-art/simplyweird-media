@@ -1,0 +1,25 @@
+// Simply Weird covers v2: one big object, one big face, 1-3 huge words. Free, code only.
+// Usage: node thumb.js LIST.json OUT_DIR [wide|tall]   (default tall 1080x1920, wide = 1280x720)
+// Entry: {"id","at","t":["700","TONS"],"f":"shock","c":"blue", optional: "src":"CUTOUT.png","o":{"w","x","y","r"},"fx":"left|right","arrow":[x1,y1,x2,y2],"hl":"#hex","ts":px}
+// Needs CUTS/ID.png made by: python3 cut.py CUTS id:at ... (env CUTS, default /tmp/cuts). See README.md.
+const {chromium}=require('playwright'),fs=require('fs'),path=require('path');
+const [list,out,fmt='tall']=process.argv.slice(2),D=__dirname,CUTS=process.env.CUTS||'/tmp/cuts',W=fmt=='wide';
+const b64=(f,m)=>`data:${m};base64,${fs.readFileSync(f).toString('base64')}`;
+const font=b64(D+'/../engine/assets/fonts/Baloo2-800.ttf','font/ttf');
+const C={blue:['#5FD0FF','#0A6BFF','#0036B8'],red:['#FF8A5C','#F4262E','#9C0016'],green:['#B6FF5C','#1FBF3A','#007A2B'],yellow:['#FFF27A','#FFC400','#F08A00'],purple:['#D9A0FF','#8A2BFF','#4A0AB0'],pink:['#FFB3DA','#FF3D94','#B80A5C'],night:['#3F7BD9','#14286B','#050B2E'],teal:['#9CFFF0','#00BFA8','#006E70']};
+const w=W?1280:1080,h=W?720:1920;
+const html=c=>{const [a,b,d]=C[c.c||'blue'],right=c.fx!='left',o=Object.assign(W?{w:760,x:right?430:850,y:430,r:-3}:c.f?{w:960,x:right?470:610,y:c.t.length>1?985:900,r:-4}:{w:1040,x:540,y:1130,r:-3},W?c.ow:c.o);
+ const rays=Array.from({length:18},(_,i)=>{const t=i*20*Math.PI/180,u=t+.17,R=2400;return `<path d="M0 0L${Math.cos(t)*R} ${Math.sin(t)*R}L${Math.cos(u)*R} ${Math.sin(u)*R}Z"/>`}).join('');
+ const src=c.src||`${CUTS}/${c.id}.png`,fh=W?620:1010,oh=W?600:c.f?(c.t.length>1?660:820):1120,ft=c.f&&`${D}/cast/faces/${c.f}.png`,ol=W?7:10;
+ const ar=(W?c.arrow_w:c.arrow);let arrow='';if(ar){const [x1,y1,x2,y2]=ar,an=Math.atan2(y2-y1,x2-x1),L=Math.hypot(x2-x1,y2-y1);arrow=`<svg style="left:0;top:0;filter:drop-shadow(0 10px 0 #0006)" width=${w} height=${h}><path transform="translate(${x1} ${y1}) rotate(${an*180/Math.PI})" d="M0 -26 L${L-95} -34 L${L-95} -86 L${L} 0 L${L-95} 86 L${L-95} 34 L0 26Z" fill="#FF1F2D" stroke="#fff" stroke-width=14 stroke-linejoin=round paint-order=stroke /></svg>`}
+ return `<style>@font-face{font-family:B;src:url(${font})}*{margin:0;box-sizing:border-box}body{width:${w}px;height:${h}px;overflow:hidden;position:relative;font-family:B;background:radial-gradient(circle at ${o.x}px ${o.y}px,#fff 0,${a} 14%,${b} 52%,${d} 100%)}body>*{position:absolute}
+ .t{left:0;width:${w}px;top:${W?22:262}px;text-align:center;line-height:.8;color:#fff;letter-spacing:-.02em}.l{display:block;white-space:nowrap;width:max-content;margin:0 auto;-webkit-text-stroke:${W?26:38}px #0B0B14;paint-order:stroke fill;filter:drop-shadow(0 ${W?8:12}px 0 #0B0B14)}b{font-weight:inherit}.l:last-child:not(:has(b)),b{color:${c.hl||'#FFE600'}}
+ .o{left:${o.x}px;top:${o.y}px;width:${o.w}px;transform:translate(-50%,-50%) rotate(${o.r}deg)}.f{height:${fh}px;bottom:${W?-20:-10}px;${right?'right':'left'}:${W?-10:-110}px}.f img{height:100%;display:block;${right?'':'transform:scaleX(-1)'}}</style>
+ <svg style="left:0;top:0" width=${w} height=${h}><g transform="translate(${o.x} ${o.y})" fill="#fff" opacity=.17>${rays}</g></svg>
+ <svg width=0 height=0><filter id=s x=-20% y=-20% width=140% height=150%><feMorphology in=SourceAlpha operator=dilate radius=${ol} result=d /><feGaussianBlur in=d stdDeviation=1.2 result=e /><feComponentTransfer in=e result=e2><feFuncA type=linear slope=3 intercept=-.6 /></feComponentTransfer><feFlood flood-color=#fff /><feComposite in2=e2 operator=in result=wh /><feGaussianBlur in=e2 stdDeviation=22 result=g /><feOffset in=g dy=26 result=g2 /><feFlood flood-color=#000 flood-opacity=.55 /><feComposite in2=g2 operator=in result=sh /><feColorMatrix in=SourceGraphic type=saturate values=1.25 result=sat /><feComponentTransfer in=sat result=pop><feFuncR type=linear slope=1.1 /><feFuncG type=linear slope=1.1 /><feFuncB type=linear slope=1.1 /></feComponentTransfer><feMerge><feMergeNode in=sh /><feMergeNode in=wh /><feMergeNode in=pop /></feMerge></filter></svg>
+ <div class=o style="filter:url(#s)"><img style="display:block;margin:auto;max-width:100%;${o.h?`height:${o.h}px;max-width:none`:`max-height:${oh}px;width:100%;object-fit:contain`}" src="${b64(src,'image/png')}"></div>${arrow}
+ ${ft?`<div class=f style="filter:url(#s)"><img src="${b64(ft,'image/png')}"></div>`:''}
+ <div class=t>${(W&&c.t.join(' ').length<11?[c.t.join(' ').replace(/ ([^ ]+)$/,' <b>$1</b>')]:c.t).map(l=>`<span class=l>${l}</span>`).join('')}</div>`};
+(async()=>{fs.mkdirSync(out,{recursive:true});const b=await chromium.launch(),p=await b.newPage({viewport:{width:w,height:h}});
+for(const c of JSON.parse(fs.readFileSync(list))){await p.setContent(html(c));await p.evaluate(async([mw,mh,n])=>{await document.fonts.ready;for(const l of document.querySelectorAll('.l')){l.style.fontSize='100px';l.style.fontSize=Math.min(mh/document.querySelectorAll('.l').length,100*mw/l.offsetWidth)+'px'}},[c.tw||(W?1200:1000),c.ts||(W?300:c.t.length>1?620:360),0]);await p.screenshot({path:`${out}/${c.id}.jpg`,type:'jpeg',quality:90});console.log(c.id)}
+await b.close()})();
