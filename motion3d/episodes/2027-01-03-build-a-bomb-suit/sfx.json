@@ -1,0 +1,17 @@
+{
+ "ding": {"from": "ding", "d": 1.3, "out": 0.4},
+ "whoosh": {"from": "whoosh", "a": 1.25, "d": 0.8, "out": 0.2},
+ "thud": {"from": "thud", "a": 5.0, "d": 1.0, "out": 0.3},
+ "clank": {"from": "clank", "a": 1.75, "d": 0.8, "out": 0.3},
+ "boom": {"from": "boom", "d": 2.0, "out": 0.6},
+ "ricochet": {"from": "ricochet"},
+ "fan": {"from": "fan", "a": 0.6, "d": 1.6, "in": 0.05, "out": 0.4},
+ "motor": {"from": "motor", "d": 1.4, "out": 0.3},
+ "servo": {"from": "servo"},
+ "waterblast": {"from": "waterblast", "a": 0.9, "d": 1.3, "in": 0.03, "out": 0.5},
+ "steps": {"from": "steps", "d": 2.2, "out": 0.3},
+ "heart": {"from": "heart"},
+ "rewind": {"from": "rewind", "d": 1.0, "out": 0.2},
+ "shutter": {"from": "shutter", "a": 1.4, "d": 0.5},
+ "musicA": {"from": "musicA"}
+}

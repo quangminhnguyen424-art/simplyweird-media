@@ -1,0 +1,10 @@
+{
+ "ding": {"from": "ding", "d": 1.3, "out": 0.4},
+ "whoosh": {"from": "whoosh", "d": 0.7, "out": 0.2},
+ "motor": {"from": "motor", "a": 40, "d": 1.6, "in": 0.1, "out": 0.4},
+ "wind": {"from": "wind", "a": 4.0},
+ "tractor": {"from": "motor", "a": 40},
+ "fire": {"from": "fire", "a": 1.0},
+ "icecrack": {"from": "icecrack", "a": 4.6, "d": 2.0, "out": 0.5},
+ "musicA": {"from": "musicA"}
+}

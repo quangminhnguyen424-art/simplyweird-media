@@ -1,0 +1,14 @@
+{
+ "bubbles": {"from": "bubbles", "d": 2.2, "out": 0.5},
+ "whoosh": {"from": "whoosh"},
+ "ding": {"from": "ding", "d": 1.6, "out": 0.5},
+ "squeak": {"from": "squeak", "a": 0, "d": 0.9, "out": 0.15},
+ "crunch": {"from": "crunch"},
+ "clunk": {"from": "clunk"},
+ "cough": {"from": "cough", "d": 1.2, "out": 0.2},
+ "hum": {"from": "hum", "a": 4, "d": 3.5, "in": 0.3, "out": 0.9, "at": 0.3},
+ "sonar": {"from": "sonar", "d": 3.0, "out": 1.2},
+ "thud": {"from": "thud", "d": 1.2, "out": 0.4},
+ "rewind": {"from": "rewind", "d": 1.2, "out": 0.2},
+ "musicA": {"from": "musicA"}
+}

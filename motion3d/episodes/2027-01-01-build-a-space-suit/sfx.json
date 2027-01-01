@@ -1,0 +1,11 @@
+{
+ "zip": {"from": "zip", "a": 0.55, "d": 0.6},
+ "whoosh": {"from": "whoosh"},
+ "ding": {"from": "ding", "d": 1.6, "out": 0.5},
+ "squeak": {"from": "squeak", "a": 0.4, "d": 0.8, "out": 0.15},
+ "clunk": {"from": "clunk"},
+ "thud": {"from": "thud", "a": 0.4, "d": 0.8},
+ "rewind": {"from": "rewind", "d": 1.2, "out": 0.2},
+ "hiss": {"from": "steam", "a": 3.0, "d": 1.2, "in": 0.05, "out": 0.4},
+ "musicA": {"from": "musicA"}
+}
