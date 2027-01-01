@@ -1,0 +1,13 @@
+{
+ "_": "name: {from: file in sfx/SLUG/, a/d: cut start/length in s, rate: speed, rev: reversed, in/out: fades, at: seconds to the hit (default: found by loudness)}",
+ "tape": {"from": "tape"}, "clunk": {"from": "clunk"}, "snap": {"from": "clunk", "rate": 1.5},
+ "thud": {"from": "thud", "a": 0.3, "d": 0.7}, "ding": {"from": "ding", "a": 0.05, "d": 1.4},
+ "splat": {"from": "splat"}, "squelch": {"from": "squelch", "a": 2.9, "d": 1.3},
+ "whine": {"from": "whine", "a": 2.8, "d": 1.0}, "whoosh": {"from": "whoosh"},
+ "sonar": {"from": "sonar", "d": 2.0}, "scatter": {"from": "scatter"}, "scribble": {"from": "scribble", "d": 1.1},
+ "rewind": {"from": "rewind", "d": 0.9}, "wind": {"from": "wind", "a": 14, "d": 2.2, "in": 0.35, "out": 0.6, "at": 0.3},
+ "whirr": {"from": "toymotor", "a": 1, "d": 0.7, "rate": 1.3, "in": 0.08, "out": 0.25, "at": 0},
+ "vacup": {"from": "vachum", "a": 5, "d": 1.8, "glide": [0.35, 1.0], "in": 0.1, "out": 0.4, "at": 0},
+ "vacdown": {"from": "vachum", "a": 5, "d": 1.6, "glide": [1.0, 0.25], "in": 0.05, "out": 0.5, "at": 0},
+ "vachum": {"from": "vachum", "a": 5, "d": 11}
+}
