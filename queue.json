@@ -2165,10 +2165,12 @@
         "https://discovermagazine.com/environment/how-to-escape-from-quicksand",
         "https://www.sciencefocus.com/news/simple-trick-to-escape-quicksand"
       ],
-      "status": "ready",
+      "status": "scheduled",
       "style": "classic",
       "scheduled_for": "2027-01-16T17:07",
-      "cover": "brand/covers/2027-01-14-quicksand.jpg"
+      "cover": "brand/covers/2027-01-14-quicksand.jpg",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-7950865088699610339",
+      "planner_youtube": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=3663885246368138777"
     },
     {
       "file": "videos/2027-01-15-chameleon-colors.mp4",
@@ -2181,10 +2183,11 @@
         "https://eprints.bournemouth.ac.uk/41522/",
         "https://www.nationalgeographic.com/animals/article/chameleon-camouflage-color-change-myth-news"
       ],
-      "status": "ready",
+      "status": "scheduled",
       "style": "classic",
       "scheduled_for": "2027-01-17T08:07",
-      "cover": "brand/covers/2027-01-15-chameleon-colors.jpg"
+      "cover": "brand/covers/2027-01-15-chameleon-colors.jpg",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1155072757269414845"
     }
   ]
 }
