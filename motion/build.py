@@ -10,6 +10,7 @@ Usage (from repo root):
   python3 motion/build.py register           # rewrite src/registry.ts from episode folders
   python3 motion/build.py stills   SLUG      # one PNG per scene (mid-scene) into out/motion/SLUG/stills
   python3 motion/build.py render   SLUG      # silent render + narration/SFX/music mix -> out/SLUG.mp4
+  python3 motion/build.py mix      SLUG      # sound only, on the existing silent render
   python3 motion/build.py all      SLUG      # tts + register + render
 Needs: npm install inside motion/ once per fresh session; Chrome at /usr/bin/google-chrome (or set CHROME).
 """
@@ -85,15 +86,25 @@ def load_mono(path, sr):
     return np.frombuffer(raw, dtype=np.float32).copy()
 
 
+def cut(a, sr, sec, fade=0.25):
+    """First `sec` seconds of a long effect, faded out, so it does not run into the next scenes."""
+    a = a[: int(sec * sr)].copy(); n = min(len(a), int(fade * sr)); a[len(a) - n:] *= np.linspace(1, 0, n, dtype=np.float32); return a
+
+
 def render(slug):
+    remotion("render", "src/index.ts", comp_id(slug), os.path.join(work(slug), "silent.mp4"), "--concurrency=4", "--crf=17", "--log=error")
+    mix(slug)
+
+
+def mix(slug):
+    """Sound only: rebuild the audio and put it on the silent render that is already there."""
     from make import mix_audio
     segs, lens, starts, total = layout(slug)
     w = work(slug); silent = os.path.join(w, "silent.mp4")
-    remotion("render", "src/index.ts", comp_id(slug), silent, "--concurrency=2", "--log=error")
     tl = []; fx = []; drops = []
     # optional per-scene sound from script.json (see RUNBOOK 2S):
     #   "ding": true                      ding on the reveal (engine mix_audio "num")
-    #   "sfx": [{"file": "hatch.mp3", "at": 0.4, "gain": 0.7}]  real effects from out/motion/SLUG/sfx/, "at" = seconds after scene start
+    #   "sfx": [{"file": "hatch.mp3", "at": 0.4, "gain": 0.7, "from": 0, "len": 2}]  real effects from out/motion/SLUG/sfx/, "at" = seconds after scene start
     #   "drop": true                      music cut to silence for this scene (the beat before the reveal)
     # out/motion/SLUG/music.(wav|mp3) replaces the synthesized music bed when present.
     extra = {x["id"]: x for x in json.load(open(os.path.join(epdir(slug), "script.json")))}
@@ -104,7 +115,9 @@ def render(slug):
         t0 = st / FPS
         tl.append((b, t0, t0 + len(a) / sr, a, sr))
         for x in e.get("sfx", []):
-            fx.append((t0 + float(x.get("at", 0)), load_mono(os.path.join(w, "sfx", x["file"]), sr), float(x.get("gain", 0.7))))
+            c = load_mono(os.path.join(w, "sfx", x["file"]), sr)[int(float(x.get("from", 0)) * sr):]
+            if x.get("len"): c = cut(c, sr, float(x["len"]))
+            fx.append((t0 + float(x.get("at", 0)), c, float(x.get("gain", 0.7))))
         if e.get("drop"): drops.append((t0 - 0.1, t0 + len(a) / sr))
     music = None
     for name in ("music.wav", "music.mp3"):
@@ -121,4 +134,5 @@ if __name__ == "__main__":
     elif cmd == "register": register()
     elif cmd == "stills": stills(slug)
     elif cmd == "render": render(slug)
+    elif cmd == "mix": mix(slug)
     elif cmd == "all": tts(slug); register(); render(slug)

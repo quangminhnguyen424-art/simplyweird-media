@@ -59,6 +59,19 @@ Account: Creator tier, ~131,000 credits a month (~1 credit per character on `ele
 - Before generating, test the domain for free: `curl -sS -o /dev/null -w "%{http_code}" https://elevenlabsusercontent.com/` (a proxy 403 / `CONNECT tunnel failed` means blocked: skip ElevenLabs and use Kokoro, so no credits are wasted).
 - If `elevenlabsusercontent.com` is blocked (403 from the proxy), the run cannot fetch the audio: fall back to Kokoro for that video and tell the owner the domain must be allowed in Settings. Never save voice files to the owner's computer; they are working files only.
 
+## 2L. Number ladder Shorts ("What if X never stopped...", Dec 22, 2026)
+
+Models: `motion/src/episodes/2026-12-23-fridge-never-stops` and `2026-12-24-volume-never-stops`.
+1. Script: 10 to 13 scenes, each = number + one odd consequence, bigger every time; a planted object that pays off late; a limit physics will not let you pass; last scene = real life. Check every number against a source or compute it in research.md.
+2. Pictures: one base still (3D Huh from `engine/assets/huh-3d/huh-3d.png` as reference), then every other still with the base job id as reference. Look at each still before animating. Use only the first 1.5 to 3.5 s of a clip.
+3. Voice wavs into `out/motion/<slug>/`, then `python3 motion/align.py <slug>` (needs `pip install pocketsphinx`): writes timing.json with a time for every word and turns `"on": "phrase"` sound cues into seconds. `--draft` works without a voice.
+4. `Scenes.tsx` exports `segs`, `scenes`, `title` and `Comp` (`LadderEpisode` from `src/ladder.tsx`): shots, chips and effects start on spoken phrases with `cue(seg, 'phrase')`; the live number is the episode's own `Hud`.
+5. `python3 motion/build.py render <slug>`; after a sound-only change use `mix`. Re-encode to about 6 Mbit/s for `videos/` (GitHub refuses files over 100 MB).
+- Word times: ElevenLabs returns `words` with each take. Save them (minus the trimmed start, divided by the atempo) as `out/motion/SLUG/<scene>.words.json` and align.py uses them; better than the pause guess on names like Krakatoa.
+- After any voice change, look at every clip shot again: a longer line runs the clip into its warped seconds. Liam mixes about 1 LU quieter than Mark, so re-check for -14 LUFS.
+- Code-only variant (0 Higgsfield credits for pictures): `motion3d/episodes/2026-12-25-washer-never-stops` and `2026-12-26-snowball-never-stops`. Everything is keyed to script lines with `L(line, 'word')`, so a new voice re-times it. Order: `python3 lib/fake_words.py SLUG`, `node render.mjs SLUG shots 0.6`, 6 fps draft, then one Liam take per script line, `python3 lib/join_voice.py SLUG DIR status.json`, `lib/words.py`, `cues`, full render, `lib/mix.py SLUG OUT voice.wav ladder`. Sound names starting `x_` land their loudest moment on the cue, `up_` start on it, `dn_` play the `up_` file backwards.
+- Run the script past GPT Astra before recording: on the snowball it caught two numbers that did not follow from each other (density changed between steps).
+
 ## 2O. The virtual office (owner rule, Dec 11, 2026; team cut to 9 seats on Dec 24, 2026)
 
 Read `office/OFFICE.md` part A before step 2F and follow it for every video: read `plan` in `office/state.json`, play all 9 seats through their briefs and lessons, and write at most 6 short messages (Vietnamese) to `chat`, only for real decisions, measurements or fixes. Update `videos`, `credits`, `updated`, copy to `office/site/state.json`, and commit it with the video. The nightly meeting (part B) is a separate evening task: do not run it here.
