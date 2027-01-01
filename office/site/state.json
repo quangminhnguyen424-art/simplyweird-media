@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T22:45:00-08:00",
-  "day": 16,
+  "updated": "2026-12-31T22:35:00-08:00",
+  "day": 17,
   "started": "2026-12-11",
   "medians": {
     "facebook_views": 245,
@@ -415,30 +415,6 @@
     }
   ],
   "chat": [
-    {
-      "t": "2026-12-21T10:38:00-08:00",
-      "thread": "Video 2026-12-26-trucks-turn-right",
-      "frm": "factcheck",
-      "text": "22,2% và 1,2% lấy từ bảng A1 báo cáo NHTSA 811 366 (2010). Số 10 triệu gallon và 1.100 xe là UPS tự công bố, nên lời đọc nói \"UPS says\"."
-    },
-    {
-      "t": "2026-12-21T10:41:00-08:00",
-      "thread": "Video 2026-12-26-trucks-turn-right",
-      "frm": "research",
-      "text": "Sửa story: bản đầu viết \"UPS cấm rẽ trái\". Sai: UPS chỉ hạn chế, tài xế vẫn rẽ trái khoảng 10% số lần. Đã đổi câu."
-    },
-    {
-      "t": "2026-12-21T10:50:00-08:00",
-      "thread": "Video 2026-12-26-trucks-turn-right",
-      "frm": "motion",
-      "text": "Ảnh tĩnh: xe tải cảnh đầu lơ lửng ~100 px trên sàn, thùng hàng treo trên tường. Đã hạ xe xuống sàn và vẽ kệ đứng trên sàn. Cảnh tối thêm nền nhà."
-    },
-    {
-      "t": "2026-12-21T10:52:00-08:00",
-      "thread": "Video 2026-12-26-trucks-turn-right",
-      "frm": "sfx",
-      "text": "Tự tổng hợp còi xe và tiếng phanh rít, cộng 13 tiếng có sẵn; 0 credit."
-    },
     {
       "t": "2026-12-21T10:55:00-08:00",
       "thread": "Video 2026-12-26-trucks-turn-right",
@@ -1134,6 +1110,30 @@
       "thread": "Họp tối 30/12",
       "frm": "showrunner",
       "text": "Ưu tiên: build-up anh em của bê tông/scooter, qua cổng 7 điểm. Không dùng Higgsfield, hình chỉ làm bằng code."
+    },
+    {
+      "t": "2026-12-31T22:30:00-08:00",
+      "thread": "Họp tối 31/12",
+      "frm": "publish",
+      "text": "Bài ngày 31/12 đều đăng thành công. Facebook: xe ủi tuyết 2.918, scooter 2.558, đồ gỡ bom 2.149."
+    },
+    {
+      "t": "2026-12-31T22:31:00-08:00",
+      "thread": "Họp tối 31/12",
+      "frm": "publish",
+      "text": "TikTok ba bài chiều tối 30/12 chỉ 4, 12 và 2 view. Mai kiểm tra lại."
+    },
+    {
+      "t": "2026-12-31T22:32:00-08:00",
+      "thread": "Họp tối 31/12",
+      "frm": "hook",
+      "text": "Build-up giữ người xem 40-43 giây trên Facebook. Giữ kiểu mở đầu đó, bỏ mở bằng con số khô."
+    },
+    {
+      "t": "2026-12-31T22:33:00-08:00",
+      "thread": "Họp tối 31/12",
+      "frm": "showrunner",
+      "text": "Ưu tiên: video build-up anh em của xe ủi tuyết, hình chỉ làm bằng code."
     }
   ],
   "tryouts": [
@@ -2795,28 +2795,28 @@
     "deadline": "2027-01-03 (chủ kênh 24/12: đạt chỉ tiêu trong 10 ngày)"
   },
   "plan": {
-    "date": "2026-12-30",
-    "for": "2026-12-31",
+    "date": "2026-12-31",
+    "for": "2027-01-01",
     "videos_per_day": 1,
-    "videos_per_day_note": "Hàng chờ còn tới 10/1 (hơn 7 ngày) nên vẫn 1 video mới mỗi ngày.",
+    "videos_per_day_note": "Hàng chờ còn tới 10/1 nên vẫn 1 video mới mỗi ngày.",
     "style_split": {
       "build_up": 1
     },
     "rotation_next_days": [
       "build_up",
-      "zack",
+      "classic",
       "build_up"
     ],
     "scoreboard_48h": {
       "build_up": {
-        "n": 9,
-        "fb": 1331,
-        "tiktok": 236
+        "n": 12,
+        "fb": 1362,
+        "tiktok": 229
       },
       "classic": {
         "n": 7,
         "fb": 1077,
-        "tiktok": 126
+        "tiktok": 127
       },
       "things": {
         "n": 5,
@@ -2826,17 +2826,15 @@
       "zack": {
         "n": 3,
         "fb": 333,
-        "tiktok": 133
+        "tiktok": 134
       }
     },
     "do_more": [
-      "build-up về món nhiều người có hoặc thấy hằng ngày (xe bồn bê tông 5.356 view Facebook, xem TB 39 giây; drone 3.704/35; xe scooter 2.528/41; ski lift 1.289): làm video anh em, một chỗ duy nhất, một người chịu sự cố",
-      "myth có con vật và thử nghiệm thật (bò ghét màu đỏ 4.692 view Facebook, xem TB 30 giây)"
+      "build-up về xe và đồ bảo hộ: xe ủi tuyết 2.918 view Facebook (xem TB 42 giây), scooter 2.558 (40), bộ đồ gỡ bom 2.149 (43)"
     ],
     "do_less": [
-      "con số lớn kiểu khô (nghìn tỷ, chiếc hộp chứa cả loài người, lái xe tới sao): 200-240 view, xem TB 2-6 giây",
-      "mở đầu như xe buýt trường học (Facebook 188 view, xem TB 5 giây dù TikTok 725)"
+      "video con số khô (nghìn tỷ, chiếc hộp, lái xe tới sao): xem TB 2-6 giây"
     ],
-    "note": "Build-up dẫn đầu rõ trên Facebook. Zack giữ trong vòng quay vì mới chấm 3 video."
+    "note": "Theo dõi TikTok: ba bài chiều tối 30/12 mới 2-12 view, chưa rõ do bị bóp hay số chưa cập nhật."
   }
 }
