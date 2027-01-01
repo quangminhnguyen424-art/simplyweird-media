@@ -1,0 +1,9 @@
+{
+ "_": "name: {from: file in sfx/SLUG/, a/d: cut start/length in s, rate: speed, rev: reversed, in/out: fades, at: seconds to the hit}",
+ "clunk": {"from": "button", "a": 0, "d": 0.3}, "ding": {"from": "ding", "d": 1.2, "out": 0.3}, "scuff": {"from": "scuff", "a": 0.1, "d": 0.5},
+ "whoosh": {"from": "whoosh", "a": 0.95, "d": 0.7, "at": 0.2}, "thud": {"from": "thud", "d": 0.8}, "crash": {"from": "crash", "a": 0.7, "d": 2.3, "out": 0.4, "at": 0.4},
+ "splat": {"from": "splat", "d": 0.6}, "chargeup": {"from": "powerup", "d": 1.6, "out": 0.2}, "stamp": {"from": "stamp"}, "coins": {"from": "coins", "a": 0, "d": 0.8, "out": 0.1},
+ "fail": {"from": "fail", "d": 3.2, "out": 0.4},
+ "engine": {"from": "toycar", "a": 0.5, "d": 9}, "buzzhum": {"from": "razor", "a": 1, "d": 7}, "rumblehum": {"from": "razor", "a": 1, "d": 7, "rate": 0.5},
+ "steps": {"from": "grass", "a": 3, "d": 14}, "scrapehum": {"from": "sand", "a": 0.1, "d": 2.3}, "fieldhum": {"from": "field", "a": 2.5, "d": 7}
+}

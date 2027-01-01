@@ -1,0 +1,16 @@
+[
+{"say":"Tape a vacuum to a toy car, and you have a robot vacuum."},
+{"say":"But it hits the wall, and just keeps pushing."},
+{"say":"So you give it a springy nose, with a switch inside. Bump. Back up. Turn. That's the bump sensor."},
+{"say":"But then it finds the stairs."},
+{"say":"So you aim tiny infrared lights at the floor. Light bounces back? Floor. Nothing comes back? Cliff. Those are the cliff sensors."},
+{"say":"But your robot is round, and your corners aren't. So you add a tiny spinning broom that flicks the crumbs out. That's the side brush."},
+{"say":"But it wanders around like it lost its keys. Same spot, nine times. The kitchen? Never."},
+{"say":"So you put a spinning laser on its head. It measures every wall, and draws a map. That's lidar."},
+{"say":"But the wheels slip on a thick rug. Now it thinks it's inside your wall. So it matches the laser to the map, and slides itself back. That's called slam. Really."},
+{"say":"But the battery dies in the far bedroom. So when it runs low, it turns back, and follows an infrared beam right onto the charger. That's auto docking."},
+{"say":"Now it's perfect. Until three a.m., when the dog has an accident. And your robot cleans it. Across the whole house."},
+{"say":"So you give it a camera, and teach it what not to touch. One company built over a hundred fake poops, just to train it. That's obstacle avoidance."},
+{"say":"Finally, nothing can stop it. Except your black rug. Remember the infrared lights? Black can swallow them. Nothing comes back. So to your robot, that rug is a bottomless pit."},
+{"say":"It can map your whole house. And it's terrified of a rug. And it all starts when you..."}
+]

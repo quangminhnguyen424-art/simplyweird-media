@@ -1,0 +1,23 @@
+{
+ "_": "name: {from: file in sfx/SLUG/, a/d: cut start/length in s, rate: speed, in/out: fades, at: seconds to the hit}",
+ "thud": {"from": "thud", "d": 0.75, "out": 0.15},
+ "ding": {"from": "ding", "d": 1.2, "out": 0.3},
+ "slideup": {"from": "roll", "a": 0.3, "d": 1.1, "out": 0.25, "at": 0},
+ "bonk": {"from": "bonk", "a": 0.2, "d": 0.62, "out": 0.12},
+ "whoosh": {"from": "whoosh", "d": 0.24, "out": 0.08, "at": 0.08},
+ "saw": {"from": "saw", "a": 1.5, "d": 0.75, "in": 0.03, "out": 0.15, "at": 0},
+ "click": {"from": "click", "d": 0.3},
+ "creak": {"from": "creak", "d": 0.86, "out": 0.1, "at": 0.05},
+ "crashdoor": {"from": "crashdoor", "d": 1.6, "out": 0.5},
+ "clank": {"from": "clank", "d": 0.72, "out": 0.15},
+ "grunt": {"from": "grunt", "d": 1.0, "out": 0.15},
+ "boing": {"from": "boing", "d": 1.0, "out": 0.2},
+ "ratchet1": {"from": "ratchet1", "d": 0.36, "out": 0.05, "at": 0},
+ "beep": {"from": "beep", "d": 0.35, "out": 0.05},
+ "powerdown": {"from": "powerdown", "d": 1.2, "out": 0.2, "at": 0.05},
+ "bang": {"from": "bang", "d": 1.2, "out": 0.5},
+ "tada": {"from": "tada", "d": 1.5, "out": 0.2},
+ "rollhum": {"from": "roll", "a": 1.5, "d": 11},
+ "motorhum": {"from": "motor", "a": 3, "d": 12},
+ "ratchethum": {"from": "ratchet", "a": 0.3, "d": 6.5}
+}
