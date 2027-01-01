@@ -1,0 +1,12 @@
+{
+ "clunk": {"from": "bolt", "a": 0.7, "d": 0.5}, "lock": {"from": "latch", "a": 1.1, "d": 0.45}, "clack": {"from": "latch", "a": 0.05, "d": 0.4},
+ "ratchet": {"from": "ratchet", "a": 1.2, "d": 1.0}, "whirl": {"from": "spinner", "d": 2.2, "out": 0.4}, "ding": {"from": "ding", "d": 1.2, "out": 0.3},
+ "crash": {"from": "crash", "a": 0.5, "d": 2.0, "out": 0.3}, "clang": {"from": "clang"}, "squeal": {"from": "squeal", "a": 0.3, "d": 2.2, "out": 0.4},
+ "skid": {"from": "squeal", "a": 0.6, "d": 1.2, "rate": 1.2, "in": 0.05, "out": 0.3}, "steps": {"from": "steps", "d": 3, "out": 0.3},
+ "chainrattle": {"from": "chain", "a": 1.6, "d": 1.2, "out": 0.2}, "gears": {"from": "gears", "d": 1.6, "in": 0.05, "out": 0.3},
+ "thud": {"from": "punch", "rate": 0.6}, "stamp": {"from": "stamp"}, "whoosh": {"from": "whoosh", "a": 0.9, "d": 1.2}, "huh": {"from": "huh"},
+ "squeak": {"from": "squeak", "d": 0.4}, "scream": {"from": "scream"}, "bonk": {"from": "bonk", "a": 1.25, "d": 0.5}, "punch": {"from": "punch"},
+ "zip": {"from": "zipper", "a": 0.75, "d": 0.6}, "slash": {"from": "slash", "a": 2.3, "d": 0.45},
+ "rev": {"from": "mower", "a": 0.6, "d": 2.4, "in": 0.05, "out": 0.4}, "sputter": {"from": "mower", "a": 4.4, "d": 1.6, "glide": [1, 0.4], "out": 0.5},
+ "kartrun": {"from": "kartidle", "a": 3, "d": 20, "rate": 1.25}, "musicA": {"from": "loop"}
+}

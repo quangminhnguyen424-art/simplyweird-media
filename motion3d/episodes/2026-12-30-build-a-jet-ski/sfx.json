@@ -1,0 +1,10 @@
+{
+ "clunk": {"from": "latch", "a": 2.2, "d": 0.5}, "clack": {"from": "latch", "a": 3.55, "d": 0.4},
+ "ratchet": {"from": "ratchet", "a": 1.0, "d": 1.0, "out": 0.2}, "whirl": {"from": "servo", "d": 2.2, "out": 0.4}, "ding": {"from": "ding", "d": 1.2, "out": 0.3},
+ "crash": {"from": "jetty"}, "thud": {"from": "jetty", "rate": 0.7}, "clang": {"from": "clang"},
+ "squeal": {"from": "squeak", "a": 11.5, "d": 0.5}, "whoosh": {"from": "whoosh", "a": 1.55, "d": 0.6}, "huh": {"from": "huh"},
+ "scream": {"from": "scream", "d": 1.6, "out": 0.4}, "bonk": {"from": "bonk", "a": 1.15, "d": 0.5}, "slash": {"from": "slash", "a": 0.58, "d": 0.4},
+ "rev": {"from": "takeoff", "a": 0.8, "d": 2.4, "in": 0.05, "out": 0.4}, "sputter": {"from": "moto", "a": 0.3, "d": 2.6, "out": 0.3},
+ "splash": {"from": "dive", "a": 0.1, "d": 2.2, "out": 0.5}, "hiss": {"from": "spray", "a": 0.3, "d": 1.6, "in": 0.05, "out": 0.4},
+ "skirun": {"from": "boat", "a": 5, "d": 20}, "musicA": {"from": "loop"}
+}

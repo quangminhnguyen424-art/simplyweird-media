@@ -1,0 +1,12 @@
+{
+ "clunk": {"from": "bolt", "a": 2.1, "d": 0.5}, "clack": {"from": "planks", "a": 0.12, "d": 0.3},
+ "thud": {"from": "rock", "d": 0.9, "out": 0.2}, "whoosh": {"from": "swoosh", "a": 0.45, "d": 0.8, "in": 0.03, "out": 0.15},
+ "ding": {"from": "bell", "d": 1.2, "out": 0.3}, "squeak": {"from": "rub", "a": 0.15, "d": 0.9, "out": 0.1},
+ "squeal": {"from": "skid", "a": 0.4, "d": 1.7, "in": 0.03, "out": 0.4}, "crash": {"from": "carcrash", "a": 1.1, "d": 2.0, "out": 0.5},
+ "clang": {"from": "clangs", "a": 1.5, "d": 1.1, "out": 0.3}, "ratchet": {"from": "wheelgun", "a": 1.9, "d": 1.1, "out": 0.1},
+ "zip": {"from": "zipper", "a": 0.85, "d": 0.35}, "stamp": {"from": "stampd"}, "scream": {"from": "yell"}, "huh": {"from": "huhm"},
+ "bonk": {"from": "bonkm", "d": 0.6}, "whirl": {"from": "servo", "d": 2.2, "out": 0.4},
+ "rev": {"from": "passby", "a": 11.2, "d": 3.0, "in": 0.25, "out": 0.6, "at": 0.3},
+ "gravel": {"from": "scrape", "a": 4.0, "d": 1.0, "in": 0.03, "out": 0.2},
+ "carrun": {"from": "carloop", "rate": 0.8}
+}
