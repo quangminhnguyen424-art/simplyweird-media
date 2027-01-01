@@ -47,7 +47,8 @@
         "2026-12-31-brain-freeze",
         "2026-12-31-build-a-safe",
         "2027-01-01-build-a-shopping-cart",
-        "2027-01-02-build-a-treadmill"
+        "2027-01-02-build-a-treadmill",
+        "2027-01-03-build-a-claw-machine"
       ],
       "covers": [],
       "lead": true
@@ -121,7 +122,8 @@
         "2026-12-31-brain-freeze",
         "2026-12-31-build-a-safe",
         "2027-01-01-build-a-shopping-cart",
-        "2027-01-02-build-a-treadmill"
+        "2027-01-02-build-a-treadmill",
+        "2027-01-03-build-a-claw-machine"
       ],
       "covers": [
         "factcheck"
@@ -155,7 +157,8 @@
         "2026-12-26-trucks-turn-right",
         "2026-12-31-build-a-safe",
         "2027-01-01-build-a-shopping-cart",
-        "2027-01-02-build-a-treadmill"
+        "2027-01-02-build-a-treadmill",
+        "2027-01-03-build-a-claw-machine"
       ],
       "covers": [
         "script",
@@ -208,7 +211,8 @@
         "2026-12-31-brain-freeze",
         "2026-12-31-build-a-safe",
         "2027-01-01-build-a-shopping-cart",
-        "2027-01-02-build-a-treadmill"
+        "2027-01-02-build-a-treadmill",
+        "2027-01-03-build-a-claw-machine"
       ],
       "covers": [
         "title",
@@ -268,7 +272,8 @@
         "2026-12-31-build-a-forklift",
         "2026-12-31-build-a-safe",
         "2027-01-01-build-a-shopping-cart",
-        "2027-01-02-build-a-treadmill"
+        "2027-01-02-build-a-treadmill",
+        "2027-01-03-build-a-claw-machine"
       ],
       "covers": [
         "illus",
@@ -317,7 +322,8 @@
         "2026-12-31-brain-freeze",
         "2026-12-31-build-a-safe",
         "2027-01-01-build-a-shopping-cart",
-        "2027-01-02-build-a-treadmill"
+        "2027-01-02-build-a-treadmill",
+        "2027-01-03-build-a-claw-machine"
       ],
       "covers": [
         "voice",
@@ -377,7 +383,8 @@
         "2026-12-31-brain-freeze",
         "2026-12-31-build-a-safe",
         "2027-01-01-build-a-shopping-cart",
-        "2027-01-02-build-a-treadmill"
+        "2027-01-02-build-a-treadmill",
+        "2027-01-03-build-a-claw-machine"
       ],
       "covers": [
         "comply"
