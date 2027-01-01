@@ -2153,6 +2153,38 @@
       "scheduled_for": "2027-01-19T08:07:00-08:00",
       "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=25027087067464726",
       "voice": "kokoro (swap to Liam after Dec 27)"
+    },
+    {
+      "file": "videos/2027-01-14-quicksand.mp4",
+      "kind": "short",
+      "episode": "2027-01-14-quicksand",
+      "chapter": 0,
+      "title": "Can quicksand really swallow you?",
+      "sources": [
+        "https://www.nature.com/articles/news050926-9",
+        "https://discovermagazine.com/environment/how-to-escape-from-quicksand",
+        "https://www.sciencefocus.com/news/simple-trick-to-escape-quicksand"
+      ],
+      "status": "ready",
+      "style": "classic",
+      "scheduled_for": "2027-01-16T17:07",
+      "cover": "brand/covers/2027-01-14-quicksand.jpg"
+    },
+    {
+      "file": "videos/2027-01-15-chameleon-colors.mp4",
+      "kind": "short",
+      "episode": "2027-01-15-chameleon-colors",
+      "chapter": 0,
+      "title": "Why do chameleons really change color?",
+      "sources": [
+        "https://www.nature.com/articles/ncomms7368",
+        "https://eprints.bournemouth.ac.uk/41522/",
+        "https://www.nationalgeographic.com/animals/article/chameleon-camouflage-color-change-myth-news"
+      ],
+      "status": "ready",
+      "style": "classic",
+      "scheduled_for": "2027-01-17T08:07",
+      "cover": "brand/covers/2027-01-15-chameleon-colors.jpg"
     }
   ]
 }

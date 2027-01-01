@@ -1,7 +1,9 @@
 # Why do chameleons change color?
 
-STATUS (Dec 23): script, pictures and sounds are ready. The Liam voice is NOT recorded: ElevenLabs credits are used up until Dec 27 about 9:56 AM PT. timing.json is only an estimate. The GPT Astra critique is also still to do (it uses the same credits).
-To finish: Astra critique, record the script in one take (Liam, eleven_v4), transcribe, `python3 motion/voice.py split 2027-01-15-chameleon-colors take.mp3 words.json`, check the contact sheet, `python3 motion/build.py render 2027-01-15-chameleon-colors`, then schedule. Sounds and music: /mnt/project-files/video-assets/2027-01-everyday-myths/chameleon-audio/ (copy into out/motion/2027-01-15-chameleon-colors/).
+STATUS: done. Astra critique (8/10) applied, Liam voice recorded Jan 1 2027, 60 s. Cover: WHY NO MATCH? (code-drawn, kit v2).
+
+## Hook
+1. Put a chameleon on a checkerboard. Does it turn checkered? Nope. (picked: picture and myth in one line) 2. Can a chameleon turn checkered? Nope! (Astra's pick) 3. Chameleons can copy anything, right? Wrong!
 
 ## Lessons from our last videos
 - Myth in the first line, answer within 5 seconds, one picture gag per scene.

@@ -21,8 +21,8 @@ const Board: React.FC = () => <g>{Array.from({length: 70}, (_, i) => { const c =
 const Hook: React.FC = () => {
   const f = useCurrentFrame(); const tu = cue('hook', 'turn'), no = cue('hook', 'Nope'); const n = f > no - 5; const strain = f > tu - 4 && !n;
   return (
-    <Stage top="#7A5BE0" bottom="#2A1A66"><S><Board /><G x={530 + (strain ? Math.sin(f * 1.4) * 7 : 0)} y={1250} s={1.12}><Chameleon f={f} mood={n ? 'smug' : strain ? 'mad' : 'happy'} puff={strain ? 0.7 : 0} look={strain ? 30 : undefined} /></G></S>
-      <Head y={140} size={n ? 124 : 120} at={n ? no - 5 : f < tu - 4 ? -30 : tu - 4}>{n ? <>still <Yel>green</Yel></> : f < tu - 4 ? <>can it <Yel>match?</Yel></> : <>come <Yel>on...</Yel></>}</Head>{n && <Stamp text="NOPE" x={540} y={620} at={no - 4} size={200} />}</Stage>
+    <Stage top="#7A5BE0" bottom="#2A1A66"><S><Board /><rect width={1080} height={440} fill="#7A5BE0" /><G x={530 + (strain ? Math.sin(f * 1.4) * 7 : 0)} y={1250} s={1.12}><Chameleon f={f} mood={n ? 'smug' : strain ? 'mad' : 'happy'} puff={strain ? 0.7 : 0} look={strain ? 30 : undefined} /></G></S>
+      <Head y={280} size={n ? 124 : 120} at={n ? no - 5 : f < tu - 4 ? -30 : tu - 4}>{n ? <>still <Yel>green</Yel></> : f < tu - 4 ? <>can it <Yel>match?</Yel></> : <>come <Yel>on...</Yel></>}</Head>{n && <Stamp text="NOPE" x={540} y={620} at={no - 4} size={200} />}</Stage>
   );
 };
 
@@ -61,11 +61,11 @@ const Dating: React.FC = () => {
 };
 
 const Warm: React.FC = () => {
-  const f = useCurrentFrame(); const fe = cue('warm', 'Feeling'), da = cue('warm', 'darker'), to = cue('warm', 'Too'), li = cue('warm', 'lighter'); const hot = f > to - 5; const k = hot ? 1 - lin(f, li - 6, li + 14, 0, 1.6) : lin(f, da - 6, da + 16, 0, 1);
+  const f = useCurrentFrame(); const fe = cue('warm', 'Feeling'), da = cue('warm', 'darker'), to = cue('warm', 'Too', 1), li = cue('warm', 'lighter'); const hot = f > to - 5; const k = hot ? 1 - lin(f, li - 6, li + 14, 0, 1.6) : lin(f, da - 6, da + 16, 0, 1);
   const c = k >= 0 ? mixc(k, ['#5CBF4A', '#1F4A2A']) : mixc(-k / 0.6, ['#5CBF4A', '#D6F2A8']), d = k >= 0 ? mixc(k, ['#3E9A3A', '#122E1A']) : mixc(-k / 0.6, ['#3E9A3A', '#B9DE86']);
   return (
     <Stage top={hot ? '#FF9F45' : f > fe - 5 ? '#7FB2E8' : '#58BDF5'} bottom={hot ? '#A8480F' : '#1F4A7A'}><S><g transform={`translate(860 480) rotate(${f * 0.6})`}>{Array.from({length: 10}, (_, i) => <path key={i} transform={`rotate(${i * 36})`} d="M -18 -132 L 0 -190 L 18 -132 Z" fill="#FFB52E" {...stroke} strokeWidth={9} />)}<circle r={110} fill={YEL} {...stroke} strokeWidth={14} /></g>{f > da && !hot && [0, 1, 2].map((i) => { const q = ((f + i * 10) % 30) / 30; return <path key={i} transform={`translate(${780 - q * 200 - i * 50} ${620 + q * 180}) rotate(48)`} d="M 0 -50 V 40 m -22 -22 l 22 28 l 22 -28" fill="none" stroke={YEL} strokeWidth={20} strokeLinecap="round" strokeLinejoin="round" opacity={1 - q * 0.6} />; })}<Branch y={1240} /><G x={530 + (f > fe - 5 && f < da ? Math.sin(f * 1.5) * 6 : 0)} y={1246} s={1.12}><Chameleon f={f} c={c} d={d} mood={f > fe - 5 && f < da ? 'shock' : hot && f < li ? 'shock' : 'happy'} /></G></S>
-      <Head y={140} size={122} at={f < fe - 5 ? 0 : f < da - 6 ? fe - 5 : !hot ? da - 6 : f < li - 6 ? to - 5 : li - 6}>{f < fe - 5 ? <>like a <Yel>jacket</Yel></> : f < da - 6 ? <>brrr, <Yel>cold</Yel></> : !hot ? <>go <Yel>dark</Yel></> : f < li - 6 ? <>too <Yel>hot!</Yel></> : <>go <Yel>light</Yel></>}</Head></Stage>
+      <Head y={140} size={122} at={f < fe - 5 ? 0 : f < da - 6 ? fe - 5 : !hot ? da - 6 : f < li - 6 ? to - 5 : li - 6}>{f < fe - 5 ? <><Yel>heat</Yel> control</> : f < da - 6 ? <>brrr, <Yel>cold</Yel></> : !hot ? <>go <Yel>dark</Yel></> : f < li - 6 ? <>too <Yel>hot!</Yel></> : <>go <Yel>light</Yel></>}</Head></Stage>
   );
 };
 
@@ -81,10 +81,10 @@ const How: React.FC = () => {
 };
 
 const End: React.FC = () => {
-  const f = useCurrentFrame(); const di = cue('end', 'disappear'), it = cue('end', "It's"), fe = cue('end', 'feelings'); const s = f > it - 5; const cs = ['#FFD23F', '#FF7A3D', '#F0475B', '#4DA6FF', '#5CBF4A']; const j = Math.max(0, Math.floor((f - it) / 9)) % 5;
+  const f = useCurrentFrame(); const di = cue('end', 'blending'), it = cue('end', 'A'), fe = cue('end', 'mood'); const s = f > it - 5; const cs = ['#FFD23F', '#FF7A3D', '#F0475B', '#4DA6FF', '#5CBF4A']; const j = Math.max(0, Math.floor((f - it) / 9)) % 5;
   return (
     <Stage top={s ? '#FF9F45' : '#1F7A4A'} bottom={s ? '#7A1F4A' : '#0B3D26'} light="#FFF0C9" rays={s}><S>{!s && <Jungle f={f} />}<Branch y={1240} /><g opacity={!s && f > di - 6 ? 0.45 + 0.2 * Math.sin(f / 4) : 1}><G x={530} y={1246} s={1.12}><Chameleon f={f} c={s ? cs[j] : undefined} d={s ? cs[(j + 2) % 5] : undefined} mood={s ? 'happy' : 'calm'} puff={s ? 0.3 : 0} clip={s ? <path transform="translate(-20 -240) scale(1.7)" d="M 0 40 Q -70 -10 -40 -44 Q -14 -60 0 -26 Q 14 -60 40 -44 Q 70 -10 0 40 Z" fill="#fff" {...stroke} strokeWidth={8} /> : undefined} /></G></g></S>
-      <Head y={140} size={s ? 150 : 124} at={s ? fe - 8 : 0}>{s ? (f > fe - 8 ? <Yel>FEELINGS!</Yel> : <> </>) : <>not <Yel>hiding</Yel></>}</Head></Stage>
+      <Head y={140} size={s ? 150 : 124} at={s ? fe - 8 : 0}>{s ? (f > fe - 8 ? <Yel>MOOD RING</Yel> : <> </>) : <>not just <Yel>hiding</Yel></>}</Head></Stage>
   );
 };
 

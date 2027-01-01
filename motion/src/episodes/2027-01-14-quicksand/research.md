@@ -1,7 +1,9 @@
 # Can quicksand swallow you?
 
-STATUS (Dec 23): script, pictures and sounds are ready. The Liam voice is NOT recorded: ElevenLabs credits are used up until Dec 27 about 9:56 AM PT. timing.json is only an estimate.
-To finish: record the script in one take (Liam, eleven_v4), transcribe, `python3 motion/voice.py split 2027-01-14-quicksand take.mp3 words.json`, check the contact sheet, `python3 motion/build.py render 2027-01-14-quicksand`, then schedule. Sounds and music: /mnt/project-files/video-assets/2027-01-everyday-myths/quicksand-audio/ (copy into out/motion/2027-01-14-quicksand/).
+STATUS: done. Liam voice recorded Jan 1 2027, 63 s. Cover: EATEN ALIVE? (code-drawn, kit v2).
+
+## Hook
+1. In movies, quicksand swallows people whole. Real quicksand can't. (picked: the sinking man is on screen from frame 1) 2. Step in quicksand and you will stop right here. 3. Quicksand can't drown you. This can.
 
 ## Lessons from our last videos
 - Myth in the first line, answer within 5 seconds, one picture gag per scene.
@@ -13,7 +15,7 @@ To finish: record the script in one take (Liam, eleven_v4), transcribe, `python3
 - People cannot fully sink; beads as dense as a person sank no more than half: Khaldoun, Eiser, Wegdam, Bonn, "Liquefaction of quicksand under stress", Nature 437, 635 (2005): https://www.nature.com/articles/news050926-9
 - About 2 g/cm3 against about 1 for a person; stops around the waist; pulling a foot out at 1 cm per second needs about the force to lift a car: https://en.wikipedia.org/wiki/Quicksand and https://discovermagazine.com/environment/how-to-escape-from-quicksand
 - The real danger is being stuck when the tide comes in; moving the legs slowly lets water loosen the sand (same sources and https://livescience.com/9373-quicksand-myth-debunked-float-free.html).
-- "Lean back" is common rescue advice, but this search did not confirm it. Check it before recording.
+- Lean back to spread your weight, then wiggle the legs slowly (checked Jan 1 2027): https://www.sciencefocus.com/news/simple-trick-to-escape-quicksand and https://www.mentalfloss.com/article/51826/how-escape-quicksand
 
 These were read as search summaries; the sites cannot be opened from this environment.
 

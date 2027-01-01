@@ -74,6 +74,8 @@ Mark `[x]` when used, with the slug. Facts must still be checked against sources
 - [x] do ostriches bury their heads in the sand? (turning eggs in a ground nest; Pliny; lying flat; 43 mph; 2-inch eyes) (2027-01-11-ostrich-head-in-sand)
 - [x] is old window glass slowly melting? (1 nm in a billion years; spun crown glass came out uneven; some panes thick on top) (2027-01-12-old-glass-flow)
 - [x] what's really in a camel's hump? (fat, not water; hump flops when empty; up to 30 gallons in one go; heats up about 10 F before heavy sweating) (2027-01-13-camel-hump)
+- [x] can quicksand swallow you? (no: about twice as dense as you, you stop near the waist; being stuck when the tide returns is the danger; lean back, wiggle slowly) (2027-01-14-quicksand)
+- [x] why do chameleons change color? (signals and heat, not pattern copying; skin crystals close = blue, apart = yellow to red) (2027-01-15-chameleon-colors)
 
 ## Myth vs fact (use `SwapCards`: the myth gets crossed out, the real answer pops in)
 - [x] 7 "facts" everyone learned that are wrong (bulls & red, goldfish memory, ...) (2026-12-03-facts-you-learned-wrong)
