@@ -2188,6 +2188,89 @@
       "scheduled_for": "2027-01-17T08:07",
       "cover": "brand/covers/2027-01-15-chameleon-colors.jpg",
       "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=1155072757269414845"
+    },
+    {
+      "file": "videos/2026-12-31-build-a-safe.mp4",
+      "kind": "short",
+      "episode": "2026-12-31-build-a-safe",
+      "chapter": 0,
+      "title": "If you build a safe, don't forget the glass",
+      "sources": [
+        "https://brownsafe.com/estate-safes/protection-levels.html",
+        "https://deansafe.com/blogs/news/how-to-bolt-safe-to-floor",
+        "https://home.howstuffworks.com/home-improvement/household-safety/safecracking4.htm",
+        "https://patents.google.com/patent/US4901546",
+        "https://www.safeandvaultstore.com/blogs/news/glass-plate-relockers",
+        "https://gypsum.org/?p=11986"
+      ],
+      "status": "scheduled",
+      "style": "buildup",
+      "scheduled_for": "2026-12-29T14:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-784681828201969297",
+      "voice": "kokoro (swap to Liam after Dec 27)"
+    },
+    {
+      "file": "videos/2027-01-01-build-a-shopping-cart.mp4",
+      "kind": "short",
+      "episode": "2027-01-01-build-a-shopping-cart",
+      "chapter": 0,
+      "title": "If you build a shopping cart, don't forget the quarter",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sylvan_Goldman",
+        "https://en.wikipedia.org/wiki/Shopping_cart",
+        "https://si.edu/object/telescoping-shopping-cart:nmah_1194184",
+        "https://patents.google.com/patent/US2662775A/en",
+        "https://www.cpsc.gov/s3fs-public/5075_0.pdf",
+        "https://wweek.com/news/dr-know/2022/05/15/how-do-anti-theft-wheel-locks-on-shopping-carts-know-to-trip-at-the-edge-of-the-parking-lot",
+        "https://www.foodrepublic.com/1513106/why-aldi-quarter-unlock-carts/"
+      ],
+      "status": "scheduled",
+      "style": "buildup",
+      "scheduled_for": "2027-01-01T14:07:00-08:00",
+      "youtube_scheduled_for": "2027-01-01T07:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2182382117195827212",
+      "planner_youtube": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8773421687053635460",
+      "voice": "liam"
+    },
+    {
+      "file": "videos/2027-01-02-build-a-treadmill.mp4",
+      "kind": "short",
+      "episode": "2027-01-02-build-a-treadmill",
+      "chapter": 0,
+      "title": "If you build a treadmill, don't forget the red clip",
+      "sources": [
+        "https://krdo.com/news/2024/02/22/treadmills-cause-thousands-of-injuries-each-year-heres-how-to-use-one-safely/",
+        "https://en.wikipedia.org/wiki/Treadmill",
+        "https://www.manualslib.com/manual/740939/Spirit-1612275.html?page=29",
+        "https://www.johnsonfitness.com/blog/reviews-buying-guides/how-to-lubricate-a-treadmill/"
+      ],
+      "status": "scheduled",
+      "style": "buildup",
+      "scheduled_for": "2027-01-02T14:07:00-08:00",
+      "youtube_scheduled_for": "2027-01-02T07:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7352778091836883163",
+      "planner_youtube": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=59274405136845476",
+      "voice": "liam"
+    },
+    {
+      "file": "videos/2027-01-03-build-a-claw-machine.mp4",
+      "kind": "short",
+      "episode": "2027-01-03-build-a-claw-machine",
+      "chapter": 0,
+      "title": "If you build a claw machine, don't forget the weak grip",
+      "sources": [
+        "https://www.betson.com/wp-content/uploads/wpallimport/files/service-manuals/grab-n-win-60-merchandiser-crane-ice-service-manual.pdf",
+        "https://www.candymachines.com/Setting-Claw-Strength.aspx",
+        "https://www.smithsonianmag.com/smart-news/claw-machines-have-long-been-designed-steal-your-money-180955565/"
+      ],
+      "status": "scheduled",
+      "style": "buildup",
+      "scheduled_for": "2027-01-03T14:07:00-08:00",
+      "youtube_scheduled_for": "2027-01-03T07:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8318041750662956756",
+      "planner_youtube": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-4240264163849777786",
+      "voice": "liam",
+      "cover": "brand/covers/claw-machine.jpg"
     }
   ]
 }
