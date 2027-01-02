@@ -1,0 +1,11 @@
+[
+ {"id": "hook", "say": "Does water drain backwards in Australia? Two labs actually checked.", "sfx": [{"file": "flush3.wav", "gain": 0.55, "at": 0}]},
+ {"id": "idea", "say": "Blame the spinning planet. Earth spins, so things moving across it drift sideways. That's the Coriolis effect."},
+ {"id": "storm", "say": "And for giant storms, it's real. Hurricanes spin counterclockwise up north, and clockwise down south.", "sfx": [{"file": "gust.mp3", "gain": 0.6, "cue": "hurricanes", "at": -0.5}]},
+ {"id": "tiny", "say": "But a hurricane is hundreds of miles wide. In your sink, that sideways push is about ten million times weaker than gravity.", "ding": true},
+ {"id": "jets", "say": "So what spins your toilet? The little jets under the rim. Aim them the other way, and it swirls the other way. In any country.", "sfx": [{"file": "flush3.wav", "gain": 0.45, "cue": "jets", "at": -0.2}]},
+ {"id": "tank", "say": "But one scientist wouldn't let it go. In nineteen sixty two, Ascher Shapiro at MIT filled a six foot tank, covered it, and waited twenty four hours.", "sfx": [{"file": "pour3.wav", "gain": 0.5, "cue": "filled"}, {"file": "clock4.wav", "gain": 0.6, "cue": "waited"}]},
+ {"id": "plug", "say": "Then he pulled the plug. For twelve minutes, nothing. Then slowly, the water began to turn. Counterclockwise.", "drop": true, "sfx": [{"file": "plug.mp3", "gain": 0.8, "cue": "plug"}, {"file": "clock4.wav", "gain": 0.55, "cue": "twelve"}, {"file": "gurgle3.wav", "gain": 0.5, "cue": "slowly", "at": 0.2}]},
+ {"id": "sydney", "say": "Three years later, a team in Sydney, Australia tried the same thing. Theirs turned clockwise.", "sfx": [{"file": "gurgle3.wav", "gain": 0.5, "cue": "turned", "at": 0.2}]},
+ {"id": "end", "say": "So yes, water can drain backwards in Australia. Just don't wait for your toilet to do it.", "sfx": [{"file": "clock4.wav", "gain": 0.5, "cue": "wait"}, {"file": "flush3.wav", "gain": 0.7, "cue": "toilet", "at": 0.25}]}
+]
