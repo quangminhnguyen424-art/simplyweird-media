@@ -1,0 +1,14 @@
+[
+ {"id": "hook", "say": "Strap four fans to a tray, and you have a drone."},
+ {"id": "spin", "say": "But all four spin the same way, so the tray spins the other way. Surprise. You built a salad spinner."},
+ {"id": "counter", "say": "So you swap two for mirror-image fans. Two spin one way, two spin the other, and the twists cancel out. Those are counter-rotating props."},
+ {"id": "tip", "say": "But no two motors are exactly alike. One is always a tiny bit stronger. So it tips over, and flies straight into your couch."},
+ {"id": "chip", "say": "So in the middle goes a chip that feels every tilt, and corrects all four motors hundreds of times a second. That's the flight controller."},
+ {"id": "drift", "say": "Now it's perfectly level. But level isn't still. One breeze, and it slides away like soap on a wet counter."},
+ {"id": "gps", "say": "So you put a GPS on top. Wind shoves it off its spot, and it leans right back. That's position hold."},
+ {"id": "flow", "say": "But fly it indoors, and the roof blocks the satellites. So you point a camera at the floor. If the carpet moves, the drone knows it's drifting. That's optical flow. Same trick as your computer mouse."},
+ {"id": "home", "say": "Now back outside, it flies so well, you forget the battery. And it's three blocks away. So it remembers where it took off, and turns back while there's still enough power. That's return to home."},
+ {"id": "eyes", "say": "But the straight line home goes straight through a tree. So you give it two eyes up front. Two cameras see depth, just like yours, and it stops. That's obstacle sensing."},
+ {"id": "turn", "say": "But how do you turn it? No rudder. No steering wheel. Remember the salad spinner? Speed up the two that spin one way, slow down the other two, and it turns on purpose."},
+ {"id": "loop", "say": "The thing that ruined your first flight is now your steering wheel. And it all starts when you..."}
+]
