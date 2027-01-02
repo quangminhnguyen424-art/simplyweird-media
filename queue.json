@@ -1730,6 +1730,109 @@
       "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-2061155753271669104"
     },
     {
+      "file": "videos/2026-12-26-shuffle-never-existed.mp4",
+      "kind": "short",
+      "episode": "2026-12-26-shuffle-never-existed",
+      "chapter": 0,
+      "title": "Has your card shuffle ever existed before?",
+      "sources": [
+        "https://www.esquireme.com/news/card-shuffling",
+        "https://chrispiech.github.io/probabilityForComputerScientists/en/examples/random_shuffles",
+        "https://education.jlab.org/qa/mathatom_05.html",
+        "https://www.fnal.gov/pub/science/inquiring/questions/atoms.html",
+        "https://www.projecteuclid.org/euclid.aoap/1177005705",
+        "https://math.hmc.edu/funfacts/seven-shuffles/"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2026-12-26T14:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=-2064006803764592299"
+    },
+    {
+      "file": "videos/2026-12-27-birthday-twenty-three.mp4",
+      "kind": "short",
+      "episode": "2026-12-27-birthday-twenty-three",
+      "chapter": 0,
+      "title": "Why do 23 people share a birthday?",
+      "sources": [
+        "https://pi.math.cornell.edu/%7Emec/2008-2009/TianyiZheng/Birthday.html",
+        "https://longreads.com/2014/06/16/why-so-many-teams-at-the-world-cup-have-players-who-share-a-birthday/",
+        "https://www.thejournal.ie/article.php?id=1520495"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2026-12-27T14:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=7025904686535098611"
+    },
+    {
+      "file": "videos/2026-12-28-veins-look-blue.mp4",
+      "kind": "short",
+      "episode": "2026-12-28-veins-look-blue",
+      "chapter": 0,
+      "title": "Why do your veins look blue?",
+      "sources": [
+        "https://www.livescience.com/32212-if-blood-is-red-why-are-veins-blue.html",
+        "https://experts.mcmaster.ca/display/publication276400",
+        "https://www.spiedigitallibrary.org/journals/Journal-of-Biomedical-Optics/volume-23/issue-2/025001/Elucidating-the-contribution-of-Rayleigh-scattering-to-the-bluish-appearance/10.1117/1.JBO.23.2.025001.full",
+        "https://www.psy.ritsumei.ac.jp/akitaoka/ECVP2015.html",
+        "https://www.psy.ritsumei.ac.jp/akitaoka/veinillusion-explanation.html",
+        "https://www.nationalgeographic.com/animals/article/animal-blood-comes-in-a-rainbow-of-colors"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2026-12-28T14:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=4075837965384896194"
+    },
+    {
+      "file": "videos/2026-12-23-fold-paper-eight-times.mp4",
+      "kind": "short",
+      "episode": "2026-12-23-fold-paper-eight-times",
+      "chapter": 0,
+      "title": "How many times can you fold paper?",
+      "sources": [
+        "https://guinnessworldrecords.com/world-records/494571-most-times-to-fold-a-piece-of-paper",
+        "https://www.guinnessworldrecords.com/news/2025/10/how-many-times-can-you-actually-fold-a-piece-of-paper-student-busts-myth",
+        "https://www.mentalfloss.com/fun/how-many-times-can-you-fold-piece-paper"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2026-12-23T14:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=2390291119194128925"
+    },
+    {
+      "file": "videos/2026-12-24-water-drains-backwards.mp4",
+      "kind": "short",
+      "episode": "2026-12-24-water-drains-backwards",
+      "chapter": 0,
+      "title": "Does water drain backwards in Australia?",
+      "sources": [
+        "https://www.technologyreview.com/2012/10/24/183079/verifying-a-vortex/",
+        "https://www.nature.com/articles/2071084a0.pdf",
+        "https://theconversation.com/does-the-direction-water-rotates-down-the-drain-depend-on-which-hemisphere-youre-in-debunking-the-coriolis-effect-in-your-sink-208761",
+        "https://www.scientificamerican.com/article/can-somebody-finally-sett/"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2026-12-24T14:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=4839740327392854374"
+    },
+    {
+      "file": "videos/2026-12-25-ten-thousand-steps.mp4",
+      "kind": "short",
+      "episode": "2026-12-25-ten-thousand-steps",
+      "chapter": 0,
+      "title": "Do you really need 10,000 steps a day?",
+      "sources": [
+        "https://www.health.harvard.edu/blog/10000-steps-a-day-or-fewer-2019071117305",
+        "https://jamanetwork.com/journals/jamainternalmedicine/article-abstract/2734709",
+        "https://pubmed.ncbi.nlm.nih.gov/40713949/"
+      ],
+      "status": "scheduled",
+      "style": "classic",
+      "scheduled_for": "2026-12-25T14:07:00-08:00",
+      "planner": "https://app.metricool.com/planner/calendar?blogId=7906465&openWithPostUuid=8176411425814168990"
+    },
+    {
       "file": "videos/2026-12-26-goldfish-memory-myth.mp4",
       "kind": "short",
       "episode": "2026-12-26-goldfish-memory-myth",
