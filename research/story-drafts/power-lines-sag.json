@@ -1,0 +1,27 @@
+{
+ "title": "why do power lines droop on purpose?",
+ "format": "story (RUNBOOK 2S, research/models/story-format-playbook.md)",
+ "status": "draft: re-check facts on the day",
+ "meter": "a 'line tension' gauge top-left; red at both ends of the dial",
+ "scenes": [
+  {"id": "hook", "say": "Power lines droop between the towers, and that's on purpose.", "sfx_plan": ["electric hum", "wind"]},
+  {"id": "proof", "say": "Crews could pull them straight. They choose not to. Why leave a wire hanging?", "sfx_plan": ["winch ratchet", "question pop"]},
+  {"id": "role", "say": "You're the new line engineer. Your boss has one rule: my lines look sloppy. Make them straight. Inspection is Monday.", "sfx_plan": ["clipboard slap"]},
+  {"id": "tight", "say": "You crank every wire tight as a guitar string. The boss loves it. Then winter comes.", "sfx_plan": ["ratchet clicks", "guitar string twang", "icy wind"]},
+  {"id": "cold", "say": "Metal shrinks in the cold. A wire with no slack can't get shorter without pulling harder on everything it's tied to.", "sfx_plan": ["creaking cable", "gauge ticks fast"]},
+  {"id": "snap", "say": "The flatter a wire hangs, the harder it pulls. Pulled nearly flat, that pull climbs toward breaking. Ping.", "sfx_plan": ["loud metal snap", "sparks"]},
+  {"id": "loose", "say": "Boss says: \"Fine. Leave them loose.\" Now it's August, it's hot, and everyone's air conditioner is on.", "sfx_plan": ["air conditioners whirring", "cicadas"]},
+  {"id": "trees", "say": "This really happened. August fourteenth, two thousand three, in Ohio. Hot lines carrying heavy current sagged into trees and tripped off.", "sfx_plan": ["leaves rustle", "electric zap"]},
+  {"id": "blackout", "say": "A broken control room alarm hid the warnings. The failures cascaded, and about fifty five million people lost power.", "sfx_plan": ["power-down whine", "silence"]},
+  {"id": "stuck", "say": "Too tight, it snaps in the cold. Too loose, it hits the trees in the heat.", "sfx_plan": ["clock tick"]},
+  {"id": "hammock", "say": "At the park, your kid tries to pull a hammock perfectly flat. It won't go. The ropes just fight back harder.", "sfx_plan": ["rope creak", "kid grunt"]},
+  {"id": "look", "say": "You look at the hammock. You look at your wires.", "drop": true, "sfx_plan": ["lightbulb ding after half a second of silence"]},
+  {"id": "answer", "say": "So engineers pick the sag on purpose: enough slack for the coldest night, high enough for the hottest day, and the trees trimmed back.", "sfx_plan": ["calm electric hum", "chainsaw far off"]},
+  {"id": "punch", "say": "A power line isn't safe because it's tight. It's safe because it's loose by exactly the right amount.", "sfx_plan": ["final sting"]}
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Northeast_blackout_of_2003 (Aug 14, 2003; lines in Ohio sagged into trees as 'higher currents heated the lines'; alarm software race condition; about 55 million people)",
+  "Physics: a hanging wire's tension is roughly weight x span / (8 x sag), so tension grows sharply as sag goes to zero. Add a textbook or utility source for this and for cold contraction raising tension."
+ ],
+ "check_on_the_day": ["one utility or engineering source on sag design for hot and cold conditions", "keep the blackout cause honest: trees + heat + the alarm failure, not heat alone"]
+}

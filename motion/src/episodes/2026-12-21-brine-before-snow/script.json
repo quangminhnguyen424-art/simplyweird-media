@@ -1,0 +1,18 @@
+[
+ {"id": "hook", "say": "Your first day driving a brine truck. The road is bone dry.", "sfx": [{"file": "engine.mp3", "at": 0.0, "gain": 0.5}]},
+ {"id": "gus", "say": "This is Gus. Thirty winters plowing roads, and he always packs a frying pan. His one rule: snow never touches bare road.", "sfx": [{"file": "pan.mp3", "at": 3.2, "gain": 0.6}]},
+ {"id": "job", "say": "Snow is coming at four A.M. And Gus wants you out right now, in the sunshine, spraying salt water on the road.", "sfx": [{"file": "spray.mp3", "at": 3.6, "gain": 0.6}]},
+ {"id": "honk", "say": "Drivers honk at you. Who wets a road before it freezes?", "sfx": [{"file": "honk.mp3", "at": 0.1, "gain": 0.7}]},
+ {"id": "instinct", "say": "Why not just wait, you ask, and throw rock salt on the snow later?"},
+ {"id": "bounce", "say": "Gus tosses a handful of dry salt on the road. It bounces. A car drives by, and half of it is gone.", "sfx": [{"file": "scatter.mp3", "at": 1.6, "gain": 0.7}, {"file": "carpass.mp3", "at": 3.4, "gain": 0.6}]},
+ {"id": "dissolve", "say": "And dry salt can't melt anything yet. It has to dissolve in water first. Brine already did that. It's about twenty-three percent salt.", "ding": true},
+ {"id": "stripes", "say": "So you spray it in stripes. It dries into those weird white lines you've seen on highways. Now the road is ready.", "sfx": [{"file": "spray.mp3", "at": 0.3, "gain": 0.5}]},
+ {"id": "pan", "say": "At lunch, Gus wipes oil on his pan before he cracks an egg. Weird guy.", "sfx": [{"file": "egg.mp3", "at": 2.4, "gain": 0.7}]},
+ {"id": "snow", "say": "Four A.M. The snow starts.", "sfx": [{"file": "wind.mp3", "at": 0.0, "gain": 0.5}], "drop": true},
+ {"id": "bond", "say": "On bare road, tires pack the first snow down, and it freezes right onto the pavement. Like glue. Now it's a fight.", "sfx": [{"file": "ice.mp3", "at": 3.0, "gain": 0.7}]},
+ {"id": "slush", "say": "But on your road, the first flakes land on salt. They turn to slush instead of ice. Nothing can stick.", "ding": true},
+ {"id": "plow", "say": "The plow comes through, and the snow slides off in one pass.", "sfx": [{"file": "plow.mp3", "at": 0.6, "gain": 0.7}]},
+ {"id": "other", "say": "On roads nobody pretreated, crews pour on way more salt to break ice that's already stuck. In North Carolina, brine treats a lane mile for about six dollars. Rock salt costs about fourteen.", "sfx": [{"file": "cash.mp3", "at": 7.5, "gain": 0.6}]},
+ {"id": "payoff", "say": "Back at the yard, Gus fries an egg. It slides right off. Grease the pan first, rookie.", "sfx": [{"file": "sizzle.mp3", "at": 0.3, "gain": 0.5}, {"file": "slide.mp3", "at": 2.4, "gain": 0.7}]},
+ {"id": "end", "say": "Salt after the snow has to fight the ice. Brine before the snow means the ice never gets a grip. Would you have waited?"}
+]

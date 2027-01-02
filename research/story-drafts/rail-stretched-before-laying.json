@@ -1,0 +1,30 @@
+{
+ "title": "why do railways stretch their rails before bolting them down?",
+ "format": "story (RUNBOOK 2S; derail-model twists: answer planted early, parallel everyday thread, named deadline)",
+ "status": "draft: re-check facts on the day",
+ "meter": "a rail thermometer top-left with a red 'buckle' line and a blue 'snap' line",
+ "planted_object": "a big rusty jack with hoses lying in the tool shed (a hydraulic rail tensor), called 'that giant nutcracker'",
+ "everyday_thread": "the boss's daughter fitting a fitted bed sheet: too loose it bunches, so she stretches it before hooking the corners",
+ "scenes": [
+  {"id": "hook", "say": "This track crew stretches steel rails like rubber bands before they bolt them down.", "sfx_plan": ["hydraulic pump whine", "steel groan"]},
+  {"id": "proof", "say": "Modern rails are welded into one piece for miles. No gaps. So why pull on them first?", "sfx_plan": ["welding crackle"]},
+  {"id": "role", "say": "Your first summer on the track gang. In the shed sits a rusty jack with hoses. The guys call it the giant nutcracker. Nobody uses it.", "sfx_plan": ["shed door creak", "metal clunk"]},
+  {"id": "job", "say": "The boss has one rule: the new line opens on the Fourth of July. Smooth, no gaps, no clack.", "sfx_plan": ["clipboard slap"]},
+  {"id": "sheet", "say": "At lunch, her daughter fights a fitted sheet. Every time she hooks one corner, the other pops off.", "sfx_plan": ["fabric snap", "kid groan"]},
+  {"id": "april", "say": "It's a cool April morning. You weld the rail into one long piece and clamp it down. Perfect.", "sfx_plan": ["weld crackle", "clamp clicks"]},
+  {"id": "kink", "say": "Then July. Steel grows when it heats up, and a mile of rail has nowhere to go. It bends sideways. Railways call it a sun kink.", "drop": false, "sfx_plan": ["cicadas", "loud steel bang", "gauge ticks fast"]},
+  {"id": "cold", "say": "Boss says: \"Then lay it on the hottest day.\" So you do. But in January, cold steel shrinks and pulls. A weld cracks open.", "sfx_plan": ["icy wind", "sharp crack"]},
+  {"id": "stuck", "say": "Laid cool, it buckles in summer. Laid hot, it snaps in winter. And the inspector comes Friday.", "sfx_plan": ["clock tick"]},
+  {"id": "stretch", "say": "Your boss's daughter gives up, grabs the sheet, stretches it tight first, then hooks all four corners. It stays.", "sfx_plan": ["fabric stretch", "kid cheer"]},
+  {"id": "look", "say": "You look at the sheet. You look at the nutcracker in the shed.", "drop": true, "sfx_plan": ["lightbulb ding after half a second of silence"]},
+  {"id": "answer", "say": "It's a rail tensor. On a cool day it pulls the rail longer, as long as it would be on a warm day, and then you clamp it.", "sfx_plan": ["hydraulic whine", "clamp clicks"]},
+  {"id": "why", "say": "Now the rail feels no push at that warm temperature. Summer pushes a little, winter pulls a little, and neither wins.", "sfx_plan": ["calm rail hum"]},
+  {"id": "today", "say": "Real railways do this. In Britain, rails are set for about twenty seven degrees Celsius. In the US, often thirty five to forty three.", "sfx_plan": ["train passing smoothly"]},
+  {"id": "punch", "say": "You don't stop a rail from moving by holding it still. You stop it by stretching it first.", "sfx_plan": ["final sting"]}
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Rail_stressing (rail stretched with hydraulic tensors or heated to stress-free temperature before clamping; UK 27 C 'the mean summer rail temperature'; US 35-43 C; heat -> compressive stress, buckling 'sun kink'; cold -> tensile stress can fracture steel)",
+  "https://en.wikipedia.org/wiki/Thermal_expansion (railways need expansion allowance to avoid sun kink)"
+ ],
+ "check_on_the_day": ["second source for neutral temperature numbers (an FRA or railway engineering page)", "'cracked weld in cold' should say 'can fracture', not 'always'"]
+}

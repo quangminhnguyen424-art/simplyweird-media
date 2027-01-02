@@ -1,0 +1,28 @@
+{
+ "title": "why do bridges have gaps in the road?",
+ "format": "story (RUNBOOK 2S, research/models/story-format-playbook.md)",
+ "status": "draft: re-check facts on the day",
+ "meter": "a thermometer top-left with a red 'stress' arc beside it",
+ "scenes": [
+  {"id": "hook", "say": "This bridge has a crack across the road, and the engineers put it there.", "sfx_plan": ["car tires thump-thump over a joint"]},
+  {"id": "proof", "say": "Every big bridge has these metal teeth in the road. Your car goes bump-bump. So why not just make it smooth?", "sfx_plan": ["two thumps", "question pop"]},
+  {"id": "role", "say": "You're the new bridge engineer. The mayor has one rule: no bumps on my bridge. Ribbon cutting is in July.", "sfx_plan": ["crowd murmur", "scissors snip"]},
+  {"id": "solid", "say": "So you pour one perfect deck, wall to wall, no gaps. Smooth as glass. The mayor drives across and smiles.", "sfx_plan": ["smooth car whoosh", "car horn toot"]},
+  {"id": "heat", "say": "Then summer. Steel and concrete grow when they warm up. About twelve millionths of their length for every degree.", "sfx_plan": ["cicadas", "metal creak"]},
+  {"id": "math", "say": "Sounds like nothing. But a one kilometer deck that warms by forty degrees grows about half a meter. And it has nowhere to go.", "sfx_plan": ["deep groan", "gauge ticks"]},
+  {"id": "buckle", "say": "Railways have a name for this: sun kink. On a hot day, steel rails can bend sideways. Your deck pushes on the walls just as hard.", "sfx_plan": ["loud metal crack", "rumble"]},
+  {"id": "stronger", "say": "Mayor says: \"Use stronger steel.\" Stronger steel still grows. Now it just pushes harder. And a heat wave hits.", "sfx_plan": ["heat shimmer hum", "tick speeding up"]},
+  {"id": "jar", "say": "At home, the pickle jar won't open. Your grandma runs the lid under hot water. Pop.", "sfx_plan": ["tap water running", "lid pop"]},
+  {"id": "look", "say": "The lid grew. You look at the jar. You look at your bridge.", "drop": true, "sfx_plan": ["lightbulb ding after half a second of silence"]},
+  {"id": "joint", "say": "So you cut the deck and give it room: steel teeth that slide in and out like fingers, and bearings that let the ends roll.", "sfx_plan": ["metal fingers sliding", "soft click"]},
+  {"id": "today", "say": "That bump-bump is the gap. Wider in winter, tighter in summer. Every big bridge does it.", "sfx_plan": ["two thumps", "calm traffic"]},
+  {"id": "punch", "say": "A bridge doesn't stay strong by holding still. It stays strong by having room to grow.", "sfx_plan": ["final sting"]}
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Thermal_expansion (steel 11-13 x 10^-6 per K, concrete 12 x 10^-6 per K; 'Large structures such as railways and bridges need expansion joints ... to avoid sun kink')",
+  "Computed: 12 x 10^-6 x 1,000 m x 40 K = 0.48 m ('about half a meter'). Recompute on the day.",
+  "https://practical.engineering/blog/2018/8/1/why-do-bridges-move (restrained structures: thermal forces 'would probably lead to failure'; sun kink buckles rail)",
+  "https://azdot.gov/blog-article/expansion-joints-give-bridges-room-breathe (joints let concrete expand and contract without cracking; bump felt more in winter)"
+ ],
+ "check_on_the_day": ["finger joints and bridge bearings: one more source (a DOT manual) for 'teeth that slide' and 'ends roll'", "the jar-lid trick (metal lid expands more than glass) needs one source"]
+}

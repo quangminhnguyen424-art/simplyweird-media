@@ -1,0 +1,16 @@
+[
+ {"id": "hook", "say": "Your first day driving a dump truck. Two of your wheels are floating.", "sfx": [{"file": "engine.mp3", "at": 0.0, "gain": 0.5}]},
+ {"id": "gus", "say": "This is Gus. Twenty years hauling gravel, and he wears snowshoes everywhere. Even in July. His one rule: never let one tire carry too much.", "sfx": [{"file": "crunch.mp3", "at": 3.0, "gain": 0.6}]},
+ {"id": "empty", "say": "The truck is empty this morning. So Gus flips a switch, and a whole axle lifts off the road.", "sfx": [{"file": "click.mp3", "at": 3.6, "gain": 0.7}, {"file": "air.mp3", "at": 4.0, "gain": 0.7}]},
+ {"id": "whyup", "say": "Empty, those extra tires are just along for the ride. Lifting them means less rubber dragging on the road, and less tire wear."},
+ {"id": "turn", "say": "And in a tight turn, a fixed extra axle can't steer. Its tires get dragged sideways, scrubbing rubber and tearing at the asphalt.", "sfx": [{"file": "screech.mp3", "at": 2.5, "gain": 0.6}]},
+ {"id": "load", "say": "Then you reach the quarry. Twenty tons of gravel crash into the back.", "sfx": [{"file": "gravel.mp3", "at": 1.6, "gain": 0.8}]},
+ {"id": "instinct", "say": "Gus says, lower the axle. You ask why. The engine has plenty of power to pull it."},
+ {"id": "law", "say": "Power isn't the problem. The road is. Federal law lets a single axle carry twenty thousand pounds. The whole truck, eighty thousand.", "ding": true},
+ {"id": "fourth", "say": "Because road damage grows with the fourth power of the weight on each axle. Put twice the weight on one axle, and it does sixteen times the damage.", "sfx": [{"file": "crack.mp3", "at": 6.0, "gain": 0.7}], "drop": true},
+ {"id": "lower", "say": "So you drop the axle. The same load spreads over more tires, and each one presses lighter.", "sfx": [{"file": "air.mp3", "at": 1.0, "gain": 0.7}], "ding": true},
+ {"id": "scale", "say": "Down the road, a weigh station. Every axle under the limit. You roll right through.", "sfx": [{"file": "beep.mp3", "at": 2.6, "gain": 0.6}]},
+ {"id": "cheat", "say": "Some drivers keep the axle up to save their tires. That overloads the other axles, and the road pays for it."},
+ {"id": "payoff", "say": "Back at the yard, it rained. You sink to your ankles in mud. Gus walks right over it in his snowshoes. Spread the load, rookie.", "sfx": [{"file": "squelch.mp3", "at": 2.2, "gain": 0.7}, {"file": "crunch.mp3", "at": 4.4, "gain": 0.6}]},
+ {"id": "end", "say": "Empty, fewer wheels save the tires. Full, more wheels save the road. Ever spotted a truck with its wheels in the air?"}
+]
