@@ -1,0 +1,13 @@
+{
+ "_": "name: {from: file in sfx/SLUG/, a/d: cut start/length in s, rate: speed, rev: reversed, in/out: fades, at: seconds to the hit}",
+ "clunk": {"from": "latch", "d": 0.8}, "thud": {"from": "bodyfall", "a": 0, "d": 0.8}, "ding": {"from": "ding", "d": 1.4},
+ "whoosh": {"from": "whoosh", "a": 0.1, "d": 1.0}, "zip": {"from": "whoosh", "a": 1.4, "d": 0.8, "rate": 1.4},
+ "whee": {"from": "whee"}, "rewind": {"from": "rewind", "d": 1.2}, "whirl": {"from": "whirl", "d": 1.4, "out": 0.3, "at": 0},
+ "scream": {"from": "scream", "d": 1.6, "out": 0.4}, "stamp": {"from": "stamp"},
+ "wind": {"from": "wind", "a": 100, "d": 3, "in": 0.3, "out": 0.9, "at": 0},
+ "motorup": {"from": "servo", "a": 0.5, "d": 1.8, "glide": [0.6, 1.6], "in": 0.08, "out": 0.4, "at": 0},
+ "motordown": {"from": "servo", "a": 0.5, "d": 2.2, "glide": [1.3, 0.35], "in": 0.05, "out": 0.6, "at": 0},
+ "sputter": {"from": "sputter", "a": 0.4, "d": 2.6, "out": 0.4, "at": 0},
+ "fall": {"from": "fall", "at": 0}, "flutter": {"from": "flutter", "a": 0.2, "d": 2.4, "out": 0.3, "at": 0},
+ "ratchet": {"from": "ratchet", "a": 0.15, "d": 1.4, "at": 0.05}, "chop": {"from": "chop"}, "whir": {"from": "servo", "d": 5.5}, "ticks": {"from": "freehub", "a": 11, "d": 6.4}
+}

@@ -1,0 +1,11 @@
+{
+ "_": "name: {from: file in sfx/SLUG/, a/d: cut start/length in s, rate: speed, rev: reversed, in/out: fades, at: seconds to the hit}",
+ "clunk": {"from": "latch", "a": 0.15, "d": 0.6}, "thud": {"from": "snowfall", "a": 0.45, "d": 0.9}, "ding": {"from": "ding", "d": 1.3},
+ "whoosh": {"from": "whoosh", "a": 0.1, "d": 1.0}, "zip": {"from": "whoosh", "a": 1.4, "d": 0.8, "rate": 1.4},
+ "whee": {"from": "whee", "a": 0.9, "d": 1.3, "at": 0}, "rewind": {"from": "rewind", "d": 1.2}, "scream": {"from": "scream"}, "stamp": {"from": "stamp"},
+ "wind": {"from": "wind", "a": 3.2, "d": 3, "in": 0.3, "out": 0.9, "at": 0},
+ "motorup": {"from": "servo", "a": 0.1, "d": 1.6, "out": 0.4, "at": 0}, "motordown": {"from": "shutdown", "d": 1.4, "out": 0.5, "at": 0},
+ "sputter": {"from": "sputter", "d": 1.4, "out": 0.3, "at": 0}, "squeak": {"from": "squeak", "a": 0.05, "d": 0.5},
+ "ratchet": {"from": "ratchet", "a": 0.15, "d": 1.4, "at": 0.05},
+ "whir": {"from": "servo", "a": 1.0, "d": 2.6}, "ticks": {"from": "freehub", "a": 0, "d": 6}, "engine": {"from": "diesel"}
+}
