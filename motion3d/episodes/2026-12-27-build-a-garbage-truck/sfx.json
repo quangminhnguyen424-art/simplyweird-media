@@ -1,0 +1,6 @@
+{
+ "bags": {"from": "bag", "d": 0.6}, "hydraulic": {"from": "truck", "a": 50.6, "d": 1.9, "in": 0.1, "out": 0.4}, "crunch": {"from": "junk", "a": 5.9, "d": 1.1, "out": 0.4}, "clang": {"from": "clang", "a": 5.7, "d": 1.0, "rate": 0.85}, "clank": {"from": "clang", "a": 5.7, "d": 0.4, "rate": 1.5}, "clunkm": {"from": "clang", "a": 0.05, "d": 0.45, "rate": 1.2},
+ "dumpload": {"from": "dump", "a": 8.4, "d": 3.0, "in": 0.05, "out": 0.8, "at": 0.1}, "fire": {"from": "fire", "a": 0.5, "d": 24}, "flies": {"from": "fly", "a": 1.8, "d": 1.1, "in": 0.05, "out": 0.2}, "brushbuzz": {"from": "brush", "a": 2.6, "d": 1.2, "in": 0.03, "out": 0.15}, "ignite": {"from": "ignite"}, "spark": {"from": "fire", "a": 1.0, "d": 0.4, "rate": 1.8},
+ "engine": {"from": "engine", "a": 40, "d": 20}, "squish": {"from": "squish", "d": 0.5}, "gulls": {"from": "gulls", "a": 6.7, "d": 1.8, "in": 0.1, "out": 0.5, "at": 0.1}, "carpass": {"from": "carpass", "a": 1.6, "d": 1.6, "in": 0.05, "out": 0.4}, "hose": {"from": "hose", "a": 1, "d": 1.4, "in": 0.05, "out": 0.4, "at": 0.05}, "airbrake": {"from": "airbrake", "a": 0.0, "d": 1.2, "out": 0.3},
+ "thud": {"from": "bag", "d": 0.4, "rate": 0.6}, "boom": {"from": "clang", "a": 5.7, "d": 1.0, "rate": 0.4}, "ding": {"from": "ding", "d": 1.6}, "musicA": {"from": "musicA"}
+}
