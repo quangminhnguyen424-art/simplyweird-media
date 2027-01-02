@@ -1,0 +1,226 @@
+[
+ {
+  "id": "hook",
+  "say": "You just moved two hundred and thirty miles. Sitting still.",
+  "sfx": [
+   {
+    "file": "zoom.wav",
+    "gain": 0.9,
+    "at": 0.1
+   },
+   {
+    "file": "pop.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "Sitting"
+   }
+  ]
+ },
+ {
+  "id": "second",
+  "say": "That was one second. Here's another. Two hundred and thirty more.",
+  "sfx": [
+   {
+    "file": "ding.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "one"
+   },
+   {
+    "file": "zoom.wav",
+    "gain": 0.8,
+    "at": -0.2,
+    "cue": "another"
+   }
+  ]
+ },
+ {
+  "id": "spin",
+  "say": "Start small. At the equator, Earth spins at a thousand miles an hour. That's faster than an airliner.",
+  "sfx": [
+   {
+    "file": "whoosh.wav",
+    "gain": 0.7,
+    "at": 0,
+    "cue": "spins"
+   },
+   {
+    "file": "zoom.wav",
+    "gain": 0.6,
+    "at": -0.4,
+    "cue": "faster"
+   }
+  ]
+ },
+ {
+  "id": "orbit",
+  "say": "Meanwhile, Earth circles the sun at sixty-seven thousand miles an hour. That's New York to Los Angeles in about two minutes.",
+  "sfx": [
+   {
+    "file": "hum.wav",
+    "gain": 0.5,
+    "at": 0
+   },
+   {
+    "file": "whoosh.wav",
+    "gain": 0.7,
+    "at": 0,
+    "cue": "New"
+   },
+   {
+    "file": "ding.wav",
+    "gain": 0.6,
+    "at": -0.1,
+    "cue": "minutes"
+   }
+  ]
+ },
+ {
+  "id": "galaxy",
+  "say": "And the sun races around the galaxy at half a million miles an hour. We're basically luggage.",
+  "sfx": [
+   {
+    "file": "zoom.wav",
+    "gain": 0.7,
+    "at": 0.2
+   },
+   {
+    "file": "thud.wav",
+    "gain": 0.8,
+    "at": -0.05,
+    "cue": "luggage"
+   }
+  ]
+ },
+ {
+  "id": "lap",
+  "say": "One lap takes about two hundred and thirty million years. Last time we were here, dinosaurs were just getting started.",
+  "sfx": [
+   {
+    "file": "tick.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "takes"
+   },
+   {
+    "file": "roar.wav",
+    "gain": 0.9,
+    "at": -0.05,
+    "cue": "dinosaurs"
+   }
+  ]
+ },
+ {
+  "id": "light",
+  "say": "Now measure us against the oldest light in the universe. Over eight hundred thousand miles an hour.",
+  "sfx": [
+   {
+    "file": "hum.wav",
+    "gain": 0.6,
+    "at": 0
+   },
+   {
+    "file": "sparkle.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "oldest"
+   },
+   {
+    "file": "slam.wav",
+    "gain": 0.7,
+    "at": -0.05,
+    "cue": "eight"
+   }
+  ]
+ },
+ {
+  "id": "sleep",
+  "say": "Slept eight hours last night? You traveled more than six million miles. In pajamas.",
+  "sfx": [
+   {
+    "file": "snore.wav",
+    "gain": 0.8,
+    "at": 0
+   },
+   {
+    "file": "zoom.wav",
+    "gain": 0.7,
+    "at": -0.3,
+    "cue": "traveled"
+   },
+   {
+    "file": "boing.wav",
+    "gain": 0.6,
+    "at": -0.05,
+    "cue": "pajamas"
+   }
+  ]
+ },
+ {
+  "id": "feel",
+  "say": "So why don't you feel it? Because you don't feel speed. You feel changes in speed, and these are incredibly gentle.",
+  "sfx": [
+   {
+    "file": "whoosh.wav",
+    "gain": 0.4,
+    "at": 0,
+    "cue": "speed"
+   },
+   {
+    "file": "slam.wav",
+    "gain": 0.6,
+    "at": -0.05,
+    "cue": "changes"
+   },
+   {
+    "file": "hum.wav",
+    "gain": 0.4,
+    "at": 0,
+    "cue": "incredibly"
+   }
+  ]
+ },
+ {
+  "id": "spot",
+  "say": "Remember where you started this video? You're about thirteen thousand miles from there.",
+  "sfx": [
+   {
+    "file": "pop.wav",
+    "gain": 0.7,
+    "at": 0,
+    "cue": "started"
+   },
+   {
+    "file": "stretch.wav",
+    "gain": 0.7,
+    "at": -0.3,
+    "cue": "thirteen"
+   }
+  ]
+ },
+ {
+  "id": "end",
+  "say": "So next time someone calls you lazy, show them your mileage.",
+  "sfx": [
+   {
+    "file": "boing.wav",
+    "gain": 0.5,
+    "at": -0.05,
+    "cue": "lazy"
+   },
+   {
+    "file": "tick.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "show"
+   },
+   {
+    "file": "register.wav",
+    "gain": 0.6,
+    "at": 0.2,
+    "cue": "mileage"
+   }
+  ],
+  "tail": 12
+ }
+]

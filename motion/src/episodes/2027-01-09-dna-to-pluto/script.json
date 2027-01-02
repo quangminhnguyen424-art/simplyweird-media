@@ -1,0 +1,244 @@
+[
+ {
+  "id": "hook",
+  "say": "Your DNA could reach Pluto. All of it, unrolled and tied end to end.",
+  "sfx": [
+   {
+    "file": "zoom.wav",
+    "gain": 0.8,
+    "at": 0.0
+   },
+   {
+    "file": "ding.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "Pluto"
+   },
+   {
+    "file": "stretch.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "unrolled"
+   }
+  ]
+ },
+ {
+  "id": "cell",
+  "say": "One tiny cell holds about six and a half feet of it. That's taller than most dads.",
+  "sfx": [
+   {
+    "file": "pop.wav",
+    "gain": 0.7,
+    "at": 0.1
+   },
+   {
+    "file": "stretch.wav",
+    "gain": 0.8,
+    "at": -0.2,
+    "cue": "six"
+   },
+   {
+    "file": "boing.wav",
+    "gain": 0.6,
+    "at": -0.05,
+    "cue": "dads"
+   }
+  ]
+ },
+ {
+  "id": "ball",
+  "say": "And it's packed in a speck ten times thinner than a hair. That's like stuffing fourteen miles of thread into a tennis ball.",
+  "sfx": [
+   {
+    "file": "zoom.wav",
+    "gain": 0.5,
+    "at": 0.1
+   },
+   {
+    "file": "stretch.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "stuffing"
+   },
+   {
+    "file": "spring.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "tennis"
+   }
+  ]
+ },
+ {
+  "id": "coil",
+  "say": "The trick? It wraps around tiny spools, then coils up again, and again.",
+  "sfx": [
+   {
+    "file": "whoosh.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "wraps"
+   },
+   {
+    "file": "spring.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "coils"
+   },
+   {
+    "file": "spring.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "again",
+    "nth": 1
+   }
+  ]
+ },
+ {
+  "id": "catch",
+  "say": "One catch. Most of your cells have no DNA at all. Red blood cells throw theirs out to make room for oxygen.",
+  "sfx": [
+   {
+    "file": "slam.wav",
+    "gain": 0.8,
+    "at": 0.05
+   },
+   {
+    "file": "pop.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "no"
+   },
+   {
+    "file": "eject.wav",
+    "gain": 0.9,
+    "at": 0.05,
+    "cue": "throw"
+   }
+  ]
+ },
+ {
+  "id": "count",
+  "say": "But roughly three trillion cells kept theirs. Multiply that by six and a half feet.",
+  "sfx": [
+   {
+    "file": "tick.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "three"
+   },
+   {
+    "file": "slam.wav",
+    "gain": 0.5,
+    "at": -0.05,
+    "cue": "Multiply"
+   }
+  ]
+ },
+ {
+  "id": "pluto",
+  "say": "That's three point seven billion miles. The average distance from the sun to Pluto.",
+  "sfx": [
+   {
+    "file": "zoom.wav",
+    "gain": 0.8,
+    "at": 0.0
+   },
+   {
+    "file": "sparkle.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "sun"
+   },
+   {
+    "file": "ding.wav",
+    "gain": 0.7,
+    "at": 0,
+    "cue": "Pluto"
+   }
+  ]
+ },
+ {
+  "id": "light",
+  "say": "Even light needs five and a half hours to make that trip.",
+  "sfx": [
+   {
+    "file": "whoosh.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "light"
+   },
+   {
+    "file": "tick.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "five"
+   }
+  ]
+ },
+ {
+  "id": "weigh",
+  "say": "And all that thread weighs less than four quarters.",
+  "sfx": [
+   {
+    "file": "thud.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "weighs"
+   },
+   {
+    "file": "coins.wav",
+    "gain": 0.8,
+    "at": 0,
+    "cue": "four"
+   }
+  ]
+ },
+ {
+  "id": "nickel",
+  "say": "Now line up the tiny differences between you and a stranger. In each cell, that's roughly as long as a nickel is thick.",
+  "sfx": [
+   {
+    "file": "tick.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "tiny"
+   },
+   {
+    "file": "whoosh.wav",
+    "gain": 0.4,
+    "at": 0,
+    "cue": "stranger"
+   },
+   {
+    "file": "ding.wav",
+    "gain": 0.8,
+    "at": 0,
+    "cue": "nickel"
+   }
+  ]
+ },
+ {
+  "id": "end",
+  "say": "Six and a half feet of instructions. One nickel of differences. And somehow, you're you.",
+  "sfx": [
+   {
+    "file": "stretch.wav",
+    "gain": 0.5,
+    "at": 0
+   },
+   {
+    "file": "coins.wav",
+    "gain": 0.4,
+    "at": 0,
+    "cue": "nickel"
+   },
+   {
+    "file": "sparkle.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "somehow"
+   }
+  ],
+  "tail": 12
+ }
+]

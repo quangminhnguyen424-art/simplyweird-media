@@ -1,0 +1,277 @@
+[
+ {
+  "id": "hook",
+  "say": "Every human alive could fit in one box. And it's embarrassingly small.",
+  "sfx": [
+   {
+    "file": "crowd.mp3",
+    "gain": 0.35,
+    "at": 0
+   },
+   {
+    "file": "lid.mp3",
+    "gain": 0.9,
+    "cue": "box",
+    "at": 0.05
+   },
+   {
+    "file": "pop.mp3",
+    "gain": 0.7,
+    "cue": "small",
+    "at": -0.1
+   }
+  ]
+ },
+ {
+  "id": "guess",
+  "say": "There are over eight billion of us. So how big a box? A city? A state? A whole country?",
+  "sfx": [
+   {
+    "file": "crowd.mp3",
+    "gain": 0.4,
+    "at": 0
+   },
+   {
+    "file": "pop.mp3",
+    "gain": 0.7,
+    "cue": "city",
+    "at": -0.1
+   },
+   {
+    "file": "pop.mp3",
+    "gain": 0.8,
+    "cue": "state",
+    "at": -0.1
+   },
+   {
+    "file": "pop.mp3",
+    "gain": 0.9,
+    "cue": "country",
+    "at": -0.15
+   }
+  ]
+ },
+ {
+  "id": "box",
+  "say": "Nope. Pack us in with no gaps, and it's a cube about half a mile wide.",
+  "sfx": [
+   {
+    "file": "slam.mp3",
+    "gain": 0.8,
+    "at": 0
+   },
+   {
+    "file": "squeeze.mp3",
+    "gain": 0.6,
+    "cue": "Pack",
+    "at": 0.1
+   },
+   {
+    "file": "thud.mp3",
+    "gain": 0.7,
+    "cue": "cube",
+    "at": -0.1
+   },
+   {
+    "file": "pop.mp3",
+    "gain": 0.6,
+    "cue": "half",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "id": "tower",
+  "say": "That's all of humanity, and it's shorter than the tallest building on Earth.",
+  "sfx": [
+   {
+    "file": "thud.mp3",
+    "gain": 0.6,
+    "at": 0.05
+   },
+   {
+    "file": "slam.mp3",
+    "gain": 0.4,
+    "cue": "shorter",
+    "at": -0.2
+   },
+   {
+    "file": "pop.mp3",
+    "gain": 0.6,
+    "cue": "tallest",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "id": "canyon",
+  "say": "Put it in the Grand Canyon, and it doesn't even reach the rim. You'd need about eight thousand more to fill it up.",
+  "sfx": [
+   {
+    "file": "canyon.mp3",
+    "gain": 0.6,
+    "at": 0
+   },
+   {
+    "file": "thud.mp3",
+    "gain": 1,
+    "cue": "Grand",
+    "at": 0.25
+   },
+   {
+    "file": "tick.mp3",
+    "gain": 0.6,
+    "cue": "eight",
+    "at": -0.1
+   }
+  ]
+ },
+ {
+  "id": "ocean",
+  "say": "Drop everybody in the ocean, and the water rises about a fiftieth of a hair.",
+  "sfx": [
+   {
+    "file": "splash.mp3",
+    "gain": 0.9,
+    "cue": "ocean",
+    "at": -0.05
+   },
+   {
+    "file": "pop.mp3",
+    "gain": 0.6,
+    "cue": "fiftieth",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "id": "line",
+  "say": "Okay, start loading. One person every second. That takes about two hundred and sixty years.",
+  "sfx": [
+   {
+    "file": "lid.mp3",
+    "gain": 0.5,
+    "at": 0
+   },
+   {
+    "file": "tick.mp3",
+    "gain": 0.7,
+    "cue": "One",
+    "at": 0
+   },
+   {
+    "file": "crowd.mp3",
+    "gain": 0.3,
+    "cue": "takes",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "id": "babies",
+  "say": "Except every second, four babies are born, and two people die. So the line actually gets longer.",
+  "sfx": [
+   {
+    "file": "pop.mp3",
+    "gain": 0.6,
+    "at": 0.1
+   },
+   {
+    "file": "baby.mp3",
+    "gain": 0.6,
+    "cue": "four",
+    "at": 0
+   },
+   {
+    "file": "crowd.mp3",
+    "gain": 0.4,
+    "cue": "line",
+    "at": 0
+   }
+  ]
+ },
+ {
+  "id": "atoms",
+  "say": "Now it gets weird. Squeeze us until we're as dense as the center of an atom. All of us fit in a sugar cube.",
+  "sfx": [
+   {
+    "file": "slam.mp3",
+    "gain": 0.6,
+    "cue": "Squeeze",
+    "at": 0.05
+   },
+   {
+    "file": "squeeze.mp3",
+    "gain": 0.7,
+    "cue": "Squeeze",
+    "at": 0.25
+   },
+   {
+    "file": "suck.mp3",
+    "gain": 0.6,
+    "cue": "All",
+    "at": -0.1
+   },
+   {
+    "file": "cube.mp3",
+    "gain": 0.9,
+    "cue": "cube",
+    "at": -0.2
+   }
+  ]
+ },
+ {
+  "id": "heavy",
+  "say": "One sugar cube. Over four hundred million tons. Good luck lifting it.",
+  "sfx": [
+   {
+    "file": "cube.mp3",
+    "gain": 0.8,
+    "at": 0
+   },
+   {
+    "file": "tick.mp3",
+    "gain": 0.6,
+    "cue": "four",
+    "at": 0
+   },
+   {
+    "file": "slam.mp3",
+    "gain": 1,
+    "cue": "tons",
+    "at": 0
+   },
+   {
+    "file": "thud.mp3",
+    "gain": 0.9,
+    "cue": "tons",
+    "at": 0.5
+   }
+  ],
+  "drop": true
+ },
+ {
+  "id": "end",
+  "say": "So, forget the box. Who's picking up the sugar cube?",
+  "sfx": [
+   {
+    "file": "slam.mp3",
+    "gain": 0.4,
+    "cue": "box",
+    "at": 0
+   },
+   {
+    "file": "cube.mp3",
+    "gain": 0.8,
+    "cue": "Who's",
+    "at": 0
+   },
+   {
+    "file": "pop.mp3",
+    "gain": 0.7,
+    "cue": "sugar",
+    "at": 0.1
+   }
+  ]
+ }
+]

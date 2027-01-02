@@ -1,0 +1,221 @@
+[
+ {
+  "id": "hook",
+  "say": "Every star in the universe. Or every grain of sand on every beach. Which one wins?",
+  "sfx": [
+   {
+    "file": "sparkle.wav",
+    "gain": 0.6,
+    "at": 0
+   },
+   {
+    "file": "whoosh.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "grain"
+   },
+   {
+    "file": "ding.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "wins"
+   }
+  ]
+ },
+ {
+  "id": "night",
+  "say": "Round one. On a really dark night, you can see about forty-five hundred stars. One teaspoon of sand has around fifty thousand grains. Sand is crushing it.",
+  "sfx": [
+   {
+    "file": "ding.wav",
+    "gain": 0.6,
+    "at": 0
+   },
+   {
+    "file": "sparkle.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "stars"
+   },
+   {
+    "file": "pop.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "teaspoon"
+   },
+   {
+    "file": "slam.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "crushing"
+   }
+  ]
+ },
+ {
+  "id": "galaxy",
+  "say": "Round two. Our whole galaxy. At least a hundred billion stars. As sand? That's about one dump truck.",
+  "sfx": [
+   {
+    "file": "ding.wav",
+    "gain": 0.6,
+    "at": 0
+   },
+   {
+    "file": "zoom.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "whole"
+   },
+   {
+    "file": "sparkle.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "billion"
+   },
+   {
+    "file": "truck.wav",
+    "gain": 0.7,
+    "at": 0,
+    "cue": "dump"
+   }
+  ]
+ },
+ {
+  "id": "beach",
+  "say": "Round three. Every beach on Earth. One team of scientists guessed seven and a half quintillion grains. That's seventy-five, and then seventeen zeros.",
+  "sfx": [
+   {
+    "file": "ding.wav",
+    "gain": 0.6,
+    "at": 0
+   },
+   {
+    "file": "splash.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "beach"
+   },
+   {
+    "file": "slam.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "quintillion"
+   },
+   {
+    "file": "tick.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "seventeen"
+   }
+  ]
+ },
+ {
+  "id": "others",
+  "say": "Sand looks unbeatable. Until you count the other galaxies. There are at least a hundred billion of them. Some bring a bucket of stars. Some bring a whole fleet of trucks.",
+  "sfx": [
+   {
+    "file": "horn.wav",
+    "gain": 0.4,
+    "at": 0,
+    "cue": "unbeatable"
+   },
+   {
+    "file": "zoom.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "other"
+   },
+   {
+    "file": "pop.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "bucket"
+   },
+   {
+    "file": "truck.wav",
+    "gain": 0.7,
+    "at": 0,
+    "cue": "fleet"
+   }
+  ]
+ },
+ {
+  "id": "win",
+  "say": "So stars win! By how much? Nobody agrees. Maybe double. Maybe a thousand to one. Turns out, counting sand is really hard. And that's only the part of the universe we can see.",
+  "sfx": [
+   {
+    "file": "slam.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "win"
+   },
+   {
+    "file": "boing.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "Nobody"
+   },
+   {
+    "file": "tick.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "counting"
+   },
+   {
+    "file": "hum.wav",
+    "gain": 0.4,
+    "at": 0,
+    "cue": "only"
+   }
+  ]
+ },
+ {
+  "id": "water",
+  "say": "But something in your kitchen beats them both. One big gulp of water has more molecules than most estimates of all those stars.",
+  "sfx": [
+   {
+    "file": "spring.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "kitchen"
+   },
+   {
+    "file": "splash.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "gulp"
+   },
+   {
+    "file": "ding.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "molecules"
+   }
+  ]
+ },
+ {
+  "id": "end",
+  "say": "So next time you're at the beach, pick up one grain. Somewhere out there, there's a star for it. And now it's never leaving your car.",
+  "sfx": [
+   {
+    "file": "pop.wav",
+    "gain": 0.7,
+    "at": 0,
+    "cue": "one"
+   },
+   {
+    "file": "sparkle.wav",
+    "gain": 0.7,
+    "at": 0,
+    "cue": "star"
+   },
+   {
+    "file": "boing.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "never"
+   }
+  ],
+  "tail": 12
+ }
+]

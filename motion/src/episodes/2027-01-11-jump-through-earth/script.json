@@ -1,0 +1,236 @@
+[
+ {
+  "id": "hook",
+  "say": "You jump into a hole straight through the Earth. How long until you reach the other side?",
+  "sfx": [
+   {
+    "file": "whoosh.wav",
+    "gain": 0.7,
+    "at": 0,
+    "cue": "jump"
+   },
+   {
+    "file": "zoom.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "straight"
+   },
+   {
+    "file": "ding.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "other"
+   }
+  ]
+ },
+ {
+  "id": "dig",
+  "say": "First, the hole. The deepest one ever drilled took about twenty years. It's as wide as a dinner plate, and seven and a half miles deep. Only seven thousand nine hundred to go.",
+  "sfx": [
+   {
+    "file": "truck.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "deepest"
+   },
+   {
+    "file": "pop.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "plate"
+   },
+   {
+    "file": "boing.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "Only"
+   }
+  ]
+ },
+ {
+  "id": "cheat",
+  "say": "So let's cheat. Magic hole. No air, no heat, and no spinning planet.",
+  "sfx": [
+   {
+    "file": "sparkle.wav",
+    "gain": 0.7,
+    "at": 0,
+    "cue": "Magic"
+   },
+   {
+    "file": "pop.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "air"
+   },
+   {
+    "file": "pop.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "heat"
+   },
+   {
+    "file": "pop.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "spinning"
+   }
+  ]
+ },
+ {
+  "id": "step",
+  "say": "You step off. Two minutes in, you're already faster than a rifle bullet.",
+  "sfx": [
+   {
+    "file": "eject.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "off"
+   },
+   {
+    "file": "zoom.wav",
+    "gain": 0.7,
+    "at": 0,
+    "cue": "already"
+   }
+  ]
+ },
+ {
+  "id": "float",
+  "say": "And here's the weird part. You're speeding up like crazy, but you feel weightless. Just like an astronaut.",
+  "sfx": [
+   {
+    "file": "hum.wav",
+    "gain": 0.5,
+    "at": 0
+   },
+   {
+    "file": "sparkle.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "weightless"
+   }
+  ]
+ },
+ {
+  "id": "core",
+  "say": "Nineteen minutes in, you blast through the center of the Earth at over twenty thousand miles an hour. Outside your tunnel, it's about as hot as the surface of the sun.",
+  "sfx": [
+   {
+    "file": "zoom.wav",
+    "gain": 0.7,
+    "at": 0,
+    "cue": "blast"
+   },
+   {
+    "file": "slam.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "center"
+   },
+   {
+    "file": "splash.wav",
+    "gain": 0.4,
+    "at": 0,
+    "cue": "hot"
+   }
+  ]
+ },
+ {
+  "id": "brake",
+  "say": "But now gravity pulls you backwards. The same planet that sped you up is slowing you down.",
+  "sfx": [
+   {
+    "file": "spring.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "backwards"
+   },
+   {
+    "file": "stretch.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "slowing"
+   }
+  ]
+ },
+ {
+  "id": "out",
+  "say": "You reach the other side, and stop. Perfectly. Thirty-eight minutes. You just crossed a planet on your lunch break.",
+  "sfx": [
+   {
+    "file": "pop.wav",
+    "gain": 0.7,
+    "at": 0,
+    "cue": "stop"
+   },
+   {
+    "file": "ding.wav",
+    "gain": 0.7,
+    "at": 0,
+    "cue": "Thirty-eight"
+   },
+   {
+    "file": "boing.wav",
+    "gain": 0.4,
+    "at": 0,
+    "cue": "lunch"
+   }
+  ]
+ },
+ {
+  "id": "grab",
+  "say": "Now grab the edge! Because if you miss, you fall all the way back. And then back again. Forever.",
+  "sfx": [
+   {
+    "file": "slam.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "grab"
+   },
+   {
+    "file": "whoosh.wav",
+    "gain": 0.7,
+    "at": 0,
+    "cue": "fall"
+   },
+   {
+    "file": "whoosh.wav",
+    "gain": 0.6,
+    "at": 0,
+    "cue": "again"
+   },
+   {
+    "file": "roar.wav",
+    "gain": 0.3,
+    "at": 0,
+    "cue": "Forever"
+   }
+  ]
+ },
+ {
+  "id": "end",
+  "say": "One tiny problem. If you started almost anywhere in the lower forty-eight states, you just popped up in the Indian Ocean. Hope you can swim.",
+  "sfx": [
+   {
+    "file": "boing.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "problem"
+   },
+   {
+    "file": "splash.wav",
+    "gain": 0.8,
+    "at": 0,
+    "cue": "Indian"
+   },
+   {
+    "file": "splash.wav",
+    "gain": 0.5,
+    "at": 0,
+    "cue": "swim"
+   }
+  ],
+  "tail": 12
+ }
+]
