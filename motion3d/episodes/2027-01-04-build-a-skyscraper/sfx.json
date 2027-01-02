@@ -1,0 +1,10 @@
+{
+ "whoosh": {"from": "whoosh", "a": 0.2, "d": 0.8}, "wind": {"from": "wind", "a": 3.0, "d": 3.0, "in": 0.3, "out": 0.9, "at": 0.3},
+ "brick": {"from": "brick", "a": 0.0, "d": 0.6, "out": 0.2}, "clang": {"from": "clang", "a": 0.0, "d": 0.6, "out": 0.2},
+ "pile": {"from": "pile", "a": 2.0, "d": 0.5, "out": 0.15}, "elevator": {"from": "elevator", "a": 1.45, "d": 2.2, "out": 0.4, "at": 0},
+ "pump": {"from": "pump", "a": 5.0, "d": 1.6, "in": 0.1, "out": 0.4, "at": 0}, "sprinkler": {"from": "sprinkler", "a": 1.0, "d": 3.0, "in": 0.1, "out": 0.6, "at": 0},
+ "fan": {"from": "fan", "a": 0.5, "d": 3.2, "in": 0.1, "out": 0.6, "at": 0}, "groan": {"from": "groan", "a": 1.0, "d": 2.2, "in": 0.1, "out": 0.6, "at": 0.1},
+ "swing": {"from": "swing", "a": 7.3, "d": 1.8, "in": 0.05, "out": 0.4, "at": 0.3}, "ding": {"from": "ding", "a": 0.0, "d": 1.4},
+ "rewind": {"from": "rewind", "a": 0.0, "d": 1.9, "out": 0.15, "at": 0}, "cup": {"from": "cup", "a": 0.12, "d": 0.6},
+ "musicA": {"from": "musicA"}
+}
